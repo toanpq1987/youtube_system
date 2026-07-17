@@ -9,7 +9,7 @@ Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Ed
 | Tool | File | Công dụng |
 |------|------|-----------|
 | Script → Prompts | `script-to-prompts.html` | Dán kịch bản → xuất list prompt Veo 3 (theo style + nhân vật tham khảo), text đọc voice, cue nhạc Suno, prompt character sheet |
-| Production Tracker | `production-tracker.html` | Theo dõi 52 video của lộ trình 90 ngày qua từng công đoạn sản xuất, deadline theo tuần, cảnh báo trễ |
+| Production Tracker | `production-tracker.html` | Theo dõi 52 video của lộ trình 90 ngày qua từng công đoạn sản xuất, deadline theo tuần, cảnh báo trễ. Hỗ trợ đồng bộ nhiều máy qua Firebase — xem `DEPLOY.md` |
 | Asset Library | `asset-library.html` | Kho tài sản tái sử dụng: character sheet, nhạc, SFX, branding — tag, ghi chú, đánh dấu ảnh REF chính |
 
 ## Cách dùng nhanh

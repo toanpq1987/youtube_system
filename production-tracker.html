@@ -122,6 +122,28 @@
     <button class="btn-gray" onclick="document.getElementById('importFile').click()">📂 Import JSON</button>
     <input type="file" id="importFile" accept=".json" style="display:none" onchange="importJson(this)">
     <button class="btn-red" onclick="clearAll()">🗑 Xóa hết</button>
+    <button class="btn-gray" onclick="toggleSyncPanel()">☁ Đồng bộ</button>
+    <span id="syncStatus" style="font-size:12px;color:var(--muted);"></span>
+  </div>
+
+  <div class="controls" id="syncPanel" style="display:none; flex-direction:column; align-items:stretch;">
+    <b style="font-size:13px;">☁ Đồng bộ qua Firebase Firestore (dùng chung nhiều máy / nhiều người)</b>
+    <label style="margin-top:8px;">1. Dán Firebase config (JSON hoặc nguyên đoạn <code>const firebaseConfig = {...}</code> từ Firebase Console):</label>
+    <textarea id="fbConfig" style="min-height:90px; font-family:Consolas,monospace; font-size:12px;
+      background:var(--panel2); color:var(--text); border:1px solid var(--border); border-radius:8px; padding:8px;"></textarea>
+    <label style="margin-top:8px;">2. Mã phòng (bí mật — ai có mã này là xem/sửa được dữ liệu):</label>
+    <div style="display:flex; gap:8px;">
+      <input type="text" id="fbRoom" style="flex:1;" placeholder="ví dụ: kss-x7f2...">
+      <button class="btn-gray" onclick="genRoom()">🎲 Tạo mã mới</button>
+    </div>
+    <div style="display:flex; gap:8px; margin-top:10px;">
+      <button class="btn-green" onclick="connectSync()">🔌 Kết nối</button>
+      <button class="btn-gray" onclick="shareSyncLink()">🔗 Copy link cài đặt cho máy khác</button>
+      <button class="btn-red" onclick="disconnectSync()">Ngắt & xóa cấu hình</button>
+    </div>
+    <p style="font-size:11px; color:var(--muted); margin-top:8px;">
+      Xem hướng dẫn tạo Firebase project trong file DEPLOY.md của repo. Link cài đặt chứa cả config lẫn mã phòng — chỉ gửi cho người trong nhà.
+    </p>
   </div>
 
   <div id="weeks"></div>
@@ -201,7 +223,7 @@ function load() {
   } catch (e) { /* dữ liệu hỏng -> khởi tạo mới */ }
   return { startDate: new Date().toISOString().slice(0, 10), videos: [] };
 }
-function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+function save() { localStorage.setItem(KEY, JSON.stringify(state)); pushCloud(); }
 function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
 function stagesOf(v) { return v.type === "long" ? LONG_STAGES : SHORT_STAGES; }
 function doneCount(v) { return stagesOf(v).filter(s => v.done[s]).length; }
@@ -428,9 +450,141 @@ function toast(msg) {
   toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
 }
 
+/* ---------- Đồng bộ Firebase Firestore ----------
+   Trang vẫn chạy thuần local khi chưa cấu hình. Khi kết nối:
+   - Mọi save() đẩy toàn bộ state lên doc trackers/{room} (debounce 400ms, last-write-wins)
+   - onSnapshot nhận thay đổi từ máy khác và áp dụng (chờ blur nếu đang gõ dở) */
+const SYNC_KEY = "kss_sync_cfg_v1";
+const clientId = (() => {
+  let id = localStorage.getItem("kss_client_id");
+  if (!id) { id = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem("kss_client_id", id); }
+  return id;
+})();
+let fb = null;            // {fsMod, ref, unsub}
+let cloudTimer = null;
+let pendingRemote = null;
+
+function getSyncCfg() { try { return JSON.parse(localStorage.getItem(SYNC_KEY)); } catch (e) { return null; } }
+function setSyncStatus(txt, isErr) {
+  const el = document.getElementById("syncStatus");
+  el.textContent = txt;
+  el.style.color = isErr ? "var(--danger)" : (txt.includes("✓") ? "var(--accent2)" : "var(--muted)");
+}
+
+function parseFbConfig(text) {
+  // Chấp nhận JSON thuần hoặc nguyên đoạn "const firebaseConfig = {...};" copy từ Firebase Console
+  const m = text.match(/\{[\s\S]*\}/);
+  if (!m) return null;
+  try { return JSON.parse(m[0]); } catch (e) { /* thử dạng JS object */ }
+  try { return (new Function("return (" + m[0] + ")"))(); } catch (e) { return null; }
+}
+
+async function startSync() {
+  const cfg = getSyncCfg();
+  if (!cfg || !cfg.config || !cfg.room) return;
+  setSyncStatus("☁ đang kết nối...");
+  try {
+    const appMod = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js");
+    const fsMod  = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js");
+    const app = appMod.initializeApp(cfg.config);
+    const db = fsMod.getFirestore(app);
+    const ref = fsMod.doc(db, "trackers", cfg.room);
+    fb = { fsMod, ref };
+    fb.unsub = fsMod.onSnapshot(ref, snap => {
+      if (!snap.exists()) { pushCloud(true); return; } // phòng mới -> đẩy dữ liệu local lên làm bản đầu
+      const data = snap.data();
+      if (data.updatedBy === clientId) { setSyncStatus("☁ ✓ đã đồng bộ"); return; }
+      applyRemote(data.state);
+      setSyncStatus("☁ ✓ đã đồng bộ");
+    }, err => setSyncStatus("☁ lỗi: " + err.code, true));
+  } catch (e) {
+    setSyncStatus("☁ lỗi kết nối: " + (e.message || e), true);
+  }
+}
+
+function applyRemote(remote) {
+  if (!remote || !Array.isArray(remote.videos)) return;
+  const ae = document.activeElement;
+  if (ae && (ae.tagName === "TEXTAREA" || ae.tagName === "INPUT")) { pendingRemote = remote; return; }
+  state = remote;
+  localStorage.setItem(KEY, JSON.stringify(state)); // không gọi save() để tránh vòng lặp echo
+  render();
+}
+document.addEventListener("focusout", () => {
+  if (pendingRemote) { const s = pendingRemote; pendingRemote = null; applyRemote(s); }
+});
+
+function pushCloud(immediate) {
+  if (!fb) return;
+  clearTimeout(cloudTimer);
+  cloudTimer = setTimeout(async () => {
+    try {
+      await fb.fsMod.setDoc(fb.ref, { state, updatedBy: clientId, updatedAt: Date.now() });
+      setSyncStatus("☁ ✓ đã đồng bộ");
+    } catch (e) { setSyncStatus("☁ lỗi ghi: " + (e.code || e.message), true); }
+  }, immediate ? 0 : 400);
+}
+
+/* --- UI panel --- */
+function toggleSyncPanel() {
+  const p = document.getElementById("syncPanel");
+  p.style.display = p.style.display === "none" ? "flex" : "none";
+  const cfg = getSyncCfg();
+  if (cfg) {
+    document.getElementById("fbConfig").value = JSON.stringify(cfg.config, null, 2);
+    document.getElementById("fbRoom").value = cfg.room;
+  }
+}
+function genRoom() {
+  const rand = crypto.getRandomValues(new Uint8Array(12));
+  document.getElementById("fbRoom").value = "kss-" + [...rand].map(b => b.toString(36).padStart(2, "0")).join("").slice(0, 20);
+}
+function connectSync() {
+  const config = parseFbConfig(document.getElementById("fbConfig").value);
+  const room = document.getElementById("fbRoom").value.trim();
+  if (!config || !config.projectId) { toast("Config không hợp lệ — dán đúng đoạn firebaseConfig từ Firebase Console."); return; }
+  if (!room) { toast("Chưa có mã phòng — bấm 🎲 Tạo mã mới."); return; }
+  localStorage.setItem(SYNC_KEY, JSON.stringify({ config, room }));
+  if (fb && fb.unsub) fb.unsub();
+  fb = null;
+  startSync();
+  toast("Đã lưu cấu hình — đang kết nối...");
+}
+function shareSyncLink() {
+  const cfg = getSyncCfg();
+  if (!cfg) { toast("Kết nối thành công trước rồi hãy tạo link."); return; }
+  const link = location.origin + location.pathname + "#sync=" + btoa(encodeURIComponent(JSON.stringify(cfg)));
+  navigator.clipboard.writeText(link).then(
+    () => toast("Đã copy link cài đặt — gửi cho người cùng làm (giữ bí mật!)"),
+    () => prompt("Copy link này:", link)
+  );
+}
+function disconnectSync() {
+  if (!confirm("Ngắt đồng bộ và xóa cấu hình Firebase trên máy này? (Dữ liệu trên cloud không bị xóa)")) return;
+  if (fb && fb.unsub) fb.unsub();
+  fb = null;
+  localStorage.removeItem(SYNC_KEY);
+  setSyncStatus("");
+  toast("Đã ngắt đồng bộ — app chạy local.");
+}
+
+/* Nhận link cài đặt: #sync=... */
+(function importFromHash() {
+  if (!location.hash.startsWith("#sync=")) return;
+  try {
+    const cfg = JSON.parse(decodeURIComponent(atob(location.hash.slice(6))));
+    if (cfg && cfg.config && cfg.room) {
+      localStorage.setItem(SYNC_KEY, JSON.stringify(cfg));
+      history.replaceState(null, "", location.pathname);
+      toast("Đã nhận cấu hình đồng bộ từ link — đang kết nối...");
+    }
+  } catch (e) { toast("Link cài đặt không hợp lệ."); }
+})();
+
 document.getElementById("startDate").onchange = e => { state.startDate = e.target.value; save(); render(); };
 document.getElementById("filterSel").onchange = render;
 render();
+startSync();
 </script>
 </body>
 </html>
