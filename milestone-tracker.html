@@ -23,11 +23,22 @@
   .btn-blue{background:var(--accent); color:#fff;}
   .btn-green{background:var(--green); color:#fff;}
   .btn-gray{background:#2c3852; color:var(--text);}
-  input[type=text], input[type=number], input[type=password]{
+  input[type=text], input[type=number], input[type=password], select{
     background:var(--panel2); color:var(--text); border:1px solid var(--border);
     border-radius:8px; padding:8px 10px; font-size:13px;}
   label{font-size:13px; color:var(--muted);}
   #statusLine{font-size:12px; color:var(--muted);}
+  #chanSel{font-size:14px; font-weight:600; min-width:160px;}
+
+  /* Overview (tất cả kênh) */
+  .overview{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px; margin-bottom:14px;}
+  .overview h2, .miles h2, .chart-card h2, .panel-box h2{font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
+  .ov-row{cursor:pointer;}
+  .ov-row:hover td{background:var(--panel2);}
+  .ov-row.active td{background:#20304f;}
+  .ov-row.active td:first-child{border-left:3px solid var(--accent);}
+  .mini-bar{display:inline-block; width:90px; height:7px; background:var(--panel2); border-radius:4px; overflow:hidden; vertical-align:middle; margin-left:6px;}
+  .mini-bar i{display:block; height:100%; border-radius:4px;}
 
   /* Stat tiles */
   .tiles{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:14px;}
@@ -40,7 +51,6 @@
 
   /* Milestones */
   .miles{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px; margin-bottom:14px;}
-  .miles h2, .chart-card h2{font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
   .mile{margin-bottom:12px;}
   .mile:last-child{margin-bottom:0;}
   .mile .row{display:flex; justify-content:space-between; font-size:12.5px; margin-bottom:4px;}
@@ -59,18 +69,21 @@
   .tooltip b{font-size:12.5px;}
   .empty-chart{color:var(--muted); font-size:12.5px; padding:30px 0; text-align:center;}
 
-  /* Setup + history */
+  /* Setup + history + empty */
   .panel-box{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px; margin-bottom:14px;}
-  .panel-box h2{font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
   .form-row{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:8px;}
   .hint{font-size:12px; color:var(--muted); background:var(--panel2); border-left:3px solid var(--accent);
     padding:8px 10px; border-radius:0 6px 6px 0; margin-top:8px; line-height:1.6;}
+  .chan-item{display:flex; align-items:center; gap:10px; padding:6px 0; border-bottom:1px solid var(--border); font-size:13px;}
+  .chan-item .h{color:var(--muted); font-size:12px;}
   table{width:100%; border-collapse:collapse; font-size:12.5px;}
   th,td{padding:6px 8px; text-align:right; border-bottom:1px solid var(--border);}
   th:first-child, td:first-child{text-align:left;}
   th{color:var(--muted); font-weight:600;}
-  .del-row{background:none; color:var(--muted); padding:0 4px; font-size:12px;}
+  .del-row{background:none; color:var(--muted); padding:0 4px; font-size:12px; cursor:pointer;}
   .del-row:hover{color:var(--danger);}
+  .big-empty{background:var(--panel); border:1px dashed var(--border); border-radius:var(--radius);
+    padding:34px; text-align:center; color:var(--muted); font-size:14px; line-height:1.9; margin-bottom:14px;}
   .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
     background:var(--green); color:#fff; font-weight:600; font-size:13px;
     padding:10px 20px; border-radius:20px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:9;}
@@ -82,69 +95,50 @@
   <a href="index.html" style="display:inline-flex; align-items:center; gap:6px; margin-bottom:14px; padding:7px 13px; background:#1a2233; border:1px solid #2a3550; border-radius:8px; color:#8fa0c0; text-decoration:none; font-size:13px; font-weight:600;">← Trang chủ</a>
   <header>
     <h1>🏁 <span>Ký Sự Sân Cỏ</span> — Milestone Tracker</h1>
-    <p>Đồng hồ đếm về đích YouTube Partner Program: 500 subs + 3.000 giờ (fan funding) → 1.000 subs + 4.000 giờ (quảng cáo).</p>
+    <p>Đồng hồ đếm về đích YPP cho <b>nhiều kênh</b>: 500 subs + 3.000 giờ (fan funding) → 1.000 subs + 4.000 giờ (quảng cáo).</p>
   </header>
 
   <div class="controls">
-    <button class="btn-blue" onclick="snapshotNow()">📸 Cập nhật số liệu ngay</button>
-    <label>Giờ xem hiện tại (lấy từ YouTube Studio):
-      <input type="number" id="hoursIn" min="0" step="0.1" style="width:110px" placeholder="vd: 128.5">
+    <label>Kênh: <select id="chanSel" onchange="setActive(this.value)"></select></label>
+    <button class="btn-blue" onclick="snapshotAll()">📸 Cập nhật tất cả kênh</button>
+    <label>Giờ xem kênh này (từ Studio):
+      <input type="number" id="hoursIn" min="0" step="0.1" style="width:100px" placeholder="vd: 128.5">
     </label>
-    <button class="btn-green" onclick="saveHours()">💾 Lưu giờ xem</button>
-    <button class="btn-gray" onclick="togglePanel('setupBox')">⚙ Cài đặt</button>
+    <button class="btn-green" onclick="saveHours()">💾 Lưu giờ</button>
+    <button class="btn-gray" onclick="togglePanel('setupBox')">⚙ Cài đặt & kênh</button>
     <button class="btn-gray" onclick="togglePanel('historyBox')">📋 Bảng dữ liệu</button>
     <span id="statusLine"></span>
   </div>
 
   <div class="panel-box" id="setupBox" style="display:none">
-    <h2>⚙ Cài đặt (lưu riêng trên từng máy)</h2>
+    <h2>⚙ Cài đặt</h2>
     <div class="form-row">
-      <label>Kênh (dán @handle hoặc Channel ID dạng UC...):</label>
-      <input type="text" id="chIn" style="flex:1; min-width:200px" placeholder="@KySuSanCo hoặc UCxxxx...">
-    </div>
-    <div class="form-row">
-      <label>YouTube API key:</label>
+      <label style="width:150px">YouTube API key (dùng chung mọi kênh):</label>
       <input type="password" id="keyIn" style="flex:1; min-width:200px" placeholder="AIza...">
-      <button class="btn-blue" onclick="saveCfg()">🔌 Lưu & kiểm tra</button>
+      <button class="btn-blue" onclick="saveKey()">🔌 Lưu key</button>
     </div>
+    <div class="form-row" style="margin-top:6px">
+      <label style="width:150px">Thêm kênh (@handle hoặc UC...):</label>
+      <input type="text" id="newChIn" style="flex:1; min-width:200px" placeholder="@KySuSanCo hoặc UCxxxx..."
+        onkeydown="if(event.key==='Enter')addChannel()">
+      <button class="btn-green" onclick="addChannel()">＋ Thêm kênh</button>
+    </div>
+    <div id="chanList" style="margin-top:8px"></div>
     <div class="hint">
-      <b>Lấy API key:</b> console.cloud.google.com → tạo project → "APIs &amp; Services" → bật <b>YouTube Data API v3</b> → Credentials → Create API key.
-      Nên bấm "Restrict key": giới hạn HTTP referrer về domain vercel của bạn + chỉ cho YouTube Data API.<br>
-      <b>Giờ xem:</b> API công khai không cung cấp watch hours — mỗi tuần 1-2 lần bạn mở YouTube Studio → Analytics → copy số "giờ xem công khai 365 ngày" vào ô trên.
-      Subs và views thì tự động lấy mỗi ngày khi mở trang. API key không đồng bộ qua cloud — chỉ máy nào có key mới tự chụp số liệu, các máy khác vẫn xem được dữ liệu chung.
+      <b>API key</b> lấy ở console.cloud.google.com → bật <b>YouTube Data API v3</b> → Credentials → Create API key.
+      Một key gọi được mọi kênh (kể cả kênh đối thủ để so sánh). Key lưu riêng từng máy, không đồng bộ.<br>
+      <b>Giờ xem</b>: API công khai không có watch hours — mỗi tuần mở YouTube Studio của từng kênh, copy số "giờ xem 365 ngày" vào ô "Lưu giờ" cho kênh đang chọn.
+      Subs/views tự cập nhật. Kênh không phải của bạn thì không lấy được giờ xem (đó là số riêng tư).
     </div>
   </div>
 
-  <div class="tiles">
-    <div class="tile"><div class="num" id="tSubs">–</div>
-      <div class="lbl"><span class="dot" style="background:var(--accent)"></span>người đăng ký</div>
-      <div class="sub" id="tSubsVel"></div></div>
-    <div class="tile"><div class="num" id="tHours">–</div>
-      <div class="lbl"><span class="dot" style="background:var(--green)"></span>giờ xem (365 ngày)</div>
-      <div class="sub" id="tHoursVel"></div></div>
-    <div class="tile"><div class="num" id="tViews">–</div>
-      <div class="lbl">tổng lượt xem</div><div class="sub" id="tChannel"></div></div>
-    <div class="tile"><div class="num" id="tNext">–</div>
-      <div class="lbl">mốc gần nhất tiếp theo</div><div class="sub" id="tNextEta"></div></div>
-  </div>
-
-  <div class="miles">
-    <h2>🏁 Tiến độ về đích</h2>
-    <div id="mileList"></div>
-  </div>
-
-  <div class="charts">
-    <div class="chart-card"><h2>Người đăng ký theo thời gian</h2><div id="chartSubs"></div>
-      <div class="tooltip" id="ttSubs"></div></div>
-    <div class="chart-card"><h2>Giờ xem theo thời gian</h2><div id="chartHours"></div>
-      <div class="tooltip" id="ttHours"></div></div>
-  </div>
+  <div id="mainArea"></div>
 
   <div class="panel-box" id="historyBox" style="display:none">
-    <h2>📋 Lịch sử snapshot (mỗi ngày một dòng)</h2>
+    <h2>📋 Lịch sử snapshot — <span id="histChanName"></span></h2>
     <div style="overflow-x:auto"><table id="histTable"></table></div>
     <div class="form-row" style="margin-top:10px">
-      <button class="btn-gray" onclick="exportJson()">💾 Export JSON</button>
+      <button class="btn-gray" onclick="exportJson()">💾 Export JSON (tất cả kênh)</button>
       <button class="btn-gray" onclick="document.getElementById('impFile').click()">📂 Import JSON</button>
       <input type="file" id="impFile" accept=".json" style="display:none" onchange="importJson(this)">
     </div>
@@ -157,22 +151,35 @@
 
 /* ---------- Hằng số & state ---------- */
 const KEY = "kss_milestones_v1";
-const CFG = "kss_milestones_cfg";           // API key + channel: chỉ localStorage, không sync
+const CFG = "kss_milestones_cfg";           // API key: chỉ localStorage, không sync
 const SYNC_KEY = "kss_sync_cfg_v1";          // dùng lại cấu hình Firebase của Production Tracker
 const MILESTONES = [
-  { label: "500 subs — ngưỡng fan funding",   type: "subs",  target: 500 },
-  { label: "1.000 subs — ngưỡng quảng cáo",   type: "subs",  target: 1000 },
-  { label: "3.000 giờ xem — ngưỡng fan funding", type: "hours", target: 3000 },
-  { label: "4.000 giờ xem — ngưỡng quảng cáo",   type: "hours", target: 4000 },
+  { label: "500 subs — fan funding",   type: "subs",  target: 500 },
+  { label: "1.000 subs — quảng cáo",   type: "subs",  target: 1000 },
+  { label: "3.000 giờ — fan funding",  type: "hours", target: 3000 },
+  { label: "4.000 giờ — quảng cáo",    type: "hours", target: 4000 },
 ];
 const COLORS = { subs: "#4f8cff", hours: "#27a37a" }; // palette đã validate (dark, ΔE 75.8)
 
-let ms = load();          // {history:[{d,subs,views,hours}], channel, title}
-let cfg = loadCfg();      // {apiKey, channel}
+let ms = load();          // { channels:[{id,handle,title,history:[{d,subs,views,hours}]}], activeId }
+let cfg = loadCfg();      // { apiKey }
+
+function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
 
 function load() {
-  try { const raw = localStorage.getItem(KEY); if (raw) return JSON.parse(raw); } catch (e) {}
-  return { history: [], channel: "", title: "" };
+  let raw = null;
+  try { raw = JSON.parse(localStorage.getItem(KEY)); } catch (e) {}
+  return migrate(raw);
+}
+/* Chuyển dữ liệu cũ (1 kênh: {history,...}) sang cấu trúc đa kênh; nhận cả object rỗng/null */
+function migrate(raw) {
+  if (!raw) return { channels: [], activeId: null };
+  if (Array.isArray(raw.channels)) return raw;               // đã là đa kênh
+  if (Array.isArray(raw.history)) {                          // dữ liệu 1 kênh kiểu cũ
+    const id = uid();
+    return { channels: [{ id, handle: raw.channel || "", title: raw.title || "Kênh 1", history: raw.history }], activeId: id };
+  }
+  return { channels: [], activeId: null };
 }
 function loadCfg() {
   try { const raw = localStorage.getItem(CFG); if (raw) return JSON.parse(raw); } catch (e) {}
@@ -183,10 +190,13 @@ function today() { return new Date().toISOString().slice(0, 10); }
 function fmtDate(d) { const [y,m,dd] = d.split("-"); return dd + "/" + m; }
 function fmtNum(n) { return n == null ? "–" : n.toLocaleString("vi-VN"); }
 
+function activeCh() { return ms.channels.find(c => c.id === ms.activeId) || ms.channels[0] || null; }
+
 /* ---------- YouTube API ---------- */
-async function fetchStats() {
-  if (!cfg || !cfg.apiKey || !cfg.channel) throw new Error("Chưa cài đặt API key / kênh");
-  const ch = cfg.channel.trim();
+async function fetchStats(handle) {
+  if (!cfg || !cfg.apiKey) throw new Error("Chưa có API key");
+  const ch = (handle || "").trim();
+  if (!ch) throw new Error("Kênh trống");
   const sel = ch.startsWith("@") ? "forHandle=" + encodeURIComponent(ch)
             : "id=" + encodeURIComponent(ch);
   const url = "https://www.googleapis.com/youtube/v3/channels?part=statistics,snippet&" + sel + "&key=" + cfg.apiKey;
@@ -198,67 +208,100 @@ async function fetchStats() {
   const data = await res.json();
   if (!data.items || !data.items.length) throw new Error("Không tìm thấy kênh — kiểm tra @handle/ID");
   const it = data.items[0];
-  if (it.statistics.hiddenSubscriberCount) throw new Error("Kênh đang ẩn số người đăng ký — bật hiển thị trong YouTube Studio");
   return {
-    subs: +it.statistics.subscriberCount,
+    subs: it.statistics.hiddenSubscriberCount ? null : +it.statistics.subscriberCount,
     views: +it.statistics.viewCount,
     title: it.snippet.title,
+    hiddenSubs: !!it.statistics.hiddenSubscriberCount,
   };
 }
 
-function lastHours() {
-  for (let i = ms.history.length - 1; i >= 0; i--)
-    if (ms.history[i].hours != null) return ms.history[i].hours;
+function lastHours(ch) {
+  for (let i = ch.history.length - 1; i >= 0; i--)
+    if (ch.history[i].hours != null) return ch.history[i].hours;
   return null;
 }
-
-function upsertToday(patch) {
+function upsertToday(ch, patch) {
   const d = today();
-  let row = ms.history.find(r => r.d === d);
-  if (!row) { row = { d, subs: null, views: null, hours: lastHours() }; ms.history.push(row); }
+  let row = ch.history.find(r => r.d === d);
+  if (!row) { row = { d, subs: null, views: null, hours: lastHours(ch) }; ch.history.push(row); }
   Object.assign(row, patch);
-  ms.history.sort((a, b) => a.d < b.d ? -1 : 1);
-  persist();
+  ch.history.sort((a, b) => a.d < b.d ? -1 : 1);
 }
 
-async function snapshotNow(silent) {
-  try {
-    setStatus("đang lấy số liệu YouTube...");
-    const s = await fetchStats();
-    ms.title = s.title; ms.channel = cfg.channel;
-    upsertToday({ subs: s.subs, views: s.views });
-    render();
-    setStatus("✓ đã cập nhật lúc " + new Date().toLocaleTimeString("vi-VN"));
-    if (!silent) toast("Đã chụp số liệu: " + fmtNum(s.subs) + " subs.");
-  } catch (e) {
-    setStatus("⚠ " + e.message, true);
-    if (!silent) toast("Lỗi: " + e.message);
+async function snapshotChannel(ch) {
+  const s = await fetchStats(ch.handle);
+  ch.title = s.title;
+  upsertToday(ch, { subs: s.subs, views: s.views });
+  return s;
+}
+async function snapshotAll(silent) {
+  if (!cfg || !cfg.apiKey) { if (!silent) toast("Chưa có API key — mở ⚙ Cài đặt."); return; }
+  if (!ms.channels.length) { if (!silent) toast("Chưa có kênh nào — thêm kênh trong ⚙ Cài đặt."); return; }
+  let ok = 0, fail = 0;
+  setStatus("đang lấy số liệu " + ms.channels.length + " kênh...");
+  for (const ch of ms.channels) {
+    if (!ch.handle) continue;
+    try { await snapshotChannel(ch); ok++; }
+    catch (e) { fail++; setStatus("⚠ " + ch.handle + ": " + e.message, true); }
   }
+  persist(); render();
+  setStatus("✓ cập nhật " + ok + " kênh" + (fail ? ", " + fail + " lỗi" : "") + " lúc " + new Date().toLocaleTimeString("vi-VN"));
+  if (!silent && !fail) toast("Đã cập nhật " + ok + " kênh.");
 }
 
 function saveHours() {
+  const ch = activeCh();
+  if (!ch) { toast("Chưa có kênh nào."); return; }
   const v = parseFloat(document.getElementById("hoursIn").value);
   if (isNaN(v) || v < 0) { toast("Nhập số giờ xem hợp lệ đã."); return; }
-  upsertToday({ hours: v });
+  upsertToday(ch, { hours: v });
   document.getElementById("hoursIn").value = "";
-  render();
-  toast("Đã lưu " + v.toLocaleString("vi-VN") + " giờ xem cho hôm nay.");
+  persist(); render();
+  toast("Đã lưu " + v.toLocaleString("vi-VN") + " giờ cho " + ch.title + ".");
 }
 
-function saveCfg() {
+/* ---------- Quản lý kênh ---------- */
+function saveKey() {
   const apiKey = document.getElementById("keyIn").value.trim();
-  const channel = document.getElementById("chIn").value.trim();
-  if (!apiKey || !channel) { toast("Điền cả kênh lẫn API key."); return; }
-  cfg = { apiKey, channel };
+  if (!apiKey) { toast("Điền API key."); return; }
+  cfg = { apiKey };
   localStorage.setItem(CFG, JSON.stringify(cfg));
-  snapshotNow();
+  toast("Đã lưu API key.");
+  snapshotAll();
 }
+async function addChannel() {
+  const handle = document.getElementById("newChIn").value.trim();
+  if (!handle) { toast("Nhập @handle hoặc ID kênh."); return; }
+  if (ms.channels.some(c => c.handle.toLowerCase() === handle.toLowerCase())) { toast("Kênh này đã có trong danh sách."); return; }
+  const ch = { id: uid(), handle, title: handle, history: [] };
+  ms.channels.push(ch);
+  ms.activeId = ch.id;
+  document.getElementById("newChIn").value = "";
+  persist(); render();
+  if (cfg && cfg.apiKey) {
+    try {
+      const s = await snapshotChannel(ch);
+      persist(); render();
+      toast(s.hiddenSubs ? "Đã thêm " + ch.title + " (kênh ẩn số subs)" : "Đã thêm " + ch.title);
+    } catch (e) { setStatus("⚠ " + e.message, true); toast("Thêm rồi nhưng lỗi lấy số liệu: " + e.message); }
+  } else {
+    toast("Đã thêm kênh — nhập API key để lấy số liệu.");
+  }
+}
+function removeChannel(id) {
+  const ch = ms.channels.find(c => c.id === id);
+  if (!ch) return;
+  if (!confirm('Xóa kênh "' + ch.title + '" cùng toàn bộ lịch sử?')) return;
+  ms.channels = ms.channels.filter(c => c.id !== id);
+  if (ms.activeId === id) ms.activeId = ms.channels[0] ? ms.channels[0].id : null;
+  persist(); render();
+}
+function setActive(id) { ms.activeId = id; persist(); render(); }
 
-/* ---------- Tốc độ & ETA ----------
-   Tốc độ = (giá trị mới nhất - giá trị cũ nhất trong 14 ngày gần đây) / số ngày giữa chúng.
-   Cần >= 2 điểm cách nhau >= 2 ngày mới đưa ra ETA — ít hơn thì nói thẳng "chưa đủ dữ liệu". */
-function velocity(field) {
-  const pts = ms.history.filter(r => r[field] != null);
+/* ---------- Tốc độ & ETA (thao tác trên history array) ---------- */
+function velocity(hist, field) {
+  const pts = hist.filter(r => r[field] != null);
   if (pts.length < 2) return null;
   const last = pts[pts.length - 1];
   const cutoff = new Date(Date.now() - 14 * 86400000).toISOString().slice(0, 10);
@@ -268,69 +311,131 @@ function velocity(field) {
   if (days < 2) return null;
   return (last[field] - first[field]) / days;
 }
-function current(field) {
-  const pts = ms.history.filter(r => r[field] != null);
+function current(hist, field) {
+  const pts = hist.filter(r => r[field] != null);
   return pts.length ? pts[pts.length - 1][field] : null;
 }
-function eta(field, target) {
-  const cur = current(field);
+function eta(hist, field, target) {
+  const cur = current(hist, field);
   if (cur == null) return { txt: "chưa có dữ liệu" };
   if (cur >= target) return { hit: true, txt: "🎉 ĐÃ ĐẠT" };
-  const v = velocity(field);
-  if (!v || v <= 0) return { txt: "chưa đủ dữ liệu để dự báo (cần vài ngày số liệu)" };
+  const v = velocity(hist, field);
+  if (!v || v <= 0) return { txt: "chưa đủ dữ liệu để dự báo" };
   const days = Math.ceil((target - cur) / v);
   const date = new Date(Date.now() + days * 86400000);
   return { days, txt: "dự kiến " + date.toLocaleDateString("vi-VN") + " (còn ~" + days + " ngày)" };
 }
+function nextMilestone(hist) {
+  return MILESTONES.find(m => (current(hist, m.type) || 0) < m.target);
+}
 
 /* ---------- Render ---------- */
 function render() {
-  const subs = current("subs"), hours = current("hours"), views = current("views");
-  document.getElementById("tSubs").textContent = fmtNum(subs);
-  document.getElementById("tHours").textContent = fmtNum(hours);
-  document.getElementById("tViews").textContent = fmtNum(views);
-  document.getElementById("tChannel").textContent = ms.title || "";
+  // Dropdown chọn kênh
+  const sel = document.getElementById("chanSel");
+  sel.innerHTML = ms.channels.map(c => `<option value="${c.id}">${esc(c.title)}</option>`).join("");
+  if (activeCh()) sel.value = activeCh().id;
 
-  const vs = velocity("subs"), vh = velocity("hours");
-  document.getElementById("tSubsVel").textContent = vs ? "+" + vs.toFixed(1) + " / ngày (14 ngày qua)" : "";
-  document.getElementById("tHoursVel").textContent = vh ? "+" + vh.toFixed(1) + " giờ / ngày (14 ngày qua)" : "";
+  // Danh sách kênh trong Cài đặt
+  const cl = document.getElementById("chanList");
+  cl.innerHTML = ms.channels.length
+    ? ms.channels.map(c => `<div class="chan-item">
+        <b>${esc(c.title)}</b><span class="h">${esc(c.handle)}</span>
+        <span style="flex:1"></span>
+        <button class="del-row" onclick="removeChannel('${c.id}')">✕ xóa</button></div>`).join("")
+    : '<div class="h" style="color:var(--muted)">Chưa có kênh nào.</div>';
 
-  // Mốc gần nhất chưa đạt
-  const next = MILESTONES.find(m => (current(m.type) || 0) < m.target);
-  if (next) {
-    document.getElementById("tNext").textContent = fmtNum(next.target) + (next.type === "hours" ? " giờ" : " subs");
-    document.getElementById("tNextEta").textContent = eta(next.type, next.target).txt;
-  } else {
-    document.getElementById("tNext").textContent = "🎉";
-    document.getElementById("tNextEta").textContent = "Đã đạt mọi mốc — nộp đơn YPP thôi!";
+  const main = document.getElementById("mainArea");
+  if (!ms.channels.length) {
+    main.innerHTML = `<div class="big-empty">
+      Chưa có kênh nào để theo dõi.<br>
+      Bấm <b>⚙ Cài đặt &amp; kênh</b> → nhập <b>API key</b> → <b>Thêm kênh</b> (@handle của bạn).<br>
+      Có thể thêm nhiều kênh: kênh của mình, kênh phụ, hoặc kênh đối thủ để so sánh.</div>`;
+    return;
   }
 
-  // Progress bars
-  const list = document.getElementById("mileList");
-  list.innerHTML = "";
-  for (const m of MILESTONES) {
-    const cur = current(m.type) || 0;
-    const pct = Math.min(100, Math.round(cur / m.target * 100));
-    const e = eta(m.type, m.target);
-    const div = document.createElement("div");
-    div.className = "mile" + (e.hit ? " hit" : "");
-    div.innerHTML = `
-      <div class="row"><span><span class="dot" style="background:${COLORS[m.type]}"></span>${m.label}</span>
-        <span>${fmtNum(cur)} / ${fmtNum(m.target)} · <b>${pct}%</b></span></div>
-      <div class="bar"><i style="width:${pct}%; background:${COLORS[m.type]}"></i></div>
-      <div class="eta">${e.txt}</div>`;
-    list.appendChild(div);
-  }
-
-  drawChart("chartSubs", "ttSubs", "subs", COLORS.subs, [500, 1000]);
-  drawChart("chartHours", "ttHours", "hours", COLORS.hours, [3000, 4000]);
+  main.innerHTML = overviewHtml() + detailHtml();
+  drawActiveCharts();
   renderTable();
 }
 
-/* ---------- Biểu đồ SVG (1 series / biểu đồ — không trục kép) ---------- */
-function drawChart(elId, ttId, field, color, targets) {
+function overviewHtml() {
+  if (ms.channels.length < 2) return ""; // 1 kênh thì khỏi cần bảng tổng quan
+  let rows = "";
+  for (const c of ms.channels) {
+    const subs = current(c.history, "subs"), hours = current(c.history, "hours");
+    const nm = nextMilestone(c.history);
+    let mileCell = "🎉 đủ mọi mốc", etaTxt = "";
+    if (nm) {
+      const cur = current(c.history, nm.type) || 0;
+      const pct = Math.min(100, Math.round(cur / nm.target * 100));
+      mileCell = `${nm.label} <span class="mini-bar"><i style="width:${pct}%; background:${COLORS[nm.type]}"></i></span> ${pct}%`;
+      etaTxt = eta(c.history, nm.type, nm.target).txt;
+    }
+    rows += `<tr class="ov-row ${c.id === ms.activeId ? "active" : ""}" onclick="setActive('${c.id}')">
+      <td>${esc(c.title)}</td><td>${fmtNum(subs)}</td><td>${fmtNum(hours)}</td>
+      <td style="text-align:left">${mileCell}</td><td style="text-align:left">${esc(etaTxt)}</td></tr>`;
+  }
+  return `<div class="overview"><h2>📊 Tổng quan tất cả kênh (bấm để xem chi tiết)</h2>
+    <div style="overflow-x:auto"><table>
+      <tr><th>Kênh</th><th>Subs</th><th>Giờ xem</th><th style="text-align:left">Mốc tiếp theo</th><th style="text-align:left">Dự kiến đạt</th></tr>
+      ${rows}</table></div></div>`;
+}
+
+function detailHtml() {
+  const ch = activeCh();
+  const hist = ch.history;
+  const subs = current(hist, "subs"), hours = current(hist, "hours"), views = current(hist, "views");
+  const vs = velocity(hist, "subs"), vh = velocity(hist, "hours");
+  const nm = nextMilestone(hist);
+  const nextTxt = nm ? fmtNum(nm.target) + (nm.type === "hours" ? " giờ" : " subs") : "🎉";
+  const nextEta = nm ? eta(hist, nm.type, nm.target).txt : "Đã đạt mọi mốc — nộp đơn YPP!";
+
+  let miles = "";
+  for (const m of MILESTONES) {
+    const cur = current(hist, m.type) || 0;
+    const pct = Math.min(100, Math.round(cur / m.target * 100));
+    const e = eta(hist, m.type, m.target);
+    miles += `<div class="mile ${e.hit ? "hit" : ""}">
+      <div class="row"><span><span class="dot" style="background:${COLORS[m.type]}"></span>${m.label}</span>
+        <span>${fmtNum(cur)} / ${fmtNum(m.target)} · <b>${pct}%</b></span></div>
+      <div class="bar"><i style="width:${pct}%; background:${COLORS[m.type]}"></i></div>
+      <div class="eta">${e.txt}</div></div>`;
+  }
+
+  return `
+    <div class="tiles">
+      <div class="tile"><div class="num">${fmtNum(subs)}</div>
+        <div class="lbl"><span class="dot" style="background:var(--accent)"></span>người đăng ký</div>
+        <div class="sub">${vs ? "+" + vs.toFixed(1) + " / ngày (14 ngày qua)" : ""}</div></div>
+      <div class="tile"><div class="num">${fmtNum(hours)}</div>
+        <div class="lbl"><span class="dot" style="background:var(--green)"></span>giờ xem (365 ngày)</div>
+        <div class="sub">${vh ? "+" + vh.toFixed(1) + " giờ / ngày" : ""}</div></div>
+      <div class="tile"><div class="num">${fmtNum(views)}</div>
+        <div class="lbl">tổng lượt xem</div><div class="sub">${esc(ch.title)}</div></div>
+      <div class="tile"><div class="num">${nextTxt}</div>
+        <div class="lbl">mốc gần nhất tiếp theo</div><div class="sub">${esc(nextEta)}</div></div>
+    </div>
+    <div class="miles"><h2>🏁 Tiến độ về đích — ${esc(ch.title)}</h2>${miles}</div>
+    <div class="charts">
+      <div class="chart-card"><h2>Người đăng ký theo thời gian</h2><div id="chartSubs"></div>
+        <div class="tooltip" id="ttSubs"></div></div>
+      <div class="chart-card"><h2>Giờ xem theo thời gian</h2><div id="chartHours"></div>
+        <div class="tooltip" id="ttHours"></div></div>
+    </div>`;
+}
+
+function drawActiveCharts() {
+  const ch = activeCh(); if (!ch) return;
+  drawChart("chartSubs", "ttSubs", ch.history, "subs", COLORS.subs, [500, 1000]);
+  drawChart("chartHours", "ttHours", ch.history, "hours", COLORS.hours, [3000, 4000]);
+}
+
+/* ---------- Biểu đồ SVG (1 series / biểu đồ) ---------- */
+function drawChart(elId, ttId, hist, field, color, targets) {
   const host = document.getElementById(elId);
-  const pts = ms.history.filter(r => r[field] != null).map(r => ({ d: r.d, v: r[field] }));
+  if (!host) return;
+  const pts = hist.filter(r => r[field] != null).map(r => ({ d: r.d, v: r[field] }));
   if (pts.length < 2) {
     host.innerHTML = '<div class="empty-chart">Cần ít nhất 2 ngày dữ liệu để vẽ biểu đồ.</div>';
     return;
@@ -338,7 +443,6 @@ function drawChart(elId, ttId, field, color, targets) {
   const W = 460, H = 190, mL = 44, mR = 10, mT = 10, mB = 24;
   const x0 = new Date(pts[0].d).getTime(), x1 = new Date(pts[pts.length - 1].d).getTime();
   const dataMax = Math.max(...pts.map(p => p.v));
-  // Chỉ vẽ vạch mốc khi dữ liệu đã tới >= 40% mốc — tránh ép đường dữ liệu bẹp sát đáy
   const visTargets = targets.filter(t => dataMax >= t * 0.4);
   const yMax = Math.max(dataMax * 1.15, ...(visTargets.length ? visTargets.map(t => t * 1.05) : [dataMax * 1.15]));
   const X = t => mL + (x1 === x0 ? 0 : (t - x0) / (x1 - x0)) * (W - mL - mR);
@@ -372,7 +476,6 @@ function drawChart(elId, ttId, field, color, targets) {
     <rect x="${mL}" y="${mT}" width="${W - mL - mR}" height="${H - mT - mB}" fill="transparent" id="${elId}_hit"/>
   </svg>`;
 
-  // Hover: crosshair + tooltip điểm gần nhất
   const svg = host.querySelector("svg");
   const hit = document.getElementById(elId + "_hit");
   const ptEl = document.getElementById(elId + "_pt");
@@ -398,19 +501,22 @@ function drawChart(elId, ttId, field, color, targets) {
 
 /* ---------- Bảng dữ liệu ---------- */
 function renderTable() {
+  const ch = activeCh();
+  document.getElementById("histChanName").textContent = ch ? ch.title : "";
   const t = document.getElementById("histTable");
-  if (!ms.history.length) { t.innerHTML = "<tr><td>Chưa có dữ liệu.</td></tr>"; return; }
+  if (!ch || !ch.history.length) { t.innerHTML = "<tr><td>Chưa có dữ liệu.</td></tr>"; return; }
   let html = "<tr><th>Ngày</th><th>Subs</th><th>Giờ xem</th><th>Lượt xem</th><th></th></tr>";
-  for (let i = ms.history.length - 1; i >= 0; i--) {
-    const r = ms.history[i];
+  for (let i = ch.history.length - 1; i >= 0; i--) {
+    const r = ch.history[i];
     html += `<tr><td>${r.d}</td><td>${fmtNum(r.subs)}</td><td>${fmtNum(r.hours)}</td><td>${fmtNum(r.views)}</td>
-      <td><button class="del-row" onclick="delRow('${r.d}')" title="Xóa dòng">✕</button></td></tr>`;
+      <td><button class="del-row" onclick="delRow('${r.d}')">✕</button></td></tr>`;
   }
   t.innerHTML = html;
 }
 function delRow(d) {
-  if (!confirm("Xóa snapshot ngày " + d + "?")) return;
-  ms.history = ms.history.filter(r => r.d !== d);
+  const ch = activeCh(); if (!ch) return;
+  if (!confirm("Xóa snapshot ngày " + d + " của " + ch.title + "?")) return;
+  ch.history = ch.history.filter(r => r.d !== d);
   persist(); render();
 }
 
@@ -427,9 +533,9 @@ function importJson(input) {
   const r = new FileReader();
   r.onload = () => {
     try {
-      const data = JSON.parse(r.result);
-      if (!Array.isArray(data.history)) throw new Error();
-      ms = data; persist(); render(); toast("Đã import " + data.history.length + " snapshot.");
+      const data = migrate(JSON.parse(r.result));
+      if (!Array.isArray(data.channels)) throw new Error();
+      ms = data; persist(); render(); toast("Đã import " + data.channels.length + " kênh.");
     } catch (e) { toast("File không hợp lệ!"); }
     input.value = "";
   };
@@ -447,7 +553,7 @@ let fb = null, cloudTimer = null;
 async function startSync() {
   let sc = null;
   try { sc = JSON.parse(localStorage.getItem(SYNC_KEY)); } catch (e) {}
-  if (!sc || !sc.config || !sc.room) return; // chưa cấu hình sync ở Production Tracker -> chạy local
+  if (!sc || !sc.config || !sc.room) return;
   try {
     const appMod = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js");
     const fsMod  = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js");
@@ -459,11 +565,8 @@ async function startSync() {
       if (!snap.exists()) { pushCloud(true); return; }
       const data = snap.data();
       if (data.updatedBy === clientId) return;
-      if (data.ms && Array.isArray(data.ms.history)) {
-        ms = data.ms;
-        localStorage.setItem(KEY, JSON.stringify(ms));
-        render();
-      }
+      const remote = migrate(data.ms);
+      if (remote.channels) { ms = remote; localStorage.setItem(KEY, JSON.stringify(ms)); render(); }
     }, err => setStatus("⚠ sync: " + err.code, true));
   } catch (e) { setStatus("⚠ sync lỗi: " + (e.message || e), true); }
 }
@@ -480,15 +583,15 @@ function pushCloud(immediate) {
 function togglePanel(id) {
   const el = document.getElementById(id);
   el.style.display = el.style.display === "none" ? "block" : "none";
-  if (id === "setupBox" && cfg) {
-    document.getElementById("chIn").value = cfg.channel || "";
-    document.getElementById("keyIn").value = cfg.apiKey || "";
-  }
+  if (id === "setupBox" && cfg) document.getElementById("keyIn").value = cfg.apiKey || "";
 }
 function setStatus(txt, isErr) {
   const el = document.getElementById("statusLine");
   el.textContent = txt;
   el.style.color = isErr ? "var(--danger)" : "var(--muted)";
+}
+function esc(s) {
+  return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
 }
 let toastTimer;
 function toast(msg) {
@@ -501,10 +604,15 @@ function toast(msg) {
 /* ---------- Khởi động ---------- */
 render();
 startSync();
-// Tự chụp số liệu 1 lần/ngày khi mở trang (nếu máy này có API key)
-if (cfg && !ms.history.some(r => r.d === today() && r.subs != null)) snapshotNow(true);
-else if (cfg) setStatus("✓ hôm nay đã có snapshot");
-else setStatus("Chưa cài đặt — bấm ⚙ Cài đặt để nhập kênh + API key.");
+if (cfg && cfg.apiKey && ms.channels.length) {
+  const needToday = ms.channels.some(c => !c.history.some(r => r.d === today() && r.subs != null));
+  if (needToday) snapshotAll(true);
+  else setStatus("✓ hôm nay đã có snapshot");
+} else if (!ms.channels.length) {
+  setStatus("Chưa có kênh — bấm ⚙ Cài đặt & kênh.");
+} else {
+  setStatus("Chưa có API key — bấm ⚙ Cài đặt & kênh.");
+}
 </script>
 </body>
 </html>
