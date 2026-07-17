@@ -81,6 +81,10 @@
   .chip.on{background:var(--accent2); border-color:var(--accent2); color:#0b2a20; font-weight:600;}
   .v-notes{width:100%; margin-top:8px; background:var(--panel); border:1px solid var(--border);
     border-radius:6px; color:var(--text); font-size:12px; padding:6px 8px; resize:vertical; min-height:0; height:30px;}
+  .v-meta{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:8px; font-size:11px; color:var(--muted);}
+  .v-meta select, .v-meta input[type=date]{
+    background:var(--panel); color:var(--text); border:1px solid var(--border);
+    border-radius:6px; padding:3px 6px; font-size:11px;}
   .hint{font-size:12px; color:var(--muted); margin:14px 0;}
   .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
     background:var(--accent2); color:#0b2a20; font-weight:600; font-size:13px;
@@ -216,6 +220,7 @@ function currentWeek() {
 }
 function isLate(v) {
   if (isDone(v)) return false;
+  if (v.pubDate) return Date.now() > new Date(v.pubDate + "T23:59:59").getTime(); // ưu tiên ngày đăng cụ thể
   const { to } = weekDates(v.week);
   return Date.now() > to.getTime() + 86400000; // hết ngày cuối tuần đó
 }
@@ -234,9 +239,13 @@ function seedCalendar() {
 }
 
 function addVideo() {
+  const title = prompt("Tiêu đề video mới:", "");
+  if (title === null) return; // bấm Hủy
   const week = Math.min(Math.max(currentWeek(), 1), 13);
-  state.videos.push({ id: uid(), title: "Video mới — bấm để sửa tên", type: "long", week: week < 1 ? 1 : week, done: {}, notes: "" });
+  state.videos.push({ id: uid(), title: title.trim() || "Video mới — bấm để sửa tên",
+    type: "long", week, done: {}, notes: "", pubDate: null });
   save(); render();
+  toast("Đã thêm vào tuần " + week + " — chỉnh Tuần / Loại / Ngày đăng ngay trên card.");
 }
 
 function delVideo(id) {
@@ -357,9 +366,32 @@ function videoCard(v) {
       <button class="v-del" title="Xóa video">✕</button>
     </div>
     <div class="stages"></div>
+    <div class="v-meta">
+      <label>Tuần <select class="w-sel"></select></label>
+      <label>Loại <select class="t-sel">
+        <option value="long">Dài</option><option value="short">Short</option>
+      </select></label>
+      <label>Ngày đăng <input type="date" class="d-in" value="${v.pubDate || ""}"></label>
+    </div>
     <textarea class="v-notes" placeholder="Ghi chú...">${esc(v.notes)}</textarea>`;
   div.querySelector(".v-title").onclick = () => editTitle(v.id);
   div.querySelector(".v-del").onclick = () => delVideo(v.id);
+
+  const wSel = div.querySelector(".w-sel");
+  const maxW = Math.max(13, ...state.videos.map(x => x.week));
+  for (let i = 1; i <= maxW + 1; i++) {   // +1 để luôn chèn được vào tuần kế tiếp
+    const o = document.createElement("option");
+    o.value = i; o.textContent = i;
+    wSel.appendChild(o);
+  }
+  wSel.value = v.week;
+  wSel.onchange = e => { v.week = +e.target.value; save(); render(); };
+
+  const tSel = div.querySelector(".t-sel");
+  tSel.value = v.type;
+  tSel.onchange = e => { v.type = e.target.value; save(); render(); };
+
+  div.querySelector(".d-in").onchange = e => { v.pubDate = e.target.value || null; save(); render(); };
   const stagesEl = div.querySelector(".stages");
   for (const s of stagesOf(v)) {
     const chip = document.createElement("span");
