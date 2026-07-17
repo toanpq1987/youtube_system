@@ -110,6 +110,7 @@ const VID_EXT = ["mp4","webm","mov"];
 
 let rootHandle = null;
 let files = [];           // {path, name, folder, kind, handle, url}
+let dirs = [];            // đường dẫn mọi thư mục con (kể cả rỗng)
 let catalog = { files: {} }; // path -> {tags:[], note:"", ref:false}
 
 function supported() { return "showDirectoryPicker" in window; }
@@ -124,12 +125,30 @@ async function pickFolder() {
   await rescan();
 }
 
+async function ensureWrite() {
+  if (!rootHandle) { toast("Chọn thư mục asset trước đã!"); return false; }
+  const opts = { mode: "readwrite" };
+  try {
+    if (await rootHandle.queryPermission(opts) === "granted") return true;
+    if (await rootHandle.requestPermission(opts) === "granted") return true;
+    toast("⚠ Chrome chưa cho quyền GHI vào thư mục này — chọn lại thư mục và bấm 'Cho phép chỉnh sửa' khi trình duyệt hỏi.");
+    return false;
+  } catch (e) {
+    toast("⚠ Lỗi xin quyền ghi: " + e.name + " — " + e.message);
+    return false;
+  }
+}
+
 async function createStructure() {
-  if (!rootHandle) { toast("Chọn thư mục asset trước đã!"); return; }
-  for (const name of STRUCTURE) await rootHandle.getDirectoryHandle(name, { create: true });
-  await saveCatalog();
-  await rescan();
-  toast("Đã tạo cấu trúc chuẩn: " + STRUCTURE.join(", "));
+  if (!(await ensureWrite())) return;
+  try {
+    for (const name of STRUCTURE) await rootHandle.getDirectoryHandle(name, { create: true });
+    await saveCatalog();
+    await rescan();
+    toast("Đã tạo cấu trúc chuẩn: " + STRUCTURE.join(", "));
+  } catch (e) {
+    toast("⚠ Không tạo được thư mục: " + e.name + " — " + e.message);
+  }
 }
 
 async function loadCatalog() {
@@ -144,19 +163,24 @@ async function loadCatalog() {
 
 async function saveCatalog() {
   if (!rootHandle) return;
-  const fh = await rootHandle.getFileHandle("catalog.json", { create: true });
-  const w = await fh.createWritable();
-  await w.write(JSON.stringify(catalog, null, 2));
-  await w.close();
+  try {
+    const fh = await rootHandle.getFileHandle("catalog.json", { create: true });
+    const w = await fh.createWritable();
+    await w.write(JSON.stringify(catalog, null, 2));
+    await w.close();
+  } catch (e) {
+    toast("⚠ Không lưu được catalog.json: " + e.name + " — " + e.message);
+  }
 }
 
 async function rescan() {
   if (!rootHandle) { toast("Chọn thư mục asset trước đã!"); return; }
   for (const f of files) if (f.url) URL.revokeObjectURL(f.url);
   files = [];
+  dirs = [];
   await scanDir(rootHandle, "");
   render();
-  toast("Đã quét " + files.length + " file.");
+  toast("Đã quét " + files.length + " file trong " + dirs.length + " thư mục.");
 }
 
 async function scanDir(dirHandle, prefix) {
@@ -164,6 +188,7 @@ async function scanDir(dirHandle, prefix) {
     if (name.startsWith(".")) continue;
     const path = prefix ? prefix + "/" + name : name;
     if (handle.kind === "directory") {
+      dirs.push(path);
       await scanDir(handle, path);
     } else {
       if (name === "catalog.json") continue;
@@ -199,23 +224,29 @@ async function render() {
   });
 
   content.innerHTML = "";
-  if (!shown.length) {
-    content.innerHTML = '<div class="empty">Không có file nào khớp. Thư mục trống thì thả file asset vào rồi bấm 🔄 Quét lại.</div>';
+  const byFolder = {};
+  for (const f of shown) (byFolder[f.folder] = byFolder[f.folder] || []).push(f);
+  // Khi không lọc gì: hiện cả thư mục rỗng để thấy cấu trúc vừa tạo
+  if (!q && !refOnly) for (const d of dirs) if (!byFolder[d]) byFolder[d] = [];
+
+  if (!Object.keys(byFolder).length) {
+    content.innerHTML = '<div class="empty">Không có gì khớp. Thư mục trống thì thả file asset vào rồi bấm 🔄 Quét lại.</div>';
     return;
   }
 
-  const byFolder = {};
-  for (const f of shown) (byFolder[f.folder] = byFolder[f.folder] || []).push(f);
-
   for (const folder of Object.keys(byFolder).sort()) {
+    const items = byFolder[folder];
     const sec = document.createElement("div");
     sec.className = "folder";
-    sec.innerHTML = `<h2>📂 ${esc(folder)} <span class="cnt">(${byFolder[folder].length})</span></h2><div class="grid"></div>`;
+    sec.innerHTML = `<h2>📂 ${esc(folder)} <span class="cnt">(${items.length})</span></h2><div class="grid"></div>`;
     const grid = sec.querySelector(".grid");
-    for (const f of byFolder[folder]) grid.appendChild(card(f));
+    if (!items.length) {
+      grid.innerHTML = '<span style="font-size:12px;color:var(--muted);">(trống — thả file vào rồi bấm 🔄 Quét lại)</span>';
+    }
+    for (const f of items) grid.appendChild(card(f));
     content.appendChild(sec);
     // nạp preview bất đồng bộ sau khi card đã hiển thị
-    for (const f of byFolder[folder]) loadPreview(f);
+    for (const f of items) loadPreview(f);
   }
 }
 
