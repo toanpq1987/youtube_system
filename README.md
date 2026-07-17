@@ -11,6 +11,7 @@ Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Ed
 | Script → Prompts | `script-to-prompts.html` | Dán kịch bản → xuất list prompt Veo 3 (theo style + nhân vật tham khảo), text đọc voice, cue nhạc Suno, prompt character sheet |
 | Production Tracker | `production-tracker.html` | Theo dõi 52 video của lộ trình 90 ngày qua từng công đoạn sản xuất, deadline theo tuần, cảnh báo trễ. Hỗ trợ đồng bộ nhiều máy qua Firebase — xem `DEPLOY.md` |
 | Asset Library | `asset-library.html` | Kho tài sản tái sử dụng: character sheet, nhạc, SFX, branding — tag, ghi chú, đánh dấu ảnh REF chính |
+| Milestone Tracker | `milestone-tracker.html` | Đồng hồ đếm về đích YPP: subs/views tự động qua YouTube Data API (cần API key), giờ xem nhập tay từ Studio, tốc độ 14 ngày + ETA từng mốc, biểu đồ tiến độ. Dùng chung cấu hình đồng bộ Firebase với Production Tracker |
 
 ## Cách dùng nhanh
 
@@ -40,7 +41,7 @@ Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Ed
 - [x] Script → Prompts
 - [x] Production Tracker (#1)
 - [x] Asset Library (#3)
+- [x] Milestone Tracker (#4)
 - [ ] Batch Asset Runner (#2) — gọi Gemini API chạy list prompt tự động, lưu file theo naming convention
-- [ ] Milestone Tracker (#4) — cron gọi YouTube Data API, vẽ tiến độ về mốc 500/1.000 subs
 - [ ] Retention × Script Analyzer (#5) — đối chiếu retention curve với timestamp pattern interrupt trong kịch bản
 - [ ] Teleprompter + Take Manager (#6)
