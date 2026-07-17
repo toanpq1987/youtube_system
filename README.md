@@ -11,7 +11,8 @@ Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Ed
 | Script → Prompts | `script-to-prompts.html` | Dán kịch bản → xuất list prompt Veo 3 (theo style + nhân vật tham khảo), text đọc voice, cue nhạc Suno, prompt character sheet |
 | Production Tracker | `production-tracker.html` | Theo dõi 52 video của lộ trình 90 ngày qua từng công đoạn sản xuất, deadline theo tuần, cảnh báo trễ. Hỗ trợ đồng bộ nhiều máy qua Firebase — xem `DEPLOY.md` |
 | Asset Library | `asset-library.html` | Kho tài sản tái sử dụng: character sheet, nhạc, SFX, branding — tag, ghi chú, đánh dấu ảnh REF chính |
-| Milestone Tracker | `milestone-tracker.html` | Đồng hồ đếm về đích YPP: subs/views tự động qua YouTube Data API (cần API key), giờ xem nhập tay từ Studio, tốc độ 14 ngày + ETA từng mốc, biểu đồ tiến độ. Dùng chung cấu hình đồng bộ Firebase với Production Tracker |
+| Milestone Tracker | `milestone-tracker.html` | Đồng hồ đếm về đích YPP đa kênh: subs/views tự động qua YouTube Data API (cần API key), giờ xem nhập tay từ Studio, tốc độ 14 ngày + ETA từng mốc, biểu đồ tiến độ, bảng tổng quan nhiều kênh. Dùng chung cấu hình đồng bộ Firebase với Production Tracker |
+| Trend Watcher | `trend-watcher.html` + `api/trends.js` | Gom tin bóng đá từ nhiều RSS (24h, Tuổi Trẻ, BBC, Guardian, ESPN) qua serverless function, gợi ý mỗi tin khớp góc nội dung nào, lưu ý tưởng (đồng bộ Firebase). **Cần chạy trên Vercel** — serverless function fetch tin phía server để tránh CORS |
 
 ## Cách dùng nhanh
 
@@ -42,6 +43,7 @@ Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Ed
 - [x] Production Tracker (#1)
 - [x] Asset Library (#3)
 - [x] Milestone Tracker (#4)
+- [x] Trend Watcher (#8)
 - [ ] Batch Asset Runner (#2) — gọi Gemini API chạy list prompt tự động, lưu file theo naming convention
 - [ ] Retention × Script Analyzer (#5) — đối chiếu retention curve với timestamp pattern interrupt trong kịch bản
 - [ ] Teleprompter + Take Manager (#6)

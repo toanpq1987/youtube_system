@@ -1,0 +1,309 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ký Sự Sân Cỏ — Trend Watcher</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#1a2233; --panel2:#141b2b; --border:#2a3550;
+    --text:#e8ecf5; --muted:#8fa0c0; --accent:#4f8cff; --green:#27a37a;
+    --warn:#ffb54f; --danger:#ff6b6b; --hot:#ff7a59; --radius:10px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--text); font-family:"Segoe UI",system-ui,sans-serif; min-height:100vh; padding:24px;}
+  .wrap{max-width:1000px; margin:0 auto;}
+  header h1{font-size:22px;}
+  header h1 span{color:var(--accent);}
+  header p{color:var(--muted); font-size:13px; margin:4px 0 16px;}
+  .controls{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px;
+    background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:12px;}
+  button{border:none; border-radius:8px; padding:9px 14px; font-size:13px; font-weight:600; cursor:pointer;}
+  button:hover{filter:brightness(1.15);}
+  .btn-blue{background:var(--accent); color:#fff;}
+  .btn-gray{background:#2c3852; color:var(--text);}
+  input[type=text], select{background:var(--panel2); color:var(--text); border:1px solid var(--border);
+    border-radius:8px; padding:8px 10px; font-size:13px;}
+  #search{flex:1; min-width:160px;}
+  label{font-size:13px; color:var(--muted);}
+  #statusLine{font-size:12px; color:var(--muted);}
+
+  .layout{display:grid; grid-template-columns:1fr 300px; gap:14px; align-items:start;}
+  @media(max-width:820px){.layout{grid-template-columns:1fr;}}
+
+  .card{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:12px 14px; margin-bottom:10px;}
+  .card.hot{border-color:var(--hot);}
+  .c-top{display:flex; align-items:center; gap:8px; flex-wrap:wrap; margin-bottom:5px;}
+  .src{font-size:10px; font-weight:700; padding:2px 8px; border-radius:8px; background:#2b3f68; color:#9dc0ff; letter-spacing:.3px;}
+  .src.vi{background:#2d4a3a; color:#8fe0b8;}
+  .time{font-size:11px; color:var(--muted);}
+  .hot-badge{font-size:10px; font-weight:700; color:var(--hot);}
+  .c-title{font-size:14px; font-weight:600; line-height:1.4;}
+  .c-title a{color:var(--text); text-decoration:none;}
+  .c-title a:hover{color:var(--accent); text-decoration:underline;}
+  .c-desc{font-size:12px; color:var(--muted); margin-top:5px; line-height:1.5;}
+  .angles{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px;}
+  .angle{font-size:11px; padding:3px 9px; border-radius:10px; background:var(--panel2); border:1px solid var(--border); color:var(--text);}
+  .angle .ah{color:var(--muted);}
+  .c-actions{margin-top:8px;}
+  .save-btn{font-size:11.5px; padding:5px 11px; background:#2c3852; color:var(--text);}
+  .save-btn.saved{background:var(--warn); color:#3a2400;}
+
+  .side{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px; position:sticky; top:16px;}
+  .side h2{font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
+  .saved-item{background:var(--panel2); border:1px solid var(--border); border-radius:8px; padding:8px 10px; margin-bottom:8px; font-size:12px;}
+  .saved-item a{color:var(--text); text-decoration:none; font-weight:600;}
+  .saved-item a:hover{color:var(--accent);}
+  .saved-item .meta{color:var(--muted); font-size:10.5px; margin-top:3px; display:flex; justify-content:space-between; align-items:center;}
+  .saved-item .rm{background:none; color:var(--muted); padding:0 4px; cursor:pointer; font-size:12px;}
+  .saved-item .rm:hover{color:var(--danger);}
+  .empty{color:var(--muted); font-size:12.5px; line-height:1.7;}
+  .big-note{background:var(--panel); border:1px dashed var(--border); border-radius:var(--radius);
+    padding:26px; text-align:center; color:var(--muted); font-size:13px; line-height:1.8;}
+  .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
+    background:var(--green); color:#fff; font-weight:600; font-size:13px;
+    padding:10px 20px; border-radius:20px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:9;}
+  .toast.show{opacity:1;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="index.html" style="display:inline-flex; align-items:center; gap:6px; margin-bottom:14px; padding:7px 13px; background:#1a2233; border:1px solid #2a3550; border-radius:8px; color:#8fa0c0; text-decoration:none; font-size:13px; font-weight:600;">← Trang chủ</a>
+  <header>
+    <h1>📰 <span>Ký Sự Sân Cỏ</span> — Trend Watcher</h1>
+    <p>Tin bóng đá nóng từ nhiều nguồn (VN + quốc tế), gợi ý mỗi tin khớp loại nội dung nào. Tin thời sự sống trong 72 giờ — bắt sóng sớm.</p>
+  </header>
+
+  <div class="controls">
+    <button class="btn-blue" onclick="loadTrends()">🔄 Tải tin mới</button>
+    <input type="text" id="search" placeholder="Tìm trong tiêu đề..." oninput="render()">
+    <label>Nguồn: <select id="langSel" onchange="render()">
+      <option value="all">Tất cả</option><option value="vi">🇻🇳 Việt Nam</option><option value="en">🌐 Quốc tế</option>
+    </select></label>
+    <label>Góc: <select id="angleSel" onchange="render()"><option value="all">Tất cả</option></select></label>
+    <label><input type="checkbox" id="hotOnly" onchange="render()"> Chỉ tin &lt;24h 🔥</label>
+    <span id="statusLine"></span>
+  </div>
+
+  <div class="layout">
+    <div id="feed"></div>
+    <div class="side">
+      <h2>⭐ Ý tưởng đã lưu</h2>
+      <div id="savedList"></div>
+      <div style="margin-top:10px"><button class="btn-gray" onclick="exportSaved()" style="width:100%">💾 Export ý tưởng</button></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+/* ---------- Gợi ý góc nội dung theo từ khóa (khớp lịch 90 ngày) ---------- */
+const ANGLES = [
+  { key:"transfer", test:/chuyển nhượng|transfer|ký hợp đồng|gia nhập|bom tấn|deadline|cập bến|chiêu mộ|rời|sign(s|ed|ing)?|move|deal|bid/i,
+    label:"⚡ Chuyển nhượng", hint:"Shorts chuyển nhượng — đăng trong 24–48h" },
+  { key:"result", test:/thắng|thua|hòa|đánh bại|hạ|tỉ số|ghi bàn|hat-?trick|penalty|thẻ đỏ|\b\d+-\d+\b|win|beat|draw|defeat/i,
+    label:"⚡ Kết quả trận", hint:"Shorts nhận định sau trận" },
+  { key:"star", test:/Ronaldo|Messi|Mbapp[eé]|Haaland|Yamal|Neymar|Maradona|Pele|Pelé|Zidane/i,
+    label:"🎬 Ngôi sao", hint:"Nguyên liệu Hồ Sơ Huyền Thoại (video dài)" },
+  { key:"vn", test:/Việt Nam|tuyển Việt|V-?League|HAGL|Công Phượng|Quang Hải|Xuân Son|Nguyễn|Hà Nội FC/i,
+    label:"🇻🇳 Bóng đá VN", hint:"SEO nội địa mạnh, tệp sub trung thành" },
+  { key:"emotion", test:/chấn thương|giải nghệ|qua đời|khủng hoảng|nước mắt|chia tay|trở lại|comeback|retire|injur|tribute/i,
+    label:"🎬 Cảm xúc", hint:"Câu chuyện cảm xúc + nhạc Suno" },
+  { key:"award", test:/Quả Bóng Vàng|Ballon d'?Or|The Best|FIFA (Award|Best)|POTY/i,
+    label:"⚡ Giải thưởng", hint:"Video phân tích bằng dữ liệu" },
+  { key:"bigcomp", test:/Champions League|World Cup|Euro|Ngoại hạng|Premier League|La Liga|Serie A|Bundesliga/i,
+    label:"🏆 Giải lớn", hint:"Bám sự kiện, nhu cầu tìm kiếm cao" },
+];
+function anglesFor(it) {
+  const text = it.title + " " + (it.desc || "");
+  return ANGLES.filter(a => a.test.test(text));
+}
+
+const SAVED_KEY = "kss_trends_saved";
+const SYNC_KEY = "kss_sync_cfg_v1";
+let items = [];              // tin tải về (không lưu localStorage — luôn tải mới)
+let saved = loadSaved();     // ý tưởng đã lưu (localStorage + sync)
+
+function loadSaved() {
+  try { const r = JSON.parse(localStorage.getItem(SAVED_KEY)); if (r && Array.isArray(r.list)) return r; } catch (e) {}
+  return { list: [] };
+}
+function persistSaved() { localStorage.setItem(SAVED_KEY, JSON.stringify(saved)); pushCloud(); }
+
+/* ---------- Tải tin ---------- */
+async function loadTrends() {
+  setStatus("đang tải tin...");
+  try {
+    const res = await fetch("/api/trends");
+    if (!res.ok) throw new Error("HTTP " + res.status);
+    const data = await res.json();
+    items = data.items || [];
+    populateAngleFilter();
+    render();
+    const srcTxt = Object.entries(data.sources || {}).map(([k, v]) => k + ":" + v).join(" · ");
+    setStatus("✓ " + items.length + " tin · " + srcTxt);
+  } catch (e) {
+    items = [];
+    render();
+    setStatus("⚠ không tải được tin: " + e.message, true);
+    document.getElementById("feed").innerHTML = `<div class="big-note">
+      Không tải được tin từ <code>/api/trends</code>.<br>
+      Tool này cần chạy trên bản đã deploy lên Vercel (serverless function fetch tin ở phía server).<br>
+      Nếu đang mở file local hoặc Vercel chưa deploy xong, hãy thử lại sau ít phút.</div>`;
+  }
+}
+
+function populateAngleFilter() {
+  const sel = document.getElementById("angleSel");
+  const present = new Set();
+  items.forEach(it => anglesFor(it).forEach(a => present.add(a.key)));
+  sel.innerHTML = '<option value="all">Tất cả</option>' +
+    ANGLES.filter(a => present.has(a.key)).map(a => `<option value="${a.key}">${a.label}</option>`).join("");
+}
+
+/* ---------- Render feed ---------- */
+function timeAgo(ts) {
+  const diff = Date.now() - ts;
+  const h = Math.floor(diff / 3600000);
+  if (h < 1) return "vừa xong";
+  if (h < 24) return h + " giờ trước";
+  const d = Math.floor(h / 24);
+  return d + " ngày trước";
+}
+function isHot(ts) { return Date.now() - ts < 24 * 3600000; }
+
+function render() {
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const lang = document.getElementById("langSel").value;
+  const angle = document.getElementById("angleSel").value;
+  const hotOnly = document.getElementById("hotOnly").checked;
+  const feed = document.getElementById("feed");
+
+  let shown = items.filter(it => {
+    if (lang !== "all" && it.lang !== lang) return false;
+    if (hotOnly && !isHot(it.ts)) return false;
+    if (angle !== "all" && !anglesFor(it).some(a => a.key === angle)) return false;
+    if (q && !it.title.toLowerCase().includes(q) && !(it.desc || "").toLowerCase().includes(q)) return false;
+    return true;
+  });
+
+  if (!items.length) { /* để loadTrends xử lý thông báo lỗi/empty */ }
+  else if (!shown.length) feed.innerHTML = '<div class="big-note">Không có tin nào khớp bộ lọc.</div>';
+  else feed.innerHTML = shown.map(cardHtml).join("");
+
+  renderSaved();
+}
+
+function cardHtml(it) {
+  const angles = anglesFor(it).map(a =>
+    `<span class="angle" title="${esc(a.hint)}">${a.label} <span class="ah">· ${esc(a.hint)}</span></span>`).join("");
+  const savedNow = saved.list.some(s => s.link === it.link);
+  const hot = isHot(it.ts);
+  return `<div class="card ${hot ? "hot" : ""}">
+    <div class="c-top">
+      <span class="src ${it.lang}">${esc(it.source)}</span>
+      <span class="time">${timeAgo(it.ts)}</span>
+      ${hot ? '<span class="hot-badge">🔥 NÓNG</span>' : ""}
+    </div>
+    <div class="c-title"><a href="${esc(it.link)}" target="_blank" rel="noopener">${esc(it.title)}</a></div>
+    ${it.desc ? `<div class="c-desc">${esc(it.desc)}</div>` : ""}
+    ${angles ? `<div class="angles">${angles}</div>` : ""}
+    <div class="c-actions">
+      <button class="save-btn ${savedNow ? "saved" : ""}" onclick='toggleSave(${JSON.stringify(it).replace(/'/g, "&#39;")})'>
+        ${savedNow ? "★ Đã lưu" : "☆ Lưu ý tưởng"}</button>
+    </div></div>`;
+}
+
+/* ---------- Ý tưởng đã lưu ---------- */
+function toggleSave(it) {
+  const i = saved.list.findIndex(s => s.link === it.link);
+  if (i >= 0) saved.list.splice(i, 1);
+  else saved.list.unshift({ title: it.title, link: it.link, source: it.source, ts: it.ts, savedAt: Date.now() });
+  persistSaved(); render();
+}
+function removeSaved(link) {
+  saved.list = saved.list.filter(s => s.link !== link);
+  persistSaved(); render();
+}
+function renderSaved() {
+  const el = document.getElementById("savedList");
+  if (!saved.list.length) { el.innerHTML = '<div class="empty">Chưa lưu tin nào.<br>Bấm ☆ trên tin để đưa vào đây làm ý tưởng Short/video.</div>'; return; }
+  el.innerHTML = saved.list.map(s => `<div class="saved-item">
+    <a href="${esc(s.link)}" target="_blank" rel="noopener">${esc(s.title)}</a>
+    <div class="meta"><span>${esc(s.source)}</span><button class="rm" onclick="removeSaved('${esc(s.link)}')">✕</button></div>
+  </div>`).join("");
+}
+function exportSaved() {
+  if (!saved.list.length) { toast("Chưa có ý tưởng nào để xuất."); return; }
+  const txt = saved.list.map(s => "- " + s.title + " (" + s.source + ")\n  " + s.link).join("\n");
+  const blob = new Blob(["﻿" + txt], { type: "text/plain;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "y_tuong_trends_" + new Date().toISOString().slice(0, 10) + ".txt";
+  a.click(); URL.revokeObjectURL(a.href);
+  toast("Đã xuất " + saved.list.length + " ý tưởng.");
+}
+
+/* ---------- Đồng bộ Firestore (chỉ đồng bộ ý tưởng đã lưu) ---------- */
+const clientId = (() => {
+  let id = localStorage.getItem("kss_client_id");
+  if (!id) { id = Math.random().toString(36).slice(2) + Date.now().toString(36); localStorage.setItem("kss_client_id", id); }
+  return id;
+})();
+let fb = null, cloudTimer = null;
+async function startSync() {
+  let sc = null;
+  try { sc = JSON.parse(localStorage.getItem(SYNC_KEY)); } catch (e) {}
+  if (!sc || !sc.config || !sc.room) return;
+  try {
+    const appMod = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-app.js");
+    const fsMod  = await import("https://www.gstatic.com/firebasejs/10.12.0/firebase-firestore.js");
+    const app = appMod.initializeApp(sc.config);
+    const ref = fsMod.doc(fsMod.getFirestore(app), "trackers", sc.room + "__trends");
+    fb = { fsMod, ref };
+    fsMod.onSnapshot(ref, snap => {
+      if (!snap.exists()) { pushCloud(true); return; }
+      const data = snap.data();
+      if (data.updatedBy === clientId) return;
+      if (data.saved && Array.isArray(data.saved.list)) {
+        saved = data.saved;
+        localStorage.setItem(SAVED_KEY, JSON.stringify(saved));
+        render();
+      }
+    }, err => setStatus("⚠ sync: " + err.code, true));
+  } catch (e) { /* offline / chưa cấu hình sync -> bỏ qua */ }
+}
+function pushCloud(immediate) {
+  if (!fb) return;
+  clearTimeout(cloudTimer);
+  cloudTimer = setTimeout(async () => {
+    try { await fb.fsMod.setDoc(fb.ref, { saved, updatedBy: clientId, updatedAt: Date.now() }); } catch (e) {}
+  }, immediate ? 0 : 500);
+}
+
+/* ---------- Tiện ích ---------- */
+function setStatus(txt, isErr) {
+  const el = document.getElementById("statusLine");
+  el.textContent = txt;
+  el.style.color = isErr ? "var(--danger)" : "var(--muted)";
+}
+function esc(s) {
+  return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+}
+
+/* ---------- Khởi động ---------- */
+renderSaved();
+startSync();
+loadTrends();
+</script>
+</body>
+</html>
