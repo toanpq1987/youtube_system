@@ -1,0 +1,404 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ký Sự Sân Cỏ — Production Tracker</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#1a2233; --panel2:#141b2b; --border:#2a3550;
+    --text:#e8ecf5; --muted:#8fa0c0; --accent:#4f8cff; --accent2:#37d0a0;
+    --warn:#ffb54f; --danger:#ff6b6b; --radius:10px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:"Segoe UI", system-ui, sans-serif; min-height:100vh; padding:24px;
+  }
+  .wrap{max-width:1100px; margin:0 auto;}
+  header h1{font-size:22px;}
+  header h1 span{color:var(--accent);}
+  header p{color:var(--muted); font-size:13px; margin:4px 0 16px;}
+
+  /* Dashboard */
+  .dash{display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:16px;}
+  @media(max-width:800px){.dash{grid-template-columns:repeat(2,1fr);}}
+  .stat{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px;}
+  .stat .num{font-size:26px; font-weight:700;}
+  .stat .lbl{font-size:12px; color:var(--muted); margin-top:2px;}
+  .stat.warn .num{color:var(--warn);}
+  .stat.danger .num{color:var(--danger);}
+  .stat.ok .num{color:var(--accent2);}
+
+  /* Controls */
+  .controls{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:18px;
+    background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:12px;}
+  label{font-size:13px; color:var(--muted);}
+  input[type=date], select, input[type=text]{
+    background:var(--panel2); color:var(--text); border:1px solid var(--border);
+    border-radius:8px; padding:8px 10px; font-size:13px;
+  }
+  button{border:none; border-radius:8px; padding:9px 14px; font-size:13px; font-weight:600; cursor:pointer;}
+  button:hover{filter:brightness(1.15);}
+  .btn-blue{background:var(--accent); color:#fff;}
+  .btn-green{background:var(--accent2); color:#0b2a20;}
+  .btn-gray{background:#2c3852; color:var(--text);}
+  .btn-red{background:#5a2733; color:#ffb3b3;}
+
+  /* Weeks */
+  .week{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); margin-bottom:12px; overflow:hidden;}
+  .week-head{display:flex; align-items:center; gap:12px; padding:12px 14px; cursor:pointer; user-select:none;}
+  .week-head:hover{background:var(--panel2);}
+  .week-head h3{font-size:14px; flex:0 0 auto;}
+  .week-head .dates{font-size:12px; color:var(--muted);}
+  .week-head .bar{flex:1; height:8px; background:var(--panel2); border-radius:4px; overflow:hidden; min-width:60px;}
+  .week-head .bar i{display:block; height:100%; background:var(--accent2); border-radius:4px;}
+  .week-head .pct{font-size:12px; color:var(--muted); width:38px; text-align:right;}
+  .week-head .badge{font-size:11px; padding:2px 8px; border-radius:10px; font-weight:600;}
+  .badge.now{background:var(--accent); color:#fff;}
+  .badge.late{background:var(--danger); color:#fff;}
+  .badge.done{background:var(--accent2); color:#0b2a20;}
+  .week-body{padding:0 14px 12px; display:none;}
+  .week.open .week-body{display:block;}
+
+  /* Video cards */
+  .video{background:var(--panel2); border:1px solid var(--border); border-radius:8px; padding:10px 12px; margin-top:10px;}
+  .video.done-card{opacity:.55;}
+  .v-top{display:flex; align-items:center; gap:10px; flex-wrap:wrap;}
+  .v-type{font-size:10px; font-weight:700; padding:2px 7px; border-radius:8px; letter-spacing:.5px;}
+  .v-type.long{background:#2b3f68; color:#9dc0ff;}
+  .v-type.short{background:#3d2b58; color:#d2b3ff;}
+  .v-title{font-size:13px; font-weight:600; flex:1; min-width:200px;}
+  .v-title.editable{cursor:text;}
+  .v-late{color:var(--danger); font-size:11px; font-weight:700;}
+  .v-del{background:none; color:var(--muted); font-size:14px; padding:2px 6px;}
+  .v-del:hover{color:var(--danger);}
+  .stages{display:flex; flex-wrap:wrap; gap:6px; margin-top:8px;}
+  .chip{
+    font-size:11px; padding:4px 10px; border-radius:12px; cursor:pointer; user-select:none;
+    background:var(--panel); border:1px solid var(--border); color:var(--muted);
+  }
+  .chip.on{background:var(--accent2); border-color:var(--accent2); color:#0b2a20; font-weight:600;}
+  .v-notes{width:100%; margin-top:8px; background:var(--panel); border:1px solid var(--border);
+    border-radius:6px; color:var(--text); font-size:12px; padding:6px 8px; resize:vertical; min-height:0; height:30px;}
+  .hint{font-size:12px; color:var(--muted); margin:14px 0;}
+  .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
+    background:var(--accent2); color:#0b2a20; font-weight:600; font-size:13px;
+    padding:10px 20px; border-radius:20px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:9;}
+  .toast.show{opacity:1;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>📋 <span>Ký Sự Sân Cỏ</span> — Production Tracker</h1>
+    <p>Theo dõi từng video qua các công đoạn sản xuất. Dữ liệu lưu ngay trong trình duyệt (localStorage) — nhớ Export JSON định kỳ để backup.</p>
+  </header>
+
+  <div class="dash">
+    <div class="stat ok"><div class="num" id="stDone">0</div><div class="lbl">video hoàn thành / <span id="stTotal">0</span></div></div>
+    <div class="stat"><div class="num" id="stWeek">–</div><div class="lbl">tuần hiện tại của lộ trình</div></div>
+    <div class="stat danger"><div class="num" id="stLate">0</div><div class="lbl">video trễ deadline</div></div>
+    <div class="stat"><div class="num" id="stPct">0%</div><div class="lbl">tổng tiến độ công đoạn</div></div>
+  </div>
+
+  <div class="controls">
+    <label>Ngày bắt đầu lộ trình: <input type="date" id="startDate"></label>
+    <label>Lọc:
+      <select id="filterSel">
+        <option value="all">Tất cả</option>
+        <option value="now">Tuần hiện tại</option>
+        <option value="late">Đang trễ</option>
+        <option value="todo">Chưa xong</option>
+      </select>
+    </label>
+    <button class="btn-blue" onclick="addVideo()">＋ Thêm video</button>
+    <button class="btn-green" onclick="seedCalendar()">📅 Nạp lịch 90 ngày mẫu</button>
+    <button class="btn-gray" onclick="exportJson()">💾 Export JSON</button>
+    <button class="btn-gray" onclick="document.getElementById('importFile').click()">📂 Import JSON</button>
+    <input type="file" id="importFile" accept=".json" style="display:none" onchange="importJson(this)">
+    <button class="btn-red" onclick="clearAll()">🗑 Xóa hết</button>
+  </div>
+
+  <div id="weeks"></div>
+  <p class="hint">Bấm vào tên công đoạn để đánh dấu xong/chưa xong. Bấm vào tiêu đề video để sửa. Ghi chú tự lưu khi gõ.</p>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+const KEY = "kss_tracker_v1";
+const LONG_STAGES  = ["Kịch bản","Prompt","Sinh cảnh","Voice","Nhạc","Dựng","Thumbnail","Metadata","Đăng","Cắt Shorts"];
+const SHORT_STAGES = ["Kịch bản","Prompt","Sinh cảnh","Voice","Nhạc","Dựng","Metadata","Đăng"];
+
+/* Lịch 90 ngày — 13 tuần × (1 dài + 3 Shorts). ⚡ = bám tin nóng, chỉnh tiêu đề theo thực tế. */
+const CALENDAR = [
+  ["Ronaldo và Giấc Mơ Cuối Cùng: 20 Năm Chờ Một Chiếc Cúp Không Bao Giờ Đến",
+   ["90 giây cuối cùng của Ronaldo ở World Cup",
+    "Cậu bé Madeira từng khóc vì đói — trước khi cả thế giới biết tên",
+    "⚡ Cầu thủ hay nhất World Cup 2026 — không phải cái tên bạn nghĩ"]],
+  ["World Cup 2026: 5 Khoảnh Khắc Sẽ Còn Được Kể Lại Sau 20 Năm Nữa",
+   ["⚡ Đêm đăng quang: khoảnh khắc cả một quốc gia vỡ òa",
+    "Những giọt nước mắt tuổi 40: lời chia tay World Cup của cả một thế hệ",
+    "⚡ 3 ngôi sao World Cup sắp được cả châu Âu săn đón"]],
+  ["⚡ Phiên Chợ Hè 2026: Giải Mã 3 Vụ Chuyển Nhượng Đắt Nhất — Dữ Liệu Nói Gì?",
+   ["Ngày Figo phản bội Barcelona — vụ chuyển nhượng bị căm hận nhất lịch sử",
+    "Neymar 222 triệu euro: cú sốc thay đổi bóng đá mãi mãi",
+    "⚡ Vì sao [CLB] dám chi [X] triệu cho một cầu thủ 19 tuổi?"]],
+  ["Hồ Sơ Huyền Thoại #1 — Messi: Cậu Bé Tiêm Hormone Mỗi Đêm Trở Thành Cầu Thủ Vĩ Đại Nhất",
+   ["Bản hợp đồng viết trên khăn giấy thay đổi lịch sử Barcelona",
+    "Đêm Messi tuyên bố bỏ đội tuyển Argentina mãi mãi",
+    "Messi vs Ronaldo: 20 năm dữ liệu trong 60 giây"]],
+  ["⚡ Ngoại Hạng Anh 2026/27: Ai Vô Địch? Phân Tích Bằng Dữ Liệu, Không Cảm Tính",
+   ["⚡ 3 tân binh sẽ gây sốt Ngoại Hạng Anh mùa này",
+    "Vì sao vòng 1 luôn có địa chấn? Thống kê 10 năm nói gì",
+    "Leicester 2016: phép màu 5000 ăn 1 sẽ không bao giờ lặp lại"]],
+  ["Hồ Sơ Huyền Thoại #2 — Ronaldo 'Béo': Hiện Tượng Vĩ Đại Bị Đầu Gối Phản Bội",
+   ["1998: Đêm kỳ lạ nhất lịch sử chung kết World Cup",
+    "2002: Màn phục sinh vĩ đại nhất mà bóng đá từng chứng kiến",
+    "Kiểu tóc xấu nhất World Cup — và lý do cảm động phía sau"]],
+  ["⚡ Deadline Day: Bên Trong 24 Giờ Điên Rồ Nhất Của Bóng Đá Châu Âu",
+   ["Chiếc máy fax hỏng phá nát thương vụ De Gea — Real Madrid",
+    "Robinho ký nhầm đội: thương vụ mở màn kỷ nguyên Man City",
+    "⚡ Vụ nổ deadline 2026: [thương vụ sốc nhất] — ai hời, ai hớ?"]],
+  ["Hồ Sơ Huyền Thoại #3 — Maradona: Bàn Tay Của Chúa và Cái Giá Của Thiên Tài",
+   ["Bàn Tay Của Chúa: 4 phút khiến cả nước Anh căm hận và cả Argentina tôn thờ",
+    "Napoli: thành phố duy nhất tôn thờ một cầu thủ như thánh sống",
+    "Ngày Maradona ra đi, Argentina để quốc tang 3 ngày"]],
+  ["⚡ Champions League Trở Lại: 5 Trận Cầu Không Được Bỏ Lỡ Tháng Này — Và Lý Do Thật Sự",
+   ["Istanbul 2005: 6 phút không tưởng nhất lịch sử chung kết",
+    "Barcelona 6-1 PSG: đêm 'Remontada' xác suất 0,3%",
+    "Vì sao chỉ 3 nốt nhạc hiệu Champions League cũng khiến bạn nổi da gà?"]],
+  ["Bóng Đá Việt Nam và Giấc Mơ World Cup: Chúng Ta Còn Cách Bao Xa? (Nhìn Từ Dữ Liệu)",
+   ["Thường Châu 2018: trận đấu trong tuyết cả Việt Nam không bao giờ quên",
+    "Vì sao cầu thủ Việt xuất ngoại mãi chưa thành công? Dữ liệu chỉ ra 1 lý do",
+    "Đội hình Việt Nam dự World Cup 2030 sẽ trông thế nào?"]],
+  ["Hồ Sơ Huyền Thoại #4 — Những Thiên Tài Tự Hủy: Gascoigne, Adriano và Cái Giá Của Áp Lực",
+   ["Adriano: từ sát thủ số 1 thế giới thành người 'mất tích' ở khu ổ chuột Rio",
+    "Lời nhắn cuối của George Best: 'Đừng chết như tôi'",
+    "Vì sao thần đồng bóng đá thường 'biến mất' ở tuổi 23? Dữ liệu trả lời"]],
+  ["⚡ Quả Bóng Vàng 2026: Nếu Chỉ Dùng Dữ Liệu, Ai Xứng Đáng Nhất?",
+   ["Những lần Quả Bóng Vàng gây phẫn nộ nhất lịch sử",
+    "Cầu thủ vĩ đại nhất chưa từng chạm tay vào Quả Bóng Vàng",
+    "⚡ Máy tính chấm Quả Bóng Vàng 2026: kết quả khiến bạn cãi nhau"]],
+  ["Ronaldo vs Messi: Cuộc Đua Vĩ Đại Nhất Lịch Sử Thể Thao — Hồi Kết",
+   ["2008–2026: 18 năm Ronaldo–Messi trong 90 giây",
+    "Điều Ronaldo và Messi thật sự nói về nhau khi không có máy quay",
+    "90 ngày làm kênh: đây là cách mình tạo ra những video này"]],
+];
+
+let state = load();
+
+function load() {
+  try {
+    const raw = localStorage.getItem(KEY);
+    if (raw) return JSON.parse(raw);
+  } catch (e) { /* dữ liệu hỏng -> khởi tạo mới */ }
+  return { startDate: new Date().toISOString().slice(0, 10), videos: [] };
+}
+function save() { localStorage.setItem(KEY, JSON.stringify(state)); }
+function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+function stagesOf(v) { return v.type === "long" ? LONG_STAGES : SHORT_STAGES; }
+function doneCount(v) { return stagesOf(v).filter(s => v.done[s]).length; }
+function isDone(v) { return doneCount(v) === stagesOf(v).length; }
+
+function weekDates(week) {
+  const start = new Date(state.startDate + "T00:00:00");
+  const from = new Date(start); from.setDate(start.getDate() + (week - 1) * 7);
+  const to = new Date(from); to.setDate(from.getDate() + 6);
+  return { from, to };
+}
+function currentWeek() {
+  const start = new Date(state.startDate + "T00:00:00");
+  const diff = Math.floor((Date.now() - start.getTime()) / 86400000);
+  return Math.floor(diff / 7) + 1;
+}
+function isLate(v) {
+  if (isDone(v)) return false;
+  const { to } = weekDates(v.week);
+  return Date.now() > to.getTime() + 86400000; // hết ngày cuối tuần đó
+}
+function fmt(d) { return d.toLocaleDateString("vi-VN", { day: "2-digit", month: "2-digit" }); }
+
+/* ---------- Actions ---------- */
+function seedCalendar() {
+  if (state.videos.length && !confirm("Nạp lịch mẫu sẽ THÊM 52 video vào danh sách hiện tại. Tiếp tục?")) return;
+  CALENDAR.forEach(([long, shorts], i) => {
+    const week = i + 1;
+    state.videos.push({ id: uid(), title: long, type: "long", week, done: {}, notes: "" });
+    shorts.forEach(t => state.videos.push({ id: uid(), title: t, type: "short", week, done: {}, notes: "" }));
+  });
+  save(); render();
+  toast("Đã nạp 52 video của lịch 90 ngày. Các mục ⚡ nhớ chỉnh theo tin thật!");
+}
+
+function addVideo() {
+  const week = Math.min(Math.max(currentWeek(), 1), 13);
+  state.videos.push({ id: uid(), title: "Video mới — bấm để sửa tên", type: "long", week: week < 1 ? 1 : week, done: {}, notes: "" });
+  save(); render();
+}
+
+function delVideo(id) {
+  const v = state.videos.find(x => x.id === id);
+  if (!confirm(`Xóa video "${v.title}"?`)) return;
+  state.videos = state.videos.filter(x => x.id !== id);
+  save(); render();
+}
+
+function toggleStage(id, stage) {
+  const v = state.videos.find(x => x.id === id);
+  v.done[stage] = !v.done[stage];
+  save(); render();
+}
+
+function editTitle(id, el) {
+  const v = state.videos.find(x => x.id === id);
+  const t = prompt("Tiêu đề video:", v.title);
+  if (t && t.trim()) { v.title = t.trim(); save(); render(); }
+}
+
+function setNotes(id, val) {
+  const v = state.videos.find(x => x.id === id);
+  v.notes = val; save(); refreshStats();
+}
+
+function exportJson() {
+  const blob = new Blob([JSON.stringify(state, null, 2)], { type: "application/json" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = "kss_tracker_backup_" + new Date().toISOString().slice(0, 10) + ".json";
+  a.click(); URL.revokeObjectURL(a.href);
+  toast("Đã xuất file backup.");
+}
+
+function importJson(input) {
+  const f = input.files[0]; if (!f) return;
+  const r = new FileReader();
+  r.onload = () => {
+    try {
+      const data = JSON.parse(r.result);
+      if (!data.videos || !Array.isArray(data.videos)) throw new Error("sai định dạng");
+      state = data; save(); render();
+      toast("Đã import " + data.videos.length + " video.");
+    } catch (e) { toast("File không hợp lệ!"); }
+    input.value = "";
+  };
+  r.readAsText(f);
+}
+
+function clearAll() {
+  if (!confirm("Xóa TOÀN BỘ dữ liệu tracker? (Nên Export JSON trước)")) return;
+  state = { startDate: state.startDate, videos: [] };
+  save(); render();
+}
+
+/* ---------- Render ---------- */
+const openWeeks = new Set();
+
+function render() {
+  document.getElementById("startDate").value = state.startDate;
+  const filter = document.getElementById("filterSel").value;
+  const cw = currentWeek();
+  const container = document.getElementById("weeks");
+  container.innerHTML = "";
+
+  const weeks = [...new Set(state.videos.map(v => v.week))].sort((a, b) => a - b);
+  if (openWeeks.size === 0 && weeks.includes(cw)) openWeeks.add(cw);
+
+  for (const w of weeks) {
+    let vids = state.videos.filter(v => v.week === w);
+    if (filter === "now"  && w !== cw) continue;
+    if (filter === "late") { vids = vids.filter(isLate); if (!vids.length) continue; }
+    if (filter === "todo") { vids = vids.filter(v => !isDone(v)); if (!vids.length) continue; }
+
+    const all = state.videos.filter(v => v.week === w);
+    const total = all.reduce((s, v) => s + stagesOf(v).length, 0);
+    const done  = all.reduce((s, v) => s + doneCount(v), 0);
+    const pct = total ? Math.round(done / total * 100) : 0;
+    const { from, to } = weekDates(w);
+    const late = all.some(isLate);
+
+    const div = document.createElement("div");
+    div.className = "week" + (openWeeks.has(w) || filter !== "all" ? " open" : "");
+    let badge = "";
+    if (pct === 100) badge = '<span class="badge done">XONG</span>';
+    else if (late) badge = '<span class="badge late">TRỄ</span>';
+    else if (w === cw) badge = '<span class="badge now">TUẦN NÀY</span>';
+
+    div.innerHTML = `
+      <div class="week-head" onclick="toggleWeek(${w}, this.parentElement)">
+        <h3>Tuần ${w}</h3><span class="dates">${fmt(from)} – ${fmt(to)}</span>
+        ${badge}
+        <div class="bar"><i style="width:${pct}%"></i></div><span class="pct">${pct}%</span>
+      </div>
+      <div class="week-body"></div>`;
+    const body = div.querySelector(".week-body");
+    for (const v of vids) body.appendChild(videoCard(v));
+    container.appendChild(div);
+  }
+  refreshStats();
+}
+
+function toggleWeek(w, el) {
+  if (openWeeks.has(w)) openWeeks.delete(w); else openWeeks.add(w);
+  el.classList.toggle("open");
+}
+
+function videoCard(v) {
+  const div = document.createElement("div");
+  div.className = "video" + (isDone(v) ? " done-card" : "");
+  const late = isLate(v) ? '<span class="v-late">TRỄ</span>' : "";
+  div.innerHTML = `
+    <div class="v-top">
+      <span class="v-type ${v.type}">${v.type === "long" ? "DÀI" : "SHORT"}</span>
+      <span class="v-title editable" title="Bấm để sửa">${esc(v.title)}</span>
+      ${late}
+      <button class="v-del" title="Xóa video">✕</button>
+    </div>
+    <div class="stages"></div>
+    <textarea class="v-notes" placeholder="Ghi chú...">${esc(v.notes)}</textarea>`;
+  div.querySelector(".v-title").onclick = () => editTitle(v.id);
+  div.querySelector(".v-del").onclick = () => delVideo(v.id);
+  const stagesEl = div.querySelector(".stages");
+  for (const s of stagesOf(v)) {
+    const chip = document.createElement("span");
+    chip.className = "chip" + (v.done[s] ? " on" : "");
+    chip.textContent = s;
+    chip.onclick = () => toggleStage(v.id, s);
+    stagesEl.appendChild(chip);
+  }
+  div.querySelector(".v-notes").oninput = e => setNotes(v.id, e.target.value);
+  return div;
+}
+
+function refreshStats() {
+  const vids = state.videos;
+  const total = vids.reduce((s, v) => s + stagesOf(v).length, 0);
+  const done  = vids.reduce((s, v) => s + doneCount(v), 0);
+  document.getElementById("stDone").textContent = vids.filter(isDone).length;
+  document.getElementById("stTotal").textContent = vids.length;
+  const cw = currentWeek();
+  document.getElementById("stWeek").textContent = (cw >= 1 && cw <= 13) ? cw + "/13" : (cw < 1 ? "chưa bắt đầu" : "đã hết 90 ngày");
+  document.getElementById("stLate").textContent = vids.filter(isLate).length;
+  document.getElementById("stPct").textContent = (total ? Math.round(done / total * 100) : 0) + "%";
+}
+
+function esc(s) {
+  return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+}
+
+document.getElementById("startDate").onchange = e => { state.startDate = e.target.value; save(); render(); };
+document.getElementById("filterSel").onchange = render;
+render();
+</script>
+</body>
+</html>

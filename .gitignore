@@ -1,0 +1,14 @@
+# Claude Code local settings
+.claude/
+
+# Backup/export files từ các tool
+kss_tracker_backup_*.json
+*.bak
+
+# Asset media (kho asset nằm ngoài repo — repo chỉ chứa tool)
+*.mp4
+*.mp3
+*.wav
+*.png
+*.jpg
+*.webp

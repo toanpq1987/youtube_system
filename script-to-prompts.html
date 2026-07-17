@@ -1,0 +1,422 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ký Sự Sân Cỏ — Script → Prompt Tool</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#1a2233; --panel2:#141b2b; --border:#2a3550;
+    --text:#e8ecf5; --muted:#8fa0c0; --accent:#4f8cff; --accent2:#37d0a0;
+    --warn:#ffb54f; --radius:10px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{
+    background:var(--bg); color:var(--text);
+    font-family:"Segoe UI", system-ui, sans-serif;
+    min-height:100vh; padding:24px;
+  }
+  .wrap{max-width:1200px; margin:0 auto;}
+  header{margin-bottom:20px;}
+  header h1{font-size:22px; font-weight:700;}
+  header h1 span{color:var(--accent);}
+  header p{color:var(--muted); font-size:13px; margin-top:4px;}
+  .grid{display:grid; grid-template-columns:1fr 1fr; gap:16px;}
+  @media(max-width:900px){.grid{grid-template-columns:1fr;}}
+  .panel{
+    background:var(--panel); border:1px solid var(--border);
+    border-radius:var(--radius); padding:16px; display:flex; flex-direction:column;
+  }
+  .panel h2{font-size:14px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
+  textarea{
+    width:100%; background:var(--panel2); color:var(--text);
+    border:1px solid var(--border); border-radius:8px; padding:12px;
+    font-family:Consolas, monospace; font-size:13px; line-height:1.5;
+    resize:vertical; min-height:300px;
+  }
+  textarea:focus{outline:none; border-color:var(--accent);}
+  #outArea{min-height:300px; white-space:pre;}
+  .controls{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin:14px 0;}
+  label{font-size:13px; color:var(--muted);}
+  select{
+    background:var(--panel2); color:var(--text); border:1px solid var(--border);
+    border-radius:8px; padding:8px 10px; font-size:13px;
+  }
+  button{
+    border:none; border-radius:8px; padding:10px 16px; font-size:13px;
+    font-weight:600; cursor:pointer; transition:filter .15s;
+  }
+  button:hover{filter:brightness(1.15);}
+  .btn-blue{background:var(--accent); color:#fff;}
+  .btn-green{background:var(--accent2); color:#0b2a20;}
+  .btn-gray{background:#2c3852; color:var(--text);}
+  .btn-orange{background:var(--warn); color:#3a2400;}
+  .stats{font-size:12px; color:var(--muted); margin-top:8px; min-height:16px;}
+  .hint{
+    font-size:12px; color:var(--muted); background:var(--panel2);
+    border-left:3px solid var(--accent); padding:8px 10px; border-radius:0 6px 6px 0;
+    margin-top:10px; line-height:1.5;
+  }
+  .toast{
+    position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
+    background:var(--accent2); color:#0b2a20; font-weight:600; font-size:13px;
+    padding:10px 20px; border-radius:20px; opacity:0; pointer-events:none;
+    transition:opacity .3s;
+  }
+  .toast.show{opacity:1;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🎬 <span>Ký Sự Sân Cỏ</span> — Script → Prompt Tool</h1>
+    <p>Dán kịch bản vào ô bên trái → xuất danh sách prompt Veo 3 / hình ảnh, hoặc danh sách text để thu voice. Mỗi mục một dòng.</p>
+  </header>
+
+  <div class="grid">
+    <!-- INPUT -->
+    <div class="panel">
+      <h2>Kịch bản đầu vào</h2>
+      <textarea id="inArea" placeholder="Dán toàn bộ kịch bản vào đây...
+
+Tool hiểu định dạng:
+  [HÌNH: mô tả cảnh...]   → prompt hình/video
+  [NHẠC: mô tả nhạc...]   → cue nhạc Suno
+  > Lời thoại...          → text đọc voice
+  *(chỉ dẫn giọng)*, ⏸, ⚡ → tự động loại bỏ khỏi voice
+
+Nếu kịch bản không có định dạng trên, tool coi các dòng trong [ngoặc vuông] là cảnh, còn lại là lời thoại."></textarea>
+      <div class="controls">
+        <label for="styleSel">Style hình/video:</label>
+        <select id="styleSel">
+          <option value="auto" selected>Tự động (theo kịch bản)</option>
+          <option value="chibi">Chibi</option>
+          <option value="anime">Anime</option>
+          <option value="cinematic">Cinematic (điện ảnh)</option>
+          <option value="classic">Classic (tranh cổ điển)</option>
+          <option value="watercolor">Watercolor (màu nước)</option>
+          <option value="pixar3d">3D hoạt hình</option>
+        </select>
+        <label><input type="checkbox" id="engWrap" checked> Khung prompt tiếng Anh (khuyên dùng cho Veo 3)</label>
+      </div>
+
+      <h2 style="margin-top:6px;">Nhân vật tham khảo (tùy chọn)</h2>
+      <textarea id="charArea" style="min-height:80px;" placeholder="Mỗi dòng một nhân vật, định dạng  Tên: mô tả ngoại hình
+Ví dụ:
+Ronaldo: cầu thủ chibi da nâu, tóc đen ngắn vuốt dựng, hàm sắc, dáng săn chắc, áo đấu đỏ đô số 7 (không logo)
+Messi: cầu thủ chibi thấp, râu quai nón gọn, tóc nâu, áo xanh-trắng sọc dọc số 10 (không logo)"></textarea>
+      <div class="controls">
+        <label><input type="checkbox" id="useRef" checked> Prompt bám theo ảnh tham khảo (bạn sẽ đính kèm ảnh khi generate trên Veo 3 / nano banana)</label>
+      </div>
+      <div class="controls">
+        <button class="btn-blue"  onclick="makePrompts()">🎨 Tạo prompt Veo 3 / hình</button>
+        <button class="btn-green" onclick="makeVoice()">🎙️ Xuất text đọc (voice)</button>
+        <button class="btn-orange" onclick="makeMusic()">🎵 Cue nhạc Suno</button>
+        <button class="btn-gray" onclick="makeCharSheets()">📇 Prompt tạo character sheet</button>
+      </div>
+      <div class="hint">
+        Mẹo: prompt xuất ra giữ mô tả cảnh tiếng Việt bên trong khung tiếng Anh — Veo 3 hiểu được,
+        nhưng nếu muốn kết quả ổn định nhất hãy dịch phần mô tả cảnh sang tiếng Anh trước khi dùng.
+      </div>
+    </div>
+
+    <!-- OUTPUT -->
+    <div class="panel">
+      <h2 id="outTitle">Kết quả</h2>
+      <textarea id="outArea" readonly placeholder="Kết quả sẽ hiện ở đây — mỗi mục một dòng."></textarea>
+      <div class="controls">
+        <button class="btn-gray" onclick="copyOut()">📋 Copy</button>
+        <button class="btn-gray" onclick="downloadOut()">💾 Xuất file .txt</button>
+      </div>
+      <div class="stats" id="stats"></div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+/* ---------- Style templates ---------- */
+const STYLES = {
+  chibi: {
+    label: "Chibi",
+    prefix: "Chibi cartoon style, cute stylized 2D characters with big heads and expressive eyes, clean bold outlines, vibrant flat colors",
+  },
+  anime: {
+    label: "Anime",
+    prefix: "Anime style, detailed 2D animation, dramatic lighting, expressive characters, vibrant colors, studio-quality",
+  },
+  cinematic: {
+    label: "Cinematic",
+    prefix: "Cinematic photorealistic style, shallow depth of field, dramatic volumetric lighting, film grain, epic composition",
+  },
+  classic: {
+    label: "Classic",
+    prefix: "Classic oil painting style, painterly brush strokes, rich textures, timeless dramatic atmosphere",
+  },
+  watercolor: {
+    label: "Watercolor",
+    prefix: "Soft watercolor illustration style, gentle color washes, warm nostalgic tones, hand-painted feel",
+  },
+  pixar3d: {
+    label: "3D",
+    prefix: "3D animated movie style, soft global illumination, expressive stylized characters, high-end render quality",
+  },
+};
+const SUFFIX_EN = "Smooth cinematic camera movement, 16:9 composition, high detail, consistent character design across scenes. No text, no captions, no watermark.";
+const SUFFIX_VI = "Chuyển động camera mượt, khung hình 16:9, chi tiết cao, tạo hình nhân vật nhất quán giữa các cảnh. Không chữ, không phụ đề, không watermark.";
+
+let currentKind = "";   // "prompts" | "voice" | "music"
+
+/* ---------- Parsing ---------- */
+const VISUAL_RE = /\[\s*(?:HÌNH|HINH|VISUAL|SCENE|CẢNH|CANH|IMAGE|MÀN HÌNH[^:\]]*)\s*:\s*([^\]]+)\]/gi;
+const MUSIC_RE  = /\[\s*(?:NHẠC|NHAC|MUSIC|ÂM NHẠC|AM NHAC|SOUND)\s*:\s*([^\]]+)\]/gi;
+
+function parseScript(text) {
+  const visuals = [], music = [], voice = [];
+  let m;
+
+  VISUAL_RE.lastIndex = 0;
+  while ((m = VISUAL_RE.exec(text)) !== null) {
+    const desc = cleanSceneDesc(m[1]);
+    if (desc) visuals.push(desc);
+  }
+  MUSIC_RE.lastIndex = 0;
+  while ((m = MUSIC_RE.exec(text)) !== null) {
+    const desc = m[1].replace(/\s+/g, " ").trim();
+    if (desc) music.push(desc);
+  }
+
+  // Voice: blockquote lines ("> ...")
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line.startsWith(">")) continue;
+    const cleaned = cleanVoiceLine(line.replace(/^>+\s*/, ""));
+    if (cleaned) voice.push(cleaned);
+  }
+
+  // Fallback for free-form scripts without "> " quoting
+  if (voice.length === 0) {
+    for (const raw of text.split(/\r?\n/)) {
+      const line = raw.trim();
+      if (!line) continue;
+      if (/^#{1,6}\s/.test(line)) continue;              // headings
+      if (/^\*?\*?\[/.test(line)) continue;              // bracket cue lines
+      if (/^[-*_]{3,}$/.test(line)) continue;            // dividers
+      const cleaned = cleanVoiceLine(line);
+      if (cleaned && cleaned.length > 1) voice.push(cleaned);
+    }
+  }
+  return { visuals, music, voice };
+}
+
+function cleanSceneDesc(s) {
+  return s
+    .replace(/^\s*PATTERN INTERRUPT[^—–]*[—–]\s*/i, "")  // chú thích dựng phim "PATTERN INTERRUPT ~0:20 —"
+    .replace(/^\s*PATTERN INTERRUPT\s*:?\s*/i, "")        // trường hợp không có gạch dài
+    .replace(/\s+/g, " ")
+    .replace(/[.\s]+$/g, "")                                  // bỏ dấu chấm cuối (tránh "..")
+    .trim();
+}
+
+function cleanVoiceLine(s) {
+  return s
+    .replace(/\*\s*\([^)]*\)\s*\*/g, " ")   // *(chỉ dẫn giọng)*
+    .replace(/\[[^\]]*\]/g, " ")            // [cue trong ngoặc vuông]
+    .replace(/\*\*/g, "")                   // bold
+    .replace(/(^|\s)\*([^*]+)\*(?=\s|$|[.,!?…])/g, "$1$2") // *nhấn*
+    .replace(/[⏸⚡🎬📱🎨🎙️🎵]/g, " ")       // marker ký hiệu
+    .replace(/^\s*[—–-]\s*/, "")            // gạch đầu dòng nối câu
+    .replace(/(?:[—–]\s*){2,}/g, "— ")      // gạch lặp sau khi bỏ chỉ dẫn giọng
+    .replace(/\s+/g, " ")
+    .trim();
+}
+
+/* ---------- Characters ---------- */
+function parseCharacters() {
+  const chars = [];
+  for (const raw of document.getElementById("charArea").value.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line) continue;
+    const idx = line.indexOf(":");
+    if (idx < 1) continue;
+    const name = line.slice(0, idx).trim();
+    const desc = line.slice(idx + 1).trim();
+    if (name && desc) chars.push({ name, desc });
+  }
+  return chars;
+}
+
+function escapeRe(s) {
+  return s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+}
+
+// Mệnh đề nhân vật cho một cảnh: mô tả ngoại hình + lệnh bám ảnh tham khảo
+function characterClause(sceneDesc, chars, useRef, eng) {
+  const matched = chars.filter(c => new RegExp(escapeRe(c.name), "i").test(sceneDesc));
+  let clause = "";
+  if (matched.length) {
+    clause += " " + matched.map(c =>
+      eng ? `Character ${c.name}: ${stripStyleWords(c.desc)}.` : `Nhân vật ${c.name}: ${stripStyleWords(c.desc)}.`
+    ).join(" ");
+  }
+  if (useRef && (matched.length || chars.length === 0)) {
+    const names = matched.length ? matched.map(c => c.name).join(", ") : (eng ? "The main character" : "Nhân vật chính");
+    clause += eng
+      ? ` ${names} must look IDENTICAL to the attached reference image — same face, hairstyle, outfit, colors and body proportions in every shot.`
+      : ` ${names} phải GIỐNG HỆT ảnh tham khảo đính kèm — cùng khuôn mặt, kiểu tóc, trang phục, màu sắc và tỉ lệ cơ thể trong mọi cảnh.`;
+  }
+  return clause;
+}
+
+/* ---------- Style word stripping ----------
+   Gỡ từ khóa style khỏi mô tả cảnh/nhân vật để không đánh nhau
+   với style đã chọn ở dropdown (style prefix là nguồn style duy nhất). */
+const STYLE_WORDS_RE = /(?:^|\s)(chibi|anime|cartoon|pixar|3d|watercolor|màu nước|hoạt hình)(?=\s|$|[,.;:!?)])/gi;
+function stripStyleWords(s) {
+  return s
+    .replace(STYLE_WORDS_RE, " ")
+    .replace(/\s{2,}/g, " ")
+    .replace(/\s+([,.;:!?)])/g, "$1")
+    .trim();
+}
+
+/* ---------- Style resolution ---------- */
+function resolveStyle(text) {
+  const sel = document.getElementById("styleSel").value;
+  if (sel !== "auto") return sel;
+  const t = text.toLowerCase();
+  if (t.includes("chibi")) return "chibi";
+  if (t.includes("anime")) return "anime";
+  if (/màu nước|watercolor/.test(t)) return "watercolor";
+  if (/3d|pixar/.test(t)) return "pixar3d";
+  return "cinematic";
+}
+
+/* ---------- Actions ---------- */
+function getInput() {
+  const text = document.getElementById("inArea").value;
+  if (!text.trim()) { toast("Chưa có kịch bản — dán vào ô bên trái đã!"); return null; }
+  return text;
+}
+
+function makePrompts() {
+  const text = getInput(); if (text === null) return;
+  const { visuals } = parseScript(text);
+  if (!visuals.length) { setOutput("", "prompts"); toast("Không tìm thấy cảnh [HÌNH: ...] nào trong kịch bản."); return; }
+
+  const styleKey = resolveStyle(text);
+  const style = STYLES[styleKey];
+  const eng = document.getElementById("engWrap").checked;
+  const useRef = document.getElementById("useRef").checked;
+  const chars = parseCharacters();
+  const suffix = eng ? SUFFIX_EN : SUFFIX_VI;
+  let matchedScenes = 0;
+  const lines = visuals.map(desc => {
+    const clause = characterClause(desc, chars, useRef, eng);
+    if (clause) matchedScenes++;
+    const cleanDesc = stripStyleWords(desc);
+    return eng
+      ? `${style.prefix}. Scene: ${cleanDesc}.${clause} ${suffix}`
+      : `Phong cách ${style.label}: ${cleanDesc}.${clause} ${suffix}`;
+  });
+  setOutput(lines.join("\n"), "prompts");
+  document.getElementById("stats").textContent =
+    `${lines.length} prompt · style: ${style.label}` +
+    (document.getElementById("styleSel").value === "auto" ? " (tự động chọn)" : "") +
+    (useRef ? ` · ${matchedScenes}/${lines.length} cảnh gắn ảnh tham khảo` : "");
+}
+
+function makeVoice() {
+  const text = getInput(); if (text === null) return;
+  const { voice } = parseScript(text);
+  if (!voice.length) { setOutput("", "voice"); toast("Không tìm thấy lời thoại nào."); return; }
+  setOutput(voice.join("\n"), "voice");
+  const words = voice.join(" ").split(/\s+/).length;
+  document.getElementById("stats").textContent =
+    `${voice.length} đoạn thoại · ~${words} từ · ~${Math.round(words / 150)} phút đọc (nhịp kể chuyện)`;
+}
+
+function makeMusic() {
+  const text = getInput(); if (text === null) return;
+  const { music } = parseScript(text);
+  if (!music.length) { setOutput("", "music"); toast("Không tìm thấy cue [NHẠC: ...] nào."); return; }
+  setOutput(music.join("\n"), "music");
+  document.getElementById("stats").textContent = `${music.length} cue nhạc cho Suno`;
+}
+
+function makeCharSheets() {
+  const chars = parseCharacters();
+  if (!chars.length) {
+    toast("Chưa khai báo nhân vật — nhập vào ô 'Nhân vật tham khảo' đã!");
+    return;
+  }
+  const styleKey = resolveStyle(document.getElementById("inArea").value + " " + document.getElementById("charArea").value);
+  const style = STYLES[styleKey];
+  const eng = document.getElementById("engWrap").checked;
+  const lines = chars.map(c =>
+    eng
+      ? `${style.prefix}. Character reference sheet of ${c.name}: ${stripStyleWords(c.desc)}. Layout: full body front view, side view, back view on one row, plus 3 close-up facial expressions (neutral, crying, triumphant celebration). The SAME identical character in every view. Plain white background, character design sheet, even studio lighting. No text, no labels, no watermark.`
+      : `Phong cách ${style.label}: bảng thiết kế nhân vật ${c.name}: ${stripStyleWords(c.desc)}. Bố cục: toàn thân nhìn thẳng, nhìn nghiêng, nhìn sau trên một hàng, kèm 3 biểu cảm cận mặt (bình thường, khóc, ăn mừng chiến thắng). CÙNG MỘT nhân vật y hệt trong mọi góc nhìn. Nền trắng trơn, ánh sáng đều. Không chữ, không nhãn, không watermark.`
+  );
+  setOutput(lines.join("\n"), "charsheet");
+  document.getElementById("stats").textContent =
+    `${lines.length} prompt character sheet · style: ${style.label} · tạo bằng nano banana, lưu ảnh lại làm reference cho mọi video sau`;
+}
+
+/* ---------- Output helpers ---------- */
+const TITLES = {
+  prompts:   "Kết quả — Prompt Veo 3 / hình ảnh",
+  voice:     "Kết quả — Text đọc voice",
+  music:     "Kết quả — Cue nhạc Suno",
+  charsheet: "Kết quả — Prompt character sheet (tạo ảnh tham khảo)",
+};
+const FILENAMES = {
+  prompts:   "prompts_veo3.txt",
+  voice:     "voice_script.txt",
+  music:     "music_cues_suno.txt",
+  charsheet: "character_sheet_prompts.txt",
+};
+
+function setOutput(content, kind) {
+  currentKind = kind;
+  document.getElementById("outArea").value = content;
+  document.getElementById("outTitle").textContent = TITLES[kind] || "Kết quả";
+  if (!content) document.getElementById("stats").textContent = "";
+}
+
+function copyOut() {
+  const out = document.getElementById("outArea").value;
+  if (!out) { toast("Chưa có kết quả để copy."); return; }
+  navigator.clipboard.writeText(out).then(
+    () => toast("Đã copy vào clipboard!"),
+    () => { document.getElementById("outArea").select(); document.execCommand("copy"); toast("Đã copy!"); }
+  );
+}
+
+function downloadOut() {
+  const out = document.getElementById("outArea").value;
+  if (!out) { toast("Chưa có kết quả để xuất file."); return; }
+  const blob = new Blob(["﻿" + out], { type: "text/plain;charset=utf-8" });
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(blob);
+  a.download = FILENAMES[currentKind] || "output.txt";
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  URL.revokeObjectURL(a.href);
+  toast("Đã tải file " + a.download);
+}
+
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg;
+  el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2200);
+}
+</script>
+</body>
+</html>

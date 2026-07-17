@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ký Sự Sân Cỏ — Asset Library</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#1a2233; --panel2:#141b2b; --border:#2a3550;
+    --text:#e8ecf5; --muted:#8fa0c0; --accent:#4f8cff; --accent2:#37d0a0;
+    --warn:#ffb54f; --radius:10px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--text); font-family:"Segoe UI",system-ui,sans-serif; min-height:100vh; padding:24px;}
+  .wrap{max-width:1200px; margin:0 auto;}
+  header h1{font-size:22px;}
+  header h1 span{color:var(--accent);}
+  header p{color:var(--muted); font-size:13px; margin:4px 0 16px;}
+  .controls{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:16px;
+    background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:12px;}
+  button{border:none; border-radius:8px; padding:9px 14px; font-size:13px; font-weight:600; cursor:pointer;}
+  button:hover{filter:brightness(1.15);}
+  .btn-blue{background:var(--accent); color:#fff;}
+  .btn-green{background:var(--accent2); color:#0b2a20;}
+  .btn-gray{background:#2c3852; color:var(--text);}
+  input[type=text], select{background:var(--panel2); color:var(--text); border:1px solid var(--border);
+    border-radius:8px; padding:8px 10px; font-size:13px;}
+  #search{flex:1; min-width:180px;}
+  .root-info{font-size:12px; color:var(--muted);}
+  .root-info b{color:var(--accent2);}
+
+  .empty{background:var(--panel); border:1px dashed var(--border); border-radius:var(--radius);
+    padding:40px; text-align:center; color:var(--muted); font-size:14px; line-height:2;}
+
+  .folder{margin-bottom:18px;}
+  .folder > h2{font-size:14px; color:var(--muted); text-transform:uppercase; letter-spacing:.5px;
+    border-bottom:1px solid var(--border); padding-bottom:6px; margin-bottom:10px;}
+  .folder > h2 .cnt{font-weight:400; text-transform:none;}
+  .grid{display:grid; grid-template-columns:repeat(auto-fill,minmax(210px,1fr)); gap:12px;}
+  .card{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); overflow:hidden; position:relative;}
+  .card.is-ref{border-color:var(--warn);}
+  .thumb{width:100%; height:130px; background:var(--panel2); display:flex; align-items:center;
+    justify-content:center; font-size:34px; overflow:hidden;}
+  .thumb img{width:100%; height:100%; object-fit:cover; cursor:zoom-in;}
+  .thumb video{width:100%; height:100%; object-fit:cover;}
+  .card audio{width:100%; height:30px;}
+  .meta{padding:8px 10px;}
+  .fname{font-size:12px; font-weight:600; word-break:break-all;}
+  .fpath{font-size:10px; color:var(--muted); word-break:break-all; margin-top:2px;}
+  .tags-line{margin-top:6px; display:flex; flex-wrap:wrap; gap:4px;}
+  .tag{font-size:10px; background:#2b3f68; color:#9dc0ff; padding:2px 7px; border-radius:8px;}
+  .meta input{width:100%; margin-top:6px; font-size:11px; padding:5px 7px;}
+  .ref-btn{position:absolute; top:6px; right:6px; font-size:10px; padding:3px 8px; border-radius:10px;
+    background:rgba(20,27,43,.85); color:var(--muted); border:1px solid var(--border);}
+  .ref-btn.on{background:var(--warn); color:#3a2400; border-color:var(--warn); font-weight:700;}
+  .hint{font-size:12px; color:var(--muted); background:var(--panel2); border-left:3px solid var(--accent);
+    padding:8px 10px; border-radius:0 6px 6px 0; margin-bottom:16px; line-height:1.6;}
+  .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
+    background:var(--accent2); color:#0b2a20; font-weight:600; font-size:13px;
+    padding:10px 20px; border-radius:20px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:9;}
+  .toast.show{opacity:1;}
+  #lightbox{position:fixed; inset:0; background:rgba(0,0,0,.9); display:none;
+    align-items:center; justify-content:center; z-index:8; cursor:zoom-out;}
+  #lightbox img{max-width:95vw; max-height:95vh;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <header>
+    <h1>🗂 <span>Ký Sự Sân Cỏ</span> — Asset Library</h1>
+    <p>Kho tài sản tái sử dụng: character sheet, style, nhạc, SFX, branding. Metadata (tag / ghi chú / REF) lưu vào <code>catalog.json</code> ngay trong thư mục asset.</p>
+  </header>
+
+  <div class="controls">
+    <button class="btn-blue" onclick="pickFolder()">📁 Chọn thư mục asset</button>
+    <button class="btn-green" onclick="createStructure()">🏗 Tạo cấu trúc chuẩn</button>
+    <button class="btn-gray" onclick="rescan()">🔄 Quét lại</button>
+    <input type="text" id="search" placeholder="Tìm theo tên, tag, ghi chú..." oninput="render()">
+    <select id="refFilter" onchange="render()">
+      <option value="all">Tất cả file</option>
+      <option value="ref">Chỉ ảnh REF chính</option>
+    </select>
+    <span class="root-info" id="rootInfo">Chưa chọn thư mục.</span>
+  </div>
+
+  <div class="hint">
+    <b>REF chính</b> = ảnh character sheet gốc dùng làm reference cho MỌI lần generate — bấm nút REF trên card để đánh dấu (viền vàng).
+    Quy tắc chống "trôi nhân vật": luôn đính kèm đúng ảnh REF gốc này, đừng lấy ảnh từ video đã tạo trước đó.
+  </div>
+
+  <div id="content">
+    <div class="empty">
+      Bấm <b>📁 Chọn thư mục asset</b> để bắt đầu (ví dụ <code>D:\KySuSanCo\assets</code>).<br>
+      Lần đầu dùng: chọn xong bấm <b>🏗 Tạo cấu trúc chuẩn</b> để sinh các thư mục
+      <code>01_characters, 02_styles, 03_music, 04_sfx, 05_branding, 06_thumbnails</code>.<br>
+      <small>Cần Chrome hoặc Edge (File System Access API).</small>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+<div id="lightbox" onclick="this.style.display='none'"><img id="lightboxImg"></div>
+
+<script>
+"use strict";
+
+const STRUCTURE = ["01_characters", "02_styles", "03_music", "04_sfx", "05_branding", "06_thumbnails"];
+const IMG_EXT = ["png","jpg","jpeg","webp","gif"];
+const AUD_EXT = ["mp3","wav","ogg","m4a"];
+const VID_EXT = ["mp4","webm","mov"];
+
+let rootHandle = null;
+let files = [];           // {path, name, folder, kind, handle, url}
+let catalog = { files: {} }; // path -> {tags:[], note:"", ref:false}
+
+function supported() { return "showDirectoryPicker" in window; }
+
+async function pickFolder() {
+  if (!supported()) { toast("Trình duyệt không hỗ trợ — hãy dùng Chrome hoặc Edge."); return; }
+  try {
+    rootHandle = await window.showDirectoryPicker({ mode: "readwrite" });
+  } catch (e) { return; } // người dùng bấm hủy
+  document.getElementById("rootInfo").innerHTML = "Thư mục: <b>" + esc(rootHandle.name) + "</b>";
+  await loadCatalog();
+  await rescan();
+}
+
+async function createStructure() {
+  if (!rootHandle) { toast("Chọn thư mục asset trước đã!"); return; }
+  for (const name of STRUCTURE) await rootHandle.getDirectoryHandle(name, { create: true });
+  await saveCatalog();
+  await rescan();
+  toast("Đã tạo cấu trúc chuẩn: " + STRUCTURE.join(", "));
+}
+
+async function loadCatalog() {
+  catalog = { files: {} };
+  try {
+    const fh = await rootHandle.getFileHandle("catalog.json");
+    const text = await (await fh.getFile()).text();
+    const data = JSON.parse(text);
+    if (data && typeof data.files === "object") catalog = data;
+  } catch (e) { /* chưa có catalog — sẽ tạo khi lưu */ }
+}
+
+async function saveCatalog() {
+  if (!rootHandle) return;
+  const fh = await rootHandle.getFileHandle("catalog.json", { create: true });
+  const w = await fh.createWritable();
+  await w.write(JSON.stringify(catalog, null, 2));
+  await w.close();
+}
+
+async function rescan() {
+  if (!rootHandle) { toast("Chọn thư mục asset trước đã!"); return; }
+  for (const f of files) if (f.url) URL.revokeObjectURL(f.url);
+  files = [];
+  await scanDir(rootHandle, "");
+  render();
+  toast("Đã quét " + files.length + " file.");
+}
+
+async function scanDir(dirHandle, prefix) {
+  for await (const [name, handle] of dirHandle.entries()) {
+    if (name.startsWith(".")) continue;
+    const path = prefix ? prefix + "/" + name : name;
+    if (handle.kind === "directory") {
+      await scanDir(handle, path);
+    } else {
+      if (name === "catalog.json") continue;
+      const ext = name.split(".").pop().toLowerCase();
+      let kind = "other";
+      if (IMG_EXT.includes(ext)) kind = "image";
+      else if (AUD_EXT.includes(ext)) kind = "audio";
+      else if (VID_EXT.includes(ext)) kind = "video";
+      files.push({ path, name, folder: prefix || "(gốc)", kind, handle, url: null });
+    }
+  }
+}
+
+function meta(path) {
+  if (!catalog.files[path]) catalog.files[path] = { tags: [], note: "", ref: false };
+  return catalog.files[path];
+}
+
+/* ---------- Render ---------- */
+async function render() {
+  const q = document.getElementById("search").value.trim().toLowerCase();
+  const refOnly = document.getElementById("refFilter").value === "ref";
+  const content = document.getElementById("content");
+
+  if (!rootHandle) return;
+  let shown = files.filter(f => {
+    const m = meta(f.path);
+    if (refOnly && !m.ref) return false;
+    if (!q) return true;
+    return f.name.toLowerCase().includes(q) ||
+           m.tags.join(" ").toLowerCase().includes(q) ||
+           (m.note || "").toLowerCase().includes(q);
+  });
+
+  content.innerHTML = "";
+  if (!shown.length) {
+    content.innerHTML = '<div class="empty">Không có file nào khớp. Thư mục trống thì thả file asset vào rồi bấm 🔄 Quét lại.</div>';
+    return;
+  }
+
+  const byFolder = {};
+  for (const f of shown) (byFolder[f.folder] = byFolder[f.folder] || []).push(f);
+
+  for (const folder of Object.keys(byFolder).sort()) {
+    const sec = document.createElement("div");
+    sec.className = "folder";
+    sec.innerHTML = `<h2>📂 ${esc(folder)} <span class="cnt">(${byFolder[folder].length})</span></h2><div class="grid"></div>`;
+    const grid = sec.querySelector(".grid");
+    for (const f of byFolder[folder]) grid.appendChild(card(f));
+    content.appendChild(sec);
+    // nạp preview bất đồng bộ sau khi card đã hiển thị
+    for (const f of byFolder[folder]) loadPreview(f);
+  }
+}
+
+function card(f) {
+  const m = meta(f.path);
+  const div = document.createElement("div");
+  div.className = "card" + (m.ref ? " is-ref" : "");
+  div.dataset.path = f.path;
+  const icon = { image: "🖼", audio: "🎵", video: "🎬", other: "📄" }[f.kind];
+  div.innerHTML = `
+    <div class="thumb">${icon}</div>
+    ${f.kind === "image" ? `<button class="ref-btn${m.ref ? " on" : ""}">REF</button>` : ""}
+    <div class="meta">
+      <div class="fname">${esc(f.name)}</div>
+      <div class="fpath">${esc(f.path)}</div>
+      <div class="tags-line">${m.tags.map(t => `<span class="tag">${esc(t)}</span>`).join("")}</div>
+      <input type="text" class="tags-in" placeholder="tag1, tag2 (Enter để lưu)" value="${esc(m.tags.join(", "))}">
+      <input type="text" class="note-in" placeholder="ghi chú (Enter để lưu)" value="${esc(m.note || "")}">
+    </div>`;
+  const refBtn = div.querySelector(".ref-btn");
+  if (refBtn) refBtn.onclick = async () => {
+    m.ref = !m.ref; await saveCatalog(); render();
+    toast(m.ref ? "Đã đánh dấu REF chính: " + f.name : "Đã bỏ REF: " + f.name);
+  };
+  div.querySelector(".tags-in").onchange = async e => {
+    m.tags = e.target.value.split(",").map(s => s.trim()).filter(Boolean);
+    await saveCatalog(); render();
+  };
+  div.querySelector(".note-in").onchange = async e => {
+    m.note = e.target.value.trim(); await saveCatalog();
+    toast("Đã lưu ghi chú.");
+  };
+  return div;
+}
+
+async function loadPreview(f) {
+  if (f.kind === "other") return;
+  try {
+    if (!f.url) f.url = URL.createObjectURL(await f.handle.getFile());
+    const cardEl = document.querySelector(`.card[data-path="${cssEsc(f.path)}"]`);
+    if (!cardEl) return;
+    const thumb = cardEl.querySelector(".thumb");
+    if (f.kind === "image") {
+      thumb.innerHTML = `<img src="${f.url}" loading="lazy">`;
+      thumb.querySelector("img").onclick = () => {
+        document.getElementById("lightboxImg").src = f.url;
+        document.getElementById("lightbox").style.display = "flex";
+      };
+    } else if (f.kind === "audio") {
+      thumb.innerHTML = "🎵";
+      const audio = document.createElement("audio");
+      audio.controls = true; audio.src = f.url; audio.preload = "none";
+      thumb.after(audio);
+    } else if (f.kind === "video") {
+      thumb.innerHTML = `<video src="${f.url}" controls preload="metadata"></video>`;
+    }
+  } catch (e) { /* file bị khóa/xóa giữa chừng — bỏ qua preview */ }
+}
+
+function cssEsc(s) { return (window.CSS && CSS.escape) ? CSS.escape(s) : s.replace(/"/g, '\\"'); }
+function esc(s) {
+  return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+}
+
+if (!supported()) {
+  document.getElementById("content").innerHTML =
+    '<div class="empty">Trình duyệt này không hỗ trợ File System Access API.<br>Hãy mở bằng <b>Chrome</b> hoặc <b>Edge</b>.</div>';
+}
+</script>
+</body>
+</html>

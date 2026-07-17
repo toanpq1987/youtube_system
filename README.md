@@ -1,0 +1,46 @@
+# Ký Sự Sân Cỏ — YouTube Production System
+
+Bộ tool nội bộ phục vụ sản xuất kênh YouTube **Ký Sự Sân Cỏ** (kể chuyện bóng đá bằng hoạt hình AI: Veo 3 + nano banana + Suno + giọng đọc thật).
+
+Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Edge, không cần cài đặt, không cần server.
+
+## Các tool
+
+| Tool | File | Công dụng |
+|------|------|-----------|
+| Script → Prompts | `script-to-prompts.html` | Dán kịch bản → xuất list prompt Veo 3 (theo style + nhân vật tham khảo), text đọc voice, cue nhạc Suno, prompt character sheet |
+| Production Tracker | `production-tracker.html` | Theo dõi 52 video của lộ trình 90 ngày qua từng công đoạn sản xuất, deadline theo tuần, cảnh báo trễ |
+| Asset Library | `asset-library.html` | Kho tài sản tái sử dụng: character sheet, nhạc, SFX, branding — tag, ghi chú, đánh dấu ảnh REF chính |
+
+## Cách dùng nhanh
+
+### Script → Prompts
+1. Khai báo nhân vật (`Tên: mô tả ngoại hình`) → bấm **📇** tạo prompt character sheet → generate trên nano banana → lưu ảnh vào Asset Library, đánh dấu REF.
+2. Dán kịch bản → chọn style → **🎨** xuất prompt (đã kèm lệnh bám ảnh tham khảo) → khi generate trên Veo 3, đính kèm ảnh REF.
+3. **🎙️** xuất text sạch để thu voice.
+
+### Production Tracker
+- Lần đầu: đặt **Ngày bắt đầu lộ trình** → bấm **📅 Nạp lịch 90 ngày mẫu** (52 video, tiêu đề có ⚡ = bám tin nóng, chỉnh theo thực tế).
+- Dữ liệu lưu trong localStorage của trình duyệt → **Export JSON định kỳ để backup** (đổi máy/đổi trình duyệt là mất nếu không backup).
+
+### Asset Library
+- Chọn thư mục asset (ngoài repo này, ví dụ `D:\KySuSanCo\assets`) → **🏗 Tạo cấu trúc chuẩn**:
+  `01_characters / 02_styles / 03_music / 04_sfx / 05_branding / 06_thumbnails`
+- Metadata lưu vào `catalog.json` ngay trong thư mục asset (đi kèm asset, không phụ thuộc trình duyệt).
+- Quy tắc chống trôi nhân vật: mọi lần generate đều đính kèm đúng **ảnh REF gốc**, không dùng ảnh lấy từ video đã tạo.
+
+## Nguyên tắc hệ thống
+
+- Giọng đọc là giọng thật. Kịch bản là chất xám thật. Tool chỉ tăng tốc phần cơ khí.
+- Không build tool sản xuất hàng loạt end-to-end (rủi ro chính sách "inauthentic content" của YouTube).
+- Chỉ build tool mới sau khi đã làm thủ công ≥ 3 lần và thấy đau thật.
+
+## Roadmap tool (theo độ ưu tiên)
+
+- [x] Script → Prompts
+- [x] Production Tracker (#1)
+- [x] Asset Library (#3)
+- [ ] Batch Asset Runner (#2) — gọi Gemini API chạy list prompt tự động, lưu file theo naming convention
+- [ ] Milestone Tracker (#4) — cron gọi YouTube Data API, vẽ tiến độ về mốc 500/1.000 subs
+- [ ] Retention × Script Analyzer (#5) — đối chiếu retention curve với timestamp pattern interrupt trong kịch bản
+- [ ] Teleprompter + Take Manager (#6)
