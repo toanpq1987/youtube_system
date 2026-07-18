@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ký Sự Sân Cỏ — Teleprompter & Take Manager</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#1a2233; --panel2:#141b2b; --border:#2a3550;
+    --text:#e8ecf5; --muted:#8fa0c0; --accent:#4f8cff; --green:#27a37a;
+    --warn:#ffb54f; --danger:#ff6b6b; --rec:#ff4d4d; --radius:10px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--text); font-family:"Segoe UI",system-ui,sans-serif; min-height:100vh; padding:24px;}
+  .wrap{max-width:1000px; margin:0 auto;}
+  header h1{font-size:22px;}
+  header h1 span{color:var(--accent);}
+  header p{color:var(--muted); font-size:13px; margin:4px 0 16px;}
+  .controls{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px;
+    background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:12px;}
+  button{border:none; border-radius:8px; padding:9px 14px; font-size:13px; font-weight:600; cursor:pointer;}
+  button:hover{filter:brightness(1.15);}
+  button:disabled{opacity:.45; cursor:default;}
+  .btn-blue{background:var(--accent); color:#fff;}
+  .btn-green{background:var(--green); color:#fff;}
+  .btn-gray{background:#2c3852; color:var(--text);}
+  .btn-red{background:var(--rec); color:#fff;}
+  label{font-size:13px; color:var(--muted);}
+  textarea{width:100%; background:var(--panel2); color:var(--text); border:1px solid var(--border);
+    border-radius:8px; padding:12px; font-family:Consolas,monospace; font-size:13px; min-height:180px; resize:vertical;}
+  .panel-box{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px; margin-bottom:14px;}
+  .panel-box h2{font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
+
+  /* Prompter */
+  .prompter{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius);
+    padding:26px; margin-bottom:14px; min-height:240px; position:relative;}
+  .prompter.recording{border-color:var(--rec); box-shadow:0 0 0 2px rgba(255,77,77,.35);}
+  .seg-pos{font-size:12px; color:var(--muted); margin-bottom:12px; display:flex; justify-content:space-between;}
+  .rec-ind{color:var(--rec); font-weight:700; display:none;}
+  .prompter.recording .rec-ind{display:inline;}
+  #curText{font-size:30px; line-height:1.55; font-weight:600;}
+  #nextText{font-size:16px; line-height:1.5; color:var(--muted); margin-top:20px; opacity:.6;}
+  .nav{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-top:18px;}
+  .keys{font-size:11.5px; color:var(--muted);}
+  kbd{background:var(--panel2); border:1px solid var(--border); border-radius:4px; padding:1px 6px; font-size:11px;}
+
+  /* Takes */
+  .take{display:flex; align-items:center; gap:10px; background:var(--panel2); border:1px solid var(--border);
+    border-radius:8px; padding:8px 10px; margin-bottom:6px; font-size:12.5px; flex-wrap:wrap;}
+  .take.best{border-color:var(--warn);}
+  .take audio{height:30px; max-width:230px;}
+  .take .star{background:none; font-size:15px; padding:2px 6px; color:var(--muted);}
+  .take.best .star{color:var(--warn);}
+  .take .rm{background:none; color:var(--muted); padding:2px 6px;}
+  .take .rm:hover{color:var(--danger);}
+  .take .dl{background:none; color:var(--muted); padding:2px 6px; text-decoration:none; font-size:14px;}
+  .seg-group{margin-bottom:12px;}
+  .seg-group h3{font-size:12px; color:var(--muted); margin-bottom:6px;}
+  .hint{font-size:12px; color:var(--muted); background:var(--panel2); border-left:3px solid var(--accent);
+    padding:8px 10px; border-radius:0 6px 6px 0; margin-top:8px; line-height:1.6;}
+  .big-note{background:var(--panel); border:1px dashed var(--border); border-radius:var(--radius);
+    padding:26px; text-align:center; color:var(--muted); font-size:13px; line-height:1.8; margin-bottom:14px;}
+  .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
+    background:var(--green); color:#fff; font-weight:600; font-size:13px;
+    padding:10px 20px; border-radius:20px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:9;}
+  .toast.show{opacity:1;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="index.html" style="display:inline-flex; align-items:center; gap:6px; margin-bottom:14px; padding:7px 13px; background:#1a2233; border:1px solid #2a3550; border-radius:8px; color:#8fa0c0; text-decoration:none; font-size:13px; font-weight:600;">← Trang chủ</a>
+  <header>
+    <h1>🎙️ <span>Ký Sự Sân Cỏ</span> — Teleprompter & Take Manager</h1>
+    <p>Đọc kịch bản từng đoạn, thu âm nhiều take, chọn take tốt nhất và tải về theo đúng tên đoạn.</p>
+  </header>
+
+  <div class="panel-box" id="scriptBox">
+    <h2>📜 Kịch bản</h2>
+    <textarea id="scriptIn" placeholder="Dán kịch bản (định dạng của Script → Prompts: dòng thoại bắt đầu bằng '>', chỉ dẫn *(...)* và [HÌNH]/[NHẠC] sẽ tự loại bỏ).
+Kịch bản tự do cũng được — mỗi dòng/đoạn văn thành một đoạn đọc."></textarea>
+    <div class="nav">
+      <button class="btn-blue" onclick="loadScript()">▶ Nạp kịch bản</button>
+      <span class="keys" id="scriptInfo"></span>
+    </div>
+  </div>
+
+  <div id="prompterArea" style="display:none">
+    <div class="prompter" id="prompter">
+      <div class="seg-pos">
+        <span id="segPos"></span>
+        <span><span class="rec-ind">● ĐANG THU <span id="recTime"></span></span></span>
+        <label>Cỡ chữ <input type="range" id="fontSize" min="18" max="52" value="30" oninput="document.getElementById('curText').style.fontSize=this.value+'px'"></label>
+      </div>
+      <div id="curText"></div>
+      <div id="nextText"></div>
+      <div class="nav">
+        <button class="btn-gray" onclick="nav(-1)">← Đoạn trước</button>
+        <button class="btn-red" id="recBtn" onclick="toggleRec()">⏺ Thu take (Space)</button>
+        <button class="btn-gray" onclick="nav(1)">Đoạn sau →</button>
+        <span class="keys"><kbd>Space</kbd> thu/dừng · <kbd>←</kbd><kbd>→</kbd> chuyển đoạn</span>
+      </div>
+    </div>
+
+    <div class="panel-box">
+      <h2>🎧 Takes — <span id="takeCount"></span></h2>
+      <div class="nav" style="margin:0 0 12px">
+        <label><input type="checkbox" id="curOnly" checked onchange="renderTakes()"> Chỉ hiện đoạn đang đọc</label>
+        <button class="btn-green" onclick="downloadBest()">⬇ Tải tất cả take ★</button>
+        <button class="btn-gray" onclick="clearTakes()">🗑 Xóa hết takes</button>
+      </div>
+      <div id="takeList"></div>
+      <div class="hint">
+        Takes lưu trong trình duyệt (IndexedDB) — sống sót khi tải lại trang, nhưng <b>hãy tải file về trước khi xóa cache/đổi máy</b>.
+        Quy trình gợi ý: mỗi đoạn thu 2–3 take liền, nghe lại, đánh ★ take tốt nhất, sang đoạn kế. Cuối buổi bấm "Tải tất cả take ★".
+      </div>
+    </div>
+  </div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+/* ---------- Parse kịch bản (cùng logic với Script → Prompts) ---------- */
+function cleanVoiceLine(s) {
+  return s
+    .replace(/\*\s*\([^)]*\)\s*\*/g, " ")
+    .replace(/\[[^\]]*\]/g, " ")
+    .replace(/\*\*/g, "")
+    .replace(/(^|\s)\*([^*]+)\*(?=\s|$|[.,!?…])/g, "$1$2")
+    .replace(/[⏸⚡🎬📱🎨🎙️🎵]/g, " ")
+    .replace(/^\s*[—–-]\s*/, "")
+    .replace(/(?:[—–]\s*){2,}/g, "— ")
+    .replace(/\s+/g, " ")
+    .trim();
+}
+function parseSegments(text) {
+  const out = [];
+  for (const raw of text.split(/\r?\n/)) {
+    const line = raw.trim();
+    if (!line.startsWith(">")) continue;
+    const c = cleanVoiceLine(line.replace(/^>+\s*/, ""));
+    if (c) out.push(c);
+  }
+  if (!out.length) { // kịch bản tự do
+    for (const raw of text.split(/\r?\n/)) {
+      const line = raw.trim();
+      if (!line || /^#{1,6}\s/.test(line) || /^\*?\*?\[/.test(line) || /^[-*_]{3,}$/.test(line)) continue;
+      const c = cleanVoiceLine(line);
+      if (c && c.length > 1) out.push(c);
+    }
+  }
+  return out;
+}
+
+/* ---------- State ---------- */
+const SCRIPT_KEY = "kss_prompter_script";
+let segments = [];
+let cur = 0;
+let takes = {};            // segIdx -> [{id, n, blob, best, created}]
+let recorder = null, stream = null, chunks = [], recStart = 0, recTimer = null;
+
+function uid() { return Date.now().toString(36) + Math.random().toString(36).slice(2, 7); }
+
+/* ---------- IndexedDB (lưu takes qua reload) ---------- */
+let db = null;
+function openDb() {
+  return new Promise((res, rej) => {
+    const req = indexedDB.open("kss_teleprompter", 1);
+    req.onupgradeneeded = () => req.result.createObjectStore("takes", { keyPath: "id" });
+    req.onsuccess = () => res(req.result);
+    req.onerror = () => rej(req.error);
+  });
+}
+function dbPut(rec) { return new Promise((res, rej) => { const t = db.transaction("takes", "readwrite"); t.objectStore("takes").put(rec); t.oncomplete = res; t.onerror = () => rej(t.error); }); }
+function dbDel(id) { return new Promise((res, rej) => { const t = db.transaction("takes", "readwrite"); t.objectStore("takes").delete(id); t.oncomplete = res; t.onerror = () => rej(t.error); }); }
+function dbAll() { return new Promise((res, rej) => { const t = db.transaction("takes", "readonly"); const r = t.objectStore("takes").getAll(); r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error); }); }
+function dbClear() { return new Promise((res, rej) => { const t = db.transaction("takes", "readwrite"); t.objectStore("takes").clear(); t.oncomplete = res; t.onerror = () => rej(t.error); }); }
+
+async function restoreTakes() {
+  try {
+    db = await openDb();
+    const all = await dbAll();
+    takes = {};
+    for (const r of all) (takes[r.segIdx] = takes[r.segIdx] || []).push(r);
+    for (const k in takes) takes[k].sort((a, b) => a.n - b.n);
+    if (all.length) toast("Khôi phục " + all.length + " take từ phiên trước.");
+  } catch (e) { toast("Không mở được bộ nhớ takes: " + e.message); }
+}
+
+/* ---------- Script ---------- */
+function loadScript() {
+  const text = document.getElementById("scriptIn").value;
+  segments = parseSegments(text);
+  if (!segments.length) { toast("Không tìm thấy đoạn thoại nào trong kịch bản."); return; }
+  localStorage.setItem(SCRIPT_KEY, text);
+  cur = 0;
+  document.getElementById("prompterArea").style.display = "block";
+  document.getElementById("scriptInfo").textContent = segments.length + " đoạn · ~" +
+    Math.round(segments.join(" ").split(/\s+/).length / 150) + " phút đọc";
+  renderPrompter(); renderTakes();
+}
+
+function nav(dir) {
+  if (recorder && recorder.state === "recording") { toast("Dừng thu trước khi chuyển đoạn."); return; }
+  cur = Math.min(segments.length - 1, Math.max(0, cur + dir));
+  renderPrompter(); renderTakes();
+}
+
+function renderPrompter() {
+  document.getElementById("segPos").textContent = "Đoạn " + (cur + 1) + " / " + segments.length +
+    " · " + ((takes[cur] || []).length) + " take";
+  document.getElementById("curText").textContent = segments[cur] || "";
+  document.getElementById("nextText").textContent = segments[cur + 1] ? "Tiếp theo: " + segments[cur + 1] : "— hết kịch bản —";
+}
+
+/* ---------- Thu âm ---------- */
+async function toggleRec() {
+  if (recorder && recorder.state === "recording") { recorder.stop(); return; }
+  try {
+    if (!stream) stream = await navigator.mediaDevices.getUserMedia({ audio: true });
+  } catch (e) { toast("Không truy cập được micro: " + e.message); return; }
+  chunks = [];
+  recorder = new MediaRecorder(stream);
+  recorder.ondataavailable = e => { if (e.data.size) chunks.push(e.data); };
+  recorder.onstop = onRecStop;
+  recorder.start();
+  recStart = Date.now();
+  document.getElementById("prompter").classList.add("recording");
+  document.getElementById("recBtn").textContent = "⏹ Dừng (Space)";
+  recTimer = setInterval(() => {
+    const s = Math.floor((Date.now() - recStart) / 1000);
+    document.getElementById("recTime").textContent = Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0");
+  }, 500);
+}
+async function onRecStop() {
+  clearInterval(recTimer);
+  document.getElementById("prompter").classList.remove("recording");
+  document.getElementById("recBtn").textContent = "⏺ Thu take (Space)";
+  const blob = new Blob(chunks, { type: recorder.mimeType || "audio/webm" });
+  await addTake(cur, blob);
+  toast("Đã lưu take " + (takes[cur][takes[cur].length - 1].n) + " cho đoạn " + (cur + 1) + ".");
+}
+async function addTake(segIdx, blob) {
+  const list = takes[segIdx] = takes[segIdx] || [];
+  const n = list.length ? Math.max(...list.map(t => t.n)) + 1 : 1;
+  const rec = { id: uid(), segIdx, n, blob, best: false, created: Date.now() };
+  list.push(rec);
+  try { if (db) await dbPut(rec); } catch (e) {}
+  renderPrompter(); renderTakes();
+  return rec;
+}
+
+/* ---------- Take manager ---------- */
+function fname(t) { return "doan" + String(t.segIdx + 1).padStart(2, "0") + "_take" + t.n + ".webm"; }
+
+function renderTakes() {
+  const curOnly = document.getElementById("curOnly").checked;
+  const el = document.getElementById("takeList");
+  const total = Object.values(takes).reduce((s, l) => s + l.length, 0);
+  const bests = Object.values(takes).reduce((s, l) => s + l.filter(t => t.best).length, 0);
+  document.getElementById("takeCount").textContent = total + " take · " + bests + " ★";
+  const idxs = curOnly ? [cur] : Object.keys(takes).map(Number).sort((a, b) => a - b);
+  let html = "";
+  for (const i of idxs) {
+    const list = takes[i] || [];
+    if (!list.length) { if (curOnly) html = '<div class="keys">Đoạn này chưa có take — bấm ⏺ hoặc Space để thu.</div>'; continue; }
+    html += `<div class="seg-group"><h3>Đoạn ${i + 1}: ${esc((segments[i] || "").slice(0, 80))}…</h3>` +
+      list.map(t => `<div class="take ${t.best ? "best" : ""}" data-id="${t.id}">
+        <b>Take ${t.n}</b>
+        <audio controls preload="none" src="${URL.createObjectURL(t.blob)}"></audio>
+        <button class="star" title="Đánh dấu take tốt nhất" onclick="toggleBest('${t.id}')">★</button>
+        <a class="dl" title="Tải về ${fname(t)}" href="${URL.createObjectURL(t.blob)}" download="${fname(t)}">⬇</a>
+        <button class="rm" onclick="delTake('${t.id}')">✕</button>
+      </div>`).join("") + "</div>";
+  }
+  el.innerHTML = html || '<div class="keys">Chưa có take nào.</div>';
+}
+function findTake(id) {
+  for (const k in takes) { const t = takes[k].find(x => x.id === id); if (t) return t; }
+  return null;
+}
+async function toggleBest(id) {
+  const t = findTake(id); if (!t) return;
+  // mỗi đoạn chỉ một take ★
+  for (const o of takes[t.segIdx]) if (o !== t && o.best) { o.best = false; try { if (db) await dbPut(o); } catch (e) {} }
+  t.best = !t.best;
+  try { if (db) await dbPut(t); } catch (e) {}
+  renderTakes();
+}
+async function delTake(id) {
+  const t = findTake(id); if (!t) return;
+  takes[t.segIdx] = takes[t.segIdx].filter(x => x.id !== id);
+  try { if (db) await dbDel(id); } catch (e) {}
+  renderPrompter(); renderTakes();
+}
+async function clearTakes() {
+  if (!confirm("Xóa TẤT CẢ takes? (Không hoàn tác được — nhớ tải file cần giữ trước)")) return;
+  takes = {};
+  try { if (db) await dbClear(); } catch (e) {}
+  renderPrompter(); renderTakes();
+}
+function downloadBest() {
+  const bests = [];
+  for (const k in takes) for (const t of takes[k]) if (t.best) bests.push(t);
+  if (!bests.length) { toast("Chưa có take nào được đánh ★."); return; }
+  bests.sort((a, b) => a.segIdx - b.segIdx);
+  let i = 0;
+  (function next() {
+    if (i >= bests.length) { toast("Đã tải " + bests.length + " take ★."); return; }
+    const t = bests[i++];
+    const a = document.createElement("a");
+    a.href = URL.createObjectURL(t.blob);
+    a.download = fname(t);
+    a.click();
+    setTimeout(next, 400); // tải tuần tự để trình duyệt không chặn
+  })();
+}
+
+/* ---------- Phím tắt ---------- */
+document.addEventListener("keydown", e => {
+  if (e.target.tagName === "TEXTAREA" || e.target.tagName === "INPUT") return;
+  if (!segments.length) return;
+  if (e.code === "Space") { e.preventDefault(); toggleRec(); }
+  else if (e.key === "ArrowLeft") nav(-1);
+  else if (e.key === "ArrowRight") nav(1);
+});
+
+/* ---------- Tiện ích ---------- */
+function esc(s) {
+  return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+}
+
+/* ---------- Khởi động ---------- */
+(async () => {
+  await restoreTakes();
+  const savedScript = localStorage.getItem(SCRIPT_KEY);
+  if (savedScript) {
+    document.getElementById("scriptIn").value = savedScript;
+    loadScript();
+  }
+})();
+</script>
+</body>
+</html>

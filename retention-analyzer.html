@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Ký Sự Sân Cỏ — Retention × Script Analyzer</title>
+<style>
+  :root{
+    --bg:#0f1420; --panel:#1a2233; --panel2:#141b2b; --border:#2a3550;
+    --text:#e8ecf5; --muted:#8fa0c0; --accent:#4f8cff; --green:#27a37a;
+    --warn:#ffb54f; --danger:#ff6b6b; --radius:10px;
+  }
+  *{box-sizing:border-box; margin:0; padding:0;}
+  body{background:var(--bg); color:var(--text); font-family:"Segoe UI",system-ui,sans-serif; min-height:100vh; padding:24px;}
+  .wrap{max-width:1000px; margin:0 auto;}
+  header h1{font-size:22px;}
+  header h1 span{color:var(--accent);}
+  header p{color:var(--muted); font-size:13px; margin:4px 0 16px;}
+  .controls{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:14px;
+    background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:12px;}
+  button{border:none; border-radius:8px; padding:9px 14px; font-size:13px; font-weight:600; cursor:pointer;}
+  button:hover{filter:brightness(1.15);}
+  .btn-blue{background:var(--accent); color:#fff;}
+  .btn-green{background:var(--green); color:#fff;}
+  .btn-gray{background:#2c3852; color:var(--text);}
+  input[type=text], select, textarea{background:var(--panel2); color:var(--text); border:1px solid var(--border);
+    border-radius:8px; padding:8px 10px; font-size:13px;}
+  textarea{width:100%; font-family:Consolas,monospace; resize:vertical;}
+  label{font-size:13px; color:var(--muted);}
+  #statusLine{font-size:12px; color:var(--muted);}
+  #vidSel{max-width:320px;}
+
+  .panel-box{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px; margin-bottom:14px;}
+  .panel-box h2{font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
+  .form-row{display:flex; flex-wrap:wrap; gap:10px; align-items:center; margin-bottom:8px;}
+  .hint{font-size:12px; color:var(--muted); background:var(--panel2); border-left:3px solid var(--accent);
+    padding:8px 10px; border-radius:0 6px 6px 0; margin-top:8px; line-height:1.65;}
+
+  .chart-card{background:var(--panel); border:1px solid var(--border); border-radius:var(--radius); padding:14px; margin-bottom:14px; position:relative;}
+  .chart-card h2{font-size:13px; text-transform:uppercase; letter-spacing:.5px; color:var(--muted); margin-bottom:10px;}
+  .chart-card svg{width:100%; height:auto; display:block;}
+  .tooltip{position:absolute; pointer-events:none; background:#0b101c; border:1px solid var(--border);
+    border-radius:6px; padding:6px 9px; font-size:11.5px; display:none; z-index:5; white-space:nowrap; line-height:1.5;}
+  .marker-list{font-size:12px; color:var(--muted); margin-top:10px; line-height:1.8;}
+  .marker-list b{color:var(--warn);}
+
+  table{width:100%; border-collapse:collapse; font-size:12.5px;}
+  th,td{padding:7px 9px; text-align:left; border-bottom:1px solid var(--border); vertical-align:top;}
+  th{color:var(--muted); font-weight:600;}
+  .drop-val{color:var(--danger); font-weight:700; white-space:nowrap;}
+  .big-note{background:var(--panel); border:1px dashed var(--border); border-radius:var(--radius);
+    padding:26px; text-align:center; color:var(--muted); font-size:13px; line-height:1.8; margin-bottom:14px;}
+  .toast{position:fixed; bottom:24px; left:50%; transform:translateX(-50%);
+    background:var(--green); color:#fff; font-weight:600; font-size:13px;
+    padding:10px 20px; border-radius:20px; opacity:0; pointer-events:none; transition:opacity .3s; z-index:9;}
+  .toast.show{opacity:1;}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <a href="index.html" style="display:inline-flex; align-items:center; gap:6px; margin-bottom:14px; padding:7px 13px; background:#1a2233; border:1px solid #2a3550; border-radius:8px; color:#8fa0c0; text-decoration:none; font-size:13px; font-weight:600;">← Trang chủ</a>
+  <header>
+    <h1>📉 <span>Ký Sự Sân Cỏ</span> — Retention × Script Analyzer</h1>
+    <p>Đối chiếu đường cong giữ chân người xem với các mốc trong kịch bản: người xem rớt ở giây bao nhiêu, và kịch bản lúc đó đang làm gì.</p>
+  </header>
+
+  <div class="controls">
+    <button class="btn-blue" id="loginBtn" onclick="signIn()">🔑 Đăng nhập Google</button>
+    <label>Video: <select id="vidSel" onchange="loadRetention()" disabled><option>— đăng nhập trước —</option></select></label>
+    <button class="btn-gray" onclick="togglePanel('setupBox')">⚙ Cài đặt</button>
+    <button class="btn-gray" onclick="togglePanel('markerBox')">🏷 Mốc kịch bản</button>
+    <span id="statusLine"></span>
+  </div>
+
+  <div class="panel-box" id="setupBox" style="display:none">
+    <h2>⚙ OAuth Client ID (một lần, lưu riêng từng máy)</h2>
+    <div class="form-row">
+      <input type="text" id="cidIn" style="flex:1; min-width:260px" placeholder="xxxx.apps.googleusercontent.com">
+      <button class="btn-blue" onclick="saveCid()">💾 Lưu</button>
+    </div>
+    <div class="hint">
+      Dữ liệu retention là số <b>riêng tư của chủ kênh</b> nên cần đăng nhập Google (API key thường không đủ). Tạo Client ID ~5 phút:<br>
+      1. console.cloud.google.com → chọn đúng project đã bật YouTube Data API → bật thêm <b>YouTube Analytics API</b>.<br>
+      2. "APIs &amp; Services → OAuth consent screen": chọn External → điền tên app → ở mục <b>Test users</b> thêm email Google của kênh.<br>
+      3. "Credentials → Create Credentials → OAuth client ID" → loại <b>Web application</b> → mục "Authorized JavaScript origins" thêm
+      <code>https://youtube-system-tau.vercel.app</code> → Create → copy Client ID dán vào ô trên.<br>
+      Đăng nhập bằng đúng <b>tài khoản Google sở hữu kênh</b>. Phiên đăng nhập sống ~1 giờ, hết thì bấm đăng nhập lại.
+    </div>
+  </div>
+
+  <div class="panel-box" id="markerBox" style="display:none">
+    <h2>🏷 Mốc kịch bản (để đối chiếu với đường retention)</h2>
+    <div class="form-row" style="align-items:flex-start">
+      <div style="flex:1; min-width:260px">
+        <label>Dán kịch bản — tự trích mốc thời gian từ <code>PATTERN INTERRUPT ~m:ss</code> và tiêu đề <code>— m:ss–m:ss</code>:</label>
+        <textarea id="scriptIn" style="min-height:110px; margin-top:4px" placeholder="## HOOK — 0:00–0:03 ..."></textarea>
+      </div>
+      <div style="flex:1; min-width:260px">
+        <label>Hoặc nhập tay, mỗi dòng <code>m:ss tên mốc</code>:</label>
+        <textarea id="manualIn" style="min-height:110px; margin-top:4px" placeholder="0:03 Lời hứa mở đầu
+0:20 Đổi cảnh Madeira
+1:15 Tim đập - phẫu thuật
+4:00 Câu hỏi 'Bạn sẽ dừng lại chứ?'"></textarea>
+      </div>
+    </div>
+    <button class="btn-green" onclick="applyMarkers()">✔ Áp dụng mốc</button>
+  </div>
+
+  <div id="result"><div class="big-note">
+    Đăng nhập Google → chọn video → dán kịch bản/mốc để xem người xem rớt ở đâu.<br>
+    <small>Video cần vài trăm view trở lên thì đường retention mới có ý nghĩa thống kê — video quá mới sẽ không có dữ liệu.</small>
+  </div></div>
+</div>
+<div class="toast" id="toast"></div>
+
+<script>
+"use strict";
+
+const CID_KEY = "kss_retention_cid";
+const CURVE_COLOR = "#4f8cff";   // palette đã validate cho nền tối
+let cid = localStorage.getItem(CID_KEY) || "";
+let token = null;
+let videos = [];                  // {id, title, seconds}
+let curve = [];                   // [{x: giây, y: watchRatio}]
+let markers = [];                 // [{t: giây, label}]
+let curVideo = null;
+
+/* ---------- OAuth (Google Identity Services) ---------- */
+function loadGis() {
+  return new Promise((res, rej) => {
+    if (window.google && google.accounts) return res();
+    const s = document.createElement("script");
+    s.src = "https://accounts.google.com/gsi/client";
+    s.onload = res; s.onerror = () => rej(new Error("Không tải được Google Sign-In"));
+    document.head.appendChild(s);
+  });
+}
+async function signIn() {
+  if (!cid) { togglePanel("setupBox"); toast("Nhập OAuth Client ID trước (hướng dẫn trong ⚙)."); return; }
+  try {
+    await loadGis();
+    const client = google.accounts.oauth2.initTokenClient({
+      client_id: cid,
+      scope: "https://www.googleapis.com/auth/yt-analytics.readonly https://www.googleapis.com/auth/youtube.readonly",
+      callback: async resp => {
+        if (resp.error) { setStatus("⚠ " + resp.error, true); return; }
+        token = resp.access_token;
+        setStatus("✓ đã đăng nhập — đang tải danh sách video...");
+        await loadVideos();
+      },
+    });
+    client.requestAccessToken();
+  } catch (e) { setStatus("⚠ " + e.message, true); }
+}
+function saveCid() {
+  cid = document.getElementById("cidIn").value.trim();
+  if (!cid) { toast("Dán Client ID đã."); return; }
+  localStorage.setItem(CID_KEY, cid);
+  toast("Đã lưu Client ID — giờ bấm 🔑 Đăng nhập.");
+}
+async function api(url) {
+  const r = await fetch(url, { headers: { Authorization: "Bearer " + token } });
+  const j = await r.json();
+  if (!r.ok) throw new Error((j.error && j.error.message) || ("HTTP " + r.status));
+  return j;
+}
+function isoDur(s) { // PT8M31S -> giây
+  const m = s.match(/PT(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?/);
+  return m ? (+m[1] || 0) * 3600 + (+m[2] || 0) * 60 + (+m[3] || 0) : 0;
+}
+
+/* ---------- Video list ---------- */
+async function loadVideos() {
+  try {
+    const ch = await api("https://www.googleapis.com/youtube/v3/channels?part=contentDetails&mine=true");
+    if (!ch.items || !ch.items.length) throw new Error("Không tìm thấy kênh của tài khoản này");
+    const uploads = ch.items[0].contentDetails.relatedPlaylists.uploads;
+    const pl = await api("https://www.googleapis.com/youtube/v3/playlistItems?part=contentDetails,snippet&maxResults=25&playlistId=" + uploads);
+    const ids = pl.items.map(i => i.contentDetails.videoId).join(",");
+    const vs = await api("https://www.googleapis.com/youtube/v3/videos?part=contentDetails,snippet&id=" + ids);
+    videos = vs.items.map(v => ({ id: v.id, title: v.snippet.title, seconds: isoDur(v.contentDetails.duration) }));
+    const sel = document.getElementById("vidSel");
+    sel.disabled = false;
+    sel.innerHTML = '<option value="">— chọn video —</option>' +
+      videos.map(v => `<option value="${v.id}">${esc(v.title.slice(0, 60))}</option>`).join("");
+    setStatus("✓ " + videos.length + " video — chọn một video để xem retention");
+  } catch (e) { setStatus("⚠ " + e.message, true); }
+}
+
+/* ---------- Retention ---------- */
+async function loadRetention() {
+  const id = document.getElementById("vidSel").value;
+  if (!id) return;
+  curVideo = videos.find(v => v.id === id);
+  setStatus("đang tải retention...");
+  try {
+    const today = new Date().toISOString().slice(0, 10);
+    const j = await api("https://youtubeanalytics.googleapis.com/v2/reports?ids=channel%3D%3DMINE" +
+      "&startDate=2020-01-01&endDate=" + today +
+      "&metrics=audienceWatchRatio&dimensions=elapsedVideoTimeRatio&filters=video%3D%3D" + id);
+    const rows = j.rows || [];
+    if (!rows.length) {
+      document.getElementById("result").innerHTML =
+        '<div class="big-note">Video này chưa có dữ liệu retention (quá mới hoặc quá ít view). Thử lại sau vài ngày.</div>';
+      setStatus("");
+      return;
+    }
+    curve = rows.map(r => ({ x: r[0] * curVideo.seconds, y: r[1] }));
+    renderAnalysis();
+    setStatus("✓ " + curve.length + " điểm dữ liệu · " + esc(curVideo.title.slice(0, 40)));
+  } catch (e) { setStatus("⚠ " + e.message, true); }
+}
+
+/* ---------- Mốc kịch bản ---------- */
+function parseTime(m, s) { return (+m) * 60 + (+s); }
+function extractMarkers(script, manual) {
+  const out = [];
+  // PATTERN INTERRUPT ~m:ss trong [HÌNH: ...]
+  for (const m of script.matchAll(/PATTERN INTERRUPT\s*~?(\d+):(\d{2})/gi))
+    out.push({ t: parseTime(m[1], m[2]), label: "Pattern interrupt" });
+  // Tiêu đề "— m:ss–m:ss" -> lấy điểm bắt đầu, tên là dòng chứa nó
+  for (const m of script.matchAll(/^(#{1,3}\s*)?(.*?)—\s*(\d+):(\d{2})\s*[–-]\s*\d+:\d{2}/gm)) {
+    const label = (m[2] || "").replace(/[#*]/g, "").trim().slice(0, 40) || "Mốc kịch bản";
+    out.push({ t: parseTime(m[3], m[4]), label });
+  }
+  // Nhập tay: "m:ss nhãn"
+  for (const line of manual.split(/\r?\n/)) {
+    const m = line.trim().match(/^(\d+):(\d{2})\s+(.+)$/);
+    if (m) out.push({ t: parseTime(m[1], m[2]), label: m[3].trim().slice(0, 50) });
+  }
+  // Gộp trùng thời điểm (±1s), xếp theo thời gian
+  out.sort((a, b) => a.t - b.t);
+  const merged = [];
+  for (const mk of out) {
+    const last = merged[merged.length - 1];
+    if (last && Math.abs(last.t - mk.t) <= 1) { if (mk.label !== "Pattern interrupt") last.label = mk.label; }
+    else merged.push(mk);
+  }
+  return merged;
+}
+function applyMarkers() {
+  markers = extractMarkers(document.getElementById("scriptIn").value, document.getElementById("manualIn").value);
+  if (!markers.length) { toast("Không trích được mốc nào — kiểm tra định dạng."); return; }
+  toast("Đã áp dụng " + markers.length + " mốc.");
+  if (curve.length) renderAnalysis();
+}
+
+/* ---------- Phân tích cú rớt ---------- */
+function findDrops() {
+  // Rớt = giảm nhiều nhất trong cửa sổ ~5% thời lượng; bỏ 5% mở đầu (rớt đầu video là bản chất mọi video)
+  const drops = [];
+  const startIdx = Math.max(1, Math.floor(curve.length * 0.05));
+  for (let i = startIdx; i < curve.length; i++) {
+    const delta = curve[i].y - curve[i - 1].y;
+    if (delta < 0) drops.push({ t: curve[i].x, delta, y: curve[i].y });
+  }
+  drops.sort((a, b) => a.delta - b.delta);
+  // Lọc các cú rớt quá gần nhau (giữ cú sâu nhất trong mỗi cụm 10% thời lượng)
+  const win = (curVideo ? curVideo.seconds : 600) * 0.1;
+  const picked = [];
+  for (const d of drops) {
+    if (picked.every(p => Math.abs(p.t - d.t) > win)) picked.push(d);
+    if (picked.length >= 3) break;
+  }
+  return picked.sort((a, b) => a.t - b.t);
+}
+function nearestMarker(t) {
+  let best = null, bd = 1e9;
+  for (const m of markers) { const d = Math.abs(m.t - t); if (d < bd) { bd = d; best = m; } }
+  return best && bd <= 15 ? { ...best, dist: Math.round(bd) } : null;
+}
+function fmtT(sec) { const s = Math.round(sec); return Math.floor(s / 60) + ":" + String(s % 60).padStart(2, "0"); }
+
+/* ---------- Render ---------- */
+function renderAnalysis() {
+  const drops = findDrops();
+  let dropRows = drops.map(d => {
+    const mk = nearestMarker(d.t);
+    return `<tr><td class="drop-val">${fmtT(d.t)} · ${(d.delta * 100).toFixed(1)}%</td>
+      <td>${(d.y * 100).toFixed(0)}% còn xem</td>
+      <td>${mk ? "🏷 <b>" + esc(mk.label) + "</b> (cách " + mk.dist + "s)" : '<span style="color:var(--muted)">không có mốc kịch bản gần đó — xem lại đoạn này trong video</span>'}</td></tr>`;
+  }).join("");
+
+  document.getElementById("result").innerHTML = `
+    <div class="chart-card"><h2>Đường giữ chân người xem — ${esc(curVideo.title.slice(0, 60))}</h2>
+      <div id="chartRet"></div><div class="tooltip" id="ttRet"></div>
+      <div class="marker-list" id="markerLegend"></div></div>
+    <div class="panel-box"><h2>📉 3 cú rớt sâu nhất (bỏ qua 5% mở đầu)</h2>
+      <table><tr><th>Thời điểm · mức rớt</th><th>Còn lại</th><th>Kịch bản lúc đó</th></tr>${dropRows || "<tr><td colspan=3>Không phát hiện cú rớt đáng kể — đường cong khá mượt.</td></tr>"}</table>
+      <div class="hint">Cách đọc: rớt <b>sau</b> một mốc vài giây nghĩa là khoảnh khắc đó đuổi người xem — sửa ở video sau.
+      Đường cong <b>nhô lên</b> = đoạn được tua lại nhiều, đó là khoảnh khắc "ăn tiền" — nhân bản công thức đó.</div></div>`;
+  drawRetChart();
+}
+
+function drawRetChart() {
+  const host = document.getElementById("chartRet");
+  if (!curve.length) return;
+  const W = 920, H = 260, mL = 46, mR = 12, mT = 12, mB = 26;
+  const xMax = curVideo.seconds || curve[curve.length - 1].x;
+  const yMax = Math.max(1, ...curve.map(p => p.y)) * 1.05;
+  const X = t => mL + (t / xMax) * (W - mL - mR);
+  const Y = v => H - mB - (v / yMax) * (H - mT - mB);
+
+  let grid = "", ylab = "";
+  for (let i = 0; i <= 4; i++) {
+    const v = yMax * i / 4, y = Y(v);
+    grid += `<line x1="${mL}" y1="${y}" x2="${W - mR}" y2="${y}" stroke="#2a3550" stroke-width="1"/>`;
+    ylab += `<text x="${mL - 6}" y="${y + 3.5}" text-anchor="end" font-size="10" fill="#8fa0c0">${Math.round(v * 100)}%</text>`;
+  }
+  let xlab = "";
+  for (let i = 0; i <= 6; i++) {
+    const t = xMax * i / 6;
+    xlab += `<text x="${X(t)}" y="${H - 8}" text-anchor="middle" font-size="10" fill="#8fa0c0">${fmtT(t)}</text>`;
+  }
+  // Mốc kịch bản: vạch dọc màu warn + số thứ tự
+  let mlines = "", legend = "";
+  markers.forEach((m, i) => {
+    if (m.t > xMax) return;
+    mlines += `<line x1="${X(m.t)}" y1="${mT}" x2="${X(m.t)}" y2="${H - mB}" stroke="#ffb54f" stroke-width="1" stroke-dasharray="3 4" opacity=".8"/>
+      <text x="${X(m.t)}" y="${mT + 9}" text-anchor="middle" font-size="9" fill="#ffb54f">${i + 1}</text>`;
+    legend += `<span style="margin-right:14px"><b>${i + 1}</b> ${fmtT(m.t)} ${esc(m.label)}</span>`;
+  });
+  document.getElementById("markerLegend").innerHTML = legend || 'Chưa có mốc kịch bản — bấm 🏷 để thêm.';
+
+  const path = curve.map((p, i) => (i ? "L" : "M") + X(p.x).toFixed(1) + " " + Y(p.y).toFixed(1)).join(" ");
+  host.innerHTML = `<svg viewBox="0 0 ${W} ${H}" role="img" aria-label="Đường retention">
+    ${grid}${mlines}
+    <path d="${path}" fill="none" stroke="${CURVE_COLOR}" stroke-width="2" stroke-linejoin="round"/>
+    ${ylab}${xlab}
+    <circle id="ret_pt" r="4" fill="${CURVE_COLOR}" stroke="#141b2b" stroke-width="2" style="display:none"/>
+    <line id="ret_ch" stroke="#8fa0c0" stroke-width="1" stroke-dasharray="2 3" y1="${mT}" y2="${H - mB}" style="display:none"/>
+    <rect x="${mL}" y="${mT}" width="${W - mL - mR}" height="${H - mT - mB}" fill="transparent" id="ret_hit"/>
+  </svg>`;
+
+  const svg = host.querySelector("svg");
+  const hit = document.getElementById("ret_hit");
+  const ptEl = document.getElementById("ret_pt");
+  const chEl = document.getElementById("ret_ch");
+  const tt = document.getElementById("ttRet");
+  hit.addEventListener("mousemove", ev => {
+    const rect = svg.getBoundingClientRect();
+    const mx = (ev.clientX - rect.left) * W / rect.width;
+    let best = curve[0], bd = 1e12;
+    for (const p of curve) { const dx = Math.abs(X(p.x) - mx); if (dx < bd) { bd = dx; best = p; } }
+    const cx = X(best.x), cy = Y(best.y);
+    ptEl.setAttribute("cx", cx); ptEl.setAttribute("cy", cy); ptEl.style.display = "";
+    chEl.setAttribute("x1", cx); chEl.setAttribute("x2", cx); chEl.style.display = "";
+    const mk = nearestMarker(best.x);
+    tt.innerHTML = `<b>${(best.y * 100).toFixed(1)}%</b> còn xem · ${fmtT(best.x)}` + (mk ? `<br>🏷 ${esc(mk.label)}` : "");
+    tt.style.display = "block";
+    tt.style.left = Math.min(cx * rect.width / W + 12, rect.width - 150) + "px";
+    tt.style.top = (cy * rect.height / H + 4) + "px";
+  });
+  hit.addEventListener("mouseleave", () => {
+    ptEl.style.display = "none"; chEl.style.display = "none"; tt.style.display = "none";
+  });
+}
+
+/* ---------- Tiện ích ---------- */
+function togglePanel(id) {
+  const el = document.getElementById(id);
+  el.style.display = el.style.display === "none" ? "block" : "none";
+  if (id === "setupBox" && cid) document.getElementById("cidIn").value = cid;
+}
+function setStatus(txt, isErr) {
+  const el = document.getElementById("statusLine");
+  el.textContent = txt;
+  el.style.color = isErr ? "var(--danger)" : "var(--muted)";
+}
+function esc(s) {
+  return (s || "").replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+}
+let toastTimer;
+function toast(msg) {
+  const el = document.getElementById("toast");
+  el.textContent = msg; el.classList.add("show");
+  clearTimeout(toastTimer);
+  toastTimer = setTimeout(() => el.classList.remove("show"), 2600);
+}
+</script>
+</body>
+</html>

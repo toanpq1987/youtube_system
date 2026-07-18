@@ -13,6 +13,8 @@ Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Ed
 | Asset Library | `asset-library.html` | Kho tài sản tái sử dụng: character sheet, nhạc, SFX, branding — tag, ghi chú, đánh dấu ảnh REF chính |
 | Milestone Tracker | `milestone-tracker.html` | Đồng hồ đếm về đích YPP đa kênh: subs/views tự động qua YouTube Data API (cần API key), giờ xem nhập tay từ Studio, tốc độ 14 ngày + ETA từng mốc, biểu đồ tiến độ, bảng tổng quan nhiều kênh. Dùng chung cấu hình đồng bộ Firebase với Production Tracker |
 | Trend Watcher | `trend-watcher.html` + `api/trends.js` | Gom tin bóng đá từ nhiều RSS (24h, Tuổi Trẻ, BBC, Guardian, ESPN) qua serverless function, gợi ý mỗi tin khớp góc nội dung nào, lưu ý tưởng (đồng bộ Firebase). **Cần chạy trên Vercel** — serverless function fetch tin phía server để tránh CORS |
+| Teleprompter & Take Manager | `teleprompter.html` | Đọc kịch bản từng đoạn (parser chung với Script → Prompts), thu âm nhiều take qua micro (MediaRecorder), đánh ★ take tốt nhất, takes lưu IndexedDB sống qua reload, tải về theo tên `doanXX_takeN.webm`. Phím tắt: Space thu/dừng, ←/→ chuyển đoạn |
+| Retention × Script Analyzer | `retention-analyzer.html` | Đăng nhập Google (OAuth, cần Client ID — hướng dẫn trong tool), tải đường retention của video qua YouTube Analytics API, trích mốc thời gian từ kịch bản (PATTERN INTERRUPT ~m:ss, tiêu đề m:ss–m:ss) hoặc nhập tay, vẽ chồng mốc lên đường cong, chỉ ra 3 cú rớt sâu nhất kèm mốc kịch bản gần đó |
 
 ## Cách dùng nhanh
 
@@ -44,6 +46,6 @@ Tất cả tool là **single-file HTML** — mở trực tiếp bằng Chrome/Ed
 - [x] Asset Library (#3)
 - [x] Milestone Tracker (#4)
 - [x] Trend Watcher (#8)
+- [x] Retention × Script Analyzer (#5)
+- [x] Teleprompter + Take Manager (#6)
 - [ ] Batch Asset Runner (#2) — gọi Gemini API chạy list prompt tự động, lưu file theo naming convention
-- [ ] Retention × Script Analyzer (#5) — đối chiếu retention curve với timestamp pattern interrupt trong kịch bản
-- [ ] Teleprompter + Take Manager (#6)
