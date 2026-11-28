@@ -12,3 +12,7 @@ kss_tracker_backup_*.json
 *.png
 *.jpg
 *.webp
+
+# Web hoctap: ảnh nội dung cần deploy
+!hoctap/content/**/*.png
+.env

@@ -1,0 +1,390 @@
+// Engine làm đề: tách từ .claude/skills/tao-de-on-tap-html/assets/template.html.
+// Giữ nguyên giao diện và cách chấm; thêm: trả về kết quả từng câu, chế độ xem lại, lưu trạng thái ra ngoài.
+//
+// mountExam(root, exam, {state, readOnly, parentMode, onChange(state), onSubmit(result), onRegrade(result)})
+//   -> { state(), submit(), setSaveStatus(text), destroy() }
+
+const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
+export const norm = s => (s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[−–]/g, '-').replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' ').trim();
+const normSent = s => norm(s).replace(/[.!?]+$/, '').trim();
+export const maxOf = sec => sec.type === 'writing' ? sec.ideas.length + 6 : (sec.type === 'para' ? sec.answers.length : sec.items.length) * sec.pts;
+const countWords = t => (t.trim() ? t.trim().split(/\s+/).length : 0);
+
+export function mountExam(root, exam, opts = {}) {
+  const SECTIONS = exam.sections;
+  const MAX = SECTIONS.reduce((a, s) => a + maxOf(s), 0);
+  const $ = s => root.querySelector(s);
+  const $$ = s => [...root.querySelectorAll(s)];
+  const hasTimer = exam.minutes > 0;
+  let left = hasTimer ? exam.minutes * 60 : 0, elapsed = 0;
+  let submitted = false, graded = false, timerId = null;
+  const MATCH = {}, MDRAW = [];
+
+  root.innerHTML = `
+  <div class="exam">
+    <header class="ex-top"><div class="ex-top-in">
+      <h1>${esc(exam.heading || exam.title)}</h1>
+      <span class="ex-save" id="exSave"></span>
+      <div class="timer" id="timer">${hasTimer ? fmt(left) : '00:00'}</div>
+      <button id="submitTop">Nộp bài</button>
+      <div class="progress"><i id="bar"></i></div>
+    </div></header>
+    <div class="ex-wrap">
+      <p class="intro">${esc(exam.subtitle || '')}<br>${hasTimer ? `Làm trong khoảng ${exam.minutes} phút, không xem sách vở. ` : ''}Bấm <b>Nộp bài</b> khi xong, máy sẽ chấm và cho biết đáp án đúng. Bài làm được tự lưu, mở ở máy khác vẫn làm tiếp được.</p>
+      ${tipsHtml(exam.tips)}
+      <div id="sections"></div>
+      <div class="result" id="result" aria-live="polite">
+        <div>Tổng điểm</div><div class="big" id="total">0 / ${MAX}</div><div id="msg"></div>
+        <table id="breakdown"></table><div class="review" id="review"></div>
+      </div>
+      <div class="actions" id="exActions"><button id="submitBtn">Nộp bài và chấm điểm</button></div>
+    </div>
+  </div>`;
+  const wrap = $('#sections');
+
+  function inputHtml(id, wide) { return `<input type="text" id="${id}" autocomplete="off" autocapitalize="off" spellcheck="false" ${wide ? 'style="width:12em"' : ''}>`; }
+
+  SECTIONS.forEach((sec, si) => {
+    const no = si + 1;
+    let body = `<p class="en">${esc(sec.en)}</p><p class="vi">${esc(sec.viHint)}</p>`;
+    if (sec.ex) body += `<div class="example">${sec.ex.map(l => `<div class="ln">${l}</div>`).join('')}</div>`;
+    if (sec.pics) body += `<div class="pics${sec.picsSmall ? ' small' : ''}">${sec.pics.map(p => `<figure${p.wide ? ' class="wide"' : ''}>${p.svg ? p.svg : `<div class="pe">${p.emoji}</div>`}<figcaption>${p.cap || ''}</figcaption></figure>`).join('')}</div>`;
+    if (sec.bank) body += `<div class="bank">${sec.bank.map(w => `<span>${esc(w)}</span>`).join('')}</div>`;
+    if (sec.type === 'match') {
+      body += `<div class="match" id="m${sec.id}"><svg class="mlines"></svg>
+      <div class="mcol">${sec.items.map((it, i) => `<div class="mrow ml" data-side="L" data-i="${i}"><span>${i + 1}. ${esc(it[0])}</span><i class="dot"></i></div>`).join('')}</div>
+      <div class="mcol">${sec.options.map((o, j) => `<div class="mrow mr" data-side="R" data-i="${j}"><i class="dot"></i><span>${esc(o)}</span></div>`).join('')}</div></div>
+      <div class="fb-list" id="fbm${sec.id}"></div>`;
+    } else if (sec.type === 'fill') {
+      sec.items.forEach((it, i) => { body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0]).replace('{}', inputHtml(`a${sec.id}_${i}`, sec.wide))}<div class="fb"></div></div>`; });
+    } else if (sec.type === 'choice') {
+      sec.items.forEach((it, i) => {
+        const o = `<span class="opts">${it[1].map(x => `<label><input type="radio" name="a${sec.id}_${i}" value="${esc(x)}"><span>${esc(x)}</span></label>`).join('')}</span>`;
+        body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0]).replace('{}', o)}<div class="fb"></div></div>`;
+      });
+    } else if (sec.type === 'rewrite') {
+      sec.items.forEach((it, i) => {
+        body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0])}
+        <input type="text" class="wide" id="a${sec.id}_${i}" autocomplete="off" spellcheck="false" placeholder="Viết lại câu đúng..." style="margin-top:6px"><div class="fb"></div></div>`;
+      });
+    } else if (sec.type === 'para') {
+      let k = 0;
+      const t = esc(sec.text).replace(/\{\}/g, () => { const n = k++; return `<b>(${n + 1})</b> ${inputHtml(`a${sec.id}_${n}`)}`; });
+      body += `<div class="email${sec.lines ? ' lines' : ''}"><b>${esc(sec.head || '')}</b><br>${t}<br><i style="display:block;text-align:right">${esc(sec.tail || '')}</i></div><div class="fb-list" id="fbp${sec.id}"></div>`;
+    } else if (sec.type === 'writing') {
+      const I = sec.ideas, fmtI = x => `<b>${esc(x[0])}:</b> ${esc(x[1])}`;
+      body += `<div class="pair"><div>${I.slice(0, Math.ceil(I.length / 2)).map(fmtI).join('<br>')}</div><div>${I.slice(Math.ceil(I.length / 2)).map(fmtI).join('<br>')}</div></div>
+      <p class="vi">${esc(sec.hint || '')}</p>
+      <textarea id="w_text" placeholder="Write here..."></textarea>
+      <div class="counter" id="w_count">0 words</div>
+      <div class="aibox"><b>Nhờ AI chấm bài viết</b><br><span class="vi">Bấm nút để sao chép bài viết kèm yêu cầu chấm, rồi dán vào Claude. AI sẽ cho điểm, chỉ lỗi và viết lại bài đúng.</span><br>
+        <button type="button" id="aiBtn">Chấm bằng AI</button><div class="aimsg" id="aiMsg"></div>
+        <textarea id="aiPrompt" readonly style="display:none"></textarea></div>
+      <p><b>Tự kiểm tra:</b> con đã viết đủ ${I.length} ý chưa? (mỗi ý đúng được 1 điểm)</p>
+      ${I.map((x, n) => `<label class="chk"><input type="checkbox" id="w_c${n + 1}"> ${esc(x[0])} (${esc(x[2] || '')})</label>`).join('')}
+      <p style="margin-top:10px"><b>Phụ huynh chấm ngữ pháp</b> (${esc(sec.grammarNote || 'ngữ pháp đúng')}): <select id="w_g" class="parent-only"><option value="0">0 điểm</option><option value="1">1 điểm</option><option value="2">2 điểm</option></select>
+      <span class="vi" id="w_gnote"></span></p>
+      <div class="fb-list" id="fbw"></div>
+      <div class="sample"><b>Ví dụ tham khảo:</b> ${esc(sec.sample || '')}</div>`;
+    }
+    wrap.insertAdjacentHTML('beforeend',
+      `<section class="sec" id="sec${sec.id}"><div class="sec-h"><b>${no}. ${esc(sec.title)}</b><small>${esc(sec.vi)} · ${maxOf(sec)} điểm${sec.time ? ` · ~${sec.time} phút` : ''}</small></div>
+    <div class="sec-b">${body}</div><div class="secscore" id="ss${sec.id}"></div></section>`);
+  });
+  prettyFrac(wrap);
+
+  /* ---------- Nối dây ---------- */
+  function mInit(sec) {
+    const box = $('#m' + sec.id), svg = box.querySelector('svg'); const conn = MATCH[sec.id] = {}; let drag = null, sel = null;
+    const NS = 'http://www.w3.org/2000/svg';
+    const rowOf = (side, i) => box.querySelector(`.mrow[data-side="${side}"][data-i="${i}"]`);
+    const ans = i => sec.items[i][1].charCodeAt(0) - 65;
+    function ctr(el) { const r = el.querySelector('.dot').getBoundingClientRect(), b = box.getBoundingClientRect(); return [r.left + r.width / 2 - b.left, r.top + r.height / 2 - b.top]; }
+    function ln(a, b, color, dash) {
+      const l = document.createElementNS(NS, 'line'); l.setAttribute('x1', a[0]); l.setAttribute('y1', a[1]); l.setAttribute('x2', b[0]); l.setAttribute('y2', b[1]);
+      l.style.stroke = color; if (dash) l.setAttribute('stroke-dasharray', '2 9'); svg.appendChild(l);
+    }
+    function draw() {
+      if (!box.isConnected) return;
+      svg.innerHTML = ''; box.querySelectorAll('.mrow').forEach(r => r.classList.remove('linked', 'ok', 'bad'));
+      Object.entries(conn).forEach(([i, j]) => {
+        const L = rowOf('L', i), R = rowOf('R', j); if (!L || !R) return;
+        let color = 'var(--accent)';
+        if (graded) {
+          const ok = +j === ans(i); color = ok ? 'var(--ok)' : 'var(--bad)'; L.classList.add(ok ? 'ok' : 'bad'); R.classList.add(ok ? 'ok' : 'bad');
+          if (!ok) ln(ctr(L), ctr(rowOf('R', ans(i))), 'var(--ok)', true);
+        } else { L.classList.add('linked'); R.classList.add('linked'); }
+        ln(ctr(L), ctr(R), color);
+      });
+      if (graded) sec.items.forEach((it, i) => { if (conn[i] === undefined) { const L = rowOf('L', i); L.classList.add('bad'); ln(ctr(L), ctr(rowOf('R', ans(i))), 'var(--ok)', true); } });
+      if (drag && drag.pos) ln(ctr(drag.row), drag.pos, 'var(--accent)', true);
+      box.querySelectorAll('.mrow').forEach(r => r.classList.toggle('sel', r === sel));
+    }
+    MDRAW.push(draw); sec._draw = draw; sec._conn = conn;
+    function connect(a, b) {
+      const L = a.dataset.side === 'L' ? a : b, R = a.dataset.side === 'L' ? b : a; const i = L.dataset.i, j = +R.dataset.i;
+      Object.keys(conn).forEach(k => { if (k === i || conn[k] === j) delete conn[k]; }); conn[i] = j; sel = null; draw(); changed();
+    }
+    box.addEventListener('pointerdown', e => {
+      if (submitted) return; const row = e.target.closest('.mrow'); if (!row) return;
+      drag = { row, start: [e.clientX, e.clientY], pos: null, moved: false }; box.setPointerCapture(e.pointerId); e.preventDefault();
+    });
+    box.addEventListener('pointermove', e => {
+      if (!drag) return; const b = box.getBoundingClientRect();
+      if (Math.hypot(e.clientX - drag.start[0], e.clientY - drag.start[1]) > 6) drag.moved = true;
+      if (drag.moved) { drag.pos = [e.clientX - b.left, e.clientY - b.top]; draw(); }
+    });
+    box.addEventListener('pointerup', e => {
+      if (!drag) return; const d = drag; drag = null; const el = document.elementFromPoint(e.clientX, e.clientY); const t = el && el.closest && el.closest('.mrow');
+      if (d.moved) { if (t && box.contains(t) && t.dataset.side !== d.row.dataset.side) connect(d.row, t); else draw(); }
+      else { if (sel && sel !== d.row && sel.dataset.side !== d.row.dataset.side) connect(sel, d.row); else { sel = (sel === d.row) ? null : d.row; draw(); } }
+    });
+    box.addEventListener('pointercancel', () => { drag = null; draw(); });
+  }
+  SECTIONS.filter(s => s.type === 'match').forEach(mInit);
+  const redraw = () => MDRAW.forEach(f => f());
+  window.addEventListener('resize', redraw);
+
+  /* ---------- Chấm điểm (+ ghi kết quả từng câu) ---------- */
+  function mark(el, ok, msg) { el.classList.remove('ok', 'bad'); el.classList.add(ok ? 'ok' : 'bad'); el.querySelector('.fb').textContent = msg; }
+
+  function grade() {
+    const per = {}, items = [];
+    const rec = (sec, i, o) => {
+      const src = sec._src;
+      items.push({
+        exam_id: src ? src.exam_id : exam.id, section_id: src ? src.section_id : sec.id, item_idx: src ? src.idx[i] : i,
+        section_title: sec.title, skills: (sec.itemSkills && sec.itemSkills[src ? src.idx[i] : i]) || sec.skills || [],
+        ...o,
+      });
+    };
+    graded = true;
+    SECTIONS.forEach(sec => {
+      let got = 0;
+      if (sec.type === 'match') {
+        const bad = [];
+        sec.items.forEach((it, i) => {
+          const a = it[1].charCodeAt(0) - 65, c = sec._conn[i]; const ok = c === a;
+          if (ok) got += sec.pts; else bad.push(`${it[0]} ↔ ${sec.options[a].slice(3)}`);
+          rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: it[0], given: c === undefined ? '' : sec.options[c], expected: sec.options[a] });
+        });
+        sec._draw(); $('#fbm' + sec.id).innerHTML = bad.length ? `<p style="color:var(--bad)">Nối đúng là: ${esc(bad.join(' · '))} (nét đứt xanh là đáp án)</p>` : `<p style="color:var(--ok)">Đúng hết rồi!</p>`;
+      } else if (sec.type === 'fill') {
+        sec.items.forEach((it, i) => {
+          const raw = $('#a' + sec.id + '_' + i).value; const ok = it[1].map(norm).includes(norm(raw));
+          if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${it[1][0]}`);
+          rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: it[0], given: raw, expected: it[1][0] });
+        });
+      } else if (sec.type === 'choice') {
+        sec.items.forEach((it, i) => {
+          const r = root.querySelector(`input[name="a${sec.id}_${i}"]:checked`); const ok = !!(r && r.value === it[2]);
+          if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${it[2]}`);
+          rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: it[0], given: r ? r.value : '', expected: it[2] });
+        });
+      } else if (sec.type === 'rewrite') {
+        sec.items.forEach((it, i) => {
+          const raw = $('#a' + sec.id + '_' + i).value; const exact = normSent(raw) === normSent(it[1]);
+          const words = norm(raw).replace(/[.,!?]/g, ' ').split(' ');
+          const partial = !exact && words.includes(it[2]);
+          const pts = exact ? sec.pts : (partial ? 1 : 0); got += pts;
+          mark($('#q' + sec.id + '_' + i), exact, exact ? 'Đúng rồi!' : `${partial ? 'Gần đúng (1 điểm). ' : ''}Đáp án: ${it[1]}`);
+          rec(sec, i, { correct: exact, points: pts, max_points: sec.pts, prompt: it[0], given: raw, expected: it[1] });
+        });
+      } else if (sec.type === 'para') {
+        const lines = []; const parts = sec.text.split('{}');
+        sec.answers.forEach((a, i) => {
+          const inp = $('#a' + sec.id + '_' + i); const ok = a.map(norm).includes(norm(inp.value));
+          if (ok) got += sec.pts; inp.style.borderColor = ok ? 'var(--ok)' : 'var(--bad)'; if (!ok) lines.push(`(${i + 1}) ${a[0]}`);
+          const ctx = (parts[i].slice(-40) + ' ___ ' + parts[i + 1].slice(0, 30)).replace(/\s+/g, ' ').trim();
+          rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: `(${i + 1}) …${ctx}…`, given: inp.value, expected: a[0] });
+        });
+        $('#fbp' + sec.id).innerHTML = lines.length ? `<p style="color:var(--bad)">Đáp án các chỗ sai: ${esc(lines.join(' · '))}</p>` : `<p style="color:var(--ok)">Đúng hết rồi!</p>`;
+      } else if (sec.type === 'writing') {
+        const txt = $('#w_text').value.trim(); const words = countWords(txt);
+        const fb = []; let s = 0;
+        const c = sec.ideas.filter((_, n) => $('#w_c' + (n + 1)).checked).length; s += c; fb.push(`Đủ ý: ${c}/${sec.ideas.length} điểm`);
+        if (words >= sec.minWords) { s += 2; fb.push(`Số từ: ${words} (đạt, +2 điểm)`); } else fb.push(`Số từ: ${words} (cần từ ${sec.minWords}, +0 điểm)`);
+        const sents = txt.split(/(?<=[.!?])\s+/).filter(Boolean);
+        const okFmt = txt && /[.!?]$/.test(txt) && sents.every(x => /^[A-Z]/.test(x));
+        if (okFmt) { s += 2; fb.push('Viết hoa đầu câu và dấu chấm cuối câu: +2 điểm'); } else fb.push('Chưa đủ: mỗi câu phải viết hoa chữ đầu và kết thúc bằng dấu chấm (+0 điểm)');
+        const g = +$('#w_g').value; s += g; fb.push(`Ngữ pháp (phụ huynh chấm): ${g}/2 điểm`);
+        got = s; $('#fbw').innerHTML = '<ul>' + fb.map(x => `<li>${esc(x)}</li>`).join('') + '</ul>';
+        const mx = maxOf(sec);
+        rec(sec, 0, { correct: s >= mx * 0.7, points: s, max_points: mx, prompt: sec.task, given: txt, expected: sec.sample || '' });
+      }
+      per[sec.id] = got;
+      const mx = maxOf(sec); const el = $('#ss' + sec.id); el.textContent = `Điểm phần này: ${got} / ${mx}`;
+      el.style.color = got === mx ? 'var(--ok)' : (got >= mx * 0.6 ? 'var(--warn)' : 'var(--bad)');
+      $('#sec' + sec.id).classList.add('done');
+    });
+    const total = SECTIONS.reduce((a, s) => a + per[s.id], 0);
+    return { per, items, total, max: MAX };
+  }
+
+  function showResult(r) {
+    const pct = r.max ? r.total / r.max : 0;
+    $('#total').textContent = `${r.total} / ${r.max}`;
+    $('#msg').textContent = pct >= .9 ? 'Rất tốt! Con làm xuất sắc 🎉' : pct >= .75 ? 'Tốt! Xem lại các câu sai rồi làm lại nhé.' : pct >= .6 ? 'Khá ổn. Cần ôn lại các phần mất điểm bên dưới.' : 'Cần ôn thêm. Học lại các phần mất điểm rồi làm lại nhé.';
+    $('#breakdown').innerHTML = SECTIONS.map((s, i) => `<tr><td>${i + 1}. ${esc(s.title)}</td><td><b>${r.per[s.id]} / ${maxOf(s)}</b></td></tr>`).join('');
+    const weak = SECTIONS.map((s, i) => [s, i]).filter(([s]) => r.per[s.id] < maxOf(s) * 0.7).map(([s, i]) => `${i + 1}. ${s.title}`);
+    $('#review').textContent = weak.length ? 'Cần ôn lại: ' + weak.join(' · ') : '';
+    $('#result').classList.add('show');
+  }
+
+  function lockInputs() {
+    $$('input,textarea,select').forEach(e => { if (e.id === 'aiPrompt') return; if (opts.parentMode && e.id === 'w_g') return; e.disabled = true; });
+    $('#submitBtn').style.display = 'none'; $('#submitTop').style.display = 'none';
+  }
+
+  function submit() {
+    if (submitted) return; submitted = true; clearInterval(timerId);
+    const r = grade(); showResult(r); lockInputs(); redraw();
+    $('#result').scrollIntoView({ behavior: 'smooth', block: 'start' });
+    opts.onSubmit && opts.onSubmit({ ...r, state: state(), duration: elapsed });
+  }
+
+  /* ---------- Trạng thái ---------- */
+  function fmt(s) { return String(Math.floor(s / 60)).padStart(2, '0') + ':' + String(s % 60).padStart(2, '0'); }
+  function tick() {
+    elapsed++;
+    if (hasTimer) { left = Math.max(0, left - 1); $('#timer').textContent = fmt(left); $('#timer').classList.toggle('low', left < 300); }
+    else $('#timer').textContent = fmt(elapsed);
+    if (elapsed % 20 === 0) changed();
+  }
+  function state() {
+    const o = { left, elapsed, submitted, v: {}, m: MATCH };
+    $$('input[type=text],textarea,select').forEach(e => { if (e.id && e.id !== 'aiPrompt') o.v[e.id] = e.value; });
+    $$('input[type=checkbox]').forEach(e => { if (e.id) o.v[e.id] = e.checked; });
+    $$('input[type=radio]:checked').forEach(e => { o.v[e.name] = e.value; });
+    return o;
+  }
+  function load(o) {
+    if (!o) return;
+    if (o.left) left = o.left; if (o.elapsed) elapsed = o.elapsed;
+    Object.entries(o.m || {}).forEach(([id, c]) => { if (MATCH[id]) { Object.keys(MATCH[id]).forEach(k => delete MATCH[id][k]); Object.assign(MATCH[id], c); } });
+    Object.entries(o.v || {}).forEach(([k, v]) => {
+      const e = root.querySelector('#' + CSS.escape(k));
+      if (e) { if (e.type === 'checkbox') e.checked = !!v; else e.value = v; }
+      else { const r = root.querySelector(`input[name="${k}"][value="${CSS.escape(String(v))}"]`); if (r) r.checked = true; }
+    });
+  }
+  function updateProgress() {
+    let done = 0, total = 0;
+    SECTIONS.forEach(sec => {
+      if (sec.type === 'writing') { total++; if ($('#w_text').value.trim()) done++; return; }
+      const n = sec.type === 'para' ? sec.answers.length : sec.items.length;
+      if (sec.type === 'match') { total += n; done += Object.keys(MATCH[sec.id] || {}).length; return; }
+      for (let i = 0; i < n; i++) {
+        total++;
+        if (sec.type === 'choice') { if (root.querySelector(`input[name="a${sec.id}_${i}"]:checked`)) done++; }
+        else if ($('#a' + sec.id + '_' + i).value.trim()) done++;
+      }
+    });
+    $('#bar').style.width = (total ? 100 * done / total : 0) + '%';
+  }
+  const wc = () => { if ($('#w_count')) $('#w_count').textContent = countWords($('#w_text').value) + ' words'; };
+  function changed() { if (submitted) return; updateProgress(); opts.onChange && opts.onChange(state()); }
+  root.addEventListener('input', () => { wc(); changed(); });
+  root.addEventListener('change', () => changed());
+  const ask = () => { if (confirm('Con đã kiểm tra lại bài chưa? Nộp bài và chấm điểm nhé?')) submit(); };
+  $('#submitBtn').onclick = ask; $('#submitTop').onclick = ask;
+
+  if ($('#aiBtn')) $('#aiBtn').onclick = async () => {
+    const txt = $('#w_text').value.trim(); if (txt.length < 10) { alert('Con viết bài xong rồi hãy bấm nhé!'); return; }
+    const W = SECTIONS.find(s => s.type === 'writing'), n = W.ideas.length, G = exam.grade || 4;
+    const prompt = `Bạn là cô giáo tiếng Anh thân thiện, chấm bài viết cho học sinh lớp ${G} người Việt (trình độ Grade ${G}).
+
+Đề bài: "${W.task}"
+
+Bài làm của con:
+"""
+${txt}
+"""
+
+Hãy chấm theo thang ${n + 6} điểm: đủ ${n} ý (${W.ideas.map(x => x[0]).join(', ')}; mỗi ý 1 điểm), từ ${W.minWords} từ trở lên (2 điểm), viết hoa đầu câu và có dấu chấm cuối câu (2 điểm), ngữ pháp đúng${W.grammarNote ? ', nhất là ' + W.grammarNote : ''} (2 điểm).
+
+Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ:
+1) Điểm từng mục và tổng điểm /${n + 6}.
+2) Liệt kê từng lỗi sai, ghi cách sửa và giải thích ngắn gọn dễ hiểu.
+3) Viết lại bài cho đúng (giữ ý của con, dùng từ đơn giản).
+4) Một lời khen và một lời khuyên để lần sau viết tốt hơn.`;
+    const ta = $('#aiPrompt'); ta.value = prompt; ta.style.display = 'block';
+    let ok = false; try { await navigator.clipboard.writeText(prompt); ok = true; } catch (e) { ta.select(); try { ok = document.execCommand('copy'); } catch (_) { } }
+    $('#aiMsg').textContent = ok ? 'Đã sao chép! Trang Claude vừa mở, hãy dán rồi gửi nhé.' : 'Chưa tự sao chép được: hãy bôi đen khung bên dưới, copy rồi dán vào Claude.';
+    window.open('https://claude.ai/new', '_blank', 'noopener');
+  };
+
+  // Phụ huynh chấm lại phần ngữ pháp sau khi con đã nộp
+  if ($('#w_g')) {
+    if (!opts.parentMode) $('#w_gnote').textContent = '(phụ huynh mở chế độ phụ huynh để chấm sau)';
+    $('#w_g').addEventListener('change', () => {
+      if (!submitted || !opts.parentMode) return;
+      const r = grade(); showResult(r); opts.onRegrade && opts.onRegrade({ ...r, state: state() });
+    });
+  }
+
+  load(opts.state);
+  wc(); updateProgress();
+  if (opts.state && opts.state.submitted || opts.readOnly) {
+    submitted = true; const r = grade(); showResult(r); lockInputs();
+    $('#timer').textContent = fmt(opts.state?.elapsed || 0);
+  } else {
+    $('#timer').textContent = hasTimer ? fmt(left) : fmt(elapsed);
+    timerId = setInterval(tick, 1000);
+  }
+  requestAnimationFrame(redraw); setTimeout(redraw, 120);
+  root.__test = { SECTIONS, MATCH, submit, changed }; // dùng cho script tự kiểm tra (điền đáp án rồi nộp)
+
+  return {
+    state, submit,
+    setSaveStatus(t) { const e = $('#exSave'); if (e) e.textContent = t; },
+    destroy() { clearInterval(timerId); window.removeEventListener('resize', redraw); },
+  };
+}
+
+function tipsHtml(tips) {
+  if (!tips) return '';
+  const body = tips.html.map(b => `<div class="tp">${b}</div>`).join('');
+  return `<details class="tips"${tips.collapsed ? '' : ' open'}><summary>${esc(tips.title)}</summary>${body}</details>`;
+}
+
+/* Phân số: "3/4" -> phân số chồng, "1 3/4" -> hỗn số. */
+function prettyFrac(root) {
+  const fr = (n, d) => `<span class="fr"><span>${n}</span><span>${d}</span></span>`;
+  const RE = /(\d+)\s(\d+)\/(\d+)|(\d+)\/(\d+)/g;
+  const tw = document.createTreeWalker(root, NodeFilter.SHOW_TEXT, {
+    acceptNode: n =>
+      (/\d\/\d/.test(n.nodeValue) && !n.parentElement.closest('svg,textarea,script,.vi,.fb,.fb-list')) ? NodeFilter.FILTER_ACCEPT : NodeFilter.FILTER_REJECT
+  });
+  const nodes = []; while (tw.nextNode()) nodes.push(tw.currentNode);
+  nodes.forEach(n => {
+    const s = document.createElement('span');
+    s.innerHTML = esc(n.nodeValue).replace(RE, (m, w, a, b, c, d) => w ? `<span class="mx">${w}${fr(a, b)}</span>` : fr(c, d));
+    n.replaceWith(...s.childNodes);
+  });
+}
+
+/* Dựng bài "Luyện lại câu sai" từ các câu đã sai.
+   wrong: [{exam (json), section_id, item_idx}] -> exam json mới, mỗi phần nhớ nguồn (_src). */
+export function buildPractice(title, wrong, maxItems = 20) {
+  const bySec = new Map();
+  for (const w of wrong) {
+    const sec = w.exam.sections.find(s => s.id === w.section_id); if (!sec || sec.type === 'writing') continue;
+    const key = w.exam.id + '#' + sec.id;
+    if (!bySec.has(key)) bySec.set(key, { exam: w.exam, sec, idx: new Set() });
+    bySec.get(key).idx.add(w.item_idx);
+  }
+  const sections = []; let n = 0, id = 1;
+  for (const { exam, sec, idx } of bySec.values()) {
+    if (n >= maxItems) break;
+    let pick = [...idx].sort((a, b) => a - b);
+    if (sec.type === 'para') {
+      sections.push({ ...sec, id: id++, time: 0, _src: { exam_id: exam.id, section_id: sec.id, idx: sec.answers.map((_, i) => i) } });
+      n += sec.answers.length; continue;
+    }
+    pick = pick.filter(i => i < sec.items.length).slice(0, maxItems - n); if (!pick.length) continue;
+    sections.push({ ...sec, id: id++, time: 0, items: pick.map(i => sec.items[i]), _src: { exam_id: exam.id, section_id: sec.id, idx: pick } });
+    n += pick.length;
+  }
+  return { id: 'practice', heading: title, subtitle: `${n} câu con từng làm sai. Làm lại thật cẩn thận nhé!`, minutes: 0, grade: 4, sections };
+}

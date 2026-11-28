@@ -1,0 +1,33 @@
+{
+ "_note": "defs: mã kỹ năng -> tên, doc (chữ để tìm mục trong Kiến thức chi tiết), loi (số nhóm lỗi trong AnChi_loi_hay_sai.md). map: đề -> số phần -> danh sách kỹ năng, hoặc {\"default\": [...], \"items\": {\"0\": [...]}} để gắn từng câu, hoặc \"auto\".",
+ "defs": {
+  "en.v3s": {"name": "he/she/it + V-s/-es/-ies", "doc": "3.1 Present simple", "loi": [1, 8, 10]},
+  "en.subject_verb": {"name": "Chủ ngữ số ít/số nhiều (is/are, was/were)", "doc": "3.1 Present simple", "loi": [2, 11]},
+  "en.plural": {"name": "Danh từ số nhiều", "doc": "Phần 5"},
+  "en.present": {"name": "Hiện tại đơn trong câu", "doc": "3.1 Present simple", "loi": [1]},
+  "en.past": {"name": "Quá khứ đơn (-ed, câu)", "doc": "3.2 Past simple"},
+  "en.past_irreg": {"name": "Quá khứ bất quy tắc", "doc": "3.2 Past simple"},
+  "en.aux": {"name": "Trợ động từ do/does/did + V nguyên mẫu", "doc": "3.1 Present simple", "loi": [9]},
+  "en.progressive": {"name": "Thì tiếp diễn", "doc": "3.3 Progressive"},
+  "en.tense_choice": {"name": "Nhận dạng và chọn thì", "doc": "Phần 3. Ngữ pháp", "loi": [8, 13]},
+  "en.find_mistake": {"name": "Tìm và sửa lỗi câu", "doc": "Phần 6", "loi": [1, 2, 3, 4]},
+  "en.vocab": {"name": "Từ vựng theo unit", "doc": "Phần 2. Từ vựng", "loi": [15, 17]},
+  "en.word_choice": {"name": "Chọn từ đúng", "doc": "Phần 2. Từ vựng", "loi": [5]},
+  "en.spelling": {"name": "Chính tả", "doc": "Phần 5", "loi": [6, 16]},
+  "en.cloze": {"name": "Điền một từ vào đoạn văn/email", "doc": "3.10"},
+  "en.adj_prep": {"name": "Tính từ + giới từ", "doc": "3.5", "loi": [12]},
+  "en.linking": {"name": "Từ nối (and, but, so, because...)", "doc": "Phần 4", "loi": [7]},
+  "en.word_order": {"name": "Sắp xếp từ thành câu", "doc": "Phần 4"},
+  "en.writing": {"name": "Bài viết", "doc": "Phần 4"}
+ },
+ "map": {
+  "tenses_1": {"1": ["en.plural"], "2": ["en.subject_verb"], "3": ["en.v3s"], "4": ["en.present", "en.v3s"], "5": ["en.aux"], "6": ["en.find_mistake"], "7": ["en.tense_choice"], "8": ["en.vocab"], "9": ["en.cloze"], "10": ["en.spelling"], "11": ["en.writing"]},
+  "tenses_2": {"1": ["en.past_irreg"], "2": ["en.past", "en.spelling"], "3": ["en.subject_verb"], "4": ["en.past"], "5": ["en.aux"], "6": ["en.find_mistake"], "7": ["en.tense_choice"], "8": ["en.vocab"], "9": ["en.cloze"], "10": ["en.spelling"], "11": ["en.writing"]},
+  "tenses_3": {"1": ["en.progressive", "en.spelling"], "2": ["en.progressive"], "3": ["en.subject_verb"], "4": ["en.progressive", "en.aux"], "5": ["en.find_mistake"], "6": ["en.tense_choice"], "7": ["en.progressive", "en.past"], "8": ["en.vocab"], "9": ["en.cloze"], "10": ["en.spelling"], "11": ["en.writing"]},
+  "tenses_4": {"1": ["en.tense_choice"], "2": ["en.tense_choice"], "3": ["en.tense_choice"], "4": ["en.tense_choice"], "5": ["en.aux"], "6": ["en.find_mistake"], "7": ["en.cloze"], "8": ["en.vocab"], "9": ["en.spelling"], "10": ["en.adj_prep"], "11": ["en.writing"]},
+  "tenses_5": {"1": ["en.tense_choice"], "2": ["en.tense_choice"], "3": ["en.tense_choice"], "4": ["en.aux"], "5": ["en.find_mistake"], "6": ["en.cloze"], "7": ["en.vocab"], "8": ["en.spelling"], "9": ["en.subject_verb"], "10": ["en.writing"]},
+  "writing_1": {"1": ["en.vocab"], "2": ["en.spelling"], "3": ["en.word_order"], "4": ["en.vocab"], "5": ["en.find_mistake"], "6": ["en.linking"], "7": ["en.spelling"], "8": ["en.cloze"], "9": ["en.word_choice"], "10": ["en.writing"]},
+  "writing_2": {"1": ["en.vocab"], "2": ["en.spelling"], "3": ["en.word_order"], "4": ["en.vocab"], "5": ["en.find_mistake"], "6": ["en.linking"], "7": ["en.spelling"], "8": ["en.cloze"], "9": ["en.word_choice"], "10": ["en.writing"]},
+  "writing_3": {"1": ["en.vocab"], "2": ["en.spelling"], "3": ["en.word_order"], "4": ["en.vocab"], "5": ["en.find_mistake"], "6": ["en.linking"], "7": ["en.spelling"], "8": ["en.cloze"], "9": ["en.word_choice"], "10": ["en.writing"]}
+ }
+}

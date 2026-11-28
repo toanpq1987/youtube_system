@@ -1,0 +1,22 @@
+{
+ "_note": "\"auto\" = tự phân loại từng câu theo từ khóa (xem AUTO trong tools/hoctap_publish.py).",
+ "defs": {
+  "sci.plants": {"name": "Plants: hoa, thụ phấn, phát tán hạt, nảy mầm", "doc": "3.2 Plants"},
+  "sci.sound": {"name": "Sound: rung động, volume, pitch", "doc": "3.3 Sound"},
+  "sci.states": {"name": "States of matter, chuyển thể, vòng tuần hoàn nước", "doc": "3.4 States of matter"},
+  "sci.solutions": {"name": "Solutions: hòa tan", "doc": "3.5 Solutions"},
+  "sci.air": {"name": "Không khí và ô nhiễm", "doc": "C. States of matter, Solutions, Air"},
+  "sci.method": {"name": "Phương pháp khoa học, fair test, đọc kết quả", "doc": "3.1 Phương pháp khoa học"},
+  "sci.spelling": {"name": "Chính tả thuật ngữ", "doc": "Phần 5"},
+  "sci.mistake": {"name": "Tìm và sửa câu sai", "doc": "Phần 6"},
+  "sci.writing": {"name": "Viết đoạn / trả lời ngắn", "doc": "Phần 4"}
+ },
+ "map": {
+  "science_1": {"1": ["sci.plants"], "2": ["sci.plants"], "3": ["sci.plants"], "4": ["sci.plants"], "5": ["sci.plants"], "6": ["sci.method"], "7": ["sci.plants"], "8": ["sci.mistake"], "9": ["sci.spelling"], "10": ["sci.writing"]},
+  "science_2": {"1": ["sci.sound"], "2": ["sci.sound"], "3": ["sci.sound"], "4": ["sci.sound"], "5": ["sci.sound"], "6": ["sci.method"], "7": ["sci.method"], "8": ["sci.spelling"], "9": ["sci.mistake"], "10": ["sci.sound"], "11": ["sci.writing"]},
+  "science_3": {"1": ["sci.states"], "2": "auto", "3": "auto", "4": "auto", "5": ["sci.states"], "6": ["sci.solutions"], "7": ["sci.solutions"], "8": "auto", "9": ["sci.spelling"], "10": ["sci.mistake"], "11": ["sci.writing"]},
+  "science_4": {"1": "auto", "2": "auto", "3": "auto", "4": "auto", "5": ["sci.states"], "6": ["sci.method"], "7": "auto", "8": ["sci.mistake"], "9": ["sci.spelling"], "10": ["sci.writing"]},
+  "science_5": {"1": ["sci.plants"], "2": ["sci.plants"], "3": ["sci.plants"], "4": ["sci.sound"], "5": ["sci.sound"], "6": ["sci.sound", "sci.method"], "7": ["sci.states"], "8": ["sci.states"], "9": "auto", "10": ["sci.method", "sci.states"], "11": ["sci.writing"]},
+  "science_6": {"1": ["sci.plants"], "2": ["sci.plants"], "3": ["sci.plants"], "4": ["sci.sound"], "5": ["sci.sound"], "6": ["sci.sound"], "7": ["sci.states"], "8": ["sci.states"], "9": ["sci.states"], "10": ["sci.solutions"], "11": ["sci.air"], "12": ["sci.writing"]}
+ }
+}

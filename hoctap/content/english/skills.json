@@ -1,0 +1,116 @@
+{
+ "en.v3s": {
+  "name": "he/she/it + V-s/-es/-ies",
+  "doc": "3.1 Present simple",
+  "loi": [
+   1,
+   8,
+   10
+  ]
+ },
+ "en.subject_verb": {
+  "name": "Chủ ngữ số ít/số nhiều (is/are, was/were)",
+  "doc": "3.1 Present simple",
+  "loi": [
+   2,
+   11
+  ]
+ },
+ "en.plural": {
+  "name": "Danh từ số nhiều",
+  "doc": "Phần 5"
+ },
+ "en.present": {
+  "name": "Hiện tại đơn trong câu",
+  "doc": "3.1 Present simple",
+  "loi": [
+   1
+  ]
+ },
+ "en.past": {
+  "name": "Quá khứ đơn (-ed, câu)",
+  "doc": "3.2 Past simple"
+ },
+ "en.past_irreg": {
+  "name": "Quá khứ bất quy tắc",
+  "doc": "3.2 Past simple"
+ },
+ "en.aux": {
+  "name": "Trợ động từ do/does/did + V nguyên mẫu",
+  "doc": "3.1 Present simple",
+  "loi": [
+   9
+  ]
+ },
+ "en.progressive": {
+  "name": "Thì tiếp diễn",
+  "doc": "3.3 Progressive"
+ },
+ "en.tense_choice": {
+  "name": "Nhận dạng và chọn thì",
+  "doc": "Phần 3. Ngữ pháp",
+  "loi": [
+   8,
+   13
+  ]
+ },
+ "en.find_mistake": {
+  "name": "Tìm và sửa lỗi câu",
+  "doc": "Phần 6",
+  "loi": [
+   1,
+   2,
+   3,
+   4
+  ]
+ },
+ "en.vocab": {
+  "name": "Từ vựng theo unit",
+  "doc": "Phần 2. Từ vựng",
+  "loi": [
+   15,
+   17
+  ]
+ },
+ "en.word_choice": {
+  "name": "Chọn từ đúng",
+  "doc": "Phần 2. Từ vựng",
+  "loi": [
+   5
+  ]
+ },
+ "en.spelling": {
+  "name": "Chính tả",
+  "doc": "Phần 5",
+  "loi": [
+   6,
+   16
+  ]
+ },
+ "en.cloze": {
+  "name": "Điền một từ vào đoạn văn/email",
+  "doc": "3.10"
+ },
+ "en.adj_prep": {
+  "name": "Tính từ + giới từ",
+  "doc": "3.5",
+  "loi": [
+   12
+  ]
+ },
+ "en.linking": {
+  "name": "Từ nối (and, but, so, because...)",
+  "doc": "Phần 4",
+  "loi": [
+   7
+  ]
+ },
+ "en.word_order": {
+  "name": "Sắp xếp từ thành câu",
+  "doc": "Phần 4"
+ },
+ "en.writing": {
+  "name": "Bài viết",
+  "doc": "Phần 4"
+ }
+}

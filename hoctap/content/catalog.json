@@ -1,0 +1,244 @@
+{
+ "version": "20261128163752",
+ "subjects": [
+  {
+   "id": "english",
+   "name": "English",
+   "icon": "abc",
+   "color": "blue",
+   "exams": [
+    {
+     "id": "tenses_1",
+     "title": "English Tenses 1",
+     "subtitle": "Present Simple · Singular & Plural · do / does · Personalities",
+     "minutes": 50,
+     "group": "Ngữ pháp các thì",
+     "file": "content/english/de/tenses_1.json",
+     "points": 100
+    },
+    {
+     "id": "tenses_2",
+     "title": "English Tenses 2",
+     "subtitle": "Past Simple · was / were · did · Places Where We Live",
+     "minutes": 50,
+     "group": "Ngữ pháp các thì",
+     "file": "content/english/de/tenses_2.json",
+     "points": 100
+    },
+    {
+     "id": "tenses_3",
+     "title": "English Tenses 3",
+     "subtitle": "Progressive · Present, Past & Mixed Review · Food and Health",
+     "minutes": 50,
+     "group": "Ngữ pháp các thì",
+     "file": "content/english/de/tenses_3.json",
+     "points": 100
+    },
+    {
+     "id": "tenses_4",
+     "title": "English Tenses 4",
+     "subtitle": "Tổng hợp: Present simple · Present progressive · Past simple · Past progressive",
+     "minutes": 50,
+     "group": "Ngữ pháp các thì",
+     "file": "content/english/de/tenses_4.json",
+     "points": 100
+    },
+    {
+     "id": "tenses_5",
+     "title": "English Tenses 5",
+     "subtitle": "Tổng hợp nâng cao: chọn thì trong ngữ cảnh · when / while · trợ động từ · số ít / số nhiều",
+     "minutes": 50,
+     "group": "Ngữ pháp các thì",
+     "file": "content/english/de/tenses_5.json",
+     "points": 100
+    },
+    {
+     "id": "writing_1",
+     "title": "Writing Practice 1",
+     "subtitle": "Picture words · Unscramble · Word order · Story from 3 pictures (35 words or more) · Unit 2: Food and Health",
+     "minutes": 50,
+     "group": "Writing",
+     "file": "content/english/de/writing_1.json",
+     "points": 100
+    },
+    {
+     "id": "writing_2",
+     "title": "Writing Practice 2",
+     "subtitle": "Picture words · Unscramble · Word order · Story from 3 pictures (35 words or more) · Unit 3: Places Where We Live + Citizenship",
+     "minutes": 50,
+     "group": "Writing",
+     "file": "content/english/de/writing_2.json",
+     "points": 100
+    },
+    {
+     "id": "writing_3",
+     "title": "Writing Practice 3",
+     "subtitle": "Picture words · Unscramble · Word order · Story from 3 pictures (35 words or more) · Unit 1: Personalities",
+     "minutes": 50,
+     "group": "Writing",
+     "file": "content/english/de/writing_3.json",
+     "points": 100
+    }
+   ],
+   "phieu": [
+    {
+     "title": "Tờ tóm tắt Writing (A4)",
+     "html": "content/english/phieu_1.html",
+     "pdf": "content/english/phieu_1.pdf"
+    },
+    {
+     "title": "Sổ tay sửa lỗi của An Chi",
+     "html": "content/english/phieu_2.html",
+     "pdf": "content/english/phieu_2.pdf"
+    }
+   ],
+   "chiTiet": "content/english/chi_tiet.json",
+   "skills": "content/english/skills.json"
+  },
+  {
+   "id": "math",
+   "name": "Math",
+   "icon": "math-function",
+   "color": "amber",
+   "exams": [
+    {
+     "id": "math_1",
+     "title": "Maths Practice 1",
+     "subtitle": "End of Semester 1 · Units 1-7 · mức A (giống gói EoS 1 Wrap-up)",
+     "minutes": 55,
+     "group": "Đề tổng hợp",
+     "file": "content/math/de/math_1.json",
+     "points": 100
+    },
+    {
+     "id": "math_2",
+     "title": "Maths Practice 2",
+     "subtitle": "End of Semester 1 · Units 1-7 · mức B + Challenge (giống gói EoS1 wrap-up 2)",
+     "minutes": 55,
+     "group": "Đề tổng hợp",
+     "file": "content/math/de/math_2.json",
+     "points": 100
+    },
+    {
+     "id": "math_am",
+     "title": "Negative Numbers",
+     "subtitle": "Cộng trừ số âm và số dương · trọng tâm 'more than / less than' · 25 câu · khoảng 35 phút",
+     "minutes": 35,
+     "group": "Luyện chuyên đề",
+     "file": "content/math/de/math_am.json",
+     "points": 100
+    },
+    {
+     "id": "math_moreless",
+     "title": "More than · Less than",
+     "subtitle": "5 câu luyện riêng dạng '... more than / less than ...' · giải từng bước · khoảng 15 phút",
+     "minutes": 15,
+     "group": "Luyện chuyên đề",
+     "file": "content/math/de/math_moreless.json",
+     "points": 100
+    }
+   ],
+   "phieu": [
+    {
+     "title": "Phiếu cô đọng Math",
+     "html": "content/math/phieu_1.html",
+     "pdf": "content/math/phieu_1.pdf"
+    }
+   ],
+   "chiTiet": "content/math/chi_tiet.json",
+   "skills": "content/math/skills.json"
+  },
+  {
+   "id": "science",
+   "name": "Science",
+   "icon": "flask",
+   "color": "teal",
+   "exams": [
+    {
+     "id": "science_1",
+     "title": "Science Practice 1",
+     "subtitle": "Unit 1: Flowering Plants · Pollination · Fertilisation · Seed dispersal · Germination",
+     "minutes": 50,
+     "group": "Đề theo unit",
+     "file": "content/science/de/science_1.json",
+     "points": 100
+    },
+    {
+     "id": "science_2",
+     "title": "Science Practice 2",
+     "subtitle": "Unit 2: Sound · Volume · Pitch · Making sound louder and quieter · Fair test",
+     "minutes": 50,
+     "group": "Đề theo unit",
+     "file": "content/science/de/science_2.json",
+     "points": 100
+    },
+    {
+     "id": "science_3",
+     "title": "Science Practice 3",
+     "subtitle": "Unit 3: States of matter · Water cycle · Solutions",
+     "minutes": 50,
+     "group": "Đề theo unit",
+     "file": "content/science/de/science_3.json",
+     "points": 100
+    },
+    {
+     "id": "science_4",
+     "title": "Science Practice 4",
+     "subtitle": "Mixed review: Plants · Sound · States of matter · Solutions · Fair test",
+     "minutes": 50,
+     "group": "Đề tổng hợp",
+     "file": "content/science/de/science_4.json",
+     "points": 100
+    },
+    {
+     "id": "science_5",
+     "title": "Science Practice 5",
+     "subtitle": "Exam practice A: Plants · Sound · States of matter (bám theo deck Science Exam Review)",
+     "minutes": 50,
+     "group": "Đề tổng hợp",
+     "file": "content/science/de/science_5.json",
+     "points": 100
+    },
+    {
+     "id": "science_6",
+     "title": "Science Practice 6",
+     "subtitle": "Exam practice B: Plants · Sound · States of matter (bám theo deck Science Exam Review)",
+     "minutes": 50,
+     "group": "Đề tổng hợp",
+     "file": "content/science/de/science_6.json",
+     "points": 100
+    }
+   ],
+   "phieu": [
+    {
+     "title": "Phiếu cô đọng Science",
+     "html": "content/science/phieu_1.html",
+     "pdf": "content/science/phieu_1.pdf"
+    }
+   ],
+   "chiTiet": "content/science/chi_tiet.json",
+   "skills": "content/science/skills.json"
+  },
+  {
+   "id": "timo4",
+   "name": "TIMO 4",
+   "icon": "trophy",
+   "color": "purple",
+   "exams": [],
+   "phieu": [
+    {
+     "title": "Phiếu cô đọng TIMO 4 · tờ 1",
+     "html": "content/timo4/phieu_1.html",
+     "pdf": "content/timo4/phieu_1.pdf"
+    },
+    {
+     "title": "Phiếu cô đọng TIMO 4 · tờ 2",
+     "html": "content/timo4/phieu_2.html",
+     "pdf": "content/timo4/phieu_2.pdf"
+    }
+   ],
+   "chiTiet": "content/timo4/chi_tiet.json",
+   "skills": "content/timo4/skills.json"
+  }
+ ]
+}

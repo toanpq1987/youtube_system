@@ -1,0 +1,58 @@
+{
+ "m.terms": {
+  "name": "Thuật ngữ toán tiếng Anh",
+  "doc": "Phần 2. Thuật ngữ"
+ },
+ "m.place": {
+  "name": "Hàng chữ số, nhân chia 10 và 100",
+  "doc": "Unit 1. The number system"
+ },
+ "m.compare": {
+  "name": "So sánh số (<, >, =)",
+  "doc": "Unit 1. The number system"
+ },
+ "m.rounding": {
+  "name": "Làm tròn",
+  "doc": "Unit 1. The number system"
+ },
+ "m.symmetry": {
+  "name": "Hình 2D và đối xứng",
+  "doc": "Unit 2. 2D shape"
+ },
+ "m.sequences": {
+  "name": "Dãy số, số chính phương, số tam giác",
+  "doc": "Unit 3. Numbers and sequences"
+ },
+ "m.prime": {
+  "name": "Số nguyên tố và hợp số",
+  "doc": "Unit 3. Numbers and sequences"
+ },
+ "m.average": {
+  "name": "Mode và median",
+  "doc": "Unit 4. Averages"
+ },
+ "m.negative": {
+  "name": "Số âm và nhiệt độ",
+  "doc": "Unit 5. Addition and subtraction"
+ },
+ "m.more_less": {
+  "name": "More than / less than",
+  "doc": "Unit 5. Addition and subtraction"
+ },
+ "m.decimals": {
+  "name": "Cộng trừ số thập phân",
+  "doc": "Unit 5. Addition and subtraction"
+ },
+ "m.shapes3d": {
+  "name": "Hình khối 3D và lưới hình",
+  "doc": "Unit 6. 3D shapes"
+ },
+ "m.fdp": {
+  "name": "Phân số, số thập phân, phần trăm",
+  "doc": "Unit 7. Fractions"
+ },
+ "m.word": {
+  "name": "Bài toán lời văn",
+  "doc": "Phần 4. Dạng bài"
+ }
+}
