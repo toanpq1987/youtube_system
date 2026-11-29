@@ -104,3 +104,10 @@ create or replace function public.keepalive() returns text language sql security
   select case when exists (select 1 from public.profiles) then 'ok' else 'ok' end;
 $$;
 grant execute on function public.keepalive() to anon;
+
+-- Project Supabase mới không tự cấp quyền bảng cho API: cấp rõ cho tài khoản đăng nhập (RLS vẫn lọc theo owner)
+-- và service_role (script của Claude trên máy nhà). anon KHÔNG được đọc bảng.
+grant usage on schema public to authenticated, service_role;
+grant select, insert, update, delete on public.profiles, public.settings, public.attempts, public.answer_items, public.notes
+  to authenticated, service_role;
+grant usage, select on all sequences in schema public to authenticated, service_role;

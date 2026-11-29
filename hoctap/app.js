@@ -86,7 +86,7 @@ function viewLogin() {
     <p class="err" id="err"></p><button class="primary" type="submit">Đăng nhập</button></form></div></main>`;
   $('#f').onsubmit = async e => {
     e.preventDefault(); const f = e.target; $('#err').textContent = '';
-    try { await S.db.signIn(f.email.value.trim(), f.pw.value); location.hash = '#/ho-so'; route(); }
+    try { await S.db.signIn(f.email.value.trim(), f.pw.value); await checkProfile(); location.hash = '#/ho-so'; route(); }
     catch (er) { $('#err').textContent = 'Email hoặc mật khẩu chưa đúng. Thử lại nhé.'; }
   };
 }
@@ -464,15 +464,21 @@ async function viewPractice(sub, q) {
 }
 
 /* ---------------- Khởi động ---------------- */
+// Hồ sơ đang chọn phải có thật trên máy chủ (máy từng chạy "chế độ thử" còn giữ hồ sơ cũ trong trình duyệt).
+async function checkProfile() {
+  const list = await S.db.listProfiles().catch(() => null);
+  if (!list) return;
+  S.profile = S.profile && list.find(p => p.id === S.profile.id) || null;
+  if (S.profile) ls.set('hoctap_profile', S.profile); else ls.del('hoctap_profile');
+  S.db.dropOrphans?.(list.map(p => p.id));
+}
+
 async function boot() {
   try {
     S.db = await initDb();
     const r = await fetch('content/catalog.json', { cache: 'no-cache' }); S.catalog = await r.json();
     S.profile = ls.get('hoctap_profile', null);
-    if (S.profile && S.db.mode === 'cloud' && await S.db.session()) {
-      const list = await S.db.listProfiles().catch(() => null);
-      if (list) S.profile = list.find(p => p.id === S.profile.id) || null;
-    }
+    if (S.db.mode === 'cloud' && await S.db.session()) await checkProfile();
     window.addEventListener('hashchange', route);
     window.addEventListener('hoctap-pending', () => { const c = app.querySelector('.chip.warn'); if (c && !pendingCount()) c.remove(); });
     S.db.flush().catch(() => { });

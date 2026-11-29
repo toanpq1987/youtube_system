@@ -139,6 +139,12 @@ class SupabaseDb {
     const t = async n => this._ok(await this.sb.from(n).select('*'));
     return { profiles: await t('profiles'), attempts: await t('attempts'), answer_items: await t('answer_items'), notes: await t('notes') };
   }
+  // Bỏ các mục chờ gửi thuộc hồ sơ không còn trên máy chủ (không bao giờ gửi được, chỉ làm kẹt hàng đợi).
+  dropOrphans(profileIds) {
+    const q = pending();
+    const n = q.filter(x => profileIds.includes(x.t === 'attempt' ? x.row.profile_id : x.rows?.[0]?.profile_id));
+    if (n.length !== q.length) { ls.set(PKEY, n); window.dispatchEvent(new Event('hoctap-pending')); }
+  }
   // Gửi lại những gì bị kẹt khi mất mạng. Trả về số mục còn kẹt.
   async flush() {
     const q = pending(); if (!q.length) return 0;
