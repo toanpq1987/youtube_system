@@ -1,1 +1,254 @@
-{}
+{
+ "t.L": {
+  "name": "Tư duy logic",
+  "doc": "I. Tư duy logic (câu 1–5)"
+ },
+ "t.S": {
+  "name": "Số học, tính nhanh",
+  "doc": "II. Số học (câu 6–10)"
+ },
+ "t.N": {
+  "name": "Lý thuyết số",
+  "doc": "III. Lý thuyết số (câu 11–15)"
+ },
+ "t.H": {
+  "name": "Hình học",
+  "doc": "IV. Hình học (câu 16–20)"
+ },
+ "t.T": {
+  "name": "Tổ hợp",
+  "doc": "V. Tổ hợp (câu 21–25)"
+ },
+ "t.L1": {
+  "name": "L1 · Gà – thỏ (giả thiết tạm)",
+  "doc": "L1. Gà – thỏ (giả thiết tạm)"
+ },
+ "t.L2": {
+  "name": "L2 · Bài toán tiền xu (giả thiết tạm với tiền)",
+  "doc": "L2. Bài toán tiền xu (giả thiết tạm với tiền)"
+ },
+ "t.L3": {
+  "name": "L3 · Thừa – thiếu (chia kẹo, chia quà)",
+  "doc": "L3. Thừa – thiếu (chia kẹo, chia quà)"
+ },
+ "t.L4": {
+  "name": "L4 · Tính ngược từ cuối",
+  "doc": "L4. Tính ngược từ cuối"
+ },
+ "t.L5": {
+  "name": "L5 · Quy luật dãy số, bảng số",
+  "doc": "L5. Quy luật dãy số, bảng số"
+ },
+ "t.L6": {
+  "name": "L6 · Chu kỳ lặp lại",
+  "doc": "L6. Chu kỳ lặp lại"
+ },
+ "t.L7": {
+  "name": "L7 · Thứ trong tuần, ngày tháng",
+  "doc": "L7. Thứ trong tuần, ngày tháng"
+ },
+ "t.L8": {
+  "name": "L8 · Cưa gỗ, trồng cây",
+  "doc": "L8. Cưa gỗ, trồng cây"
+ },
+ "t.L9": {
+  "name": "L9 · Xếp hàng, đội hình chữ nhật",
+  "doc": "L9. Xếp hàng, đội hình chữ nhật"
+ },
+ "t.L10": {
+  "name": "L10 · Tuổi",
+  "doc": "L10. Tuổi"
+ },
+ "t.L11": {
+  "name": "L11 · Trung bình cộng",
+  "doc": "L11. Trung bình cộng"
+ },
+ "t.L12": {
+  "name": "L12 · Năng suất (người – ngày)",
+  "doc": "L12. Năng suất (người – ngày)"
+ },
+ "t.L13": {
+  "name": "L13 · Thay thế, cân (thế và khử)",
+  "doc": "L13. Thay thế, cân (thế và khử)"
+ },
+ "t.L14": {
+  "name": "L14 · Quả cân hai đĩa",
+  "doc": "L14. Quả cân hai đĩa"
+ },
+ "t.S1": {
+  "name": "S1 · Dãy cách đều: đếm số số hạng, tính tổng",
+  "doc": "S1. Dãy cách đều: đếm số số hạng, tính tổng"
+ },
+ "t.S2": {
+  "name": "S2 · Tổng đan dấu (cộng trừ xen kẽ)",
+  "doc": "S2. Tổng đan dấu (cộng trừ xen kẽ)"
+ },
+ "t.S3": {
+  "name": "S3 · Dãy đặc biệt",
+  "doc": "S3. Dãy đặc biệt"
+ },
+ "t.S4": {
+  "name": "S4 · Nhân nhanh: đặt thừa số chung",
+  "doc": "S4. Nhân nhanh: đặt thừa số chung"
+ },
+ "t.S5": {
+  "name": "S5 · Nhân nhanh: tách số tròn, tách thừa số",
+  "doc": "S5. Nhân nhanh: tách số tròn, tách thừa số"
+ },
+ "t.S6": {
+  "name": "S6 · Chia nhanh",
+  "doc": "S6. Chia nhanh"
+ },
+ "t.S7": {
+  "name": "S7 · Phép toán mới",
+  "doc": "S7. Phép toán mới"
+ },
+ "t.S8": {
+  "name": "S8 · Tổng các số liên tiếp",
+  "doc": "S8. Tổng các số liên tiếp"
+ },
+ "t.S9": {
+  "name": "S9 · Viết nhầm chữ số",
+  "doc": "S9. Viết nhầm chữ số"
+ },
+ "t.S10": {
+  "name": "S10 · Lập hai số có hiệu nhỏ nhất / lớn nhất",
+  "doc": "S10. Lập hai số có hiệu nhỏ nhất / lớn nhất"
+ },
+ "t.N1": {
+  "name": "N1 · Tổng – tỉ và hiệu – tỉ",
+  "doc": "N1. Tổng – tỉ và hiệu – tỉ"
+ },
+ "t.N2": {
+  "name": "N2 · Tổng – hiệu",
+  "doc": "N2. Tổng – hiệu"
+ },
+ "t.N3": {
+  "name": "N3 · Tích – tỉ",
+  "doc": "N3. Tích – tỉ"
+ },
+ "t.N4": {
+  "name": "N4 · Dấu hiệu chia hết, tìm chữ số",
+  "doc": "N4. Dấu hiệu chia hết, tìm chữ số"
+ },
+ "t.N5": {
+  "name": "N5 · Đếm số chia hết cho một số",
+  "doc": "N5. Đếm số chia hết cho một số"
+ },
+ "t.N6": {
+  "name": "N6 · Chia hết cho 2 số: \"both\" và \"or\"",
+  "doc": "N6. Chia hết cho 2 số: \"both\" và \"or\""
+ },
+ "t.N7": {
+  "name": "N7 · Ước chung lớn nhất (UCLN), bội chung nhỏ nhất (BCNN)",
+  "doc": "N7. Ước chung lớn nhất (UCLN), bội chung nhỏ nhất (BCNN)"
+ },
+ "t.N8": {
+  "name": "N8 · Cùng số dư, cùng thiếu",
+  "doc": "N8. Cùng số dư, cùng thiếu"
+ },
+ "t.N9": {
+  "name": "N9 · Phép chia có dư",
+  "doc": "N9. Phép chia có dư"
+ },
+ "t.N10": {
+  "name": "N10 · Đếm số ước",
+  "doc": "N10. Đếm số ước"
+ },
+ "t.N11": {
+  "name": "N11 · Chữ số tận cùng",
+  "doc": "N11. Chữ số tận cùng"
+ },
+ "t.H1": {
+  "name": "H1 · Đếm hình chữ nhật trong lưới",
+  "doc": "H1. Đếm hình chữ nhật trong lưới"
+ },
+ "t.H2": {
+  "name": "H2 · Đếm hình chữ nhật: lưới khuyết, chứa ô đánh dấu",
+  "doc": "H2. Đếm hình chữ nhật: lưới khuyết, chứa ô đánh dấu"
+ },
+ "t.H3": {
+  "name": "H3 · Đếm hình vuông trong lưới",
+  "doc": "H3. Đếm hình vuông trong lưới"
+ },
+ "t.H4": {
+  "name": "H4 · Đếm đoạn thẳng, tam giác",
+  "doc": "H4. Đếm đoạn thẳng, tam giác"
+ },
+ "t.H5": {
+  "name": "H5 · Ghép hình vuông nhỏ thành hình vuông lớn",
+  "doc": "H5. Ghép hình vuông nhỏ thành hình vuông lớn"
+ },
+ "t.H6": {
+  "name": "H6 · Cắt hình (vuông, chữ nhật, tam giác)",
+  "doc": "H6. Cắt hình (vuông, chữ nhật, tam giác)"
+ },
+ "t.H7": {
+  "name": "H7 · Chu vi hình bậc thang, hình có cạnh vuông góc",
+  "doc": "H7. Chu vi hình bậc thang, hình có cạnh vuông góc"
+ },
+ "t.H8": {
+  "name": "H8 · Hình chữ nhật cạnh nguyên, biết diện tích",
+  "doc": "H8. Hình chữ nhật cạnh nguyên, biết diện tích"
+ },
+ "t.H9": {
+  "name": "H9 · Hình chữ nhật biết chu vi, tìm diện tích lớn nhất / nhỏ nhất",
+  "doc": "H9. Hình chữ nhật biết chu vi, tìm diện tích lớn nhất / nhỏ nhất"
+ },
+ "t.H10": {
+  "name": "H10 · Diện tích trên lưới ô vuông",
+  "doc": "H10. Diện tích trên lưới ô vuông"
+ },
+ "t.H11": {
+  "name": "H11 · Cạnh huyền tam giác vuông",
+  "doc": "H11. Cạnh huyền tam giác vuông"
+ },
+ "t.H12": {
+  "name": "H12 · Hình chóp",
+  "doc": "H12. Hình chóp"
+ },
+ "t.H13": {
+  "name": "H13 · Hình lăng trụ",
+  "doc": "H13. Hình lăng trụ"
+ },
+ "t.H14": {
+  "name": "H14 · Hình khối xếp từ lập phương: nhìn từ một phía, đếm khối",
+  "doc": "H14. Hình khối xếp từ lập phương: nhìn từ một phía, đếm khối"
+ },
+ "t.T1": {
+  "name": "T1 · Đường đi ngắn nhất trên lưới",
+  "doc": "T1. Đường đi ngắn nhất trên lưới"
+ },
+ "t.T2": {
+  "name": "T2 · Bậc thang (lên 1, 2 hoặc 3 bậc mỗi lần)",
+  "doc": "T2. Bậc thang (lên 1, 2 hoặc 3 bậc mỗi lần)"
+ },
+ "t.T3": {
+  "name": "T3 · Quy tắc nhân và quy tắc cộng",
+  "doc": "T3. Quy tắc nhân và quy tắc cộng"
+ },
+ "t.T4": {
+  "name": "T4 · Lập số từ các chữ số cho trước",
+  "doc": "T4. Lập số từ các chữ số cho trước"
+ },
+ "t.T5": {
+  "name": "T5 · Đếm bằng phần bù (\"containing\")",
+  "doc": "T5. Đếm bằng phần bù (\"containing\")"
+ },
+ "t.T6": {
+  "name": "T6 · Xếp hàng, xếp chỗ",
+  "doc": "T6. Xếp hàng, xếp chỗ"
+ },
+ "t.T7": {
+  "name": "T7 · Bắt tay, thi đấu vòng tròn",
+  "doc": "T7. Bắt tay, thi đấu vòng tròn"
+ },
+ "t.T8": {
+  "name": "T8 · Chuồng bồ câu: bốc bi, trường hợp xấu nhất",
+  "doc": "T8. Chuồng bồ câu: bốc bi, trường hợp xấu nhất"
+ },
+ "t.T9": {
+  "name": "T9 · Chuồng bồ câu: tổng của hai số",
+  "doc": "T9. Chuồng bồ câu: tổng của hai số"
+ }
+}

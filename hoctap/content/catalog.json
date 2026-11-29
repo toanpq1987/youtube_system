@@ -1,5 +1,5 @@
 {
- "version": "20261128163752",
+ "version": "20261129164852",
  "subjects": [
   {
    "id": "english",
@@ -224,7 +224,53 @@
    "name": "TIMO 4",
    "icon": "trophy",
    "color": "purple",
-   "exams": [],
+   "exams": [
+    {
+     "id": "timo4_1",
+     "title": "TIMO 4 · Đề luyện 1",
+     "subtitle": "Đề luyện VQG · gà - thỏ, cưa gỗ, dãy cách đều, đếm hình vuông, lập số",
+     "minutes": 90,
+     "group": "Đề luyện VQG (25 câu, 90 phút)",
+     "file": "content/timo4/de/timo4_1.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_2",
+     "title": "TIMO 4 · Đề luyện 2",
+     "subtitle": "Đề luyện VQG · thừa - thiếu, tính ngược, chu kỳ, tổng - hiệu, bậc thang",
+     "minutes": 90,
+     "group": "Đề luyện VQG (25 câu, 90 phút)",
+     "file": "content/timo4/de/timo4_2.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_3",
+     "title": "TIMO 4 · Đề luyện 3",
+     "subtitle": "Đề luyện VQG · tiền xu, năng suất, ngày tháng, lập hiệu nhỏ nhất, phần bù",
+     "minutes": 90,
+     "group": "Đề luyện VQG (25 câu, 90 phút)",
+     "file": "content/timo4/de/timo4_3.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_4",
+     "title": "TIMO 4 · Đề luyện 4",
+     "subtitle": "Đề luyện VQG · gà - chó, tuổi, chu kỳ, BCNN - UCLN, đếm hình chữ nhật",
+     "minutes": 90,
+     "group": "Đề luyện VQG (25 câu, 90 phút)",
+     "file": "content/timo4/de/timo4_4.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_5",
+     "title": "TIMO 4 · Đề luyện 5",
+     "subtitle": "Đề tổng hợp (mức khó hơn) · đủ 5 phần như đề thật, làm đúng 90 phút",
+     "minutes": 90,
+     "group": "Đề tổng hợp (khó hơn)",
+     "file": "content/timo4/de/timo4_5.json",
+     "points": 100
+    }
+   ],
    "phieu": [
     {
      "title": "Phiếu cô đọng TIMO 4 · tờ 1",
