@@ -1,5 +1,5 @@
 {
- "version": "20261130200043",
+ "version": "20261130201801",
  "subjects": [
   {
    "id": "english",
@@ -268,6 +268,24 @@
      "minutes": 90,
      "group": "Đề tổng hợp (khó hơn)",
      "file": "content/timo4/de/timo4_5.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_ls_1",
+     "title": "TIMO 4 · Ôn tập dạng L + S · Đề 1",
+     "subtitle": "Ôn tập dạng L (Tư duy logic, L1 đến L14) và dạng S (Số học, S1 đến S10) · 20 câu trộn lẫn · 60 phút",
+     "minutes": 60,
+     "group": "Ôn tập dạng L + S (đã học xong)",
+     "file": "content/timo4/de/timo4_ls_1.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_ls_2",
+     "title": "TIMO 4 · Ôn tập dạng L + S · Đề 2",
+     "subtitle": "Ôn tập dạng L (Tư duy logic, L1 đến L14) và dạng S (Số học, S1 đến S10) · 20 câu trộn lẫn · 60 phút",
+     "minutes": 60,
+     "group": "Ôn tập dạng L + S (đã học xong)",
+     "file": "content/timo4/de/timo4_ls_2.json",
      "points": 100
     }
    ],

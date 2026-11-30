@@ -46,7 +46,7 @@ SUBJECTS = [
      "phieu": [{"title": "Phiếu cô đọng Science", "src": "phieu_science.py", "kind": "science", "pdf": "Phieu_co_dong_Science_AnChi.pdf"}]},
     {"id": "timo4", "name": "TIMO 4", "icon": "trophy", "color": "purple",
      "chiTiet": "noi_dung_timo4.json",
-     "exams": [(f"timo4_{i}", "Đề luyện VQG (25 câu, 90 phút)") for i in range(1, 5)] + [("timo4_5", "Đề tổng hợp (khó hơn)")],
+     "exams": [(f"timo4_{i}", "Đề luyện VQG (25 câu, 90 phút)") for i in range(1, 5)] + [("timo4_5", "Đề tổng hợp (khó hơn)")] + [(f"timo4_ls_{i}", "Ôn tập dạng L + S (đã học xong)") for i in (1, 2)],
      "phieu": [
          {"title": "Phiếu cô đọng TIMO 4 · tờ 1", "src": "phieu_timo4.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_TIMO4_AnChi.pdf"},
          {"title": "Phiếu cô đọng TIMO 4 · tờ 2", "src": "phieu_timo4_to2.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_TIMO4_AnChi_to2.pdf"},
