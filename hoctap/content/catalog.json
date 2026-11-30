@@ -1,5 +1,5 @@
 {
- "version": "20261129164852",
+ "version": "20261130200043",
  "subjects": [
   {
    "id": "english",
@@ -255,7 +255,7 @@
     {
      "id": "timo4_4",
      "title": "TIMO 4 · Đề luyện 4",
-     "subtitle": "Đề luyện VQG · gà - chó, tuổi, chu kỳ, BCNN - UCLN, đếm hình chữ nhật",
+     "subtitle": "Đề luyện VQG · gà - chó, tuổi, chu kỳ, ước chung lớn nhất, đếm hình chữ nhật",
      "minutes": 90,
      "group": "Đề luyện VQG (25 câu, 90 phút)",
      "file": "content/timo4/de/timo4_4.json",
