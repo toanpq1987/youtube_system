@@ -220,3 +220,7 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .aimsg{font-size:15px;color:var(--ok);margin-top:6px}
 
 @media print{ .bar,.tabs,.ex-top,.actions{display:none!important} body{background:#fff} }
+
+.sol{margin-top:6px;padding:8px 12px;border-radius:10px;background:var(--okbg);border-left:5px solid var(--ok);font-size:16px}
+.sol summary{cursor:pointer;font-weight:700;color:var(--ok)}
+.sol .ln{margin:3px 0}

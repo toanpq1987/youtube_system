@@ -147,6 +147,14 @@ export function mountExam(root, exam, opts = {}) {
 
   /* ---------- Chấm điểm (+ ghi kết quả từng câu) ---------- */
   function mark(el, ok, msg) { el.classList.remove('ok', 'bad'); el.classList.add(ok ? 'ok' : 'bad'); el.querySelector('.fb').textContent = msg; }
+  // Lời giải từng bước (phần tử thứ 3 của câu fill): hiện sau khi nộp, tự mở nếu con làm sai.
+  function showSol(el, sol, ok) {
+    const old = el.querySelector('.sol'); if (old) old.remove();
+    if (!sol) return;
+    const d = document.createElement('details'); d.className = 'sol'; if (!ok) d.open = true;
+    d.innerHTML = `<summary>Xem cách giải</summary>${(Array.isArray(sol) ? sol : [sol]).map(l => `<div class="ln">${esc(l)}</div>`).join('')}`;
+    el.appendChild(d);
+  }
 
   function grade() {
     const per = {}, items = [];
@@ -172,7 +180,7 @@ export function mountExam(root, exam, opts = {}) {
       } else if (sec.type === 'fill') {
         sec.items.forEach((it, i) => {
           const raw = $('#a' + sec.id + '_' + i).value; const ok = it[1].map(norm).includes(norm(raw));
-          if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${it[1][0]}`);
+          if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${it[1][0]}`); showSol($('#q' + sec.id + '_' + i), it[2], ok);
           rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: it[0], given: raw, expected: it[1][0] });
         });
       } else if (sec.type === 'choice') {

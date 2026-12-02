@@ -54,5 +54,25 @@
  "m.word": {
   "name": "Bài toán lời văn",
   "doc": "Phần 4. Dạng bài"
+ },
+ "m.pt1": {
+  "name": "Phương trình bậc 1: một bước (tính ngược)",
+  "doc": ""
+ },
+ "m.pt2": {
+  "name": "Phương trình bậc 2: cái cân thăng bằng",
+  "doc": ""
+ },
+ "m.pt3": {
+  "name": "Phương trình bậc 3: hai bước (che tay)",
+  "doc": ""
+ },
+ "m.pt4": {
+  "name": "Phương trình bậc 4: có □ ở cả hai bên",
+  "doc": ""
+ },
+ "m.pt5": {
+  "name": "Phương trình bậc 5: lập phương trình từ bài toán",
+  "doc": ""
  }
 }

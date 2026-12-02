@@ -38,7 +38,7 @@ SUBJECTS = [
      ]},
     {"id": "math", "name": "Math", "icon": "math-function", "color": "amber",
      "chiTiet": "noi_dung_math.json",
-     "exams": [("math_1", "Đề tổng hợp"), ("math_2", "Đề tổng hợp"), ("math_am", "Luyện chuyên đề"), ("math_moreless", "Luyện chuyên đề")],
+     "exams": [("math_1", "Đề tổng hợp"), ("math_2", "Đề tổng hợp"), ("math_am", "Luyện chuyên đề"), ("math_moreless", "Luyện chuyên đề")] + [(f"pt_{i}", "Luyện giải phương trình (5 bậc, làm lần lượt)") for i in range(1, 6)],
      "phieu": [{"title": "Phiếu cô đọng Math", "src": "phieu_math.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_Math_AnChi.pdf"}]},
     {"id": "science", "name": "Science", "icon": "flask", "color": "teal",
      "chiTiet": "noi_dung_science.json",

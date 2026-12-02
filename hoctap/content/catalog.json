@@ -1,5 +1,5 @@
 {
- "version": "20261130201801",
+ "version": "20261202220050",
  "subjects": [
   {
    "id": "english",
@@ -135,6 +135,51 @@
      "minutes": 15,
      "group": "Luyện chuyên đề",
      "file": "content/math/de/math_moreless.json",
+     "points": 100
+    },
+    {
+     "id": "pt_1",
+     "title": "Luyện giải phương trình · Bậc 1: Một bước: tính ngược",
+     "subtitle": "Bậc 1 trên 5 · 10 câu · khoảng 15 phút · làm đúng 10/10 ba ngày liền thì lên bậc sau",
+     "minutes": 15,
+     "group": "Luyện giải phương trình (5 bậc, làm lần lượt)",
+     "file": "content/math/de/pt_1.json",
+     "points": 100
+    },
+    {
+     "id": "pt_2",
+     "title": "Luyện giải phương trình · Bậc 2: Cái cân thăng bằng",
+     "subtitle": "Bậc 2 trên 5 · 10 câu · khoảng 15 phút · làm đúng 10/10 ba ngày liền thì lên bậc sau",
+     "minutes": 15,
+     "group": "Luyện giải phương trình (5 bậc, làm lần lượt)",
+     "file": "content/math/de/pt_2.json",
+     "points": 100
+    },
+    {
+     "id": "pt_3",
+     "title": "Luyện giải phương trình · Bậc 3: Hai bước: cách che tay",
+     "subtitle": "Bậc 3 trên 5 · 10 câu · khoảng 15 phút · làm đúng 10/10 ba ngày liền thì lên bậc sau",
+     "minutes": 15,
+     "group": "Luyện giải phương trình (5 bậc, làm lần lượt)",
+     "file": "content/math/de/pt_3.json",
+     "points": 100
+    },
+    {
+     "id": "pt_4",
+     "title": "Luyện giải phương trình · Bậc 4: Có □ ở cả hai bên",
+     "subtitle": "Bậc 4 trên 5 · 10 câu · khoảng 15 phút · làm đúng 10/10 ba ngày liền thì lên bậc sau",
+     "minutes": 15,
+     "group": "Luyện giải phương trình (5 bậc, làm lần lượt)",
+     "file": "content/math/de/pt_4.json",
+     "points": 100
+    },
+    {
+     "id": "pt_5",
+     "title": "Luyện giải phương trình · Bậc 5: Lập phương trình từ bài toán",
+     "subtitle": "Bậc 5 trên 5 · 10 câu · khoảng 15 phút · làm đúng 10/10 ba ngày liền thì lên bậc sau",
+     "minutes": 15,
+     "group": "Luyện giải phương trình (5 bậc, làm lần lượt)",
+     "file": "content/math/de/pt_5.json",
      "points": 100
     }
    ],

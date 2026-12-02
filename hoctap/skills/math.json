@@ -1,24 +1,216 @@
 {
  "defs": {
-  "m.terms": {"name": "Thuật ngữ toán tiếng Anh", "doc": "Phần 2. Thuật ngữ"},
-  "m.place": {"name": "Hàng chữ số, nhân chia 10 và 100", "doc": "Unit 1. The number system"},
-  "m.compare": {"name": "So sánh số (<, >, =)", "doc": "Unit 1. The number system"},
-  "m.rounding": {"name": "Làm tròn", "doc": "Unit 1. The number system"},
-  "m.symmetry": {"name": "Hình 2D và đối xứng", "doc": "Unit 2. 2D shape"},
-  "m.sequences": {"name": "Dãy số, số chính phương, số tam giác", "doc": "Unit 3. Numbers and sequences"},
-  "m.prime": {"name": "Số nguyên tố và hợp số", "doc": "Unit 3. Numbers and sequences"},
-  "m.average": {"name": "Mode và median", "doc": "Unit 4. Averages"},
-  "m.negative": {"name": "Số âm và nhiệt độ", "doc": "Unit 5. Addition and subtraction"},
-  "m.more_less": {"name": "More than / less than", "doc": "Unit 5. Addition and subtraction"},
-  "m.decimals": {"name": "Cộng trừ số thập phân", "doc": "Unit 5. Addition and subtraction"},
-  "m.shapes3d": {"name": "Hình khối 3D và lưới hình", "doc": "Unit 6. 3D shapes"},
-  "m.fdp": {"name": "Phân số, số thập phân, phần trăm", "doc": "Unit 7. Fractions"},
-  "m.word": {"name": "Bài toán lời văn", "doc": "Phần 4. Dạng bài"}
+  "m.terms": {
+   "name": "Thuật ngữ toán tiếng Anh",
+   "doc": "Phần 2. Thuật ngữ"
+  },
+  "m.place": {
+   "name": "Hàng chữ số, nhân chia 10 và 100",
+   "doc": "Unit 1. The number system"
+  },
+  "m.compare": {
+   "name": "So sánh số (<, >, =)",
+   "doc": "Unit 1. The number system"
+  },
+  "m.rounding": {
+   "name": "Làm tròn",
+   "doc": "Unit 1. The number system"
+  },
+  "m.symmetry": {
+   "name": "Hình 2D và đối xứng",
+   "doc": "Unit 2. 2D shape"
+  },
+  "m.sequences": {
+   "name": "Dãy số, số chính phương, số tam giác",
+   "doc": "Unit 3. Numbers and sequences"
+  },
+  "m.prime": {
+   "name": "Số nguyên tố và hợp số",
+   "doc": "Unit 3. Numbers and sequences"
+  },
+  "m.average": {
+   "name": "Mode và median",
+   "doc": "Unit 4. Averages"
+  },
+  "m.negative": {
+   "name": "Số âm và nhiệt độ",
+   "doc": "Unit 5. Addition and subtraction"
+  },
+  "m.more_less": {
+   "name": "More than / less than",
+   "doc": "Unit 5. Addition and subtraction"
+  },
+  "m.decimals": {
+   "name": "Cộng trừ số thập phân",
+   "doc": "Unit 5. Addition and subtraction"
+  },
+  "m.shapes3d": {
+   "name": "Hình khối 3D và lưới hình",
+   "doc": "Unit 6. 3D shapes"
+  },
+  "m.fdp": {
+   "name": "Phân số, số thập phân, phần trăm",
+   "doc": "Unit 7. Fractions"
+  },
+  "m.word": {
+   "name": "Bài toán lời văn",
+   "doc": "Phần 4. Dạng bài"
+  },
+  "m.pt1": {
+   "name": "Phương trình bậc 1: một bước (tính ngược)",
+   "doc": ""
+  },
+  "m.pt2": {
+   "name": "Phương trình bậc 2: cái cân thăng bằng",
+   "doc": ""
+  },
+  "m.pt3": {
+   "name": "Phương trình bậc 3: hai bước (che tay)",
+   "doc": ""
+  },
+  "m.pt4": {
+   "name": "Phương trình bậc 4: có □ ở cả hai bên",
+   "doc": ""
+  },
+  "m.pt5": {
+   "name": "Phương trình bậc 5: lập phương trình từ bài toán",
+   "doc": ""
+  }
  },
  "map": {
-  "math_1": {"1": ["m.terms"], "2": ["m.place", "m.rounding"], "3": ["m.symmetry"], "4": ["m.sequences"], "5": ["m.prime"], "6": ["m.average"], "7": ["m.negative"], "8": ["m.decimals"], "9": ["m.shapes3d"], "10": ["m.fdp"]},
-  "math_2": {"1": ["m.compare"], "2": ["m.place"], "3": ["m.rounding"], "4": ["m.symmetry"], "5": ["m.sequences"], "6": ["m.average"], "7": ["m.average"], "8": ["m.word"], "9": ["m.shapes3d"], "10": ["m.fdp"]},
-  "math_am": {"1": ["m.negative"], "2": ["m.more_less"], "3": ["m.more_less"], "4": ["m.negative"], "5": ["m.negative"], "6": ["m.negative"], "7": ["m.negative"], "8": ["m.negative", "m.word"]},
-  "math_moreless": {"1": ["m.more_less"], "2": ["m.more_less"], "3": ["m.more_less"], "4": ["m.more_less"], "5": ["m.more_less"]}
+  "math_1": {
+   "1": [
+    "m.terms"
+   ],
+   "2": [
+    "m.place",
+    "m.rounding"
+   ],
+   "3": [
+    "m.symmetry"
+   ],
+   "4": [
+    "m.sequences"
+   ],
+   "5": [
+    "m.prime"
+   ],
+   "6": [
+    "m.average"
+   ],
+   "7": [
+    "m.negative"
+   ],
+   "8": [
+    "m.decimals"
+   ],
+   "9": [
+    "m.shapes3d"
+   ],
+   "10": [
+    "m.fdp"
+   ]
+  },
+  "math_2": {
+   "1": [
+    "m.compare"
+   ],
+   "2": [
+    "m.place"
+   ],
+   "3": [
+    "m.rounding"
+   ],
+   "4": [
+    "m.symmetry"
+   ],
+   "5": [
+    "m.sequences"
+   ],
+   "6": [
+    "m.average"
+   ],
+   "7": [
+    "m.average"
+   ],
+   "8": [
+    "m.word"
+   ],
+   "9": [
+    "m.shapes3d"
+   ],
+   "10": [
+    "m.fdp"
+   ]
+  },
+  "math_am": {
+   "1": [
+    "m.negative"
+   ],
+   "2": [
+    "m.more_less"
+   ],
+   "3": [
+    "m.more_less"
+   ],
+   "4": [
+    "m.negative"
+   ],
+   "5": [
+    "m.negative"
+   ],
+   "6": [
+    "m.negative"
+   ],
+   "7": [
+    "m.negative"
+   ],
+   "8": [
+    "m.negative",
+    "m.word"
+   ]
+  },
+  "math_moreless": {
+   "1": [
+    "m.more_less"
+   ],
+   "2": [
+    "m.more_less"
+   ],
+   "3": [
+    "m.more_less"
+   ],
+   "4": [
+    "m.more_less"
+   ],
+   "5": [
+    "m.more_less"
+   ]
+  },
+  "pt_1": {
+   "1": [
+    "m.pt1"
+   ]
+  },
+  "pt_2": {
+   "1": [
+    "m.pt2"
+   ]
+  },
+  "pt_3": {
+   "1": [
+    "m.pt3"
+   ]
+  },
+  "pt_4": {
+   "1": [
+    "m.pt4"
+   ]
+  },
+  "pt_5": {
+   "1": [
+    "m.pt5"
+   ]
+  }
  }
 }
