@@ -1,5 +1,5 @@
 {
- "version": "20261202220050",
+ "version": "20261202224159",
  "subjects": [
   {
    "id": "english",
@@ -304,6 +304,24 @@
      "minutes": 90,
      "group": "Đề luyện VQG (25 câu, 90 phút)",
      "file": "content/timo4/de/timo4_4.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_vqg_1",
+     "title": "TIMO 4 · Thi thử Vòng Quốc gia số 1",
+     "subtitle": "Mô phỏng đề Vòng Quốc gia 2025-2026 · 25 câu · 90 phút · đủ 5 phần: Tư duy logic, Số học, Lý thuyết số, Hình học, Tổ hợp",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc gia (25 câu, 90 phút)",
+     "file": "content/timo4/de/timo4_vqg_1.json",
+     "points": 100
+    },
+    {
+     "id": "timo4_vqg_2",
+     "title": "TIMO 4 · Thi thử Vòng Quốc gia số 2",
+     "subtitle": "Mô phỏng đề Vòng Quốc gia 2025-2026 · 25 câu · 90 phút · đủ 5 phần: Tư duy logic, Số học, Lý thuyết số, Hình học, Tổ hợp",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc gia (25 câu, 90 phút)",
+     "file": "content/timo4/de/timo4_vqg_2.json",
      "points": 100
     },
     {
