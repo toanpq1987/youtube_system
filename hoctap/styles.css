@@ -224,3 +224,5 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .sol{margin-top:6px;padding:8px 12px;border-radius:10px;background:var(--okbg);border-left:5px solid var(--ok);font-size:16px}
 .sol summary{cursor:pointer;font-weight:700;color:var(--ok)}
 .sol .ln{margin:3px 0}
+.sk-link{color:inherit;text-decoration:none;border-bottom:1px dashed var(--accent)} .sk-link:hover{color:var(--accent)} .sk-link .ti{color:var(--accent);font-size:14px}
+.w-item .sol{margin-top:8px} .w-kt{margin-top:6px} .w-kt a{color:var(--accent)}

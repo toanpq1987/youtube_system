@@ -311,6 +311,23 @@ async function tabTienBo(sub, el) {
   const untried = sub.exams.filter(e => !atts.some(a => a.exam_id === e.id));
   if (untried.length) sugg.push(`Còn ${untried.length} đề chưa làm, ví dụ <a href="#/m/${sub.id}/lam/${untried[0].id}">${esc(untried[0].title)}</a>.`);
   if (s.fixed) sugg.push(`Con đã sửa được <b>${s.fixed}</b> câu từng sai. Giỏi lắm!`);
+  // Link sang mục kiến thức của một kỹ năng; lời giải từng bước của câu sai lấy từ đề gốc (phần tử thứ 3 của câu fill).
+  const ktHref = doc => `#/m/${sub.id}/kien-thuc?q=${encodeURIComponent(doc)}`;
+  const shown = s.wrongNow.slice(0, 15);
+  const exams = {};
+  await Promise.all([...new Set(shown.map(w => w.exam_id))].filter(id => sub.exams.some(e => e.id === id))
+    .map(async id => { try { exams[id] = await loadExam(sub, id); } catch { /* đề đã gỡ: bỏ qua lời giải */ } }));
+  const solHtml = w => {
+    const sec = exams[w.exam_id]?.sections.find(x => x.id === w.section_id);
+    const sol = sec?.type === 'fill' ? sec.items[w.item_idx]?.[2] : null;
+    if (!sol) return '';
+    return `<details class="sol"><summary>Xem cách giải đúng</summary>${(Array.isArray(sol) ? sol : [sol]).map(l => `<div class="ln">${esc(l)}</div>`).join('')}</details>`;
+  };
+  const skillLinks = w => {
+    let ks = skillsOfItem(w).map(id => defs[id]).filter(d => d?.doc);
+    if (ks.length > 1) ks = ks.filter(d => !/^[IVX]+\./.test(d.doc)); // bỏ nhóm lớn (I., II.) khi đã có dạng cụ thể
+    return ks.length ? `<div class="small w-kt"><i class="ti ti-book"></i> Ôn lại: ${ks.map(d => `<a href="${ktHref(d.doc)}">${esc(d.name)}</a>`).join(' · ')}</div>` : '';
+  };
   el.innerHTML = `
   <div class="metrics">
     <div class="metric"><span>Điểm TB 30 ngày</span><b>${P(s.avg30 ?? s.allAvg)}</b></div>
@@ -322,7 +339,7 @@ async function tabTienBo(sub, el) {
   <div class="card"><div class="row between wrap"><h3>Theo kỹ năng</h3><a class="btn primary" href="#/m/${sub.id}/luyen"><i class="ti ti-refresh"></i> Luyện lại câu sai (${s.wrongNow.length})</a></div>
     <p class="muted small">Tính trên 3 lần làm gần nhất có kỹ năng đó. Xanh từ 80%, vàng 60-79%, đỏ dưới 60%.</p>
     <div class="skills">${s.skills.map(k => `<div class="skill">
-      <span class="sk-name">${esc(k.name)}<span class="muted small"> · ${k.n} câu</span></span>
+      <span class="sk-name">${k.def?.doc ? `<a class="sk-link" href="${ktHref(k.def.doc)}" title="Mở phần kiến thức dạng này">${esc(k.name)} <i class="ti ti-book"></i></a>` : esc(k.name)}<span class="muted small"> · ${k.n} câu</span></span>
       <span class="meter ${level(k.level)}"><i style="width:${Math.round(k.level * 100)}%"></i></span>
       <span class="sk-val">${P(k.level)} <i class="ti ti-${k.trend > 0 ? 'trending-up up' : k.trend < 0 ? 'trending-down down' : 'minus muted'}"></i></span></div>`).join('')}</div></div>
   <div class="two">
@@ -334,7 +351,8 @@ async function tabTienBo(sub, el) {
     ${s.wrongNow.length ? `<div class="wrong">${s.wrongNow.slice(0, 15).map(w => `<div class="w-item">
       <div class="small muted">${esc(sub.exams.find(e => e.id === w.exam_id)?.title || w.exam_id)} · ${esc(w.section_title || '')}${w.times > 1 ? ` · <b class="down">sai ${w.times} lần</b>` : ''}</div>
       <div>${esc(String(w.prompt || '').replace('{}', '___').slice(0, 220))}</div>
-      <div class="small"><span class="down">Con trả lời: ${esc(w.given || '(bỏ trống)').slice(0, 160)}</span> · <span class="up">Đúng: ${esc(w.expected).slice(0, 160)}</span></div></div>`).join('')}</div>` : '<p class="muted">Không còn câu nào sai. Tuyệt vời!</p>'}</div>`;
+      <div class="small"><span class="down">Con trả lời: ${esc(w.given || '(bỏ trống)').slice(0, 160)}</span> · <span class="up">Đúng: ${esc(w.expected).slice(0, 160)}</span></div>
+      ${solHtml(w)}${skillLinks(w)}</div>`).join('')}</div>` : '<p class="muted">Không còn câu nào sai. Tuyệt vời!</p>'}</div>`;
   bindNote(sub);
 }
 function notesHtml(notes, sub) {
