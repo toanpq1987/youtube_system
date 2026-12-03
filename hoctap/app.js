@@ -1,7 +1,7 @@
 // Học cùng An Chi: vỏ ứng dụng (router + các màn hình).
 import { initDb, uuid, ls, deviceName, pendingCount } from './js/db.js';
 import { mountExam, buildPractice } from './js/exam-engine.js';
-import { renderDoc, slug } from './js/content-view.js';
+import { renderDoc, slug, stepsHtml } from './js/content-view.js';
 import { subjectStats, streak, level, lineChart, skillsOfItem, skillName } from './js/stats.js';
 
 const $ = (s, r = document) => r.querySelector(s);
@@ -321,7 +321,7 @@ async function tabTienBo(sub, el) {
     const sec = exams[w.exam_id]?.sections.find(x => x.id === w.section_id);
     const sol = sec?.type === 'fill' ? sec.items[w.item_idx]?.[2] : null;
     if (!sol) return '';
-    return `<details class="sol"><summary>Xem cách giải đúng</summary>${(Array.isArray(sol) ? sol : [sol]).map(l => `<div class="ln">${esc(l)}</div>`).join('')}</details>`;
+    return `<details class="sol"><summary>Xem cách giải đúng</summary>${stepsHtml(Array.isArray(sol) ? sol : [sol])}</details>`;
   };
   const skillLinks = w => {
     let ks = skillsOfItem(w).map(id => defs[id]).filter(d => d?.doc);

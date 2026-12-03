@@ -4,6 +4,7 @@
 // mountExam(root, exam, {state, readOnly, parentMode, onChange(state), onSubmit(result), onRegrade(result)})
 //   -> { state(), submit(), setSaveStatus(text), destroy() }
 
+import { stepsHtml } from './content-view.js';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
 export const norm = s => (s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[−–]/g, '-').replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' ').trim();
 const normSent = s => norm(s).replace(/[.!?]+$/, '').trim();
@@ -152,7 +153,7 @@ export function mountExam(root, exam, opts = {}) {
     const old = el.querySelector('.sol'); if (old) old.remove();
     if (!sol) return;
     const d = document.createElement('details'); d.className = 'sol'; if (!ok) d.open = true;
-    d.innerHTML = `<summary>Xem cách giải</summary>${(Array.isArray(sol) ? sol : [sol]).map(l => `<div class="ln">${esc(l)}</div>`).join('')}`;
+    d.innerHTML = `<summary>Xem cách giải</summary>${stepsHtml(Array.isArray(sol) ? sol : [sol])}`;
     el.appendChild(d);
   }
 

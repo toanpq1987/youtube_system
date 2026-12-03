@@ -5,13 +5,37 @@ const bt = x => Array.isArray(x) ? `<b>${esc(x[0])}</b>${esc(x[1])}` : esc(x);
 export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/đ/g, 'd')
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 
+// Các dòng lời giải -> "Bước 1:", "Bước 2:"…; dòng "Thử lại…" / "Cách 2…" giữ nhãn riêng, không đánh số.
+const SPECIAL = /^(Thử lại|Cách \d+|Kiểm tra)\s*:?\s*/;
+export function stepsHtml(lines) {
+  let n = 0;
+  return lines.map(l => {
+    let t = Array.isArray(l) ? l.join('') : String(l);
+    t = t.replace(/^(Giải|Lời giải|Cách giải)\s*:\s*/, '');
+    const m = t.match(SPECIAL);
+    if (m) return `<div class="ex-step ex-extra"><span class="ex-n">${esc(m[1])}:</span> ${esc(t.slice(m[0].length))}</div>`;
+    return `<div class="ex-step"><span class="ex-n">Bước ${++n}:</span> ${esc(t)}</div>`;
+  }).join('');
+}
+// Hộp "Ví dụ" có dòng "Đề:" đầu và "Đáp số:" cuối -> tách rõ Đề / Cách giải / Đáp số cho bé dễ đọc.
+function exampleBox(b) {
+  const L = b.lines, isLab = (l, w) => Array.isArray(l) && l[0].trim().startsWith(w);
+  if (!/^Ví dụ/.test(b.title || '') || !isLab(L[0], 'Đề')) return null;
+  const last = L.length > 1 && isLab(L[L.length - 1], 'Đáp số') ? L[L.length - 1] : null;
+  const mid = L.slice(1, last ? -1 : undefined);
+  return `<div class="kt-box kt-ex"><div class="kt-box-t">${esc(b.title)}</div>
+    <div class="ex-de"><span class="ex-lab">Đề:</span> ${esc(L[0][1])}</div>
+    ${mid.length ? `<div class="ex-sol"><div class="ex-lab">Cách giải:</div>${stepsHtml(mid)}</div>` : ''}
+    ${last ? `<div class="ex-ans"><span class="ex-lab">Đáp số:</span> ${esc(last[1])}</div>` : ''}</div>`;
+}
+
 function block(b, base) {
   switch (b.type) {
     case 'heading': return `<h${Math.min(6, (b.level || 2) + 1)} id="${b._id}">${esc(b.text)}</h${Math.min(6, (b.level || 2) + 1)}>`;
     case 'paragraph': return `<p>${b.bold ? `<b>${esc(b.text)}</b>` : b.italic ? `<i>${esc(b.text)}</i>` : esc(b.text)}</p>`;
     case 'bullets': return `<ul>${b.items.map(i => `<li>${bt(i)}</li>`).join('')}</ul>`;
     case 'rich': return `<p>${b.parts.map(([t, bold]) => bold ? `<b>${esc(t)}</b>` : esc(t)).join('')}</p>`;
-    case 'box': return `<div class="kt-box">${b.title ? `<div class="kt-box-t">${esc(b.title)}</div>` : ''}${b.lines.map(l => `<div>${bt(l)}</div>`).join('')}</div>`;
+    case 'box': return exampleBox(b) || `<div class="kt-box">${b.title ? `<div class="kt-box-t">${esc(b.title)}</div>` : ''}${b.lines.map(l => `<div>${bt(l)}</div>`).join('')}</div>`;
     case 'grid': return `<table class="kt-grid">${b.rows.map(r => `<tr>${r.map(c => `<td>${esc(c)}</td>`).join('')}</tr>`).join('')}</table>`;
     case 'table': {
       const w = b.widths, sum = w ? w.reduce((a, x) => a + x, 0) : 0;
