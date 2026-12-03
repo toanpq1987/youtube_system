@@ -261,19 +261,24 @@ async function tabKienThuc(sub, el, q) {
   if (!sub.chiTiet) { el.innerHTML = empty('Môn này chưa có tài liệu kiến thức chi tiết.'); return; }
   const doc = await getJson(sub.chiTiet); const base = sub.chiTiet.replace(/[^/]+$/, '');
   const { html, toc } = renderDoc(doc, base);
-  el.innerHTML = `<div class="kt"><aside class="kt-toc"><input type="search" id="ktq" placeholder="Tìm trong tài liệu…" value="${esc(q.get('q') || '')}">
+  el.innerHTML = `<div class="kt"><aside class="kt-toc"><input type="search" id="ktq" placeholder="Tìm trong tài liệu…">
     <details open id="tocBox"><summary>Mục lục</summary><nav>${toc.map(t => `<a href="#${t.id}" data-to="${t.id}" class="l${t.level}">${esc(t.text)}</a>`).join('')}</nav></details></aside>
     <article class="kt-doc card">${html}</article></div>`;
   if (innerWidth < 900) $('#tocBox').open = false;
-  el.querySelectorAll('[data-to]').forEach(a => a.onclick = e => { e.preventDefault(); document.getElementById(a.dataset.to)?.scrollIntoView({ behavior: 'smooth' }); if (innerWidth < 900) $('#tocBox').open = false; });
+  // Bấm mục lục: nếu mục đó đang bị ô tìm kiếm ẩn đi thì xoá ô tìm kiếm, hiện lại toàn bộ tài liệu rồi mới nhảy tới.
+  el.querySelectorAll('[data-to]').forEach(a => a.onclick = e => {
+    e.preventDefault(); const t = document.getElementById(a.dataset.to); if (!t) return;
+    if (t.closest('.kt-sec')?.hidden) { $('#ktq').value = ''; filter(); }
+    t.scrollIntoView({ behavior: 'smooth' }); if (innerWidth < 900) $('#tocBox').open = false;
+  });
   const filter = () => {
     const v = fold($('#ktq').value.trim());
     el.querySelectorAll('.kt-sec').forEach(s => s.hidden = !!v && !fold(s.textContent).includes(v));
     el.querySelectorAll('.kt-doc mark.hl').forEach(m => m.replaceWith(m.textContent));
   };
   $('#ktq').addEventListener('input', filter);
+  // Đến từ link kỹ năng (?q=tên mục): chỉ cuộn tới đúng mục, không ẩn các phần khác để mục lục vẫn bấm được hết.
   if (q.get('q')) {
-    filter();
     const v = fold(q.get('q')); const hd = [...el.querySelectorAll('.kt-doc h2,.kt-doc h3,.kt-doc h4')].find(h => fold(h.textContent).includes(v));
     (hd || el.querySelector('.kt-sec:not([hidden])'))?.scrollIntoView({ block: 'start' });
   }
