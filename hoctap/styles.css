@@ -231,4 +231,13 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .kt-ex .ex-de{background:var(--card,#fff);border-radius:8px;padding:8px 12px;margin:4px 0 10px}
 .ex-sol{margin:4px 0 8px} .kt-ex .ex-sol .ex-lab{margin-bottom:4px;color:var(--ok)}
 .ex-step{margin:4px 0 4px 6px;padding-left:4px} .ex-n{font-weight:700;color:var(--ok);margin-right:2px} .ex-extra .ex-n{color:var(--accent)}
+.ex-extra.ex-warn .ex-n{color:var(--bad)}
 .kt-ex .ex-ans{border-top:1px dashed var(--ok);padding-top:8px;margin-top:6px} .kt-ex .ex-ans .ex-lab{color:var(--bad)}
+/* Phần có hai bản: cô đọng / chi tiết + ví dụ */
+.kt-views{display:flex;flex-wrap:wrap;gap:8px;align-items:center;justify-content:space-between;margin:-4px 0 12px}
+.kt-views .seg{display:inline-flex;border:1px solid var(--line);border-radius:10px;overflow:hidden}
+.kt-views .seg button{border:0;border-radius:0;background:var(--card);color:var(--ink);padding:7px 12px;font-weight:600;cursor:pointer}
+.kt-views .seg button+button{border-left:1px solid var(--line)}
+.kt-views .seg button.on{background:var(--navy);color:#fff}
+.kt-sec:not([data-view="vd"]) .f-ex{display:none}
+.f-list>li{margin-bottom:6px} .f-ex .kt-box{margin:8px 0 14px}

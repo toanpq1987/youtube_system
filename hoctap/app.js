@@ -277,11 +277,44 @@ async function tabKienThuc(sub, el, q) {
     el.querySelectorAll('.kt-doc mark.hl').forEach(m => m.replaceWith(m.textContent));
   };
   $('#ktq').addEventListener('input', filter);
+  // Phần có hai bản (cô đọng / chi tiết + ví dụ): nhớ lựa chọn trên máy, in đúng bản đang xem.
+  const setView = (box, v) => {
+    box.closest('.kt-sec').dataset.view = v; ls.set('hoctap_kt_view', v);
+    box.querySelectorAll('[data-view]').forEach(b => b.classList.toggle('on', b.dataset.view === v));
+  };
+  el.querySelectorAll('.kt-views').forEach(box => {
+    setView(box, ls.get('hoctap_kt_view', 'gon'));
+    box.querySelectorAll('[data-view]').forEach(b => b.onclick = () => setView(box, b.dataset.view));
+  });
+  el.querySelectorAll('[data-print-sec]').forEach(b => b.onclick = () => printSection(b.closest('.kt-sec'), doc.title));
   // Đến từ link kỹ năng (?q=tên mục): chỉ cuộn tới đúng mục, không ẩn các phần khác để mục lục vẫn bấm được hết.
   if (q.get('q')) {
     const v = fold(q.get('q')); const hd = [...el.querySelectorAll('.kt-doc h2,.kt-doc h3,.kt-doc h4')].find(h => fold(h.textContent).includes(v));
     (hd || el.querySelector('.kt-sec:not([hidden])'))?.scrollIntoView({ block: 'start' });
   }
+}
+
+// In một phần của tài liệu kiến thức (đúng bản đang xem). Trong hộp thoại in có thể chọn "Lưu thành PDF" để tải về.
+function printSection(sec, docTitle) {
+  const v = sec.dataset.view === 'vd' ? 'vd' : 'gon';
+  const body = sec.cloneNode(true); body.querySelector('.kt-views')?.remove();
+  if (v === 'gon') body.querySelectorAll('.f-ex').forEach(x => x.remove());
+  const title = `${sec.querySelector('h2').textContent} (${v === 'vd' ? 'chi tiết và ví dụ' : 'bản cô đọng'})`;
+  // In bằng khung ẩn trong trang (như tab Phiếu cô đọng), không mở cửa sổ mới nên iPad không chặn.
+  document.getElementById('printFrame')?.remove();
+  const f = document.createElement('iframe'); f.id = 'printFrame'; f.setAttribute('aria-hidden', 'true');
+  f.style.cssText = 'position:fixed;right:0;bottom:0;width:0;height:0;border:0;visibility:hidden';
+  document.body.appendChild(f); const w = f.contentWindow;
+  w.document.write(`<!DOCTYPE html><html lang="vi"><head><meta charset="utf-8"><title>${esc(title)}</title>
+    <link rel="stylesheet" href="${new URL('styles.css', location.href).href}">
+    <style>@page{size:A4;margin:14mm 14mm 16mm}body{background:#fff;padding:0;margin:0;color:#111}.kt-doc{max-width:none;box-shadow:none;border:0;padding:0}
+    .kt-sec .f-ex{display:block!important}.kt-box{break-inside:avoid}.f-list>li{break-inside:avoid-page}.p-head{font-size:13px;color:#555;margin-bottom:6px}
+    *{-webkit-print-color-adjust:exact;print-color-adjust:exact}
+    @media (prefers-color-scheme:dark){:root{--bg:#fff;--card:#fff;--ink:#1d2733;--muted:#6b7785;--navy:#1f3a5f;--line:#dde3ec;--soft:#eef2f8;--ok:#1b8a4b;--okbg:#e3f6ea;--bad:#c0392b;--accent:#2f6fd6}}</style></head>
+    <body><article class="kt-doc"><div class="p-head">${esc(docTitle || '')}</div>${body.innerHTML}</article></body></html>`);
+  w.document.close();
+  let printed = false; const go = () => { if (printed) return; printed = true; w.focus(); w.print(); };
+  const css = w.document.querySelector('link'); if (css.sheet) setTimeout(go, 200); else { css.onload = () => setTimeout(go, 200); setTimeout(go, 2500); }
 }
 
 async function tabDe(sub, el) {
