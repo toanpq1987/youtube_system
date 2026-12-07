@@ -241,3 +241,25 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .kt-views .seg button.on{background:var(--navy);color:#fff}
 .kt-sec:not([data-view="vd"]) .f-ex{display:none}
 .f-list>li{margin-bottom:6px} .f-ex .kt-box{margin:8px 0 14px}
+
+/* Câu có ô lựa chọn (phần tử thứ 4 của câu fill) */
+.obo-hidden{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.obtns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:14px 0 4px}
+.obtn{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:14px 16px;text-align:left;font-size:17px;font-weight:500;cursor:pointer;line-height:1.4;white-space:normal;overflow-wrap:anywhere;height:auto}
+.obtn:hover:not(:disabled){border-color:var(--accent)}
+.obtn.sel{border-color:var(--accent);background:var(--accentbg)}
+.obtn.right{border-color:var(--ok);background:var(--okbg)}
+.obtn.wrong{border-color:var(--bad);background:var(--badbg)}
+.obtn:disabled{cursor:default;opacity:1}
+@media (max-width:600px){ .obtns{grid-template-columns:1fr} }
+/* Chế độ từng câu một (kiểu Violympic) */
+.exam.obo-run .sec,.exam.obo-run .q{display:none}
+.exam.obo-run .sec.cur{display:block}
+.exam.obo-run .q.cur{display:block;font-size:19px;padding:16px;min-height:220px}
+.exam.obo-run .sec-b>p,.exam.obo-run .example,.exam.obo-run .pics,.exam.obo-run .secscore,.exam.obo-run #exActions,.exam.obo-run .q .n{display:none}
+.obo-no{font-weight:700;color:var(--muted);font-size:15px;margin-bottom:10px}
+.obo-ctl{display:flex;justify-content:flex-end;margin-top:14px}
+.obo-ctl button{font-size:17px;padding:10px 24px}
+.obo-cnt{font-weight:700;font-variant-numeric:tabular-nums;font-size:17px}
+.obo-cnt .c-ok{color:var(--ok);margin-left:6px} .obo-cnt .c-bad{color:var(--bad);margin-left:4px}
+.exam.obo-run .q.ok .fb,.exam.obo-run .q.bad .fb{font-size:18px;font-weight:700}

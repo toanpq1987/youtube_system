@@ -20,6 +20,7 @@ export function mountExam(root, exam, opts = {}) {
   let left = hasTimer ? exam.minutes * 60 : 0, elapsed = 0;
   let submitted = false, graded = false, timerId = null;
   const MATCH = {}, MDRAW = [];
+  const OBO = exam.mode === 'oneByOne';
 
   root.innerHTML = `
   <div class="exam">
@@ -31,7 +32,7 @@ export function mountExam(root, exam, opts = {}) {
       <div class="progress"><i id="bar"></i></div>
     </div></header>
     <div class="ex-wrap">
-      <p class="intro">${esc(exam.subtitle || '')}<br>${hasTimer ? `Làm trong khoảng ${exam.minutes} phút, không xem sách vở. ` : ''}Bấm <b>Nộp bài</b> khi xong, máy sẽ chấm và cho biết đáp án đúng. Bài làm được tự lưu, mở ở máy khác vẫn làm tiếp được.</p>
+      <p class="intro">${esc(exam.subtitle || '')}<br>${hasTimer ? `Làm trong khoảng ${exam.minutes} phút, không xem sách vở. ` : ''}${OBO ? 'Mỗi lần làm một câu như thi Violympic: chọn hoặc gõ đáp án rồi bấm <b>Xác nhận</b> để biết đúng hay sai ngay. Không quay lại câu trước được. Làm hết câu hoặc hết giờ thì máy tự nộp bài và hiện cách giải.' : 'Bấm <b>Nộp bài</b> khi xong, máy sẽ chấm và cho biết đáp án đúng.'} Bài làm được tự lưu, mở ở máy khác vẫn làm tiếp được.</p>
       ${tipsHtml(exam.tips)}
       <div id="sections"></div>
       <div class="result" id="result" aria-live="polite">
@@ -57,7 +58,13 @@ export function mountExam(root, exam, opts = {}) {
       <div class="mcol">${sec.options.map((o, j) => `<div class="mrow mr" data-side="R" data-i="${j}"><i class="dot"></i><span>${esc(o)}</span></div>`).join('')}</div></div>
       <div class="fb-list" id="fbm${sec.id}"></div>`;
     } else if (sec.type === 'fill') {
-      sec.items.forEach((it, i) => { body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0]).replace('{}', inputHtml(`a${sec.id}_${i}`, sec.wide))}<div class="fb"></div></div>`; });
+      sec.items.forEach((it, i) => {
+        // Phần tử thứ 4 (nếu có) là các lựa chọn: hiện ô bấm, giá trị chọn được ghi vào ô ẩn và chấm như câu điền.
+        const opt = Array.isArray(it[3]) && it[3].length;
+        const inp = opt ? `<input type="text" class="obo-hidden" id="a${sec.id}_${i}" tabindex="-1" aria-hidden="true">` : inputHtml(`a${sec.id}_${i}`, sec.wide);
+        const btns = opt ? `<div class="obtns">${it[3].map(o => `<button type="button" class="obtn" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>` : '';
+        body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0]).replace('{}', inp)}${btns}<div class="fb"></div></div>`;
+      });
     } else if (sec.type === 'choice') {
       sec.items.forEach((it, i) => {
         const o = `<span class="opts">${it[1].map(x => `<label><input type="radio" name="a${sec.id}_${i}" value="${esc(x)}"><span>${esc(x)}</span></label>`).join('')}</span>`;
@@ -157,6 +164,24 @@ export function mountExam(root, exam, opts = {}) {
     el.appendChild(d);
   }
 
+  // Câu có ô lựa chọn: tô xanh ô đúng, tô đỏ ô con chọn sai.
+  function paintOpts(q, it, raw) {
+    if (!Array.isArray(it[3])) return;
+    const good = it[1].map(norm);
+    q.querySelectorAll('.obtn').forEach(b => {
+      b.classList.toggle('right', good.includes(norm(b.dataset.v)));
+      b.classList.toggle('wrong', b.dataset.v === raw && !good.includes(norm(raw)));
+    });
+  }
+  function syncOpts() {
+    $$('.q').forEach(q => { const inp = q.querySelector('input.obo-hidden'); if (!inp) return; q.querySelectorAll('.obtn').forEach(b => b.classList.toggle('sel', b.dataset.v === inp.value)); });
+  }
+  root.addEventListener('click', e => {
+    const b = e.target.closest('.obtn'); if (!b || b.disabled || submitted) return;
+    const q = b.closest('.q'), inp = q.querySelector('input.obo-hidden');
+    inp.value = b.dataset.v; syncOpts(); changed(); oboReady();
+  });
+
   function grade() {
     const per = {}, items = [];
     const rec = (sec, i, o) => {
@@ -182,6 +207,7 @@ export function mountExam(root, exam, opts = {}) {
         sec.items.forEach((it, i) => {
           const raw = $('#a' + sec.id + '_' + i).value; const ok = it[1].map(norm).includes(norm(raw));
           if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${it[1][0]}`); showSol($('#q' + sec.id + '_' + i), it[2], ok);
+          paintOpts($('#q' + sec.id + '_' + i), it, raw);
           rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: it[0], given: raw, expected: it[1][0] });
         });
       } else if (sec.type === 'choice') {
@@ -241,12 +267,13 @@ export function mountExam(root, exam, opts = {}) {
   }
 
   function lockInputs() {
-    $$('input,textarea,select').forEach(e => { if (e.id === 'aiPrompt') return; if (opts.parentMode && e.id === 'w_g') return; e.disabled = true; });
+    $$('input,textarea,select,button.obtn').forEach(e => { if (e.id === 'aiPrompt') return; if (opts.parentMode && e.id === 'w_g') return; e.disabled = true; });
     $('#submitBtn').style.display = 'none'; $('#submitTop').style.display = 'none';
   }
 
   function submit() {
     if (submitted) return; submitted = true; clearInterval(timerId);
+    if (OBO) { clearTimeout(nextT); ctl.remove(); noEl.remove(); $('.exam').classList.remove('obo-run'); }
     const r = grade(); showResult(r); lockInputs(); redraw();
     $('#result').scrollIntoView({ behavior: 'smooth', block: 'start' });
     opts.onSubmit && opts.onSubmit({ ...r, state: state(), duration: elapsed });
@@ -258,10 +285,12 @@ export function mountExam(root, exam, opts = {}) {
     elapsed++;
     if (hasTimer) { left = Math.max(0, left - 1); $('#timer').textContent = fmt(left); $('#timer').classList.toggle('low', left < 300); }
     else $('#timer').textContent = fmt(elapsed);
+    if (OBO && hasTimer && left === 0 && !submitted) { submit(); return; }
     if (elapsed % 20 === 0) changed();
   }
   function state() {
     const o = { left, elapsed, submitted, v: {}, m: MATCH };
+    if (OBO) o.obo = { cur, res };
     $$('input[type=text],textarea,select').forEach(e => { if (e.id && e.id !== 'aiPrompt') o.v[e.id] = e.value; });
     $$('input[type=checkbox]').forEach(e => { if (e.id) o.v[e.id] = e.checked; });
     $$('input[type=radio]:checked').forEach(e => { o.v[e.name] = e.value; });
@@ -293,7 +322,7 @@ export function mountExam(root, exam, opts = {}) {
   }
   const wc = () => { if ($('#w_count')) $('#w_count').textContent = countWords($('#w_text').value) + ' words'; };
   function changed() { if (submitted) return; updateProgress(); opts.onChange && opts.onChange(state()); }
-  root.addEventListener('input', () => { wc(); changed(); });
+  root.addEventListener('input', () => { wc(); changed(); oboReady(); });
   root.addEventListener('change', () => changed());
   const ask = () => { if (confirm('Con đã kiểm tra lại bài chưa? Nộp bài và chấm điểm nhé?')) submit(); };
   $('#submitBtn').onclick = ask; $('#submitTop').onclick = ask;
@@ -332,14 +361,70 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
     });
   }
 
+  /* ---------- Chế độ từng câu một (kiểu Violympic): exam.mode === 'oneByOne' ----------
+     Mỗi lần hiện một câu, bấm Xác nhận là biết đúng/sai ngay, không quay lại câu trước.
+     Hết câu cuối hoặc hết giờ thì tự nộp; lúc đó hiện cả đề kèm lời giải như chế độ thường. */
+  const QS = [], res = {};
+  let cur = 0, nextT = null, ctl = null, noEl = null;
+  if (OBO) {
+    SECTIONS.forEach(sec => { if (sec.type === 'fill') sec.items.forEach((it, i) => QS.push({ sec, i, it, el: $('#q' + sec.id + '_' + i) })); });
+    $('.exam').classList.add('obo');
+    $('#timer').insertAdjacentHTML('afterend', '<div class="obo-cnt" id="oboCnt"></div>');
+    ctl = document.createElement('div'); ctl.className = 'obo-ctl'; ctl.innerHTML = '<button type="button" class="obo-ok">Xác nhận</button>';
+    ctl.firstChild.onclick = () => oboConfirm();
+    noEl = document.createElement('div'); noEl.className = 'obo-no';
+    root.addEventListener('keydown', e => { if (e.key === 'Enter' && !submitted && e.target.matches('.q.cur input')) { e.preventDefault(); oboConfirm(); } });
+  }
+  function oboAnswer(q) { return q.el.querySelector('input').value.trim(); }
+  function oboCount() {
+    const v = Object.values(res), ok = v.filter(Boolean).length;
+    $('#oboCnt').innerHTML = `${v.length}/${QS.length} <span class="c-ok">✔ ${ok}</span> <span class="c-bad">✘ ${v.length - ok}</span>`;
+  }
+  function oboBtn() {
+    const b = ctl.firstChild, done = res[cur] !== undefined;
+    b.textContent = done ? (cur + 1 < QS.length ? 'Câu tiếp theo →' : 'Xem kết quả') : 'Xác nhận';
+    b.disabled = !done && !oboAnswer(QS[cur]);
+  }
+  function oboReady() { if (OBO && !submitted && QS[cur]) oboBtn(); }
+  function oboMark(k) {
+    const q = QS[k], ok = res[k];
+    q.el.querySelectorAll('input,button.obtn').forEach(e => { e.disabled = true; });
+    mark(q.el, ok, ok ? 'Đúng rồi đó! 🎉' : `Chưa đúng. Đáp án đúng: ${q.it[1][0]}`);
+    paintOpts(q.el, q.it, oboAnswer(q));
+  }
+  function oboShow(k) {
+    cur = k; const q = QS[k];
+    QS.forEach((x, j) => x.el.classList.toggle('cur', j === k));
+    $$('.sec').forEach(s => s.classList.toggle('cur', s.contains(q.el)));
+    noEl.textContent = `Câu ${k + 1} / ${QS.length}`; q.el.prepend(noEl); q.el.appendChild(ctl);
+    oboBtn();
+    const inp = q.el.querySelector('input:not(.obo-hidden)'); if (inp && !inp.disabled) inp.focus();
+  }
+  function oboConfirm() {
+    if (submitted || !QS[cur]) return;
+    if (res[cur] !== undefined) return oboNext();
+    const q = QS[cur]; if (!oboAnswer(q)) return;
+    res[cur] = q.it[1].map(norm).includes(norm(oboAnswer(q)));
+    oboMark(cur); oboCount(); oboBtn(); changed();
+    const k = cur; if (res[k]) nextT = setTimeout(() => { if (cur === k && !submitted) oboNext(); }, 1200);
+  }
+  function oboNext() { clearTimeout(nextT); if (cur + 1 < QS.length) oboShow(cur + 1); else submit(); }
+
   load(opts.state);
-  wc(); updateProgress();
+  syncOpts(); wc(); updateProgress();
   if (opts.state && opts.state.submitted || opts.readOnly) {
     submitted = true; const r = grade(); showResult(r); lockInputs();
     $('#timer').textContent = fmt(opts.state?.elapsed || 0);
+    if (OBO) $('#oboCnt').remove();
   } else {
     $('#timer').textContent = hasTimer ? fmt(left) : fmt(elapsed);
     timerId = setInterval(tick, 1000);
+    if (OBO) {
+      $('.exam').classList.add('obo-run');
+      const o = opts.state && opts.state.obo;
+      if (o) { Object.assign(res, o.res || {}); Object.keys(res).forEach(k => { if (QS[k]) oboMark(+k); }); }
+      oboCount(); oboShow(Math.min(o ? o.cur || 0 : 0, QS.length - 1));
+    }
   }
   requestAnimationFrame(redraw); setTimeout(redraw, 120);
   root.__test = { SECTIONS, MATCH, submit, changed }; // dùng cho script tự kiểm tra (điền đáp án rồi nộp)
