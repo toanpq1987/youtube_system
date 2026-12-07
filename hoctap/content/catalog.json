@@ -1,5 +1,5 @@
 {
- "version": "20261207211857",
+ "version": "20261207220810",
  "subjects": [
   {
    "id": "english",
@@ -380,6 +380,15 @@
      "minutes": 30,
      "group": "Đề con đã thi thử (dựng lại từ video)",
      "file": "content/violympic/de/violympic_1.json",
+     "points": 300
+    },
+    {
+     "id": "violympic_2",
+     "title": "Violympic Toán Tiếng Anh · Thi thử Cấp Trường số 2",
+     "subtitle": "Đề con đã thi thử tối 07/12/2026 (được 260/300) · 30 câu · 30 phút",
+     "minutes": 30,
+     "group": "Đề con đã thi thử (dựng lại từ video)",
+     "file": "content/violympic/de/violympic_2.json",
      "points": 300
     }
    ],

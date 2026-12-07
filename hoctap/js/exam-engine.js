@@ -63,7 +63,9 @@ export function mountExam(root, exam, opts = {}) {
         const opt = Array.isArray(it[3]) && it[3].length;
         const inp = opt ? `<input type="text" class="obo-hidden" id="a${sec.id}_${i}" tabindex="-1" aria-hidden="true">` : inputHtml(`a${sec.id}_${i}`, sec.wide);
         const btns = opt ? `<div class="obtns">${it[3].map(o => `<button type="button" class="obtn" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>` : '';
-        body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0]).replace('{}', inp)}${btns}<div class="fb"></div></div>`;
+        // Phần tử thứ 5 (nếu có) là hình vẽ SVG của câu (nội dung do mình soạn, không phải người dùng nhập).
+        const pic = typeof it[4] === 'string' && it[4] ? `<div class="qpic">${it[4]}</div>` : '';
+        body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0]).replace('{}', inp)}${pic}${btns}<div class="fb"></div></div>`;
       });
     } else if (sec.type === 'choice') {
       sec.items.forEach((it, i) => {

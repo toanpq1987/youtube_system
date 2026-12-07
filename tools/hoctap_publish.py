@@ -52,7 +52,7 @@ SUBJECTS = [
          {"title": "Phiếu cô đọng TIMO 4 · tờ 2", "src": "phieu_timo4_to2.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_TIMO4_AnChi_to2.pdf"},
      ]},
     {"id": "violympic", "name": "Violympic Toán TA", "icon": "medal", "color": "pink",
-     "exams": [("violympic_1", "Đề con đã thi thử (dựng lại từ video)")],
+     "exams": [(f"violympic_{i}", "Đề con đã thi thử (dựng lại từ video)") for i in (1, 2)],
      "phieu": []},
 ]
 

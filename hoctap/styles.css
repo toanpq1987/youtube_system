@@ -263,3 +263,4 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .obo-cnt{font-weight:700;font-variant-numeric:tabular-nums;font-size:17px}
 .obo-cnt .c-ok{color:var(--ok);margin-left:6px} .obo-cnt .c-bad{color:var(--bad);margin-left:4px}
 .exam.obo-run .q.ok .fb,.exam.obo-run .q.bad .fb{font-size:18px;font-weight:700}
+.qpic{margin:10px 0}.qpic svg{max-width:260px;height:auto;display:block}
