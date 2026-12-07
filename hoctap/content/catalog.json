@@ -1,5 +1,5 @@
 {
- "version": "20261203134930",
+ "version": "20261207210319",
  "subjects": [
   {
    "id": "english",
@@ -366,6 +366,25 @@
    ],
    "chiTiet": "content/timo4/chi_tiet.json",
    "skills": "content/timo4/skills.json"
+  },
+  {
+   "id": "violympic",
+   "name": "Violympic Toán TA",
+   "icon": "medal",
+   "color": "pink",
+   "exams": [
+    {
+     "id": "violympic_1",
+     "title": "Violympic Toán Tiếng Anh · Thi thử Cấp Trường số 1",
+     "subtitle": "Đề con đã thi thử ngày 07/12/2026 (được 290/300) · 30 câu · 30 phút",
+     "minutes": 30,
+     "group": "Đề con đã thi thử (dựng lại từ video)",
+     "file": "content/violympic/de/violympic_1.json",
+     "points": 300
+    }
+   ],
+   "phieu": [],
+   "skills": "content/violympic/skills.json"
   }
  ]
 }

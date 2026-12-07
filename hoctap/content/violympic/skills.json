@@ -1,0 +1,26 @@
+{
+ "v.num": {
+  "name": "Đọc, viết số lớn, số lớn nhất"
+ },
+ "v.calc": {
+  "name": "Tính chất phép tính, tìm x, giá trị biểu thức"
+ },
+ "v.unit": {
+  "name": "Đổi đơn vị đo (thời gian, khối lượng, độ dài)"
+ },
+ "v.geo": {
+  "name": "Chu vi, diện tích"
+ },
+ "v.word": {
+  "name": "Toán có lời văn (tổng – hiệu, rút về đơn vị)"
+ },
+ "v.logic": {
+  "name": "Quy luật, chu kỳ, ngày tháng, cưa gỗ"
+ },
+ "v.count": {
+  "name": "Đếm số theo điều kiện chữ số"
+ },
+ "v.cryp": {
+  "name": "Phép tính chữ (mỗi chữ là một chữ số)"
+ }
+}

@@ -1,0 +1,19 @@
+{
+ "defs": {
+  "v.num": {"name": "Đọc, viết số lớn, số lớn nhất"},
+  "v.calc": {"name": "Tính chất phép tính, tìm x, giá trị biểu thức"},
+  "v.unit": {"name": "Đổi đơn vị đo (thời gian, khối lượng, độ dài)"},
+  "v.geo": {"name": "Chu vi, diện tích"},
+  "v.word": {"name": "Toán có lời văn (tổng – hiệu, rút về đơn vị)"},
+  "v.logic": {"name": "Quy luật, chu kỳ, ngày tháng, cưa gỗ"},
+  "v.count": {"name": "Đếm số theo điều kiện chữ số"},
+  "v.cryp": {"name": "Phép tính chữ (mỗi chữ là một chữ số)"}
+ },
+ "map": {
+  "violympic_1": {
+   "1": {"default": ["v.unit"], "items": {"0": ["v.num"], "2": ["v.calc"], "3": ["v.geo"], "5": ["v.calc"], "6": ["v.calc"]}},
+   "2": {"default": ["v.word"], "items": {"0": ["v.num"], "2": ["v.geo"], "3": ["v.geo"], "7": ["v.logic"], "8": ["v.calc"], "9": ["v.unit"]}},
+   "3": {"default": ["v.logic"], "items": {"1": ["v.unit"], "2": ["v.geo"], "3": ["v.word"], "5": ["v.count"], "7": ["v.word"], "8": ["v.count"], "9": ["v.cryp"]}}
+  }
+ }
+}
