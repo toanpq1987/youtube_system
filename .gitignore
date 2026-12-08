@@ -13,6 +13,10 @@ kss_tracker_backup_*.json
 *.jpg
 *.webp
 
-# Web hoctap: ảnh nội dung cần deploy
-!hoctap/content/**/*.png
+# Web hoctap: mọi ảnh trong web học tập của An Chi đều phải lên web (hình minh họa trong đề, kiến thức...)
+!hoctap/**/*.png
+!hoctap/**/*.jpg
+!hoctap/**/*.jpeg
+!hoctap/**/*.webp
+!hoctap/**/*.gif
 .env
