@@ -105,11 +105,12 @@ S1 = [
        img("rap")),
     mc("Câu 8. Đoạn trích sau có hình ảnh nhân hóa không?\n"
        "\"Em mơ làm gió mát\nXua bao nỗi nhọc nhằn\nBác nông dân cày ruộng\nChú công nhân chuyên cần.\"",
-       ["Không", "Có"], "Không",
-       ["Nhân hóa là gán cho vật đặc điểm, hoạt động của người, hoặc gọi vật bằng từ chỉ người.",
-        "\"Bác nông dân\", \"chú công nhân\" là người thật, không phải vật được gọi như người.",
-        "\"Em mơ làm gió mát\" là bạn nhỏ ước mơ được làm gió, không phải gió được tả như người.",
-        "Vì vậy đoạn thơ không có hình ảnh nhân hóa."]),
+       ["Không", "Có"], "Có",
+       ["Nhân hóa là gán cho vật đặc điểm, hoạt động hoặc tình cảm của người.",
+        "Sự vật được nhân hóa là \"gió mát\". Từ thể hiện là động từ \"xua\" trong câu \"Xua bao nỗi nhọc nhằn\".",
+        "Gió thật chỉ thổi cho mát. Ở đây gió lại biết \"xua\" đi nỗi mệt nhọc của bác nông dân, chú công nhân, giống như một người biết quan tâm, chia sẻ.",
+        "Vì vậy đoạn thơ CÓ hình ảnh nhân hóa. Nhân hóa làm ngọn gió sinh động, gần gũi và cho thấy bạn nhỏ yêu thương người lao động.",
+        "Chú ý: \"bác nông dân\", \"chú công nhân\" là người thật, nên không phải là nhân hóa. Phải tìm VẬT được tả như người."]),
     mc("Câu 9. Chọn nhận xét đúng về từ \"dò\" trong khổ thơ sau:\n"
        "\"Thuyền ta lái gió với buồm trăng\nLướt giữa mây cao với biển bằng,\nRa đậu dặm xa dò bụng biển,\nDàn đan thế trận lưới vây giăng.\" (Huy Cận)",
        ["Là từ được dùng để so sánh \"thuyền\" với \"biển\".", "Từ trên là động từ.", "Từ trên là tính từ.", "Từ trên là danh từ."],
