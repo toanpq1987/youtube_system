@@ -1,5 +1,5 @@
 {
- "version": "20261208212509",
+ "version": "20261208212816",
  "subjects": [
   {
    "id": "english",
@@ -475,20 +475,20 @@
     {
      "id": "violympic_tv_1",
      "title": "Violympic Tiếng Việt lớp 4 · Đề thật vòng cấp Trường",
-     "subtitle": "Đề thật vòng trước, để tham khảo · 26 câu (câu 21 là bài đọc có 5 câu hỏi nhỏ) · 30 phút",
+     "subtitle": "Đề thật vòng trước, để tham khảo · 30 câu (câu 21-25 hỏi về bài đọc) · 30 phút",
      "minutes": 30,
      "group": "Đề thật các vòng trước (tham khảo)",
      "file": "content/violympic_tv/de/violympic_tv_1.json",
-     "points": 260
+     "points": 300
     },
     {
      "id": "violympic_tv_2",
      "title": "Violympic Tiếng Việt lớp 4 · Đề số 2 (08/12/2026)",
-     "subtitle": "Đề thật để tham khảo · 25 câu (câu 21 là bài đọc có 5 câu hỏi nhỏ) · 30 phút",
+     "subtitle": "Đề thật để tham khảo · 29 câu (câu 21-25 hỏi về bài đọc) · 30 phút",
      "minutes": 30,
      "group": "Đề thật các vòng trước (tham khảo)",
      "file": "content/violympic_tv/de/violympic_tv_2.json",
-     "points": 250
+     "points": 290
     }
    ],
    "phieu": [],

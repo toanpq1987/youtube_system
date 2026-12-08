@@ -3,7 +3,7 @@
 
     python baitap/make_de_violympic_tv_2.py   -> baitap/de_violympic_tv_2.json
 
-File Word là 30 ảnh chụp màn hình, gồm 25 câu (thiếu 5 câu của đề 30 câu).
+File Word là 30 ảnh chụp màn hình, gồm 29 câu (24 câu + 5 câu hỏi bài đọc); file thiếu 1 câu của đề 30 câu.
 Câu bài đọc "Ngôi nhà trong cỏ" có 5 câu hỏi nhỏ. Làm theo kiểu Violympic: từng câu một.
 Câu fill: [đề có {}, đáp án đúng, lời giải, (lựa chọn), (hình), ('multi' | 'drag')].
 """
@@ -202,10 +202,10 @@ PASSAGE = [
 ]
 
 S3 = [
-    mc("Câu 21a. Tiếng hát mà các bạn nghe thấy là của ai?", ["Nhái bén", "Chuồn chuồn", "Cào cào", "Dế than"], "Dế than",
+    mc("Câu 21. Tiếng hát mà các bạn nghe thấy là của ai?", ["Nhái bén", "Chuồn chuồn", "Cào cào", "Dế than"], "Dế than",
        ["Bài đọc kể: \"dế than đang xây nhà. Chốc chốc cậu dừng lại, cất tiếng hát say sưa\".",
         "Cào cào, nhái bén đều nói không phải mình hát. Vậy người hát là dế than."]),
-    mc("Câu 21b. Trong câu chuyện, dế than có những \"vẻ đẹp\" riêng nào?",
+    mc("Câu 22. Trong câu chuyện, dế than có những \"vẻ đẹp\" riêng nào?",
        ["Vừa có tài năng âm nhạc (hát hay), vừa chăm chỉ lao động (đào đất, xây nhà).",
         "Vừa chăm chỉ lao động (đào đất, xây nhà), vừa nhanh nhẹn, giỏi di chuyển trong tự nhiên.",
         "Vừa có tài năng âm nhạc (hát hay), vừa có tài lãnh đạo, biết tổ chức và phân công công việc cho các bạn."],
@@ -213,7 +213,7 @@ S3 = [
        ["Các bạn khen dế than \"hát hay\", là \"tài năng âm nhạc\".",
         "Dế than lại đang \"xây nhà\", là \"thợ đào đất\": chăm chỉ lao động.",
         "Bài không nói dế than nhanh nhẹn hay biết lãnh đạo."]),
-    mc("Câu 21c. Lời đáp \"Ôi, tớ chỉ là thợ đào đất thôi\" cho thấy dế than là người như thế nào?",
+    mc("Câu 23. Lời đáp \"Ôi, tớ chỉ là thợ đào đất thôi\" cho thấy dế than là người như thế nào?",
        ["Dế than rụt rè, chỉ muốn luyện tập để giọng hát hay hơn.",
         "Dế than khiêm tốn, không khoe khoang về tài ca hát của mình.",
         "Dế than sợ rằng nếu nhận mình hát hay, các bạn sẽ ghen tị và không muốn kết bạn nữa.",
@@ -221,14 +221,14 @@ S3 = [
        "Dế than khiêm tốn, không khoe khoang về tài ca hát của mình.",
        ["Được khen hát hay, dế than \"ngượng ngùng\" và chỉ nhận mình là thợ đào đất.",
         "Không nhận lời khen, không khoe tài: đó là khiêm tốn."]),
-    mc("Câu 21d. Vì sao nhái bén gọi dế than là người \"hát hay, làm giỏi\"?",
+    mc("Câu 24. Vì sao nhái bén gọi dế than là người \"hát hay, làm giỏi\"?",
        ["Vì dế than vừa có tài ca hát vừa chăm chỉ xây nhà.", "Vì dế than đã xây nhà giúp tất cả các con vật.",
         "Vì dế than có thể làm mọi việc giỏi hơn các bạn.", "Vì dế than thường xuyên biểu diễn cho khu rừng."],
        "Vì dế than vừa có tài ca hát vừa chăm chỉ xây nhà.",
        ["\"Hát hay\": dế than hát say sưa, các bạn vỗ tay khen.",
         "\"Làm giỏi\": dế than đang tự xây nhà, là thợ đào đất.",
         "Bài không nói dế than xây nhà cho các con vật khác, mà các bạn giúp dế than dựng nhà."]),
-    mc("Câu 21e. Qua câu chuyện, em hiểu \"mỗi người một vẻ\" được thể hiện như thế nào giữa các nhân vật (cào cào, nhái bén, chuồn chuồn, dế than)?",
+    mc("Câu 25. Qua câu chuyện, em hiểu \"mỗi người một vẻ\" được thể hiện như thế nào giữa các nhân vật (cào cào, nhái bén, chuồn chuồn, dế than)?",
        ["Mỗi nhân vật có một khả năng và nét đáng quý riêng: dế than hát hay, làm giỏi; cào cào và chuồn chuồn biết trân trọng tài năng; nhái bén thân thiện, nhiệt tình giúp đỡ bạn.",
         "\"Mỗi người một vẻ\" trong câu chuyện có nghĩa là mỗi nhân vật sống độc lập, tự lo cho bản thân mình mà không cần quan tâm hay giúp đỡ lẫn nhau.",
         "Mỗi nhân vật đều có tài năng như nhau, chỉ khác nhau ở hình dáng bên ngoài; chính sự khác biệt về hình dáng đã giúp các bạn dễ dàng nhận ra nhau trong khu vườn."],
@@ -239,25 +239,25 @@ S3 = [
 ]
 
 S4 = [
-    mc("Câu 22. Từ \"tá\" trong câu sau thuộc nhóm từ loại nào?\nBố mua cho Lan một tá lọ màu mới.",
+    mc("Câu 26. Từ \"tá\" trong câu sau thuộc nhóm từ loại nào?\nBố mua cho Lan một tá lọ màu mới.",
        ["Tính từ", "Động từ", "Danh từ"], "Danh từ",
        ["\"Tá\" là một đơn vị đếm: một tá = 12 cái.",
         "Từ chỉ đơn vị (cái, con, chiếc, tá, chục...) thuộc nhóm danh từ."],
        img("lan_ve")),
-    mc("Câu 23. Chọn đáp án chứa từ không hợp nghĩa trong câu và từ thay thế phù hợp.\nHè năm nay, bố mẹ đưa em đi thăm tổ quốc Cam-pu-chia.",
+    mc("Câu 27. Chọn đáp án chứa từ không hợp nghĩa trong câu và từ thay thế phù hợp.\nHè năm nay, bố mẹ đưa em đi thăm tổ quốc Cam-pu-chia.",
        ["tổ quốc → quê hương", "tổ quốc → đất nước", "thăm → đi chơi", "đưa em đi → dẫn em đi"], "tổ quốc → đất nước",
        ["\"Tổ quốc\" là đất nước của chính mình (Tổ quốc Việt Nam). Cam-pu-chia không phải Tổ quốc của em.",
         "Khi nói về nước khác, ta dùng \"đất nước\": đi thăm đất nước Cam-pu-chia.",
         "\"Quê hương\" là nơi mình sinh ra, cũng không hợp."],
        img("campuchia")),
-    fill("Câu 24. Điền vào ô trống từ được dùng để nhân hóa sự vật theo cách dùng từ ngữ chỉ hoạt động, đặc điểm của người để kể, tả về vật trong câu sau:\n"
+    fill("Câu 28. Điền vào ô trống từ được dùng để nhân hóa sự vật theo cách dùng từ ngữ chỉ hoạt động, đặc điểm của người để kể, tả về vật trong câu sau:\n"
          "Mới sáng qua, bụi hồng còn e ấp như cô thiếu nữ, vậy mà sáng nay, nó đã nở bung.",
          ["e ấp"],
          ["\"E ấp\" là dáng vẻ ngại ngùng, rụt rè của người con gái.",
           "Câu dùng \"e ấp\" để tả bụi hồng còn đang khép nụ, như một cô gái. Đó là từ nhân hóa.",
           "\"Nở bung\" là hoạt động thật của hoa, không phải nhân hóa."],
          img("hoahong")),
-    drag("Câu 25. Kéo câu tục ngữ hoặc thành ngữ phù hợp với chỗ trống để hoàn thành câu sau:\n"
+    drag("Câu 29. Kéo câu tục ngữ hoặc thành ngữ phù hợp với chỗ trống để hoàn thành câu sau:\n"
          "Dù gia đình còn khó khăn, Bình vẫn sống ngay thẳng vì ghi nhớ lời dạy [[1]].",
          ["gần mực thì đen, gần đèn thì sáng", "có công mài sắt, có ngày nên kim", "đói cho sạch, rách cho thơm", "há miệng chờ sung"],
          ["đói cho sạch, rách cho thơm"],
@@ -280,14 +280,14 @@ def sec(i, title, vi, items, pts=10, passage=None):
 exam = {
     "pageTitle": "Violympic Tieng Viet lop 4 - De so 2 - An Chi",
     "heading": "Violympic Tiếng Việt lớp 4 · Đề số 2 (08/12/2026) · An Chi",
-    "subtitle": "Đề thật để tham khảo · 25 câu (câu 21 là bài đọc có 5 câu hỏi nhỏ) · 30 phút",
+    "subtitle": "Đề thật để tham khảo · 29 câu (câu 21-25 hỏi về bài đọc) · 30 phút",
     "key": "anchi_violympic_tv_2_v1",
     "minutes": 30,
     "mode": "oneByOne",
     "grade": 4,
     "tips": {"title": "Lưu ý về đề này", "collapsed": True, "html": [
-        "<div class='rule'>Đề từ file \"TV 4 ngay 8.12.26\". File gốc có 25 câu (thiếu 5 câu của đề 30 câu). "
-        "Câu 21 là bài đọc \"Ngôi nhà trong cỏ\" có 5 câu hỏi nhỏ, mỗi câu nhỏ 2 điểm.</div>",
+        "<div class='rule'>Đề từ file \"TV 4 ngay 8.12.26\". File gốc có 29 câu, mỗi câu 10 điểm (thiếu 1 câu của đề 30 câu). "
+        "Câu 21-25 là 5 câu hỏi về bài đọc \"Ngôi nhà trong cỏ\".</div>",
         "<div class='rule'>Câu kéo thả: kéo thẻ vào ô trống, hoặc chạm vào thẻ rồi chạm vào ô; chạm vào thẻ đã đặt để lấy ra. "
         "Câu chọn nhiều đáp án: phải chọn đủ tất cả ô đúng và không chọn ô sai thì mới được điểm.</div>",
         "<div class='rule'><b>Mẹo:</b> Từ chỉ đơn vị (tá, chục, cái, con) là danh từ. \"Niềm vui\" là danh từ nhưng \"niềm nở\" là tính từ. "
@@ -296,8 +296,8 @@ exam = {
     "sections": [
         sec(1, "Màu sắc, sắp xếp đoạn văn, từ loại", "Câu 1-10", S1),
         sec(2, "Từ loại, nhân hóa, viết hoa, ghép chữ", "Câu 11-20", S2),
-        sec(3, "Đọc hiểu: Ngôi nhà trong cỏ", "Câu 21 (5 câu hỏi nhỏ, mỗi câu 2 điểm)", S3, pts=2, passage=PASSAGE),
-        sec(4, "Từ loại, dùng từ, tục ngữ", "Câu 22-25", S4),
+        sec(3, "Đọc hiểu: Ngôi nhà trong cỏ", "Câu 21-25 (5 câu hỏi về bài đọc)", S3, pts=10, passage=PASSAGE),
+        sec(4, "Từ loại, dùng từ, tục ngữ", "Câu 26-29", S4),
     ],
 }
 

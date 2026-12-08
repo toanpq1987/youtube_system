@@ -3,8 +3,7 @@
 
     python baitap/make_de_violympic_tv_1.py   -> baitap/de_violympic_tv_1.json
 
-File Word là 30 ảnh chụp màn hình, gồm 26 câu (thiếu 4 câu của đề 30 câu).
-Câu 21 là bài đọc "Những chiếc áo ấm" có 5 câu hỏi nhỏ.
+File Word là 30 ảnh chụp màn hình, đủ 30 câu. Câu 21-25 là 5 câu hỏi về bài đọc "Những chiếc áo ấm".
 Làm theo kiểu Violympic: từng câu một (mode "oneByOne").
 Câu fill: [đề có {}, đáp án đúng, lời giải, (lựa chọn), (hình), ('multi' nếu chọn nhiều ô)].
 Câu chọn nhiều ô: đáp án là các ô đúng nối bằng " | " theo thứ tự trong danh sách lựa chọn.
@@ -207,16 +206,16 @@ PASSAGE = [
 ]
 
 S3 = [
-    mc("Câu 21a. Nhân vật nào là người khởi xướng việc may áo ấm cho muôn loài trong câu chuyện?",
+    mc("Câu 21. Nhân vật nào là người khởi xướng việc may áo ấm cho muôn loài trong câu chuyện?",
        ["Bọ ngựa", "Tằm", "Nhím", "Thỏ"], "Nhím",
        ["\"Khởi xướng\" là người nghĩ ra và rủ mọi người cùng làm.",
         "Trong bài, nhím nói \"Phải may thành áo mới được\" rồi đi tìm tằm, bọ ngựa, ốc sên, chim ổ dộc. Vậy người khởi xướng là nhím."]),
-    mc("Câu 21b. Chọn từ ngữ phù hợp điền vào chỗ trống: \"Qua bài đọc, ta có thể thấy rằng mỗi nhân vật đều có ... riêng. "
+    mc("Câu 22. Chọn từ ngữ phù hợp điền vào chỗ trống: \"Qua bài đọc, ta có thể thấy rằng mỗi nhân vật đều có ... riêng. "
        "Tuy khả năng của mỗi bạn khác nhau nhưng ai cũng tài năng và đóng góp cho công việc chung.\"",
        ["ngoại hình", "số phận", "thế mạnh"], "thế mạnh",
        ["Mỗi bạn giỏi một việc: tằm có tơ, bọ ngựa có kiếm cắt, ốc sên kẻ vạch, chim ổ dộc khâu vá.",
         "Điều riêng mà mỗi bạn làm giỏi gọi là \"thế mạnh\"."]),
-    mc("Câu 21c. Sự khác biệt về khả năng giữa các nhân vật đã giúp ích như thế nào trong việc may những chiếc áo ấm?",
+    mc("Câu 23. Sự khác biệt về khả năng giữa các nhân vật đã giúp ích như thế nào trong việc may những chiếc áo ấm?",
        ["Sự khác biệt không có vai trò gì quan trọng, vì việc may áo ấm chủ yếu do một mình nhím thực hiện.",
         "Sự khác biệt giúp mỗi nhân vật đảm nhận đúng phần việc phù hợp với khả năng của mình, nhờ đó công việc chung được hoàn thành.",
         "Sự khác biệt khiến các nhân vật khó hợp tác với nhau, phải mất nhiều thời gian mới hoàn thành công việc.",
@@ -224,7 +223,7 @@ S3 = [
        "Sự khác biệt giúp mỗi nhân vật đảm nhận đúng phần việc phù hợp với khả năng của mình, nhờ đó công việc chung được hoàn thành.",
        ["Đoạn cuối: thỏ trải vải, ốc sên kẻ vạch, bọ ngựa cắt, tằm xe chỉ, nhím dùi lỗ, chim ổ dộc may. Mỗi bạn một việc hợp với mình.",
         "Nhờ vậy cả rừng có áo ấm. Chọn đáp án nói mỗi bạn làm đúng phần việc hợp khả năng."]),
-    mc("Câu 21d. Nếu chỉ có một mình nhím, liệu chiếc áo ấm có thể hoàn thành được không? Vì sao?",
+    mc("Câu 24. Nếu chỉ có một mình nhím, liệu chiếc áo ấm có thể hoàn thành được không? Vì sao?",
        ["Có, vì nhím là người đa tài, có khả năng làm được nhiều việc cùng một lúc.",
         "Không, vì nhím tuy có đủ dụng cụ nhưng lại chưa biết cách thực hiện bất cứ công đoạn nào của việc may áo.",
         "Có, vì nhím là người khởi xướng và điều phối may vá, sự tham gia của các nhân vật khác chỉ mang tính hỗ trợ, đẩy nhanh tiến độ công việc.",
@@ -233,7 +232,7 @@ S3 = [
        ["Nhím có kim nhưng không có chỉ, phải nhờ tằm. Nhím không cắt vải, không kẻ vạch, không luồn kim giỏi.",
         "Nhím chỉ làm được việc chấp vải, dùi lỗ. Vậy một mình nhím không may xong áo.",
         "Đáp án \"nhím chưa biết làm công đoạn nào\" sai, vì nhím vẫn chấp vải, dùi lỗ được."]),
-    mc("Câu 21e. Từ câu chuyện, em rút ra bài học gì cho bản thân?",
+    mc("Câu 25. Từ câu chuyện, em rút ra bài học gì cho bản thân?",
        ["Cần cố gắng rèn luyện thật nhiều kỹ năng để có thể tự mình làm được mọi việc, không phụ thuộc vào ai.",
         "Nên để người giỏi nhất đảm nhận phần việc quan trọng nhất, những người còn lại chỉ cần hỗ trợ.",
         "Cần biết trân trọng khả năng riêng của bản thân và người khác, chủ động hợp tác để cùng nhau hoàn thành công việc chung.",
@@ -244,7 +243,7 @@ S3 = [
 ]
 
 S4 = [
-    multi("Câu 22. Chọn tất cả câu văn dùng thành ngữ hoặc tục ngữ KHÔNG đúng ngữ cảnh.",
+    multi("Câu 26. Chọn tất cả câu văn dùng thành ngữ hoặc tục ngữ KHÔNG đúng ngữ cảnh.",
           ["Vì muốn tiết kiệm tiền, Nam thường đứng núi này trông núi nọ.",
            "Thấy bạn gặp khó khăn, Minh sẵn lòng giúp đỡ vì nhớ lời mẹ dạy: lá lành đùm lá rách.",
            "Lan luôn giữ lời hứa vì em biết đi một ngày đàng, học một sàng khôn.",
@@ -256,13 +255,13 @@ S4 = [
            "\"Đi một ngày đàng, học một sàng khôn\" là đi nhiều nơi thì học được nhiều điều. Không liên quan đến giữ lời hứa → dùng sai.",
            "\"Thua keo này, bày keo khác\" là thất bại thì tìm cách làm lại, không bỏ cuộc → hợp với việc kiên trì giải toán.",
            "Vậy chọn 2 câu: câu của Nam và câu của Lan."]),
-    fill("Câu 23. Cho các từ: đã, đang, sẽ. Điền từ phù hợp nhất vào chỗ trống:\n"
+    fill("Câu 27. Cho các từ: đã, đang, sẽ. Điền từ phù hợp nhất vào chỗ trống:\n"
          "Chiều qua, Minh cùng bố trồng một cây xoài trước sân. Hai bố con ___ tưới nước cho cây ngay sau khi trồng.",
          ["đã"],
          ["\"Chiều qua\" là thời gian đã qua, việc tưới nước xảy ra trong quá khứ.",
           "\"Đã\" chỉ việc xảy ra rồi, \"đang\" là đang xảy ra, \"sẽ\" là chưa xảy ra. Chọn \"đã\"."],
          img("tuoicay")),
-    drag("Câu 24. Kéo từ chỉ mức độ màu sắc phù hợp vào ô trống để hoàn thành đoạn văn.\n"
+    drag("Câu 28. Kéo từ chỉ mức độ màu sắc phù hợp vào ô trống để hoàn thành đoạn văn.\n"
          "Mùa xuân, bầu trời [[1]] soi bóng xuống mặt hồ trong veo. Ven hồ, những chồi non vừa nhú [[2]] đang vươn mình đón nắng. "
          "Dưới chân hàng cây, thảm cỏ mọc dày, mượt mà, phủ một màu [[3]] trải dài như tấm nhung êm ái.",
          ["xanh non", "trong xanh", "xanh mượt"], ["trong xanh", "xanh non", "xanh mượt"],
@@ -270,13 +269,13 @@ S4 = [
           "Chồi cây vừa mới nhú: màu xanh của lá non, \"xanh non\".",
           "Thảm cỏ mượt mà như tấm nhung: \"xanh mượt\"."],
          img("canhxuan")),
-    drag("Câu 25. Em hãy kéo thả để sắp xếp các từ ngữ sau thành câu tục ngữ hoàn chỉnh.\n[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]",
+    drag("Câu 29. Em hãy kéo thả để sắp xếp các từ ngữ sau thành câu tục ngữ hoàn chỉnh.\n[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]",
          ["ba đời.", "giàu", "không ai", "khó", "ba họ,", "Không ai"],
          ["Không ai", "giàu", "ba họ,", "không ai", "khó", "ba đời."],
          ["\"Không ai\" viết hoa nên đứng đầu câu. \"ba đời.\" có dấu chấm nên đứng cuối câu. \"ba họ,\" có dấu phẩy nên đứng giữa câu.",
           "Ghép: Không ai giàu ba họ, không ai khó ba đời.",
           "Nghĩa: giàu hay nghèo đều không mãi mãi, ai chăm chỉ cố gắng thì sẽ đổi đời."]),
-    drag("Câu 26. Kéo câu phù hợp vào chỗ trống để hoàn thành đoạn mở bài sau:\n"
+    drag("Câu 30. Kéo câu phù hợp vào chỗ trống để hoàn thành đoạn mở bài sau:\n"
        "Tuần vừa qua, em đã có một trải nghiệm thật đáng nhớ khi được bố mẹ đưa đến tham dự chương trình \"Dạo chợ xưa nghe chuyện Xẩm\" "
        "tại Văn Miếu – Quốc Tử Giám. [[1]] Đây là một chuyến đi thú vị, giúp em hiểu thêm về những nét đẹp trong văn hóa truyền thống của dân tộc.",
        ["Ngay từ khi bước qua cánh cổng cổ kính của một ngôi làng cổ ở ngoại thành Hà Nội, em đã vô cùng thích thú trước khung cảnh thanh bình với cây đa cổ thụ, giếng nước và những mái nhà rêu phong.",
@@ -302,14 +301,14 @@ def sec(i, title, vi, items, pts=10, passage=None):
 exam = {
     "pageTitle": "Violympic Tieng Viet lop 4 - Vong cap Truong - An Chi",
     "heading": "Violympic Tiếng Việt lớp 4 · Đề thật vòng cấp Trường · An Chi",
-    "subtitle": "Đề thật vòng trước, để tham khảo · 26 câu (câu 21 là bài đọc có 5 câu hỏi nhỏ) · 30 phút",
+    "subtitle": "Đề thật vòng trước, để tham khảo · 30 câu (câu 21-25 hỏi về bài đọc) · 30 phút",
     "key": "anchi_violympic_tv_1_v2",
     "minutes": 30,
     "mode": "oneByOne",
     "grade": 4,
     "tips": {"title": "Lưu ý về đề này", "collapsed": True, "html": [
         "<div class='rule'>Đây là đề thật Violympic Tiếng Việt lớp 4 vòng cấp Trường, chụp lại từ bài làm của một bạn khác. "
-        "File gốc có 26 câu (thiếu 4 câu của đề 30 câu). Câu 21 là bài đọc \"Những chiếc áo ấm\" có 5 câu hỏi nhỏ, mỗi câu nhỏ 2 điểm.</div>",
+        "Đề có đủ 30 câu, mỗi câu 10 điểm. Câu 21-25 là 5 câu hỏi về bài đọc \"Những chiếc áo ấm\".</div>",
         "<div class='rule'>Câu kéo thả: kéo thẻ vào ô trống, hoặc chạm vào thẻ rồi chạm vào ô; chạm vào thẻ đã đặt để lấy ra. "
         "Câu chọn nhiều đáp án: phải chọn đủ tất cả ô đúng và không chọn ô sai thì mới được điểm.</div>",
         "<div class='rule'><b>Mẹo:</b> Động từ thêm được \"hãy\" phía trước (hãy quét). Tính từ thêm được \"rất\" phía trước (rất gọn gàng). "
@@ -319,8 +318,8 @@ exam = {
     "sections": [
         sec(1, "Từ loại, nhân hóa, viết hoa", "Câu 1-10", S1),
         sec(2, "Dùng từ, câu chủ đề, đoạn văn", "Câu 11-20", S2),
-        sec(3, "Đọc hiểu: Những chiếc áo ấm", "Câu 21 (5 câu hỏi nhỏ, mỗi câu 2 điểm)", S3, pts=2, passage=PASSAGE),
-        sec(4, "Thành ngữ, tục ngữ, viết mở bài", "Câu 22-26", S4),
+        sec(3, "Đọc hiểu: Những chiếc áo ấm", "Câu 21-25 (5 câu hỏi về bài đọc)", S3, pts=10, passage=PASSAGE),
+        sec(4, "Thành ngữ, tục ngữ, viết mở bài", "Câu 26-30", S4),
     ],
 }
 
