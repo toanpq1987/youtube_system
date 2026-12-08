@@ -6,7 +6,7 @@
 
 import { stepsHtml } from './content-view.js';
 const esc = s => String(s ?? '').replace(/[&<>"]/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' }[c]));
-export const norm = s => (s || '').toLowerCase().replace(/[’‘`]/g, "'").replace(/[−–]/g, '-').replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' ').trim();
+export const norm = s => (s || '').normalize('NFC').toLowerCase().replace(/[’‘`]/g, "'").replace(/[−–]/g, '-').replace(/\s*\/\s*/g, '/').replace(/\s+/g, ' ').trim();
 const normSent = s => norm(s).replace(/[.!?]+$/, '').trim();
 export const maxOf = sec => sec.type === 'writing' ? sec.ideas.length + 6 : (sec.type === 'para' ? sec.answers.length : sec.items.length) * sec.pts;
 const countWords = t => (t.trim() ? t.trim().split(/\s+/).length : 0);
@@ -49,6 +49,7 @@ export function mountExam(root, exam, opts = {}) {
   SECTIONS.forEach((sec, si) => {
     const no = si + 1;
     let body = `<p class="en">${esc(sec.en)}</p><p class="vi">${esc(sec.viHint)}</p>`;
+    if (sec.passage) body += `<div class="passage">${sec.passage.map(l => `<p>${esc(l)}</p>`).join('')}</div>`;
     if (sec.ex) body += `<div class="example">${sec.ex.map(l => `<div class="ln">${l}</div>`).join('')}</div>`;
     if (sec.pics) body += `<div class="pics${sec.picsSmall ? ' small' : ''}">${sec.pics.map(p => `<figure${p.wide ? ' class="wide"' : ''}>${p.svg ? p.svg : `<div class="pe">${p.emoji}</div>`}<figcaption>${p.cap || ''}</figcaption></figure>`).join('')}</div>`;
     if (sec.bank) body += `<div class="bank">${sec.bank.map(w => `<span>${esc(w)}</span>`).join('')}</div>`;
@@ -65,7 +66,9 @@ export function mountExam(root, exam, opts = {}) {
         const btns = opt ? `<div class="obtns">${it[3].map(o => `<button type="button" class="obtn" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>` : '';
         // Phần tử thứ 5 (nếu có) là hình vẽ SVG của câu (nội dung do mình soạn, không phải người dùng nhập).
         const pic = typeof it[4] === 'string' && it[4] ? `<div class="qpic">${it[4]}</div>` : '';
-        body += `<div class="q" id="q${sec.id}_${i}"><span class="n">${i + 1}.</span>${esc(it[0]).replace('{}', inp)}${pic}${btns}<div class="fb"></div></div>`;
+        // Phần tử thứ 6 = 'multi': chọn nhiều ô; đáp án là các ô đúng nối bằng ' | ' theo thứ tự trong danh sách.
+        const multi = it[5] === 'multi';
+        body += `<div class="q" id="q${sec.id}_${i}"${multi ? ' data-multi="1"' : ''}><span class="n">${i + 1}.</span>${esc(it[0]).replace(/\n/g, '<br>').replace('{}', inp)}${multi ? '<div class="obo-multi">Chọn tất cả đáp án đúng (có thể chọn nhiều ô).</div>' : ''}${pic}${btns}<div class="fb"></div></div>`;
       });
     } else if (sec.type === 'choice') {
       sec.items.forEach((it, i) => {
@@ -166,22 +169,40 @@ export function mountExam(root, exam, opts = {}) {
     el.appendChild(d);
   }
 
+  // Câu có ô lựa chọn chấm đúng từng chữ (phân biệt chữ hoa, thường: có đề hỏi cách viết hoa); câu gõ thì chấm như cũ.
+  const SEP = ' | ';
+  const picked = v => (v || '').split(SEP).filter(Boolean);
+  function fillOk(it, raw) {
+    if (Array.isArray(it[3]) && it[3].length) return it[1].includes((raw || '').trim());
+    return it[1].map(norm).includes(norm(raw));
+  }
+  const shownAns = it => String(it[1][0]).split(SEP).join('; ');
   // Câu có ô lựa chọn: tô xanh ô đúng, tô đỏ ô con chọn sai.
   function paintOpts(q, it, raw) {
     if (!Array.isArray(it[3])) return;
-    const good = it[1].map(norm);
+    const multi = it[5] === 'multi';
+    const good = multi ? picked(it[1][0]) : it[1], mine = multi ? picked(raw) : [raw];
     q.querySelectorAll('.obtn').forEach(b => {
-      b.classList.toggle('right', good.includes(norm(b.dataset.v)));
-      b.classList.toggle('wrong', b.dataset.v === raw && !good.includes(norm(raw)));
+      b.classList.toggle('right', good.includes(b.dataset.v));
+      b.classList.toggle('wrong', mine.includes(b.dataset.v) && !good.includes(b.dataset.v));
     });
   }
   function syncOpts() {
-    $$('.q').forEach(q => { const inp = q.querySelector('input.obo-hidden'); if (!inp) return; q.querySelectorAll('.obtn').forEach(b => b.classList.toggle('sel', b.dataset.v === inp.value)); });
+    $$('.q').forEach(q => {
+      const inp = q.querySelector('input.obo-hidden'); if (!inp) return;
+      const m = q.dataset.multi ? picked(inp.value) : [inp.value];
+      q.querySelectorAll('.obtn').forEach(b => b.classList.toggle('sel', m.includes(b.dataset.v)));
+    });
   }
   root.addEventListener('click', e => {
     const b = e.target.closest('.obtn'); if (!b || b.disabled || submitted) return;
     const q = b.closest('.q'), inp = q.querySelector('input.obo-hidden');
-    inp.value = b.dataset.v; syncOpts(); changed(); oboReady();
+    if (q.dataset.multi) {
+      const on = new Set(picked(inp.value));
+      if (on.has(b.dataset.v)) on.delete(b.dataset.v); else on.add(b.dataset.v);
+      inp.value = [...q.querySelectorAll('.obtn')].map(x => x.dataset.v).filter(v => on.has(v)).join(SEP);
+    } else inp.value = b.dataset.v;
+    syncOpts(); changed(); oboReady();
   });
 
   function grade() {
@@ -207,8 +228,8 @@ export function mountExam(root, exam, opts = {}) {
         sec._draw(); $('#fbm' + sec.id).innerHTML = bad.length ? `<p style="color:var(--bad)">Nối đúng là: ${esc(bad.join(' · '))} (nét đứt xanh là đáp án)</p>` : `<p style="color:var(--ok)">Đúng hết rồi!</p>`;
       } else if (sec.type === 'fill') {
         sec.items.forEach((it, i) => {
-          const raw = $('#a' + sec.id + '_' + i).value; const ok = it[1].map(norm).includes(norm(raw));
-          if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${it[1][0]}`); showSol($('#q' + sec.id + '_' + i), it[2], ok);
+          const raw = $('#a' + sec.id + '_' + i).value; const ok = fillOk(it, raw);
+          if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${shownAns(it)}`); showSol($('#q' + sec.id + '_' + i), it[2], ok);
           paintOpts($('#q' + sec.id + '_' + i), it, raw);
           rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: it[0], given: raw, expected: it[1][0] });
         });
@@ -391,7 +412,7 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
   function oboMark(k) {
     const q = QS[k], ok = res[k];
     q.el.querySelectorAll('input,button.obtn').forEach(e => { e.disabled = true; });
-    mark(q.el, ok, ok ? 'Đúng rồi đó! 🎉' : `Chưa đúng. Đáp án đúng: ${q.it[1][0]}`);
+    mark(q.el, ok, ok ? 'Đúng rồi đó! 🎉' : `Chưa đúng. Đáp án đúng: ${shownAns(q.it)}`);
     paintOpts(q.el, q.it, oboAnswer(q));
   }
   function oboShow(k) {
@@ -406,7 +427,7 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
     if (submitted || !QS[cur]) return;
     if (res[cur] !== undefined) return oboNext();
     const q = QS[cur]; if (!oboAnswer(q)) return;
-    res[cur] = q.it[1].map(norm).includes(norm(oboAnswer(q)));
+    res[cur] = fillOk(q.it, oboAnswer(q));
     oboMark(cur); oboCount(); oboBtn(); changed();
     const k = cur; if (res[k]) nextT = setTimeout(() => { if (cur === k && !submitted) oboNext(); }, 1200);
   }

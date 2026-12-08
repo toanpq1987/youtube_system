@@ -54,6 +54,9 @@ SUBJECTS = [
     {"id": "violympic", "name": "Violympic Toán TA", "icon": "medal", "color": "pink",
      "exams": [(f"violympic_{i}", "Đề con đã thi thử (dựng lại từ video)") for i in (1, 2)],
      "phieu": []},
+    {"id": "violympic_tv", "name": "Violympic Tiếng Việt", "icon": "book-2", "color": "green",
+     "exams": [("violympic_tv_1", "Đề thật các vòng trước (tham khảo)")],
+     "phieu": []},
 ]
 
 # Từ khóa cho kỹ năng "auto" (môn Science). Câu nào không khớp thì dùng kỹ năng mặc định của phần (nếu có).

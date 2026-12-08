@@ -264,3 +264,9 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .obo-cnt .c-ok{color:var(--ok);margin-left:6px} .obo-cnt .c-bad{color:var(--bad);margin-left:4px}
 .exam.obo-run .q.ok .fb,.exam.obo-run .q.bad .fb{font-size:18px;font-weight:700}
 .qpic{margin:10px 0}.qpic svg{max-width:260px;height:auto;display:block}
+
+.passage{background:#fffdf5;border:1px solid #eadfb8;border-radius:10px;padding:12px 16px;margin:8px 0 12px;line-height:1.6;max-height:380px;overflow:auto}
+.passage p{margin:4px 0}
+.passage p:first-child{text-align:center;font-weight:700}
+.obo-multi{font-size:14px;font-style:italic;color:#666;margin:6px 0}
+.qpic img{max-width:320px;width:100%;height:auto;display:block;border-radius:8px}

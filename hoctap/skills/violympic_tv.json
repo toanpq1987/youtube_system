@@ -1,0 +1,22 @@
+{
+ "defs": {
+  "tv.tuloai": {"name": "Từ loại: danh từ, động từ, tính từ"},
+  "tv.nhanhoa": {"name": "Biện pháp nhân hóa"},
+  "tv.viethoa": {"name": "Viết hoa tên cơ quan, tổ chức"},
+  "tv.dungtu": {"name": "Dùng từ đúng nghĩa, từ chỉ màu sắc"},
+  "tv.doanvan": {"name": "Câu chủ đề, sắp xếp đoạn văn, mở bài"},
+  "tv.thanhngu": {"name": "Thành ngữ, tục ngữ"},
+  "tv.ghepchu": {"name": "Ghép chữ cái thành từ"},
+  "tv.doc": {"name": "Đọc hiểu bài văn"}
+ },
+ "map": {
+  "violympic_tv_1": {
+   "1": {"default": ["tv.tuloai"], "items": {"0": ["tv.dungtu"], "1": ["tv.viethoa"], "2": ["tv.tuloai", "tv.nhanhoa"], "3": ["tv.nhanhoa"],
+         "6": ["tv.tuloai", "tv.nhanhoa"], "7": ["tv.nhanhoa"], "9": ["tv.viethoa"]}},
+   "2": {"default": ["tv.doanvan"], "items": {"1": ["tv.dungtu"], "2": ["tv.dungtu"], "3": ["tv.ghepchu"], "6": ["tv.ghepchu", "tv.thanhngu"],
+         "7": ["tv.tuloai"], "8": ["tv.nhanhoa"], "9": ["tv.nhanhoa"]}},
+   "3": {"default": ["tv.doc"]},
+   "4": {"default": ["tv.thanhngu"], "items": {"1": ["tv.tuloai"], "2": ["tv.dungtu"], "4": ["tv.doanvan"]}}
+  }
+ }
+}

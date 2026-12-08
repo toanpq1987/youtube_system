@@ -1,5 +1,5 @@
 {
- "version": "20261207220810",
+ "version": "20261208182131",
  "subjects": [
   {
    "id": "english",
@@ -394,6 +394,25 @@
    ],
    "phieu": [],
    "skills": "content/violympic/skills.json"
+  },
+  {
+   "id": "violympic_tv",
+   "name": "Violympic Tiếng Việt",
+   "icon": "book-2",
+   "color": "green",
+   "exams": [
+    {
+     "id": "violympic_tv_1",
+     "title": "Violympic Tiếng Việt lớp 4 · Đề thật vòng cấp Trường",
+     "subtitle": "Đề thật vòng trước, để tham khảo · 26 câu (câu 21 là bài đọc có 5 câu hỏi nhỏ) · 30 phút",
+     "minutes": 30,
+     "group": "Đề thật các vòng trước (tham khảo)",
+     "file": "content/violympic_tv/de/violympic_tv_1.json",
+     "points": 260
+    }
+   ],
+   "phieu": [],
+   "skills": "content/violympic_tv/skills.json"
   }
  ]
 }
