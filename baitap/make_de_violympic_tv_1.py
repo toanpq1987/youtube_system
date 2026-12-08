@@ -8,9 +8,10 @@ Câu 21 là bài đọc "Những chiếc áo ấm" có 5 câu hỏi nhỏ.
 Làm theo kiểu Violympic: từng câu một (mode "oneByOne").
 Câu fill: [đề có {}, đáp án đúng, lời giải, (lựa chọn), (hình), ('multi' nếu chọn nhiều ô)].
 Câu chọn nhiều ô: đáp án là các ô đúng nối bằng " | " theo thứ tự trong danh sách lựa chọn.
-Câu kéo thả của Violympic được đổi thành câu chọn ô (sắp xếp câu, tục ngữ, từ chỉ màu) hoặc câu gõ (sắp xếp chữ cái).
+Câu kéo thả: phần tử thứ 6 = 'drag', đề có ô [[1]], [[2]]..., đáp án là thẻ đúng của từng ô nối bằng " | ".
 """
 import json
+import re
 import pathlib
 
 OUT = pathlib.Path(__file__).resolve().parent / "de_violympic_tv_1.json"
@@ -32,6 +33,13 @@ def multi(q, opts, rights, steps):
     return [q + " {}", [ans], steps, opts, "", "multi"]
 
 
+def drag(q, tiles, answer, steps, pic=None):
+    """Câu kéo thả: q có các ô [[1]], [[2]]...; answer là danh sách thẻ đúng theo thứ tự ô."""
+    n = len(re.findall(r"\[\[\d+\]\]", q))
+    assert n == len(answer) and all(a in tiles for a in answer), q
+    return [q + " {}", [SEP.join(answer)], steps, tiles, pic or "", "drag"]
+
+
 def fill(q, ans, steps, pic=None):
     return [q + "\nĐáp án: {}", ans, steps, None, pic or ""]
 
@@ -42,11 +50,11 @@ S1 = [
        ["\"Vàng óng\" là vàng tươi và bóng đẹp, ví dụ: lúa chín vàng óng, tơ lụa vàng óng.",
         "\"Vàng khè\" là vàng xỉn, trông bẩn. \"Vàng úa\" là vàng của lá sắp héo. \"Vàng vọt\" là vàng nhợt, trông yếu ớt.",
         "Chỉ có \"vàng óng\" vừa tươi vừa có ánh bóng."]),
-    mc("Câu 2. Chọn cách viết hoa đúng để hoàn thành tên cơ quan, tổ chức sau:\nNhà xuất bản ...",
-       ["Giáo dục Việt Nam", "giáo dục Việt Nam", "Giáo Dục Việt Nam"], "Giáo dục Việt Nam",
-       ["Quy tắc: tên cơ quan, tổ chức viết hoa chữ cái đầu của mỗi bộ phận tạo thành tên.",
-        "\"Nhà xuất bản Giáo dục Việt Nam\" có các bộ phận: Nhà xuất bản / Giáo dục / Việt Nam.",
-        "Bộ phận \"Giáo dục\" chỉ viết hoa chữ G, không viết hoa chữ d. \"Việt Nam\" là tên riêng nên viết hoa cả hai chữ."]),
+    drag("Câu 2. Kéo từ ngữ viết hoa đúng vào chỗ trống để hoàn thành tên cơ quan, tổ chức sau:\nNhà xuất bản [[1]]",
+         ["Giáo dục Việt Nam", "giáo dục Việt Nam", "Giáo Dục Việt Nam"], ["Giáo dục Việt Nam"],
+         ["Quy tắc: tên cơ quan, tổ chức viết hoa chữ cái đầu của mỗi bộ phận tạo thành tên.",
+          "\"Nhà xuất bản Giáo dục Việt Nam\" có các bộ phận: Nhà xuất bản / Giáo dục / Việt Nam.",
+          "Bộ phận \"Giáo dục\" chỉ viết hoa chữ G, không viết hoa chữ d. \"Việt Nam\" là tên riêng nên viết hoa cả hai chữ."]),
     multi("Câu 3. Chọn tất cả nhận xét đúng về từ \"nhớ\" trong đoạn thơ sau:\n"
           "\"Con sóng dưới lòng sâu\nCon sóng trên mặt nước\nÔi con sóng nhớ bờ\nNgày đêm không ngủ được\" (Xuân Quỳnh)",
           ["Là từ được dùng để nhân hóa sự vật \"sóng\".", "Là tính từ.", "Là động từ.", "Là từ được dùng để nhân hóa sự vật \"bờ\"."],
@@ -55,9 +63,9 @@ S1 = [
            "Ai nhớ? Con sóng nhớ. \"Nhớ\" vốn là việc của con người, ở đây gán cho con sóng, nên \"nhớ\" nhân hóa con sóng.",
            "\"Bờ\" là cái được nhớ tới, bờ không làm việc gì như người, nên không phải \"bờ\" được nhân hóa.",
            "Vậy chọn 2 ô: nhân hóa sự vật \"sóng\" và là động từ."]),
-    mc("Câu 4. Chọn từ ngữ phù hợp điền vào chỗ trống để được câu có hình ảnh nhân hóa:\nMột dải mây mỏng ...",
+    drag("Câu 4. Kéo từ ngữ phù hợp vào ô trống để hoàn thành câu có hình ảnh nhân hóa.\nMột dải mây mỏng [[1]]",
        ["thong thả dạo chơi giữa bầu trời xanh", "như dải lụa mềm", "ở phía chân trời xa", "lững lờ trôi trên bầu trời cao"],
-       "thong thả dạo chơi giữa bầu trời xanh",
+       ["thong thả dạo chơi giữa bầu trời xanh"],
        ["Nhân hóa là gán cho vật hoạt động, tính nết của con người.",
         "\"Dạo chơi\" là việc con người làm, nên \"mây thong thả dạo chơi\" là nhân hóa.",
         "\"Như dải lụa mềm\" là so sánh (có từ \"như\"). \"Ở phía chân trời xa\" chỉ nơi chốn. \"Lững lờ trôi\" là hoạt động bình thường của mây."],
@@ -91,8 +99,8 @@ S1 = [
        ["4", "5", "3", "2"], "3",
        ["Tính từ (chỉ đặc điểm, tính chất): dịu dàng, xinh xắn, vui vẻ. Có 3 từ.",
         "Động từ (chỉ hoạt động): hát, múa, biểu diễn, vỗ tay, chào hỏi."]),
-    mc("Câu 10. Chọn cách viết hoa đúng để hoàn thành tên cơ quan, tổ chức sau:\nỦy ban Trung ương ...",
-       ["Mặt trận tổ quốc Việt Nam", "mặt trận Tổ quốc Việt Nam", "Mặt trận Tổ quốc Việt Nam"], "Mặt trận Tổ quốc Việt Nam",
+    drag("Câu 10. Kéo từ ngữ viết hoa đúng vào chỗ trống để hoàn thành tên cơ quan, tổ chức sau:\nỦy ban Trung ương [[1]]",
+       ["Mặt trận tổ quốc Việt Nam", "mặt trận Tổ quốc Việt Nam", "Mặt trận Tổ quốc Việt Nam"], ["Mặt trận Tổ quốc Việt Nam"],
        ["Viết hoa chữ cái đầu của mỗi bộ phận tạo thành tên: Mặt trận / Tổ quốc / Việt Nam.",
         "Vì vậy viết \"Mặt trận\" (hoa chữ M), \"Tổ quốc\" (hoa chữ T), \"Việt Nam\" (hoa cả hai).",
         "Tên đầy đủ: Ủy ban Trung ương Mặt trận Tổ quốc Việt Nam."]),
@@ -127,8 +135,8 @@ S2 = [
        ["\"Nghiêm trọng\" dùng cho việc xấu, nguy hiểm (ví dụ: tai nạn nghiêm trọng). Dùng cho buổi lễ là sai.",
         "\"Trang trọng\" là long trọng, lịch sự, hợp với buổi lễ khai giảng.",
         "\"Nghiêm khắc\" dùng cho người (thầy cô nghiêm khắc), không dùng cho không khí buổi lễ."]),
-    fill("Câu 14. Sắp xếp các chữ cái sau thành từ ngữ tả vẻ đẹp của thiên nhiên (6 chữ cái, gõ đủ dấu):\nn   ĩ   h   ù   v   g",
-         ["hùng vĩ"],
+    drag("Câu 14. Kéo thả để sắp xếp các chữ cái sau thành từ ngữ tả vẻ đẹp của thiên nhiên.\n[[1]][[2]][[3]][[4]][[5]][[6]]",
+         ["n", "ĩ", "h", "ù", "v", "g"], ["h", "ù", "n", "g", "v", "ĩ"],
          ["Có chữ \"ù\" và \"ĩ\". Ghép h + ù + n + g = \"hùng\", còn lại v + ĩ = \"vĩ\".",
           "Từ \"hùng vĩ\" tả cảnh thiên nhiên to lớn, đẹp, ví dụ: núi non hùng vĩ."]),
     mc("Câu 15. Linh viết câu chủ đề như sau: \"Giữ gìn vệ sinh trường lớp là trách nhiệm của mỗi học sinh chúng em.\"\n"
@@ -141,19 +149,20 @@ S2 = [
        ["Câu chủ đề nói tới \"giữ gìn vệ sinh trường lớp\" và \"trách nhiệm của mỗi học sinh\".",
         "Đáp án đúng phải có cả hai ý đó: trách nhiệm của học sinh và việc giữ vệ sinh trường lớp.",
         "Các đáp án khác nói sang chuyện khác (ngoại khóa, bác lao công, vẻ đẹp của lớp)."]),
-    mc("Câu 16. Cho câu chủ đề: \"Tập thể dục hằng ngày giúp em khỏe mạnh hơn.\"\n"
-       "Sắp xếp các câu sau theo thứ tự hợp lý để hoàn thành đoạn văn:\n"
-       "(A) Trong lúc tập, em chú ý hít thở đều và vận động vừa sức.\n"
-       "(B) Nhờ vận động thường xuyên, cơ thể em trở nên khỏe khoắn và tinh thần cũng vui vẻ hơn.\n"
-       "(C) Mỗi buổi sáng, em thường chạy bộ và thực hiện một vài động tác khởi động.",
-       ["A – C – B", "C – A – B", "C – B – A", "B – C – A"], "C – A – B",
-       ["Sau câu chủ đề, kể việc làm trước: em tập gì, lúc nào → câu (C) \"Mỗi buổi sáng...\".",
-        "Tiếp theo là cách tập → câu (A) \"Trong lúc tập...\".",
-        "Cuối cùng là kết quả → câu (B) \"Nhờ vận động thường xuyên...\".",
-        "Thứ tự: C – A – B."]),
-    fill("Câu 17. Câu tục ngữ \"Uống nước nhớ nguồn\" nói về truyền thống quý báu của dân tộc Việt Nam. "
-         "Sắp xếp các chữ cái sau thành tên gọi truyền thống ấy (gõ đủ dấu):\ni   b   ế   n   t   ơ",
-         ["biết ơn"],
+    drag("Câu 16. Cho câu chủ đề sau:\nTập thể dục hằng ngày giúp em khỏe mạnh hơn. [[1]] [[2]] [[3]]\n"
+         "Em hãy sắp xếp những câu văn phù hợp để hoàn thành đoạn văn.",
+         ["Trong lúc tập, em chú ý hít thở đều và vận động vừa sức.",
+          "Nhờ vận động thường xuyên, cơ thể em trở nên khỏe khoắn và tinh thần cũng vui vẻ hơn.",
+          "Mỗi buổi sáng, em thường chạy bộ và thực hiện một vài động tác khởi động."],
+         ["Mỗi buổi sáng, em thường chạy bộ và thực hiện một vài động tác khởi động.",
+          "Trong lúc tập, em chú ý hít thở đều và vận động vừa sức.",
+          "Nhờ vận động thường xuyên, cơ thể em trở nên khỏe khoắn và tinh thần cũng vui vẻ hơn."],
+         ["Sau câu chủ đề, kể việc làm trước: em tập gì, lúc nào → \"Mỗi buổi sáng, em thường chạy bộ...\".",
+          "Tiếp theo là cách tập → \"Trong lúc tập, em chú ý hít thở đều...\".",
+          "Cuối cùng là kết quả → \"Nhờ vận động thường xuyên...\"."]),
+    drag("Câu 17. Câu tục ngữ \"Uống nước nhớ nguồn\" nói về truyền thống quý báu của dân tộc Việt Nam. "
+         "Hãy sắp xếp các chữ cái sau thành tên gọi truyền thống ấy.\n[[1]][[2]][[3]][[4]][[5]][[6]]",
+         ["i", "b", "ế", "n", "t", "ơ"], ["b", "i", "ế", "t", "ơ", "n"],
          ["\"Uống nước nhớ nguồn\" nghĩa là khi hưởng thành quả thì phải nhớ ơn người làm ra nó.",
           "Ghép b + i + ế + t = \"biết\", ơ + n = \"ơn\". Truyền thống đó là \"biết ơn\"."]),
     mc("Câu 18. Tất cả động từ có trong khổ thơ sau là:\n"
@@ -253,30 +262,27 @@ S4 = [
          ["\"Chiều qua\" là thời gian đã qua, việc tưới nước xảy ra trong quá khứ.",
           "\"Đã\" chỉ việc xảy ra rồi, \"đang\" là đang xảy ra, \"sẽ\" là chưa xảy ra. Chọn \"đã\"."],
          img("tuoicay")),
-    mc("Câu 24. Chọn từ chỉ mức độ màu sắc phù hợp cho 3 chỗ trống:\n"
-       "Mùa xuân, bầu trời (1) ... soi bóng xuống mặt hồ trong veo. Ven hồ, những chồi non vừa nhú (2) ... đang vươn mình đón nắng. "
-       "Dưới chân hàng cây, thảm cỏ mọc dày, mượt mà, phủ một màu (3) ... trải dài như tấm nhung êm ái.",
-       ["(1) xanh non – (2) trong xanh – (3) xanh mượt", "(1) trong xanh – (2) xanh mượt – (3) xanh non",
-        "(1) trong xanh – (2) xanh non – (3) xanh mượt", "(1) xanh mượt – (2) xanh non – (3) trong xanh"],
-       "(1) trong xanh – (2) xanh non – (3) xanh mượt",
-       ["Bầu trời trong, không gợn mây: \"trong xanh\".",
-        "Chồi cây vừa mới nhú: màu xanh của lá non, \"xanh non\".",
-        "Thảm cỏ mượt mà như tấm nhung: \"xanh mượt\"."],
-       img("canhxuan")),
-    mc("Câu 25. Sắp xếp các từ ngữ \"ba đời. / giàu / không ai / khó / ba họ, / Không ai\" thành câu tục ngữ hoàn chỉnh:",
-       ["Không ai giàu ba đời, không ai khó ba họ.", "Không ai giàu ba họ, không ai khó ba đời.",
-        "Không ai khó ba họ, không ai giàu ba đời.", "Không ai giàu ba họ, ba đời không ai khó."],
-       "Không ai giàu ba họ, không ai khó ba đời.",
-       ["\"Không ai\" viết hoa là chữ đầu câu. \"ba đời.\" có dấu chấm nên đứng cuối câu. \"ba họ,\" có dấu phẩy nên đứng giữa câu.",
-        "Ghép: Không ai giàu ba họ, không ai khó ba đời.",
-        "Nghĩa: giàu hay nghèo đều không mãi mãi, ai chăm chỉ cố gắng thì sẽ đổi đời."]),
-    mc("Câu 26. Chọn câu phù hợp điền vào chỗ trống để hoàn thành đoạn mở bài sau:\n"
+    drag("Câu 24. Kéo từ chỉ mức độ màu sắc phù hợp vào ô trống để hoàn thành đoạn văn.\n"
+         "Mùa xuân, bầu trời [[1]] soi bóng xuống mặt hồ trong veo. Ven hồ, những chồi non vừa nhú [[2]] đang vươn mình đón nắng. "
+         "Dưới chân hàng cây, thảm cỏ mọc dày, mượt mà, phủ một màu [[3]] trải dài như tấm nhung êm ái.",
+         ["xanh non", "trong xanh", "xanh mượt"], ["trong xanh", "xanh non", "xanh mượt"],
+         ["Bầu trời trong, không gợn mây: \"trong xanh\".",
+          "Chồi cây vừa mới nhú: màu xanh của lá non, \"xanh non\".",
+          "Thảm cỏ mượt mà như tấm nhung: \"xanh mượt\"."],
+         img("canhxuan")),
+    drag("Câu 25. Em hãy kéo thả để sắp xếp các từ ngữ sau thành câu tục ngữ hoàn chỉnh.\n[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]",
+         ["ba đời.", "giàu", "không ai", "khó", "ba họ,", "Không ai"],
+         ["Không ai", "giàu", "ba họ,", "không ai", "khó", "ba đời."],
+         ["\"Không ai\" viết hoa nên đứng đầu câu. \"ba đời.\" có dấu chấm nên đứng cuối câu. \"ba họ,\" có dấu phẩy nên đứng giữa câu.",
+          "Ghép: Không ai giàu ba họ, không ai khó ba đời.",
+          "Nghĩa: giàu hay nghèo đều không mãi mãi, ai chăm chỉ cố gắng thì sẽ đổi đời."]),
+    drag("Câu 26. Kéo câu phù hợp vào chỗ trống để hoàn thành đoạn mở bài sau:\n"
        "Tuần vừa qua, em đã có một trải nghiệm thật đáng nhớ khi được bố mẹ đưa đến tham dự chương trình \"Dạo chợ xưa nghe chuyện Xẩm\" "
-       "tại Văn Miếu – Quốc Tử Giám. ... Đây là một chuyến đi thú vị, giúp em hiểu thêm về những nét đẹp trong văn hóa truyền thống của dân tộc.",
+       "tại Văn Miếu – Quốc Tử Giám. [[1]] Đây là một chuyến đi thú vị, giúp em hiểu thêm về những nét đẹp trong văn hóa truyền thống của dân tộc.",
        ["Ngay từ khi bước qua cánh cổng cổ kính của một ngôi làng cổ ở ngoại thành Hà Nội, em đã vô cùng thích thú trước khung cảnh thanh bình với cây đa cổ thụ, giếng nước và những mái nhà rêu phong.",
         "Ngay từ khi bước qua cánh cổng cổ kính, em đã vô cùng háo hức trước không gian chợ xưa nhộn nhịp và tiếng hát cổ truyền mộc mạc, ngân vang.",
         "Ngay từ khi bước qua cửa rạp Nhà hát Lớn, em đã choáng ngợp trước vẻ đẹp lộng lẫy, xa hoa của chương trình."],
-       "Ngay từ khi bước qua cánh cổng cổ kính, em đã vô cùng háo hức trước không gian chợ xưa nhộn nhịp và tiếng hát cổ truyền mộc mạc, ngân vang.",
+       ["Ngay từ khi bước qua cánh cổng cổ kính, em đã vô cùng háo hức trước không gian chợ xưa nhộn nhịp và tiếng hát cổ truyền mộc mạc, ngân vang."],
        ["Chương trình là \"Dạo chợ xưa nghe chuyện Xẩm\" ở Văn Miếu – Quốc Tử Giám.",
         "Câu đúng phải hợp với chợ xưa và hát Xẩm (một lối hát cổ truyền): \"không gian chợ xưa nhộn nhịp và tiếng hát cổ truyền\".",
         "Câu \"làng cổ ngoại thành\" và câu \"Nhà hát Lớn\" sai địa điểm."]),
@@ -285,7 +291,7 @@ S4 = [
 
 def sec(i, title, vi, items, pts=10, passage=None):
     s = {"id": i, "title": title, "vi": vi, "time": 8, "type": "fill", "pts": pts,
-         "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu có ô trống: gõ từ, nhớ gõ đủ dấu.",
+         "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu có ô gõ: gõ từ, nhớ gõ đủ dấu.",
          "viHint": "Đọc kỹ chữ KHÔNG trong đề. Câu chọn nhiều đáp án phải chọn đủ hết các ô đúng.",
          "wide": True, "items": items}
     if passage:
@@ -297,14 +303,14 @@ exam = {
     "pageTitle": "Violympic Tieng Viet lop 4 - Vong cap Truong - An Chi",
     "heading": "Violympic Tiếng Việt lớp 4 · Đề thật vòng cấp Trường · An Chi",
     "subtitle": "Đề thật vòng trước, để tham khảo · 26 câu (câu 21 là bài đọc có 5 câu hỏi nhỏ) · 30 phút",
-    "key": "anchi_violympic_tv_1_v1",
+    "key": "anchi_violympic_tv_1_v2",
     "minutes": 30,
     "mode": "oneByOne",
     "grade": 4,
     "tips": {"title": "Lưu ý về đề này", "collapsed": True, "html": [
         "<div class='rule'>Đây là đề thật Violympic Tiếng Việt lớp 4 vòng cấp Trường, chụp lại từ bài làm của một bạn khác. "
         "File gốc có 26 câu (thiếu 4 câu của đề 30 câu). Câu 21 là bài đọc \"Những chiếc áo ấm\" có 5 câu hỏi nhỏ, mỗi câu nhỏ 2 điểm.</div>",
-        "<div class='rule'>Trên Violympic, một số câu là kéo thả. Ở đây đổi thành bấm chọn ô hoặc gõ từ. "
+        "<div class='rule'>Câu kéo thả: kéo thẻ vào ô trống, hoặc chạm vào thẻ rồi chạm vào ô; chạm vào thẻ đã đặt để lấy ra. "
         "Câu chọn nhiều đáp án: phải chọn đủ tất cả ô đúng và không chọn ô sai thì mới được điểm.</div>",
         "<div class='rule'><b>Mẹo:</b> Động từ thêm được \"hãy\" phía trước (hãy quét). Tính từ thêm được \"rất\" phía trước (rất gọn gàng). "
         "Nhân hóa: gọi vật bằng từ chỉ người (chú, chị), tả vật bằng hoạt động, tính nết của người (nấp, dạo chơi, tinh nghịch), "

@@ -63,12 +63,18 @@ export function mountExam(root, exam, opts = {}) {
         // Phần tử thứ 4 (nếu có) là các lựa chọn: hiện ô bấm, giá trị chọn được ghi vào ô ẩn và chấm như câu điền.
         const opt = Array.isArray(it[3]) && it[3].length;
         const inp = opt ? `<input type="text" class="obo-hidden" id="a${sec.id}_${i}" tabindex="-1" aria-hidden="true">` : inputHtml(`a${sec.id}_${i}`, sec.wide);
-        const btns = opt ? `<div class="obtns">${it[3].map(o => `<button type="button" class="obtn" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>` : '';
+        // Phần tử thứ 6 = 'multi': chọn nhiều ô; đáp án là các ô đúng nối bằng ' | ' theo thứ tự trong danh sách.
+        // Phần tử thứ 6 = 'drag': kéo thả như Violympic. Đề có các ô [[1]], [[2]]...; phần tử thứ 4 là các thẻ chữ;
+        // đáp án là thẻ đúng của từng ô theo thứ tự ô, nối bằng ' | '.
+        const multi = it[5] === 'multi', drag = it[5] === 'drag';
+        const btns = !opt ? '' : drag
+          ? `<div class="dhint">Kéo thẻ vào ô trống, hoặc chạm vào thẻ rồi chạm vào ô. Chạm vào thẻ đã đặt để lấy ra.</div><div class="dbank">${it[3].map((o, k) => `<button type="button" class="dtile" data-i="${k}" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`
+          : `<div class="obtns">${it[3].map(o => `<button type="button" class="obtn" data-v="${esc(o)}">${esc(o)}</button>`).join('')}</div>`;
         // Phần tử thứ 5 (nếu có) là hình vẽ SVG của câu (nội dung do mình soạn, không phải người dùng nhập).
         const pic = typeof it[4] === 'string' && it[4] ? `<div class="qpic">${it[4]}</div>` : '';
-        // Phần tử thứ 6 = 'multi': chọn nhiều ô; đáp án là các ô đúng nối bằng ' | ' theo thứ tự trong danh sách.
-        const multi = it[5] === 'multi';
-        body += `<div class="q" id="q${sec.id}_${i}"${multi ? ' data-multi="1"' : ''}><span class="n">${i + 1}.</span>${esc(it[0]).replace(/\n/g, '<br>').replace('{}', inp)}${multi ? '<div class="obo-multi">Chọn tất cả đáp án đúng (có thể chọn nhiều ô).</div>' : ''}${pic}${btns}<div class="fb"></div></div>`;
+        let txt = esc(it[0]).replace(/\n/g, '<br>').replace('{}', inp);
+        if (drag) txt = txt.replace(/\[\[(\d+)\]\]/g, (_, k) => `<span class="dslot" data-k="${k - 1}"><i>[${k}]</i></span>`);
+        body += `<div class="q" id="q${sec.id}_${i}"${multi ? ' data-multi="1"' : ''}${drag ? ' data-drag="1"' : ''}><span class="n">${i + 1}.</span>${txt}${multi ? '<div class="obo-multi">Chọn tất cả đáp án đúng (có thể chọn nhiều ô).</div>' : ''}${pic}${btns}<div class="fb"></div></div>`;
       });
     } else if (sec.type === 'choice') {
       sec.items.forEach((it, i) => {
@@ -176,10 +182,23 @@ export function mountExam(root, exam, opts = {}) {
     if (Array.isArray(it[3]) && it[3].length) return it[1].includes((raw || '').trim());
     return it[1].map(norm).includes(norm(raw));
   }
-  const shownAns = it => String(it[1][0]).split(SEP).join('; ');
+  function shownAns(it) {
+    const parts = String(it[1][0]).split(SEP);
+    if (it[5] === 'drag' && parts.length > 1) return parts.map((p, k) => `[${k + 1}] ${p}`).join(' · ');
+    return parts.join('; ');
+  }
   // Câu có ô lựa chọn: tô xanh ô đúng, tô đỏ ô con chọn sai.
   function paintOpts(q, it, raw) {
     if (!Array.isArray(it[3])) return;
+    if (it[5] === 'drag') {
+      const good = String(it[1][0]).split(SEP);
+      q.querySelectorAll('.dslot').forEach(s => {
+        const v = s.querySelector('.dtile')?.dataset.v;
+        s.classList.toggle('right', v === good[+s.dataset.k]);
+        s.classList.toggle('wrong', v !== good[+s.dataset.k]);
+      });
+      return;
+    }
     const multi = it[5] === 'multi';
     const good = multi ? picked(it[1][0]) : it[1], mine = multi ? picked(raw) : [raw];
     q.querySelectorAll('.obtn').forEach(b => {
@@ -192,8 +211,80 @@ export function mountExam(root, exam, opts = {}) {
       const inp = q.querySelector('input.obo-hidden'); if (!inp) return;
       const m = q.dataset.multi ? picked(inp.value) : [inp.value];
       q.querySelectorAll('.obtn').forEach(b => b.classList.toggle('sel', m.includes(b.dataset.v)));
+      if (q.dataset.drag && inp.value && inp.value !== dragVal(q)) {
+        // Khôi phục bài làm đã lưu: đặt lại từng thẻ vào ô của nó.
+        q.querySelectorAll('.dslot .dtile').forEach(t => q.querySelector('.dbank').appendChild(t));
+        inp.value.split(SEP).forEach((v, k) => {
+          const t = [...q.querySelectorAll('.dbank .dtile')].find(x => x.dataset.v === v), s = q.querySelector(`.dslot[data-k="${k}"]`);
+          if (t && s) s.appendChild(t);
+        });
+        dragTidy(q);
+      }
     });
   }
+
+  /* ---------- Câu kéo thả ---------- */
+  function dragVal(q) {
+    const v = [...q.querySelectorAll('.dslot')].map(s => s.querySelector('.dtile')?.dataset.v || '');
+    return v.every(Boolean) ? v.join(SEP) : '';
+  }
+  function dragTidy(q) {
+    const bank = q.querySelector('.dbank');
+    [...bank.children].sort((a, b) => a.dataset.i - b.dataset.i).forEach(x => bank.appendChild(x));
+    q.querySelectorAll('.dslot').forEach(s => s.classList.toggle('full', !!s.querySelector('.dtile')));
+  }
+  function dragPut(q, tile, slot) {
+    const bank = q.querySelector('.dbank');
+    if (slot) { const old = slot.querySelector('.dtile'); if (old && old !== tile) bank.appendChild(old); slot.appendChild(tile); }
+    else bank.appendChild(tile);
+    q.querySelectorAll('.dslot.on').forEach(s => s.classList.remove('on'));
+    dragTidy(q);
+    q.querySelector('input.obo-hidden').value = dragVal(q); changed(); oboReady();
+  }
+  const dragLocked = q => submitted || q.querySelector('input.obo-hidden').disabled;
+  let dragNoClick = false;
+  root.addEventListener('click', e => {
+    if (dragNoClick) { dragNoClick = false; return; }
+    const t = e.target.closest('.dtile, .dslot'); if (!t) return;
+    const q = t.closest('.q'); if (!q || !q.dataset.drag || dragLocked(q)) return;
+    if (t.classList.contains('dtile')) {
+      if (t.closest('.dslot')) return dragPut(q, t, null);
+      const slots = [...q.querySelectorAll('.dslot')];
+      const to = q.querySelector('.dslot.on') || slots.find(s => !s.querySelector('.dtile'));
+      if (to) dragPut(q, t, to);
+    } else {
+      const was = t.classList.contains('on');
+      q.querySelectorAll('.dslot.on').forEach(s => s.classList.remove('on'));
+      if (!was) t.classList.add('on');
+    }
+  });
+  // Kéo bằng chuột hoặc ngón tay (pointer events chạy được cả trên iPad).
+  root.addEventListener('pointerdown', e => {
+    const tile = e.target.closest('.dtile'); if (!tile || tile.disabled) return;
+    const q = tile.closest('.q'); if (!q || dragLocked(q)) return;
+    if (e.pointerType === 'mouse') e.preventDefault(); // không bôi đen chữ khi kéo chuột
+    const x0 = e.clientX, y0 = e.clientY; let ghost = null;
+    const move = ev => {
+      if (!ghost) {
+        if (Math.hypot(ev.clientX - x0, ev.clientY - y0) < 6) return;
+        ghost = tile.cloneNode(true); ghost.classList.add('dghost'); document.body.appendChild(ghost);
+        tile.classList.add('dragging');
+      }
+      ev.preventDefault();
+      ghost.style.left = ev.clientX - ghost.offsetWidth / 2 + 'px'; ghost.style.top = ev.clientY - ghost.offsetHeight / 2 + 'px';
+    };
+    const up = ev => {
+      document.removeEventListener('pointermove', move); document.removeEventListener('pointerup', up); document.removeEventListener('pointercancel', up);
+      if (!ghost) return;
+      ghost.remove(); tile.classList.remove('dragging'); dragNoClick = true; setTimeout(() => { dragNoClick = false; }, 0);
+      const el = document.elementFromPoint(ev.clientX, ev.clientY);
+      const slot = el && el.closest('.dslot');
+      if (slot && q.contains(slot)) dragPut(q, tile, slot);
+      else if (el && el.closest('.dbank') && q.contains(el)) dragPut(q, tile, null);
+    };
+    document.addEventListener('pointermove', move, { passive: false }); document.addEventListener('pointerup', up); document.addEventListener('pointercancel', up);
+  });
+
   root.addEventListener('click', e => {
     const b = e.target.closest('.obtn'); if (!b || b.disabled || submitted) return;
     const q = b.closest('.q'), inp = q.querySelector('input.obo-hidden');
@@ -290,7 +381,7 @@ export function mountExam(root, exam, opts = {}) {
   }
 
   function lockInputs() {
-    $$('input,textarea,select,button.obtn').forEach(e => { if (e.id === 'aiPrompt') return; if (opts.parentMode && e.id === 'w_g') return; e.disabled = true; });
+    $$('input,textarea,select,button.obtn,button.dtile').forEach(e => { if (e.id === 'aiPrompt') return; if (opts.parentMode && e.id === 'w_g') return; e.disabled = true; });
     $('#submitBtn').style.display = 'none'; $('#submitTop').style.display = 'none';
   }
 
@@ -411,7 +502,7 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
   function oboReady() { if (OBO && !submitted && QS[cur]) oboBtn(); }
   function oboMark(k) {
     const q = QS[k], ok = res[k];
-    q.el.querySelectorAll('input,button.obtn').forEach(e => { e.disabled = true; });
+    q.el.querySelectorAll('input,button.obtn,button.dtile').forEach(e => { e.disabled = true; });
     mark(q.el, ok, ok ? 'Đúng rồi đó! 🎉' : `Chưa đúng. Đáp án đúng: ${shownAns(q.it)}`);
     paintOpts(q.el, q.it, oboAnswer(q));
   }

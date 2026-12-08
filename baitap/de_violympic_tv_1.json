@@ -2,7 +2,7 @@
  "pageTitle": "Violympic Tieng Viet lop 4 - Vong cap Truong - An Chi",
  "heading": "Violympic Tiếng Việt lớp 4 · Đề thật vòng cấp Trường · An Chi",
  "subtitle": "Đề thật vòng trước, để tham khảo · 26 câu (câu 21 là bài đọc có 5 câu hỏi nhỏ) · 30 phút",
- "key": "anchi_violympic_tv_1_v1",
+ "key": "anchi_violympic_tv_1_v2",
  "minutes": 30,
  "mode": "oneByOne",
  "grade": 4,
@@ -11,7 +11,7 @@
   "collapsed": true,
   "html": [
    "<div class='rule'>Đây là đề thật Violympic Tiếng Việt lớp 4 vòng cấp Trường, chụp lại từ bài làm của một bạn khác. File gốc có 26 câu (thiếu 4 câu của đề 30 câu). Câu 21 là bài đọc \"Những chiếc áo ấm\" có 5 câu hỏi nhỏ, mỗi câu nhỏ 2 điểm.</div>",
-   "<div class='rule'>Trên Violympic, một số câu là kéo thả. Ở đây đổi thành bấm chọn ô hoặc gõ từ. Câu chọn nhiều đáp án: phải chọn đủ tất cả ô đúng và không chọn ô sai thì mới được điểm.</div>",
+   "<div class='rule'>Câu kéo thả: kéo thẻ vào ô trống, hoặc chạm vào thẻ rồi chạm vào ô; chạm vào thẻ đã đặt để lấy ra. Câu chọn nhiều đáp án: phải chọn đủ tất cả ô đúng và không chọn ô sai thì mới được điểm.</div>",
    "<div class='rule'><b>Mẹo:</b> Động từ thêm được \"hãy\" phía trước (hãy quét). Tính từ thêm được \"rất\" phía trước (rất gọn gàng). Nhân hóa: gọi vật bằng từ chỉ người (chú, chị), tả vật bằng hoạt động, tính nết của người (nấp, dạo chơi, tinh nghịch), hoặc trò chuyện với vật như với người (Trăng ơi).</div>"
   ]
  },
@@ -23,7 +23,7 @@
    "time": 8,
    "type": "fill",
    "pts": 10,
-   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu có ô trống: gõ từ, nhớ gõ đủ dấu.",
+   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu có ô gõ: gõ từ, nhớ gõ đủ dấu.",
    "viHint": "Đọc kỹ chữ KHÔNG trong đề. Câu chọn nhiều đáp án phải chọn đủ hết các ô đúng.",
    "wide": true,
    "items": [
@@ -46,7 +46,7 @@
      ""
     ],
     [
-     "Câu 2. Chọn cách viết hoa đúng để hoàn thành tên cơ quan, tổ chức sau:\nNhà xuất bản ... {}",
+     "Câu 2. Kéo từ ngữ viết hoa đúng vào chỗ trống để hoàn thành tên cơ quan, tổ chức sau:\nNhà xuất bản [[1]] {}",
      [
       "Giáo dục Việt Nam"
      ],
@@ -60,7 +60,8 @@
       "giáo dục Việt Nam",
       "Giáo Dục Việt Nam"
      ],
-     ""
+     "",
+     "drag"
     ],
     [
      "Câu 3. Chọn tất cả nhận xét đúng về từ \"nhớ\" trong đoạn thơ sau:\n\"Con sóng dưới lòng sâu\nCon sóng trên mặt nước\nÔi con sóng nhớ bờ\nNgày đêm không ngủ được\" (Xuân Quỳnh) {}",
@@ -83,7 +84,7 @@
      "multi"
     ],
     [
-     "Câu 4. Chọn từ ngữ phù hợp điền vào chỗ trống để được câu có hình ảnh nhân hóa:\nMột dải mây mỏng ... {}",
+     "Câu 4. Kéo từ ngữ phù hợp vào ô trống để hoàn thành câu có hình ảnh nhân hóa.\nMột dải mây mỏng [[1]] {}",
      [
       "thong thả dạo chơi giữa bầu trời xanh"
      ],
@@ -98,7 +99,8 @@
       "ở phía chân trời xa",
       "lững lờ trôi trên bầu trời cao"
      ],
-     "<img src=\"content/violympic_tv/img/may.jpg\" alt=\"\">"
+     "<img src=\"content/violympic_tv/img/may.jpg\" alt=\"\">",
+     "drag"
     ],
     [
      "Câu 5. Cho các từ: chăm chỉ, quét, lau, sạch sẽ, sắp xếp, trang trí, gọn gàng, tưới.\nCó tất cả bao nhiêu động từ? {}",
@@ -193,7 +195,7 @@
      ""
     ],
     [
-     "Câu 10. Chọn cách viết hoa đúng để hoàn thành tên cơ quan, tổ chức sau:\nỦy ban Trung ương ... {}",
+     "Câu 10. Kéo từ ngữ viết hoa đúng vào chỗ trống để hoàn thành tên cơ quan, tổ chức sau:\nỦy ban Trung ương [[1]] {}",
      [
       "Mặt trận Tổ quốc Việt Nam"
      ],
@@ -207,7 +209,8 @@
       "mặt trận Tổ quốc Việt Nam",
       "Mặt trận Tổ quốc Việt Nam"
      ],
-     ""
+     "",
+     "drag"
     ]
    ]
   },
@@ -218,7 +221,7 @@
    "time": 8,
    "type": "fill",
    "pts": 10,
-   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu có ô trống: gõ từ, nhớ gõ đủ dấu.",
+   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu có ô gõ: gõ từ, nhớ gõ đủ dấu.",
    "viHint": "Đọc kỹ chữ KHÔNG trong đề. Câu chọn nhiều đáp án phải chọn đủ hết các ô đúng.",
    "wide": true,
    "items": [
@@ -277,16 +280,24 @@
      ""
     ],
     [
-     "Câu 14. Sắp xếp các chữ cái sau thành từ ngữ tả vẻ đẹp của thiên nhiên (6 chữ cái, gõ đủ dấu):\nn   ĩ   h   ù   v   g\nĐáp án: {}",
+     "Câu 14. Kéo thả để sắp xếp các chữ cái sau thành từ ngữ tả vẻ đẹp của thiên nhiên.\n[[1]][[2]][[3]][[4]][[5]][[6]] {}",
      [
-      "hùng vĩ"
+      "h | ù | n | g | v | ĩ"
      ],
      [
       "Có chữ \"ù\" và \"ĩ\". Ghép h + ù + n + g = \"hùng\", còn lại v + ĩ = \"vĩ\".",
       "Từ \"hùng vĩ\" tả cảnh thiên nhiên to lớn, đẹp, ví dụ: núi non hùng vĩ."
      ],
-     null,
-     ""
+     [
+      "n",
+      "ĩ",
+      "h",
+      "ù",
+      "v",
+      "g"
+     ],
+     "",
+     "drag"
     ],
     [
      "Câu 15. Linh viết câu chủ đề như sau: \"Giữ gìn vệ sinh trường lớp là trách nhiệm của mỗi học sinh chúng em.\"\nCâu chủ đề trên cho biết đoạn văn viết về vấn đề gì? {}",
@@ -307,35 +318,42 @@
      ""
     ],
     [
-     "Câu 16. Cho câu chủ đề: \"Tập thể dục hằng ngày giúp em khỏe mạnh hơn.\"\nSắp xếp các câu sau theo thứ tự hợp lý để hoàn thành đoạn văn:\n(A) Trong lúc tập, em chú ý hít thở đều và vận động vừa sức.\n(B) Nhờ vận động thường xuyên, cơ thể em trở nên khỏe khoắn và tinh thần cũng vui vẻ hơn.\n(C) Mỗi buổi sáng, em thường chạy bộ và thực hiện một vài động tác khởi động. {}",
+     "Câu 16. Cho câu chủ đề sau:\nTập thể dục hằng ngày giúp em khỏe mạnh hơn. [[1]] [[2]] [[3]]\nEm hãy sắp xếp những câu văn phù hợp để hoàn thành đoạn văn. {}",
      [
-      "C – A – B"
+      "Mỗi buổi sáng, em thường chạy bộ và thực hiện một vài động tác khởi động. | Trong lúc tập, em chú ý hít thở đều và vận động vừa sức. | Nhờ vận động thường xuyên, cơ thể em trở nên khỏe khoắn và tinh thần cũng vui vẻ hơn."
      ],
      [
-      "Sau câu chủ đề, kể việc làm trước: em tập gì, lúc nào → câu (C) \"Mỗi buổi sáng...\".",
-      "Tiếp theo là cách tập → câu (A) \"Trong lúc tập...\".",
-      "Cuối cùng là kết quả → câu (B) \"Nhờ vận động thường xuyên...\".",
-      "Thứ tự: C – A – B."
+      "Sau câu chủ đề, kể việc làm trước: em tập gì, lúc nào → \"Mỗi buổi sáng, em thường chạy bộ...\".",
+      "Tiếp theo là cách tập → \"Trong lúc tập, em chú ý hít thở đều...\".",
+      "Cuối cùng là kết quả → \"Nhờ vận động thường xuyên...\"."
      ],
      [
-      "A – C – B",
-      "C – A – B",
-      "C – B – A",
-      "B – C – A"
+      "Trong lúc tập, em chú ý hít thở đều và vận động vừa sức.",
+      "Nhờ vận động thường xuyên, cơ thể em trở nên khỏe khoắn và tinh thần cũng vui vẻ hơn.",
+      "Mỗi buổi sáng, em thường chạy bộ và thực hiện một vài động tác khởi động."
      ],
-     ""
+     "",
+     "drag"
     ],
     [
-     "Câu 17. Câu tục ngữ \"Uống nước nhớ nguồn\" nói về truyền thống quý báu của dân tộc Việt Nam. Sắp xếp các chữ cái sau thành tên gọi truyền thống ấy (gõ đủ dấu):\ni   b   ế   n   t   ơ\nĐáp án: {}",
+     "Câu 17. Câu tục ngữ \"Uống nước nhớ nguồn\" nói về truyền thống quý báu của dân tộc Việt Nam. Hãy sắp xếp các chữ cái sau thành tên gọi truyền thống ấy.\n[[1]][[2]][[3]][[4]][[5]][[6]] {}",
      [
-      "biết ơn"
+      "b | i | ế | t | ơ | n"
      ],
      [
       "\"Uống nước nhớ nguồn\" nghĩa là khi hưởng thành quả thì phải nhớ ơn người làm ra nó.",
       "Ghép b + i + ế + t = \"biết\", ơ + n = \"ơn\". Truyền thống đó là \"biết ơn\"."
      ],
-     null,
-     ""
+     [
+      "i",
+      "b",
+      "ế",
+      "n",
+      "t",
+      "ơ"
+     ],
+     "",
+     "drag"
     ],
     [
      "Câu 18. Tất cả động từ có trong khổ thơ sau là:\n\"Công dẫn đầu đội múa\nKhướu lĩnh xướng dàn ca\nKì nhông diễn ảo thuật\nThay đổi hoài màu da.\" (Vương Trọng) {}",
@@ -394,7 +412,7 @@
    "time": 8,
    "type": "fill",
    "pts": 2,
-   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu có ô trống: gõ từ, nhớ gõ đủ dấu.",
+   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu có ô gõ: gõ từ, nhớ gõ đủ dấu.",
    "viHint": "Đọc kỹ chữ KHÔNG trong đề. Câu chọn nhiều đáp án phải chọn đủ hết các ô đúng.",
    "wide": true,
    "items": [
@@ -507,7 +525,7 @@
    "time": 8,
    "type": "fill",
    "pts": 10,
-   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu có ô trống: gõ từ, nhớ gõ đủ dấu.",
+   "en": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu có ô gõ: gõ từ, nhớ gõ đủ dấu.",
    "viHint": "Đọc kỹ chữ KHÔNG trong đề. Câu chọn nhiều đáp án phải chọn đủ hết các ô đúng.",
    "wide": true,
    "items": [
@@ -545,9 +563,9 @@
      "<img src=\"content/violympic_tv/img/tuoicay.jpg\" alt=\"\">"
     ],
     [
-     "Câu 24. Chọn từ chỉ mức độ màu sắc phù hợp cho 3 chỗ trống:\nMùa xuân, bầu trời (1) ... soi bóng xuống mặt hồ trong veo. Ven hồ, những chồi non vừa nhú (2) ... đang vươn mình đón nắng. Dưới chân hàng cây, thảm cỏ mọc dày, mượt mà, phủ một màu (3) ... trải dài như tấm nhung êm ái. {}",
+     "Câu 24. Kéo từ chỉ mức độ màu sắc phù hợp vào ô trống để hoàn thành đoạn văn.\nMùa xuân, bầu trời [[1]] soi bóng xuống mặt hồ trong veo. Ven hồ, những chồi non vừa nhú [[2]] đang vươn mình đón nắng. Dưới chân hàng cây, thảm cỏ mọc dày, mượt mà, phủ một màu [[3]] trải dài như tấm nhung êm ái. {}",
      [
-      "(1) trong xanh – (2) xanh non – (3) xanh mượt"
+      "trong xanh | xanh non | xanh mượt"
      ],
      [
       "Bầu trời trong, không gợn mây: \"trong xanh\".",
@@ -555,33 +573,36 @@
       "Thảm cỏ mượt mà như tấm nhung: \"xanh mượt\"."
      ],
      [
-      "(1) xanh non – (2) trong xanh – (3) xanh mượt",
-      "(1) trong xanh – (2) xanh mượt – (3) xanh non",
-      "(1) trong xanh – (2) xanh non – (3) xanh mượt",
-      "(1) xanh mượt – (2) xanh non – (3) trong xanh"
+      "xanh non",
+      "trong xanh",
+      "xanh mượt"
      ],
-     "<img src=\"content/violympic_tv/img/canhxuan.jpg\" alt=\"\">"
+     "<img src=\"content/violympic_tv/img/canhxuan.jpg\" alt=\"\">",
+     "drag"
     ],
     [
-     "Câu 25. Sắp xếp các từ ngữ \"ba đời. / giàu / không ai / khó / ba họ, / Không ai\" thành câu tục ngữ hoàn chỉnh: {}",
+     "Câu 25. Em hãy kéo thả để sắp xếp các từ ngữ sau thành câu tục ngữ hoàn chỉnh.\n[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] {}",
      [
-      "Không ai giàu ba họ, không ai khó ba đời."
+      "Không ai | giàu | ba họ, | không ai | khó | ba đời."
      ],
      [
-      "\"Không ai\" viết hoa là chữ đầu câu. \"ba đời.\" có dấu chấm nên đứng cuối câu. \"ba họ,\" có dấu phẩy nên đứng giữa câu.",
+      "\"Không ai\" viết hoa nên đứng đầu câu. \"ba đời.\" có dấu chấm nên đứng cuối câu. \"ba họ,\" có dấu phẩy nên đứng giữa câu.",
       "Ghép: Không ai giàu ba họ, không ai khó ba đời.",
       "Nghĩa: giàu hay nghèo đều không mãi mãi, ai chăm chỉ cố gắng thì sẽ đổi đời."
      ],
      [
-      "Không ai giàu ba đời, không ai khó ba họ.",
-      "Không ai giàu ba họ, không ai khó ba đời.",
-      "Không ai khó ba họ, không ai giàu ba đời.",
-      "Không ai giàu ba họ, ba đời không ai khó."
+      "ba đời.",
+      "giàu",
+      "không ai",
+      "khó",
+      "ba họ,",
+      "Không ai"
      ],
-     ""
+     "",
+     "drag"
     ],
     [
-     "Câu 26. Chọn câu phù hợp điền vào chỗ trống để hoàn thành đoạn mở bài sau:\nTuần vừa qua, em đã có một trải nghiệm thật đáng nhớ khi được bố mẹ đưa đến tham dự chương trình \"Dạo chợ xưa nghe chuyện Xẩm\" tại Văn Miếu – Quốc Tử Giám. ... Đây là một chuyến đi thú vị, giúp em hiểu thêm về những nét đẹp trong văn hóa truyền thống của dân tộc. {}",
+     "Câu 26. Kéo câu phù hợp vào chỗ trống để hoàn thành đoạn mở bài sau:\nTuần vừa qua, em đã có một trải nghiệm thật đáng nhớ khi được bố mẹ đưa đến tham dự chương trình \"Dạo chợ xưa nghe chuyện Xẩm\" tại Văn Miếu – Quốc Tử Giám. [[1]] Đây là một chuyến đi thú vị, giúp em hiểu thêm về những nét đẹp trong văn hóa truyền thống của dân tộc. {}",
      [
       "Ngay từ khi bước qua cánh cổng cổ kính, em đã vô cùng háo hức trước không gian chợ xưa nhộn nhịp và tiếng hát cổ truyền mộc mạc, ngân vang."
      ],
@@ -595,7 +616,8 @@
       "Ngay từ khi bước qua cánh cổng cổ kính, em đã vô cùng háo hức trước không gian chợ xưa nhộn nhịp và tiếng hát cổ truyền mộc mạc, ngân vang.",
       "Ngay từ khi bước qua cửa rạp Nhà hát Lớn, em đã choáng ngợp trước vẻ đẹp lộng lẫy, xa hoa của chương trình."
      ],
-     ""
+     "",
+     "drag"
     ]
    ]
   }

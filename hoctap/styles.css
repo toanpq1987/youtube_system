@@ -243,7 +243,7 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .f-list>li{margin-bottom:6px} .f-ex .kt-box{margin:8px 0 14px}
 
 /* Câu có ô lựa chọn (phần tử thứ 4 của câu fill) */
-.obo-hidden{position:absolute;opacity:0;width:1px;height:1px;pointer-events:none}
+.obo-hidden{position:absolute;opacity:0;width:1px!important;height:1px;min-width:0!important;padding:0!important;border:0!important;box-sizing:border-box;pointer-events:none}
 .obtns{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:10px;margin:14px 0 4px}
 .obtn{background:var(--card);color:var(--ink);border:2px solid var(--line);border-radius:10px;padding:14px 16px;text-align:left;font-size:17px;font-weight:500;cursor:pointer;line-height:1.4;white-space:normal;overflow-wrap:anywhere;height:auto}
 .obtn:hover:not(:disabled){border-color:var(--accent)}
@@ -270,3 +270,19 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .passage p:first-child{text-align:center;font-weight:700}
 .obo-multi{font-size:14px;font-style:italic;color:#666;margin:6px 0}
 .qpic img{max-width:320px;width:100%;height:auto;display:block;border-radius:8px}
+
+/* Câu kéo thả */
+.dslot{display:inline-flex;align-items:center;justify-content:center;min-width:72px;min-height:40px;vertical-align:middle;margin:3px 4px;padding:2px;border:2px dashed #9fb3c8;border-radius:8px;background:#f5f9ff;cursor:pointer}
+.dslot i{font-style:normal;font-weight:700;color:#1d8fe1;font-size:15px}
+.dslot.full{border-style:solid;border-color:#c7d3df;background:#fff}
+.dslot.full i{display:none}
+.dslot.on{border-color:#1d8fe1;box-shadow:0 0 0 3px #cfe6fb}
+.dslot.right{border:2px solid var(--ok,#2e9e5b);background:#eaf8ef}
+.dslot.wrong{border:2px solid var(--bad,#d64545);background:#fdecec}
+.dhint{font-size:13px;color:#777;margin:10px 0 6px}
+.dbank{display:flex;flex-wrap:wrap;gap:8px;min-height:52px;padding:10px;border:1px solid #dde3ea;border-radius:10px}
+.dtile{font:inherit;font-size:17px;padding:6px 12px;border:1px solid #cfd6de;border-radius:8px;background:#fff;box-shadow:0 1px 2px rgba(0,0,0,.12);cursor:grab;touch-action:none;user-select:none;-webkit-user-select:none;white-space:normal;text-align:left;max-width:100%;color:inherit}
+.dslot .dtile{box-shadow:none;border:0;padding:4px 8px}
+.dtile.dragging{opacity:.35}
+.dtile:disabled{cursor:default;color:inherit;opacity:1}
+.dghost{position:fixed;z-index:9999;pointer-events:none;opacity:.92;box-shadow:0 6px 16px rgba(0,0,0,.25);max-width:80vw}
