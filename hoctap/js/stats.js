@@ -56,8 +56,16 @@ export function subjectStats(attempts, items, defs, now = Date.now()) {
       const [lp, lm] = sum(runs[runs.length - 1].xs), [ep, em] = sum(runs.slice(-4, -1).flatMap(r => r.xs));
       const d = pct(lp, lm) - pct(ep, em); trend = d > 0.08 ? 1 : d < -0.08 ? -1 : 0;
     }
+    // Từng câu (không lặp): kết quả mới nhất, số lần làm, số lần sai. Câu sai đứng trước.
+    const qm = new Map();
+    for (const x of arr) {
+      const k = `${x.exam_id}#${x.section_id}#${x.item_idx}`;
+      const q = qm.get(k) || { key: k, tries: 0, wrong: 0 };
+      q.tries++; if (!x.correct) q.wrong++; q.last = x; qm.set(k, q);
+    }
+    const qs = [...qm.values()].sort((a, b) => (a.last.correct - b.last.correct) || (b.wrong - a.wrong) || (b.last.created_at || '').localeCompare(a.last.created_at || ''));
     return {
-      id, name: skillName(id, defs), def: defs?.[id], n: arr.length, overall: pct(p, m), level: now_, runs: runs.length,
+      id, name: skillName(id, defs), def: defs?.[id], n: qs.length, qs, overall: pct(p, m), level: now_, runs: runs.length,
       trend,
       lastWrong: arr.filter(x => !x.correct).slice(-3).reverse(),
     };

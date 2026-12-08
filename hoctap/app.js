@@ -71,6 +71,7 @@ async function route() {
       if (seg[2] === 'lam') return viewExam(sub, seg[3], q);
       if (seg[2] === 'xem') return viewReview(sub, seg[3]);
       if (seg[2] === 'luyen') return viewPractice(sub, q);
+      if (seg[2] === 'ky-nang') return viewSkill(sub, decodeURIComponent(seg[3] || ''));
       return viewSubject(sub, seg[2] || 'de', q);
     }
     return viewHome();
@@ -378,7 +379,7 @@ async function tabTienBo(sub, el) {
   <div class="card"><div class="row between wrap"><h3>Theo kỹ năng</h3><a class="btn primary" href="#/m/${sub.id}/luyen"><i class="ti ti-refresh"></i> Luyện lại câu sai (${s.wrongNow.length})</a></div>
     <p class="muted small">Tính trên 3 lần làm gần nhất có kỹ năng đó. Xanh từ 80%, vàng 60-79%, đỏ dưới 60%.</p>
     <div class="skills">${s.skills.map(k => `<div class="skill">
-      <span class="sk-name">${k.def?.doc ? `<a class="sk-link" href="${ktHref(k.def.doc)}" title="Mở phần kiến thức dạng này">${esc(k.name)} <i class="ti ti-book"></i></a>` : esc(k.name)}<span class="muted small"> · ${k.n} câu</span></span>
+      <span class="sk-name"><a class="sk-link" href="#/m/${sub.id}/ky-nang/${encodeURIComponent(k.id)}" title="Xem các câu của kỹ năng này">${esc(k.name)}<span class="muted small"> · ${k.n} câu</span> <i class="ti ti-list-search"></i></a>${k.def?.doc ? ` <a class="sk-kt" href="${ktHref(k.def.doc)}" title="Mở phần kiến thức dạng này"><i class="ti ti-book"></i></a>` : ''}</span>
       <span class="meter ${level(k.level)}"><i style="width:${Math.round(k.level * 100)}%"></i></span>
       <span class="sk-val">${P(k.level)} <i class="ti ti-${k.trend > 0 ? 'trending-up up' : k.trend < 0 ? 'trending-down down' : 'minus muted'}"></i></span></div>`).join('')}</div></div>
   <div class="two">
@@ -496,6 +497,40 @@ async function viewReview(sub, attemptId) {
     ${parentOn() ? '<button class="ghost danger" id="delAtt">Xoá lần làm này</button>' : ''}`;
   if ($('#delAtt')) $('#delAtt').onclick = async () => { if (confirm('Xoá lần làm này khỏi thống kê?')) { await S.db.deleteAttempt(att.id); location.hash = '#/m/' + sub.id + '/de'; } };
   current = { leave() { eng.destroy(); } };
+}
+
+// Tất cả câu con đã làm thuộc một kỹ năng: đề, câu hỏi (kèm hình, bài đọc), con trả lời, đáp án, lời giải.
+async function viewSkill(sub, skillId) {
+  loading();
+  const back = '#/m/' + sub.id + '/tien-bo';
+  const [atts, items, defs] = await Promise.all([S.db.listAttempts(S.profile.id, sub.id), S.db.listItems(S.profile.id, sub.id), skillDefs(sub)]);
+  const k = subjectStats(atts, items, defs).skills.find(x => x.id === skillId);
+  if (!k) { shell(empty('Chưa có câu nào của kỹ năng này.'), { back, title: sub.name }); return; }
+  const exams = {};
+  await Promise.all([...new Set(k.qs.map(q => q.last.exam_id))].filter(id => sub.exams.some(e => e.id === id))
+    .map(async id => { try { exams[id] = await loadExam(sub, id); } catch { /* đề đã gỡ */ } }));
+  const nWrong = k.qs.filter(q => !q.last.correct).length;
+  const card = (q, i) => {
+    const w = q.last, sec = exams[w.exam_id]?.sections.find(x => x.id === w.section_id);
+    const it = sec?.type === 'fill' ? sec.items[w.item_idx] : null;
+    const sol = it?.[2];
+    const opts = Array.isArray(it?.[3]) && it[5] !== 'drag' ? it[3] : null;
+    const prompt = String(w.prompt || '').replace(/\s*\{\}\s*$/, opts || it?.[5] === 'drag' ? '' : ' ___').replace('{}', '___').replace(/\[\[\d+\]\]/g, '___');
+    const sep = x => String(x || '').split(' | ');
+    const optHtml = opts ? `<div class="sk-opts">${opts.map(o => `<span class="${sep(w.expected).includes(o) ? 'ok' : !w.correct && sep(w.given).includes(o) ? 'bad' : ''}">${esc(o)}</span>`).join('')}</div>` : '';
+    return `<div class="w-item ${w.correct ? 'ok' : 'bad'}">
+      <div class="small muted"><b>${i + 1}.</b> ${esc(sub.exams.find(e => e.id === w.exam_id)?.title || w.exam_title || w.exam_id)} · ${esc(w.section_title || '')}
+        · <b class="${w.correct ? 'up' : 'down'}">${w.correct ? 'Lần gần nhất: đúng' : 'Lần gần nhất: sai'}</b>${q.tries > 1 ? ` · làm ${q.tries} lần, sai ${q.wrong} lần` : ''}</div>
+      ${sec?.passage ? `<details class="sol"><summary>Xem bài đọc</summary><div class="passage">${sec.passage.map(p => `<p>${esc(p)}</p>`).join('')}</div></details>` : ''}
+      <div class="sk-q">${esc(prompt).replace(/\n/g, '<br>')}</div>
+      ${it?.[4] ? `<div class="qpic">${it[4]}</div>` : ''}${optHtml}
+      <div class="small">${w.correct ? '' : `<span class="down">Con trả lời: ${esc(w.given || '(bỏ trống)')}</span> · `}<span class="up">Đúng: ${esc(w.expected)}</span></div>
+      ${sol ? `<details class="sol"><summary>Xem cách giải</summary>${stepsHtml(Array.isArray(sol) ? sol : [sol])}</details>` : ''}</div>`;
+  };
+  shell(`<div class="card">
+    <div class="row between wrap"><h2>${esc(k.name)}</h2>${k.def?.doc ? `<a class="btn ghost" href="#/m/${sub.id}/kien-thuc?q=${encodeURIComponent(k.def.doc)}"><i class="ti ti-book"></i> Ôn kiến thức</a>` : ''}</div>
+    <p class="muted">${k.n} câu con đã làm · đúng ${P(k.level)} (3 lần làm gần nhất)${nWrong ? ` · <b class="down">${nWrong} câu lần gần nhất còn sai</b>, xếp lên đầu` : ' · lần gần nhất đều đúng'}.</p>
+    <div class="wrong">${k.qs.map(card).join('')}</div></div>`, { back, title: sub.name });
 }
 
 async function viewPractice(sub, q) {
