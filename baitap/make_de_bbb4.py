@@ -254,10 +254,10 @@ def vqg(no, qs):
                       "<b>Đây là đề THI THỬ Vòng Quốc gia BBB</b>, giống khuôn đề thật: 25 câu, 75 phút. Làm một mạch như đi thi thật, không xem sách, không dùng máy tính, có giấy nháp. Xong mới bấm Nộp bài để xem điểm và cách giải.")
 
 
-def luyen(no, qs):
+def luyen(no, qs, sub="nhiều câu thuộc dạng An Chi hay sai ở TIMO"):
     assert len(qs) == 25
     return write_exam(f"bbb4_luyen_{no}", f"BBB 4 · Đề luyện theo dạng số {no}",
-                      "25 câu chia theo 5 mảng · 75 phút · mỗi câu 5 điểm · nhiều câu thuộc dạng An Chi hay sai ở TIMO", 75,
+                      f"25 câu chia theo 5 mảng · 75 phút · mỗi câu 5 điểm · {sub}", 75,
                       [(t, f"{vi} (câu {i * 5 + 1} đến {i * 5 + 5})", 5, 15, h) for i, (t, vi, h) in enumerate(AREA_SECS)],
                       [qs[i * 5:(i + 1) * 5] for i in range(5)],
                       "<b>Đề luyện theo dạng:</b> 5 câu mỗi mảng, giống đề TIMO con đã làm. Làm xong mỗi câu thì thử lại. Câu sai thì mở \"Xem cách giải\" và làm lại theo từng bước.")
@@ -602,6 +602,83 @@ l2 = luyen(2, [
       ["Buộc Lan và Mai thành 1 khối, xếp 4 \"người\": 4 × 3 × 2 × 1 = 24 cách.", "Trong khối, Lan – Mai hoặc Mai – Lan: 2 cách.", "Tổng: 24 × 2 = 48."]),
 ])
 
+# ================================================================== ĐỀ LUYỆN 3 (các dạng có trong bộ đề TIMO của khóa mà đề 1, 2 chưa có)
+def clue(g, n):
+    pos = sum(a == b for a, b in zip(g, n))
+    return pos, len(set(g) & set(n)) - pos
+
+
+CLUES = [("135", (0, 0)), ("279", (0, 0)), ("640", (0, 2)), ("480", (1, 1))]
+guess = [str(x) for x in range(100, 1000) if len(set(str(x))) == 3 and all(clue(g, str(x)) == r for g, r in CLUES)]
+mindiff = min(int("".join(p[:3])) - int("".join(p[3:])) for p in itertools.permutations("123456") if p[:3] > p[3:])
+SQ_DIAG = svg(240, 240, f'<rect x="20" y="20" width="200" height="200" fill="{SHADE}" fill-opacity="0.25" stroke="{INK}" stroke-width="2.5"/>'
+              f'<line x1="20" y1="20" x2="220" y2="220" stroke="{INK}" stroke-width="2.5"/><line x1="220" y1="20" x2="20" y2="220" stroke="{INK}" stroke-width="2.5"/>')
+
+
+def max_no_prod(lo, hi, prod):
+    nums = list(range(lo, hi + 1))
+    paired = {a for a in nums if prod % a == 0 and a != prod // a and lo <= prod // a <= hi}
+    return (len(nums) - len(paired)) + len(paired) // 2
+
+
+l3 = luyen(3, [
+    Q("b01", "Look at the pattern: ▲ ▲ ● ■ ■ ▲ ▲ ● ■ ■ ▲ ▲ ● ■ ■ ... How many triangles (▲) are there among the first 300 symbols? (dãy hình lặp lại)", 300 // 5 * 2,
+      ["Nhóm lặp lại là ▲ ▲ ● ■ ■, mỗi nhóm có 5 hình, trong đó có 2 tam giác.", "300 : 5 = 60, không dư, nên 300 hình đầu gồm đúng 60 nhóm.", "Số tam giác: 60 × 2 = 120."]),
+    Q("b04", "A teacher gives pencils to her students. If each student gets 7 pencils, 4 pencils are left. If each student gets 9 pencils, 6 pencils are short. How many pencils does she have? (chia đồ, thừa – thiếu)", 5 * 7 + 4,
+      ["Mỗi bạn nhận thêm 9 − 7 = 2 cái thì từ thừa 4 cái chuyển thành thiếu 6 cái: cần thêm 4 + 6 = 10 cái.", "Số học sinh: 10 : 2 = 5 bạn.", "Số bút chì: 5 × 7 + 4 = 39. Thử lại: 5 × 9 = 45 = 39 + 6. Đúng."]),
+    Q("b04", "A test has 20 questions. A correct answer gets 5 marks; a wrong or empty answer loses 2 marks. Amy got 72 marks. How many questions did she answer correctly? (bị trừ điểm khi sai)", next(c for c in range(21) if 5 * c - 2 * (20 - c) == 72),
+      ["Giả sử Amy đúng cả 20 câu: 20 × 5 = 100 điểm. Thực tế chỉ 72, thiếu 100 − 72 = 28 điểm.", "Mỗi câu sai thì không được 5 điểm mà còn bị trừ 2, tức là mất 5 + 2 = 7 điểm so với câu đúng.", "Số câu sai: 28 : 7 = 4. Số câu đúng: 20 − 4 = 16.", "Thử lại: 16 × 5 − 4 × 2 = 80 − 8 = 72. Đúng."]),
+    Q("b03", "John wrote a 3-digit number with different digits. Peter guessed and John answered: 135: no digit is correct. 279: no digit is correct. 640: two digits are correct, but both are in the wrong places. 480: two digits are correct; one is in the right place, the other is in the wrong place. What is John's number? (đoán số)", int(guess[0]),
+      ["Bỏ các chữ số 1, 3, 5, 2, 7, 9. Số chỉ dùng 3 trong 4 chữ số 0, 4, 6, 8.", "640 có đúng 2 chữ số đúng, nên trong 6, 4, 0 thiếu đúng một chữ số. Vậy số phải có chữ số 8.",
+       "480 có đúng 2 chữ số đúng, đã có 8, nên trong 4 và 0 chỉ có một chữ số. Theo 640, chữ số 6 không đứng đầu, 4 không đứng thứ hai, 0 không đứng cuối.",
+       "Nếu số gồm 0, 6, 8: đầu không được là 0 hay 6 nên đầu là 8, rồi 0 đứng giữa, 6 đứng cuối: 806. Thử với 480: 8 và 0 đều sai chỗ, không khớp. Loại.",
+       "Vậy số gồm 4, 6, 8. Với 480: nếu 8 đúng chỗ (đứng giữa) thì 4 phải đứng cuối và 6 đứng đầu, nhưng 6 không được đứng đầu. Nên 4 đúng chỗ (đứng đầu), 8 đứng cuối, 6 đứng giữa: 468."]),
+    Q("b03", "6 workers need 10 days to finish a job. Working at the same speed, how many days do 15 workers need? (năng suất)", 6 * 10 // 15,
+      ["Đổi ra \"công\": 6 người làm 10 ngày là 6 × 10 = 60 ngày công (một người làm 60 ngày).", "15 người chia nhau 60 ngày công: 60 : 15 = 4 ngày.", "Nhiều người hơn thì làm nhanh hơn, nên số ngày phải ít đi. Đúng."]),
+    Q("b08", "Find the value of 1 + 2 + 3 + ... + 29 + 30 + 29 + ... + 3 + 2 + 1. (dãy lên rồi xuống)", 30 * 30,
+      ["Ghép 1 + 29 = 30, 2 + 28 = 30, ..., 29 + 1 = 30 (số ở nửa đầu với số ở nửa sau): có 29 cặp, mỗi cặp 30.", "Còn lại số 30 ở giữa. Tổng: 29 × 30 + 30 = 30 × 30 = 900.", "Nhớ: 1 + 2 + ... + n + ... + 2 + 1 = n × n."]),
+    Q("b07", "Find the value of 125 × 19 + 125 × 3 − 125 × 6. (thừa số chung)", 125 * 16,
+      ["Cả ba tích có chung 125: 125 × (19 + 3 − 6) = 125 × 16.", "125 × 16 = 125 × 8 × 2 = 1000 × 2 = 2000."]),
+    Q("b08", "Find the value of 10 × 10 − 9 × 9 + 8 × 8 − 7 × 7 + ... + 2 × 2 − 1 × 1. (hiệu hai số nhân chính nó)", sum(k * k * (1 if k % 2 == 0 else -1) for k in range(1, 11)),
+      ["Mẹo: hai số liền nhau thì 10 × 10 − 9 × 9 = 10 + 9 (vì 100 − 81 = 19). Tương tự 8 × 8 − 7 × 7 = 8 + 7.", "Vậy biểu thức = (10 + 9) + (8 + 7) + ... + (2 + 1) = 1 + 2 + ... + 10.", "Tổng: (1 + 10) × 10 : 2 = 55."]),
+    Q("b01", "11 × 11 = 121 and 111 × 111 = 12321. Find the value of 1111 × 1111. (quy luật phép nhân)", 1111 * 1111,
+      ["Nhìn quy luật: 11 × 11 = 121 (lên tới 2 rồi xuống); 111 × 111 = 12321 (lên tới 3 rồi xuống).", "Số 1111 có 4 chữ số 1, nên kết quả lên tới 4 rồi xuống: 1234321.", "Kiểm tra: 1111 × 1111 = 1111 × 1000 + 1111 × 111 = 1111000 + 123321 = 1234321."]),
+    Q("b08", "Using the method S = 2 × S − S, find the value of 5 + 10 + 20 + 40 + ... + 320 + 640. (dãy gấp đôi)", sum(5 * 2 ** k for k in range(8)),
+      ["Gọi tổng là S. Nhân đôi: 2 × S = 10 + 20 + ... + 640 + 1280.", "Lấy 2 × S trừ S, các số ở giữa mất đi: S = 1280 − 5 = 1275."]),
+    Q("b12", "What is the smallest 4-digit number that is divisible by both 4 and 6? (chia hết cho cả 4 và 6)", min(x for x in range(1000, 10000) if x % 12 == 0),
+      ["Chia hết cho cả 4 và 6 là chia hết cho 12 (bội chung nhỏ nhất của 4 và 6).", "1000 : 12 = 83 dư 4. Số chia hết cho 12 tiếp theo là 12 × 84 = 1008.", "Đáp án 1008."]),
+    Q("b11", "The product of A and B is 392. A is 2 times of B. Find the value of A. (tích; gấp 2 lần)", 28,
+      ["A = 2 × B, nên A × B = 2 × B × B = 392, tức là B × B = 392 : 2 = 196.", "196 = 14 × 14, nên B = 14.", "A = 14 × 2 = 28."]),
+    Q("b13", "A 9-digit number 20261014A is divisible by 18. Find the value of A. (chia hết cho 18 = chia hết cho 2 và 9)", next(a for a in range(10) if int(f"20261014{a}") % 18 == 0),
+      ["18 = 2 × 9. Chia hết cho 2: A là chữ số chẵn.", "Chia hết cho 9: 2 + 0 + 2 + 6 + 1 + 0 + 1 + 4 + A = 16 + A chia hết cho 9, nên A = 2 (16 + 2 = 18).", "A = 2 là số chẵn. Đáp án 2."]),
+    Q("b14", "How many factors does 1000 have? (số ước)", factors(1000),
+      ["1000 = 2 × 2 × 2 × 5 × 5 × 5: số 2 xuất hiện 3 lần, số 5 xuất hiện 3 lần.", "Số ước = (3 + 1) × (3 + 1) = 16."]),
+    Q("b15", "Find the unit digit of 5 × 5 × ... × 5 (2027 fives) × 6 × 6 × ... × 6 (2027 sixes). (chữ số hàng đơn vị)", 0,
+      ["Nhân toàn số 5 thì tận cùng luôn là 5; nhân toàn số 6 thì tận cùng luôn là 6.", "Tích hai phần có tận cùng bằng tận cùng của 5 × 6 = 30, tức là 0.", "Nhớ: có 5 và có số chẵn thì tích tận cùng là 0."]),
+    Q("b16", "Look at the picture: a square with its two diagonals. How many right-angled triangles are there? (đếm tam giác vuông)", 8,
+      ["Hai đường chéo của hình vuông cắt nhau thành góc vuông ở giữa.", "4 tam giác nhỏ: mỗi tam giác có góc vuông ở điểm giữa.", "4 tam giác lớn: mỗi đường chéo chia hình vuông thành 2 tam giác, góc vuông ở góc hình vuông; 2 đường chéo cho 4 tam giác.", "Tổng: 4 + 4 = 8."], SQ_DIAG),
+    Q("b17", "A right-angled triangle has two shorter sides of 6 cm and 8 cm. Find the length of the longest side in cm. (tam giác vuông)", 10,
+      ["Tam giác vuông có cạnh 3, 4, 5 (cạnh dài nhất là 5). Nhân cả ba cạnh lên bao nhiêu lần vẫn là tam giác vuông.", "6 = 3 × 2 và 8 = 4 × 2, nên cạnh dài nhất là 5 × 2 = 10 cm.", "Nhớ thêm bộ 5, 12, 13."]),
+    Q("b17", "Each small square has a perimeter of 20 cm. Amy puts 9 such squares together to form a rectangle. Find the maximum possible perimeter of the rectangle in cm. (ghép hình vuông, chu vi lớn nhất)", (9 * 5 + 5) * 2,
+      ["Cạnh mỗi hình vuông: 20 : 4 = 5 cm.", "9 hình vuông xếp thành hình chữ nhật: 1 hàng 9 hình, hoặc 3 hàng 3 hình. Xếp thành 1 hàng thì dài nhất, chu vi lớn nhất.", "Hình chữ nhật dài 9 × 5 = 45 cm, rộng 5 cm. Chu vi: (45 + 5) × 2 = 100 cm."]),
+    Q("b17", "A rectangle has an area of 80 cm² and whole-number sides. How many different perimeters are possible? (bao nhiêu chu vi khác nhau)", len({2 * (a + 80 // a) for a in range(1, 81) if 80 % a == 0}),
+      ["Viết 80 thành tích hai số: 1 × 80, 2 × 40, 4 × 20, 5 × 16, 8 × 10.", "Mỗi cặp cho một chu vi khác nhau: 162, 84, 48, 42, 36.", "Có 5 chu vi khác nhau."]),
+    Q("b17", "A big square is made of 25 small squares, each with side 7 cm. Find the perimeter of the big square in cm. (ghép hình vuông)", 5 * 7 * 4,
+      ["25 = 5 × 5, nên hình vuông lớn có mỗi cạnh gồm 5 hình vuông nhỏ.", "Cạnh hình vuông lớn: 5 × 7 = 35 cm. Chu vi: 35 × 4 = 140 cm."]),
+    Q("b19", "69 students are put into classes 4A, 4B, 4C and 4D. No class has more students than class 4A. At least how many students are in class 4A? (chia vào nhóm, ít nhất)", -(-69 // 4),
+      ["Muốn 4A ít nhất thì các lớp phải chia đều nhau nhất có thể, và 4A không ít hơn lớp nào.", "69 : 4 = 17 dư 1. Nếu 4A chỉ có 17 bạn thì mỗi lớp cũng không quá 17, cả 4 lớp nhiều nhất 68 bạn, chưa đủ 69.", "Vậy 4A có ít nhất 17 + 1 = 18 bạn (ví dụ 18, 17, 17, 17)."]),
+    Q("b18", "Use the 6 digits 1, 2, 3, 4, 5, 6, each exactly once, to form two 3-digit numbers. What is the smallest possible difference between them? (hiệu nhỏ nhất)", mindiff,
+      ["Hiệu nhỏ nhất khi chữ số hàng trăm của hai số hơn kém nhau 1. Rồi số lớn lấy hai chữ số sau NHỎ nhất, số bé lấy hai chữ số sau LỚN nhất.",
+       "Hàng trăm 2 và 1: 234 − 165 = 69. Hàng trăm 3 và 2: 314 − 265 = 49. Hàng trăm 4 và 3: 412 − 365 = 47.", "Hàng trăm 5 và 4: 512 − 463 = 49. Hàng trăm 6 và 5: 612 − 543 = 69.", "Nhỏ nhất là 47."]),
+    Q("b18", "Two boys and two girls sit in a row. A boy cannot sit next to a boy and a girl cannot sit next to a girl. How many ways can they sit? (nam nữ ngồi xen kẽ)", 2 * 2 * 2,
+      ["Chỉ có hai kiểu: Nam – Nữ – Nam – Nữ hoặc Nữ – Nam – Nữ – Nam.", "Mỗi kiểu: 2 bạn nam đổi chỗ cho nhau được 2 cách, 2 bạn nữ đổi chỗ được 2 cách: 2 × 2 = 4 cách.", "Tổng: 2 × 4 = 8 cách."]),
+    Q("b20", "Numbers are drawn from 1 to 20. At least how many numbers must be drawn to ensure that there are two numbers whose product is 24? (chắc chắn có hai số có tích 24)", max_no_prod(1, 20, 24) + 1,
+      ["Các cặp hai số khác nhau có tích 24 và đều không quá 20: 2 × 12, 3 × 8, 4 × 6 (1 × 24 không được vì 24 lớn hơn 20). Có 3 cặp.", "Các số không có bạn cặp: 20 − 6 = 14 số.", "Xui nhất: lấy hết 14 số không có cặp và mỗi cặp 1 số: 14 + 3 = 17 số mà chưa có.", "Cần lấy: 17 + 1 = 18."]),
+    Q("b18", "How many 3-digit numbers with different digits do not contain the digits 0, 1 or 2? (không chứa 0, 1, 2; chữ số khác nhau)", three_digit(range(3, 10), lambda p: True),
+      ["Chỉ được dùng 7 chữ số: 3, 4, 5, 6, 7, 8, 9.", "Hàng trăm: 7 cách. Hàng chục: còn 6 cách. Hàng đơn vị: còn 5 cách.", "Số các số: 7 × 6 × 5 = 210."]),
+], sub="các dạng có trong bộ đề TIMO của khóa mà đề 1, 2 chưa có: đoán số, thừa – thiếu, tam giác vuông, hiệu nhỏ nhất...")
+assert guess == ["468"] and mindiff == 47 and max_no_prod(1, 20, 24) + 1 == 18 and factors(1000) == 16
+
 # ------------------------------------------------------------------ kiểm lại các số trong lời giải
 assert a1_20 == 994 and cry1 == [(7, 5)] and ab1 == 48 and wd(d1) == "Sunday"
 assert rects_containing(3, 5, D1_dot) == 32 and max_no_pair(4, 63, 40) + 1 == 45 and count_paths(3, 3, P1_miss) == 11
@@ -615,18 +692,18 @@ assert rects_containing(4, 4, STAR5) == 36 and count_paths(3, 3) == 20
 
 # ------------------------------------------------------------------ bảng kỹ năng (mã = các dạng trong noi_dung_bbb4.json)
 DANG = {
-    "b01": "1. Tìm quy luật dãy số", "b02": "2. Thứ trong tuần, ngày tháng", "b03": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ",
-    "b04": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp", "b05": "5. Bài toán về tuổi", "b06": "6. Trung bình cộng",
+    "b01": "1. Tìm quy luật dãy số", "b02": "2. Thứ trong tuần, ngày tháng", "b03": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ, năng suất, đoán số",
+    "b04": "4. Giả thiết tạm, thừa – thiếu: gà thỏ, tiền xu, chia đồ", "b05": "5. Bài toán về tuổi", "b06": "6. Trung bình cộng",
     "b07": "7. Tính nhanh: thừa số chung, gộp phép chia", "b08": "8. Dãy số cách đều, tổng dãy số", "b09": "9. Phép toán mới",
     "b10": "10. Viết nhầm số, chữ thay chữ số", "b11": "11. Tổng – tỉ, hiệu – tỉ", "b12": "12. Bội chung, ước chung, tìm số theo số dư",
     "b13": "13. Đếm số chia hết, tìm chữ số theo dấu hiệu chia hết", "b14": "14. Ước số, số nguyên tố", "b15": "15. Chữ số tận cùng",
     "b16": "16. Đếm hình", "b17": "17. Chu vi, diện tích, hình khối", "b18": "18. Lập số, xếp hàng, đường đi trên lưới",
-    "b19": "19. Trường hợp xấu nhất: bốc bi, lấy tất", "b20": "20. Chọn số bảo đảm có hai số có tổng cho trước",
+    "b19": "19. Trường hợp xấu nhất: bốc bi, lấy tất, chia vào nhóm", "b20": "20. Chọn số bảo đảm có hai số có tổng (tích) cho trước",
     "b21": "21. Quả cân, bài toán về tiền", "b22": "22. Kim đồng hồ trùng nhau", "b23": "23. Tách một số thành tổng",
 }
 defs = {k: {"name": v, "doc": v} for k, v in DANG.items()}
-sk = {"defs": defs, "map": {"bbb4_vqg_1": t1, "bbb4_vqg_2": t2, "bbb4_vqg_3": t3, "bbb4_luyen_1": l1, "bbb4_luyen_2": l2}}
+sk = {"defs": defs, "map": {"bbb4_vqg_1": t1, "bbb4_vqg_2": t2, "bbb4_vqg_3": t3, "bbb4_luyen_1": l1, "bbb4_luyen_2": l2, "bbb4_luyen_3": l3}}
 used = {s for m in sk["map"].values() for sec in m.values() for v in sec["items"].values() for s in v}
 assert used <= defs.keys(), used - defs.keys()
 (BT.parent / "hoctap" / "skills" / "bbb4.json").write_text(json.dumps(sk, ensure_ascii=False, indent=1), encoding="utf-8")
-print("OK 5 đề BBB:", ", ".join(sk["map"]))
+print(f"OK {len(sk['map'])} đề BBB:", ", ".join(sk["map"]))

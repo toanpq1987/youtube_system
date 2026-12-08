@@ -8,12 +8,12 @@
   "doc": "2. Thứ trong tuần, ngày tháng"
  },
  "b03": {
-  "name": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ",
-  "doc": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ"
+  "name": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ, năng suất, đoán số",
+  "doc": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ, năng suất, đoán số"
  },
  "b04": {
-  "name": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp",
-  "doc": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp"
+  "name": "4. Giả thiết tạm, thừa – thiếu: gà thỏ, tiền xu, chia đồ",
+  "doc": "4. Giả thiết tạm, thừa – thiếu: gà thỏ, tiền xu, chia đồ"
  },
  "b05": {
   "name": "5. Bài toán về tuổi",
@@ -72,12 +72,12 @@
   "doc": "18. Lập số, xếp hàng, đường đi trên lưới"
  },
  "b19": {
-  "name": "19. Trường hợp xấu nhất: bốc bi, lấy tất",
-  "doc": "19. Trường hợp xấu nhất: bốc bi, lấy tất"
+  "name": "19. Trường hợp xấu nhất: bốc bi, lấy tất, chia vào nhóm",
+  "doc": "19. Trường hợp xấu nhất: bốc bi, lấy tất, chia vào nhóm"
  },
  "b20": {
-  "name": "20. Chọn số bảo đảm có hai số có tổng cho trước",
-  "doc": "20. Chọn số bảo đảm có hai số có tổng cho trước"
+  "name": "20. Chọn số bảo đảm có hai số có tổng (tích) cho trước",
+  "doc": "20. Chọn số bảo đảm có hai số có tổng (tích) cho trước"
  },
  "b21": {
   "name": "21. Quả cân, bài toán về tiền",

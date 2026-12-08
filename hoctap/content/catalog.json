@@ -1,5 +1,5 @@
 {
- "version": "20261208211230",
+ "version": "20261208212509",
  "subjects": [
   {
    "id": "english",
@@ -416,6 +416,15 @@
      "minutes": 75,
      "group": "Đề luyện theo dạng (25 câu, 75 phút)",
      "file": "content/bbb4/de/bbb4_luyen_2.json",
+     "points": 125
+    },
+    {
+     "id": "bbb4_luyen_3",
+     "title": "BBB 4 · Đề luyện theo dạng số 3",
+     "subtitle": "25 câu chia theo 5 mảng · 75 phút · mỗi câu 5 điểm · các dạng có trong bộ đề TIMO của khóa mà đề 1, 2 chưa có: đoán số, thừa – thiếu, tam giác vuông, hiệu nhỏ nhất...",
+     "minutes": 75,
+     "group": "Đề luyện theo dạng (25 câu, 75 phút)",
+     "file": "content/bbb4/de/bbb4_luyen_3.json",
      "points": 125
     }
    ],

@@ -1,7 +1,7 @@
 {
  "title": "ÔN THI BBB KHỐI 4 - VÒNG QUỐC GIA",
  "subtitle": "An Chi - Thi ngày Chủ nhật 20/12/2026 - 25 câu điền đáp án, 75 phút, 125 điểm",
- "note": "Bản 08/12/2026. Đi kèm: 3 đề thi thử Vòng Quốc gia, 2 đề luyện theo dạng (mỗi câu có cách giải) và phiếu cô đọng 2 mặt trên web học tập.",
+ "note": "Bản 08/12/2026. Đi kèm: 3 đề thi thử Vòng Quốc gia, 3 đề luyện theo dạng (mỗi câu có cách giải) và phiếu cô đọng 2 mặt trên web học tập.",
  "sections": [
   {
    "heading": "Phần 1. Thông tin kỳ thi và lịch ôn 11 ngày",
@@ -138,7 +138,7 @@
       [
        "Thứ Hai 14/12",
        "Dạng 18 đến 21 (tổ hợp)",
-       "Luyện lại câu sai"
+       "Đề luyện 3"
       ],
       [
        "Thứ Ba 15/12",
@@ -223,6 +223,14 @@
       [
        "Thử lại: ",
        "Tìm được số \"?\" rồi phải thử với số đứng SAU nó trong dãy."
+      ],
+      [
+       "Dãy hình lặp lại: ",
+       "tìm nhóm lặp (▲ ▲ ● ■ ■ có 5 hình), chia số hình cho số hình một nhóm; số dư cho biết thêm mấy hình đầu của nhóm."
+      ],
+      [
+       "Quy luật phép nhân: ",
+       "11 × 11 = 121; 111 × 111 = 12321; 1111 × 1111 = 1234321. 1 + 2 + ... + 30 + ... + 2 + 1 = 30 × 30."
       ]
      ]
     },
@@ -397,7 +405,7 @@
     },
     {
      "type": "heading",
-     "text": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ",
+     "text": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ, năng suất, đoán số",
      "level": 2
     },
     {
@@ -408,7 +416,7 @@
        true
       ],
       [
-       "finally ... left, originally, one half ... more / less; in front of, behind, on the left, rectangle formation; cut into ... sections, trees at both ends.",
+       "finally ... left, originally, one half ... more / less; in front of, behind, on the left, rectangle formation; cut into ... sections, trees at both ends; workers ... days; guessed the number, digits are correct, right place.",
        false
       ]
      ]
@@ -435,6 +443,14 @@
       [
        "Trồng cây: ",
        "Trồng cả hai đầu: số cây = số khoảng + 1. Hai bên đường thì nhân 2."
+      ],
+      [
+       "Năng suất (người – ngày): ",
+       "đổi ra số \"ngày công\": 6 người làm 10 ngày là 60 ngày công; 15 người làm thì mất 60 : 15 = 4 ngày. Nhiều người hơn thì ít ngày hơn."
+      ],
+      [
+       "Đoán số: ",
+       "bỏ hết các chữ số trong lần đoán \"không chữ số nào đúng\"; xét lần đoán có nhiều chữ số đúng; chia trường hợp, mỗi trường hợp thử lại với TẤT CẢ các lần đoán."
       ]
      ]
     },
@@ -502,7 +518,7 @@
     },
     {
      "type": "heading",
-     "text": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp",
+     "text": "4. Giả thiết tạm, thừa – thiếu: gà thỏ, tiền xu, chia đồ",
      "level": 2
     },
     {
@@ -513,7 +529,7 @@
        true
       ],
       [
-       "chickens and rabbits, heads, legs; $2 coins and $5 coins, worth ... in total; motorbikes and cars, wheels; box A, box B.",
+       "chickens and rabbits, heads, legs; $2 coins and $5 coins, worth ... in total; motorbikes and cars, wheels; if each gets 7, 4 are left; if each gets 9, 6 are short; marks are deducted for a wrong answer.",
        false
       ]
      ]
@@ -536,6 +552,14 @@
       [
        "Bước 4: ",
        "Thử lại cả tổng số con và tổng số chân (số tiền)."
+      ],
+      [
+       "Thừa – thiếu (chia đồ): ",
+       "mỗi bạn 7 cái thì thừa 4, mỗi bạn 9 cái thì thiếu 6. Mỗi bạn thêm 2 cái cần thêm 4 + 6 = 10 cái, nên có 10 : 2 = 5 bạn, số đồ là 5 × 7 + 4 = 39. Cả hai lần đều thừa (hoặc đều thiếu) thì lấy hiệu thay vì tổng."
+      ],
+      [
+       "Thi có trừ điểm: ",
+       "giả sử đúng hết; mỗi câu sai mất cả điểm được cộng lẫn điểm bị trừ (đúng 5, sai trừ 2 thì mỗi câu sai mất 7 điểm)."
       ]
      ]
     },
@@ -1700,6 +1724,10 @@
        "đếm số cách chọn cạnh trái, cạnh phải, cạnh trên, cạnh dưới rồi NHÂN lại."
       ],
       [
+       "Tam giác vuông: ",
+       "đánh số các hình nhỏ, đếm tam giác vuông tạo bởi 1 hình, 2 hình... Hình vuông có 2 đường chéo: 4 tam giác nhỏ và 4 tam giác lớn, tất cả 8 tam giác vuông."
+      ],
+      [
        "Đoạn thẳng nối các điểm (không có 3 điểm thẳng hàng): ",
        "mỗi điểm nối với các điểm còn lại, rồi chia 2 vì mỗi đoạn được đếm hai lần. 12 điểm: 12 × 11 : 2 = 66."
       ]
@@ -1787,6 +1815,14 @@
       [
        "Hình ghép từ hình vuông, hình chữ nhật: ",
        "gọi cạnh nhỏ nhất là 1 đoạn, viết các cạnh khác theo đoạn, rồi dùng chu vi hay diện tích để tìm 1 đoạn."
+      ],
+      [
+       "Tam giác vuông: ",
+       "hai cạnh ngắn 3 và 4 thì cạnh dài nhất 5; 5 và 12 thì 13; nhân cả ba cạnh lên mấy lần cũng được (6, 8, 10)."
+      ],
+      [
+       "Ghép hình vuông: ",
+       "9 hình vuông xếp 1 hàng thì chu vi lớn nhất, xếp 3 × 3 thì nhỏ nhất."
       ],
       [
        "Hình lập phương: ",
@@ -1889,7 +1925,15 @@
       ],
       [
        "Bậc thang đi 1 hoặc 2 bậc: ",
-       "1, 2, 3, 5, 8, 13, 21, 34 (mỗi số = tổng hai số trước)."
+       "1, 2, 3, 5, 8, 13, 21, 34 (mỗi số = tổng hai số trước). Đi 1, 2 hoặc 3 bậc: 1, 2, 4, 7, 13, 24, 44 (tổng ba số trước)."
+      ],
+      [
+       "Hiệu nhỏ nhất của hai số lập từ các chữ số: ",
+       "hàng cao nhất hơn kém nhau 1; số lớn lấy các chữ số còn lại NHỎ nhất, số bé lấy các chữ số còn lại LỚN nhất; thử vài cặp hàng cao nhất rồi chọn hiệu nhỏ nhất. Từ 1 đến 6: 412 − 365 = 47."
+      ],
+      [
+       "Nam nữ ngồi xen kẽ: ",
+       "2 kiểu (Nam đầu hoặc Nữ đầu), mỗi kiểu nhân số cách đổi chỗ các bạn nam và các bạn nữ."
       ]
      ]
     },
@@ -1937,7 +1981,7 @@
     },
     {
      "type": "heading",
-     "text": "19. Trường hợp xấu nhất: bốc bi, lấy tất",
+     "text": "19. Trường hợp xấu nhất: bốc bi, lấy tất, chia vào nhóm",
      "level": 2
     },
     {
@@ -1975,6 +2019,10 @@
       [
        "Đôi tất: ",
        "1 đôi là 2 chiếc, 3 đôi là 6 chiếc."
+      ],
+      [
+       "Chia vào nhóm, nhóm đông nhất ít nhất bao nhiêu: ",
+       "chia đều; còn dư thì nhóm đông nhất thêm 1. 69 bạn vào 4 lớp: 69 : 4 = 17 dư 1, lớp đông nhất ít nhất 18 bạn."
       ]
      ]
     },
@@ -2022,7 +2070,7 @@
     },
     {
      "type": "heading",
-     "text": "20. Chọn số bảo đảm có hai số có tổng cho trước",
+     "text": "20. Chọn số bảo đảm có hai số có tổng (tích) cho trước",
      "level": 2
     },
     {
@@ -2033,7 +2081,7 @@
        true
       ],
       [
-       "numbers are drawn ... to ensure that there are two numbers whose sum is ....",
+       "numbers are drawn ... to ensure that there are two numbers whose sum (product) is ....",
        false
       ]
      ]
@@ -2052,6 +2100,10 @@
       [
        "Bước 3: ",
        "Xui nhất: lấy hết các số không có cặp và mỗi cặp 1 số. Cộng thêm 1 là đáp án."
+      ],
+      [
+       "Đề hỏi tích: ",
+       "làm y hệt, cặp là hai số nhân với nhau ra số đề cho. Từ 1 đến 20 tích 24: 2 × 12, 3 × 8, 4 × 6 (1 × 24 không được vì 24 lớn hơn 20)."
       ]
      ]
     },
@@ -2631,7 +2683,7 @@
    "blocks": [
     {
      "type": "paragraph",
-     "text": "Sổ tay BBB khối 4 (CodeMath, 21 dạng toán); đề mẫu BBB 2022 khối 4 (75 phút, 3 phần); đề chung kết BBB 2021 và chung kết quốc tế 2019; các phiếu luyện tập trong khóa \"Luyện thi Toán BBB khối 4\" trên codemath.vn; kết quả các đề TIMO An Chi đã làm trên web học tập. Ví dụ trong tài liệu này viết mới với số liệu khác đề gốc.",
+     "text": "Sổ tay BBB khối 4 (CodeMath, 21 dạng toán); đề mẫu BBB 2022 khối 4 (75 phút, 3 phần); đề chung kết BBB 2021 và đề vòng loại BBB 2021-2022; bộ đề và các dạng toán điển hình TIMO (Fermat) có trong khóa BBB; các phiếu luyện tập trong khóa \"Luyện thi Toán BBB khối 4\" trên codemath.vn; kết quả các đề TIMO An Chi đã làm trên web học tập. Ví dụ trong tài liệu này viết mới với số liệu khác đề gốc.",
      "bold": false
     }
    ]

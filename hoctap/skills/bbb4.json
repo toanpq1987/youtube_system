@@ -9,12 +9,12 @@
    "doc": "2. Thứ trong tuần, ngày tháng"
   },
   "b03": {
-   "name": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ",
-   "doc": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ"
+   "name": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ, năng suất, đoán số",
+   "doc": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ, năng suất, đoán số"
   },
   "b04": {
-   "name": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp",
-   "doc": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp"
+   "name": "4. Giả thiết tạm, thừa – thiếu: gà thỏ, tiền xu, chia đồ",
+   "doc": "4. Giả thiết tạm, thừa – thiếu: gà thỏ, tiền xu, chia đồ"
   },
   "b05": {
    "name": "5. Bài toán về tuổi",
@@ -73,12 +73,12 @@
    "doc": "18. Lập số, xếp hàng, đường đi trên lưới"
   },
   "b19": {
-   "name": "19. Trường hợp xấu nhất: bốc bi, lấy tất",
-   "doc": "19. Trường hợp xấu nhất: bốc bi, lấy tất"
+   "name": "19. Trường hợp xấu nhất: bốc bi, lấy tất, chia vào nhóm",
+   "doc": "19. Trường hợp xấu nhất: bốc bi, lấy tất, chia vào nhóm"
   },
   "b20": {
-   "name": "20. Chọn số bảo đảm có hai số có tổng cho trước",
-   "doc": "20. Chọn số bảo đảm có hai số có tổng cho trước"
+   "name": "20. Chọn số bảo đảm có hai số có tổng (tích) cho trước",
+   "doc": "20. Chọn số bảo đảm có hai số có tổng (tích) cho trước"
   },
   "b21": {
    "name": "21. Quả cân, bài toán về tiền",
@@ -686,6 +686,129 @@
      ],
      "3": [
       "b18"
+     ],
+     "4": [
+      "b18"
+     ]
+    }
+   }
+  },
+  "bbb4_luyen_3": {
+   "1": {
+    "default": [
+     "b01",
+     "b03",
+     "b04"
+    ],
+    "items": {
+     "0": [
+      "b01"
+     ],
+     "1": [
+      "b04"
+     ],
+     "2": [
+      "b04"
+     ],
+     "3": [
+      "b03"
+     ],
+     "4": [
+      "b03"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "b01",
+     "b07",
+     "b08"
+    ],
+    "items": {
+     "0": [
+      "b08"
+     ],
+     "1": [
+      "b07"
+     ],
+     "2": [
+      "b08"
+     ],
+     "3": [
+      "b01"
+     ],
+     "4": [
+      "b08"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "b11",
+     "b12",
+     "b13",
+     "b14",
+     "b15"
+    ],
+    "items": {
+     "0": [
+      "b12"
+     ],
+     "1": [
+      "b11"
+     ],
+     "2": [
+      "b13"
+     ],
+     "3": [
+      "b14"
+     ],
+     "4": [
+      "b15"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "b16",
+     "b17"
+    ],
+    "items": {
+     "0": [
+      "b16"
+     ],
+     "1": [
+      "b17"
+     ],
+     "2": [
+      "b17"
+     ],
+     "3": [
+      "b17"
+     ],
+     "4": [
+      "b17"
+     ]
+    }
+   },
+   "5": {
+    "default": [
+     "b18",
+     "b19",
+     "b20"
+    ],
+    "items": {
+     "0": [
+      "b19"
+     ],
+     "1": [
+      "b18"
+     ],
+     "2": [
+      "b18"
+     ],
+     "3": [
+      "b20"
      ],
      "4": [
       "b18"

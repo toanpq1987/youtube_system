@@ -53,7 +53,7 @@ SUBJECTS = [
      ]},
     {"id": "bbb4", "name": "BBB 4", "icon": "award", "color": "blue",
      "chiTiet": "noi_dung_bbb4.json",
-     "exams": [(f"bbb4_vqg_{i}", "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)") for i in (1, 2, 3)] + [(f"bbb4_luyen_{i}", "Đề luyện theo dạng (25 câu, 75 phút)") for i in (1, 2)],
+     "exams": [(f"bbb4_vqg_{i}", "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)") for i in (1, 2, 3)] + [(f"bbb4_luyen_{i}", "Đề luyện theo dạng (25 câu, 75 phút)") for i in (1, 2, 3)],
      "phieu": [{"title": "Phiếu cô đọng BBB 4 (2 mặt)", "src": "phieu_bbb4.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_BBB4_AnChi.pdf"}]},
     {"id": "violympic", "name": "Violympic Toán TA", "icon": "medal", "color": "pink",
      "exams": [(f"violympic_{i}", "Đề con đã thi thử (dựng lại từ video)") for i in (1, 2)],
