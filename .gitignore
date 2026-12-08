@@ -20,3 +20,4 @@ kss_tracker_backup_*.json
 !hoctap/**/*.webp
 !hoctap/**/*.gif
 .env
+baitap/bbb_nguon/

@@ -1,0 +1,354 @@
+{
+ "pageTitle": "BBB 4 bbb4_vqg_1 - An Chi",
+ "heading": "BBB 4 · Thi thử Vòng Quốc gia số 1 · An Chi",
+ "subtitle": "Giống đề thật: 25 câu · 75 phút · 125 điểm · Phần A 4 điểm, Phần B 5 điểm, Phần C 7 điểm mỗi câu",
+ "key": "anchi_bbb4_vqg_1_v1",
+ "minutes": 75,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: chiến thuật 75 phút của đề BBB",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đây là đề THI THỬ Vòng Quốc gia BBB</b>, giống khuôn đề thật: 25 câu, 75 phút. Làm một mạch như đi thi thật, không xem sách, không dùng máy tính, có giấy nháp. Xong mới bấm Nộp bài để xem điểm và cách giải.</div>",
+   "<div class='rule'><b>Đề BBB Vòng Quốc gia:</b> 25 câu, 75 phút, 125 điểm. Phần A (câu 1 đến 10) mỗi câu 4 điểm, Phần B (câu 11 đến 20) mỗi câu 5 điểm, Phần C (câu 21 đến 25) mỗi câu <b>7 điểm</b>. <mark>Sai hay bỏ trống đều không bị trừ điểm, nên câu nào cũng phải ghi một đáp án.</mark></div>",
+   "<div class='rule'><b>Chia thời gian:</b> Phần A khoảng 20 phút (2 phút mỗi câu), Phần B khoảng 30 phút (3 phút mỗi câu), Phần C khoảng 20 phút (4 phút mỗi câu), 5 phút cuối soát lại đủ 25 ô. Câu nào làm quá 4 phút mà chưa ra thì ghi tạm một đáp án, đánh dấu, làm câu sau rồi quay lại.</div>",
+   "<table><tr><th>Cụm từ trong đề</th><th>Nghĩa đúng</th></tr><tr><td>highest common factor</td><td>ước chung lớn nhất: số lớn nhất mà cả hai số đều chia hết</td></tr><tr><td>lowest (least) common multiple</td><td>bội chung nhỏ nhất: số nhỏ nhất (khác 0) chia hết cho cả hai số</td></tr><tr><td>remainder</td><td>số dư</td></tr><tr><td>divisible by either 2 or 3</td><td>chia hết cho 2 hoặc cho 3 (đếm hai nhóm rồi trừ phần đếm trùng)</td></tr><tr><td>A is 7 times of B</td><td>A gấp 7 lần B</td></tr><tr><td>at least how many ... to ensure</td><td>nghĩ trường hợp xui nhất, rồi cộng thêm 1</td></tr><tr><td>pairs of socks</td><td>đôi tất: 1 đôi là 2 chiếc</td></tr><tr><td>overlap (hour hand, minute hand)</td><td>kim giờ và kim phút trùng nhau</td></tr></table>",
+   "<div class='rule'><b>Ghi đáp án:</b> chỉ ghi số, không ghi đơn vị. Thứ trong tuần ghi bằng <b>tiếng Anh</b> (Monday, Tuesday...).</div>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Section A",
+   "vi": "Phần A · câu 1 đến 10 · mỗi câu 4 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 4,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Câu dễ nhưng dễ mất điểm vì vội: đọc kỹ đề hỏi số nào, làm xong thử lại.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. A 3-digit number is divided by 6 and by 9 to get a remainder of 4 each time. Find the maximum value of this 3-digit number. (số có 3 chữ số; chia cho 6 và cho 9 đều dư 4; giá trị lớn nhất) Answer: {}",
+     [
+      "994"
+     ],
+     [
+      "Bớt số dư 4 đi thì số đó chia hết cho cả 6 và 9.",
+      "Số nhỏ nhất (khác 0) chia hết cho cả 6 và 9 là 18. Vậy số đó bớt 4 phải là một số chia hết cho 18.",
+      "Số có 3 chữ số lớn nhất là 999. Ta có 999 : 18 = 55 dư 9, nên số lớn nhất chia hết cho 18 mà không quá 999 − 4 = 995 là 18 × 55 = 990.",
+      "Số cần tìm là 990 + 4 = 994. Thử lại: 994 : 6 = 165 dư 4; 994 : 9 = 110 dư 4. Đúng."
+     ]
+    ],
+    [
+     "Q2. Find the average of the following numbers: 26, 41, 19, 37, 52, 35. (trung bình cộng) Answer: {}",
+     [
+      "35"
+     ],
+     [
+      "Cộng 6 số: 26 + 41 + 19 + 37 + 52 + 35 = 210.",
+      "Trung bình cộng = tổng : số các số = 210 : 6 = 35."
+     ]
+    ],
+    [
+     "Q3. Find the value of 6 × 17 + 12 × 24 + 18 × 13. (tính nhanh, thừa số chung) Answer: {}",
+     [
+      "624"
+     ],
+     [
+      "Tách để cả ba tích có chung thừa số 6: 12 × 24 = 6 × 2 × 24 = 6 × 48; 18 × 13 = 6 × 3 × 13 = 6 × 39.",
+      "6 × 17 + 6 × 48 + 6 × 39 = 6 × (17 + 48 + 39) = 6 × 104 = 624."
+     ]
+    ],
+    [
+     "Q4. The sum of A and B is 336. A is 13 times of B. Find the value of B. (tổng; A gấp 13 lần B) Answer: {}",
+     [
+      "24"
+     ],
+     [
+      "Coi B là 1 phần thì A là 13 phần. Tổng số phần: 13 + 1 = 14 phần.",
+      "B = 336 : 14 = 24. Thử lại: A = 24 × 13 = 312; 312 + 24 = 336. Đúng."
+     ]
+    ],
+    [
+     "Q5. Find the difference between the lowest common multiple and the highest common factor of 18 and 30. (hiệu của bội chung nhỏ nhất và ước chung lớn nhất) Answer: {}",
+     [
+      "84"
+     ],
+     [
+      "Phân tích: 18 = 2 × 3 × 3; 30 = 2 × 3 × 5.",
+      "Ước chung lớn nhất (số lớn nhất mà cả 18 và 30 đều chia hết) lấy phần chung 2 × 3 = 6.",
+      "Bội chung nhỏ nhất (số nhỏ nhất chia hết cho cả 18 và 30) lấy đủ các thừa số: 2 × 3 × 3 × 5 = 90.",
+      "Hiệu: 90 − 6 = 84."
+     ]
+    ],
+    [
+     "Q6. While doing division, Kim wrongly writes the dividend 457 as 475. The quotient is 27 and the remainder is 16. What is the correct quotient? (viết nhầm số bị chia; thương đúng) Answer: {}",
+     [
+      "26"
+     ],
+     [
+      "Phép chia sai: 475 chia cho số chia được 27, dư 16. Số chia không bị viết nhầm.",
+      "Số chia = (475 − 16) : 27 = 459 : 27 = 17.",
+      "Chia lại số bị chia đúng: 457 : 17 = 26 dư 15. Thương đúng là 26."
+     ]
+    ],
+    [
+     "Q7. Box A weighs 3 kg and box B weighs 5 kg. There are 20 boxes weighing 76 kg in total. How many boxes A are there? (giả thiết tạm) Answer: {}",
+     [
+      "12"
+     ],
+     [
+      "Đề hỏi số hộp A, nên giả sử cả 20 hộp đều là hộp B: 20 × 5 = 100 kg.",
+      "Thừa so với thực tế: 100 − 76 = 24 kg. Mỗi hộp A nhẹ hơn hộp B: 5 − 3 = 2 kg.",
+      "Số hộp A: 24 : 2 = 12. Thử lại: 12 × 3 + 8 × 5 = 36 + 40 = 76. Đúng."
+     ]
+    ],
+    [
+     "Q8. How many integers from 1 to 80 are divisible by either 3 or 5? (chia hết cho 3 hoặc cho 5) Answer: {}",
+     [
+      "37"
+     ],
+     [
+      "Chia hết cho 3: 80 : 3 = 26 dư 2, có 26 số. Chia hết cho 5: 80 : 5 = 16, có 16 số.",
+      "Chia hết cho cả 3 và 5 là chia hết cho 15: 80 : 15 = 5 dư 5, có 5 số. Những số này bị đếm hai lần.",
+      "Kết quả: 26 + 16 − 5 = 37."
+     ]
+    ],
+    [
+     "Q9. The day before yesterday was Friday. Which day of the week will it be 150 days later? Write the answer in English. (hôm kia; 150 ngày sau) Answer: {}",
+     [
+      "Wednesday"
+     ],
+     [
+      "Hôm kia là thứ Sáu nên hôm qua là thứ Bảy, hôm nay là Chủ nhật.",
+      "150 = 7 × 21 + 3: qua 21 tuần tròn vẫn là Chủ nhật, đếm tiếp 3 ngày: thứ Hai, thứ Ba, thứ Tư.",
+      "Đáp án Wednesday."
+     ]
+    ],
+    [
+     "Q10. Look at the picture. How many triangles are there? (đếm tam giác) Answer: {}",
+     [
+      "10"
+     ],
+     [
+      "Mọi tam giác đều có đỉnh ở trên cùng, cạnh đáy nằm trên đường đáy. Mỗi tam giác ứng với một cách chọn 2 điểm trên đáy.",
+      "Đáy có 5 điểm. Chọn 2 điểm: 4 + 3 + 2 + 1 = 10 cách.",
+      "Có 10 tam giác."
+     ],
+     null,
+     "<svg viewBox=\"0 0 340 225\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"30\" y1=\"200\" x2=\"310\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"30.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"100.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"170.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"240.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"310.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Section B",
+   "vi": "Phần B · câu 11 đến 20 · mỗi câu 5 điểm",
+   "time": 30,
+   "type": "fill",
+   "pts": 5,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Mỗi câu khoảng 3 phút. Viết các bước ra nháp, vẽ hình nếu có hình.",
+   "wide": true,
+   "items": [
+    [
+     "Q11. Look at the picture. All corners are right angles. The figure is 14 cm wide and 9 cm high. Find its perimeter in cm. (chu vi hình bậc thang) Answer: {}",
+     [
+      "46"
+     ],
+     [
+      "Đẩy các cạnh nằm ngang của bậc thang lên trên và các cạnh đứng sang phải, chúng ghép đúng vào hình chữ nhật bao quanh.",
+      "Vậy chu vi bằng chu vi hình chữ nhật rộng 14 cm, cao 9 cm: (14 + 9) × 2 = 46 cm."
+     ],
+     null,
+     "<svg viewBox=\"0 0 334 209\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"50,25 114,25 114,73 178,73 178,121 274,121 274,169 50,169\" fill=\"#f59e0b\" fill-opacity=\"0.3\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"162\" y=\"186.6\" fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\">14 cm</text><text x=\"24.4\" y=\"100.2\" fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\">9 cm</text></svg>"
+    ],
+    [
+     "Q12. If 3 ⊙ 4 = 3 + 5 + 7 + 9 and 5 ⊙ 3 = 5 + 7 + 9, find the value of 6 ⊙ 5. (phép toán mới cho bằng ví dụ) Answer: {}",
+     [
+      "50"
+     ],
+     [
+      "Nhìn ví dụ: số thứ nhất là số bắt đầu, số thứ hai là số các số được cộng, các số tăng thêm 2.",
+      "6 ⊙ 5 là cộng 5 số bắt đầu từ 6, mỗi lần thêm 2: 6 + 8 + 10 + 12 + 14.",
+      "Kết quả: 50."
+     ]
+    ],
+    [
+     "Q13. Each letter is a different digit: AB + BA = 132 and A − B = 2. Find the 2-digit number AB. (chữ thay chữ số) Answer: {}",
+     [
+      "75"
+     ],
+     [
+      "AB + BA = (10 × A + B) + (10 × B + A) = 11 × A + 11 × B = 11 × (A + B).",
+      "Vậy 11 × (A + B) = 132, nên A + B = 132 : 11 = 12.",
+      "Tổng 12, hiệu 2: A = (12 + 2) : 2 = 7; B = 12 − 7 = 5.",
+      "AB = 75. Thử lại: 75 + 57 = 132. Đúng."
+     ]
+    ],
+    [
+     "Q14. Look at the picture (3 rows, 5 columns). How many rectangles contain the black dot? (hình chữ nhật chứa dấu chấm) Answer: {}",
+     [
+      "32"
+     ],
+     [
+      "Dấu chấm ở hàng 2, cột 2. Hình chữ nhật chứa dấu chấm được tạo bởi cạnh trái, cạnh phải, cạnh trên, cạnh dưới.",
+      "Cạnh trái: đường dọc bên trái chấm, có 2 cách. Cạnh phải: đường dọc bên phải chấm, có 4 cách.",
+      "Cạnh trên: 2 cách. Cạnh dưới: 2 cách.",
+      "Số hình: 2 × 4 × 2 × 2 = 32."
+     ],
+     null,
+     "<svg viewBox=\"0 0 270 178\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"20\" y1=\"20\" x2=\"250\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"66\" x2=\"250\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"112\" x2=\"250\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"158\" x2=\"250\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"66\" y1=\"20\" x2=\"66\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"112\" y1=\"20\" x2=\"112\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"158\" y1=\"20\" x2=\"158\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"204\" y1=\"20\" x2=\"204\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"250\" y1=\"20\" x2=\"250\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"89.0\" cy=\"89.0\" r=\"7\" fill=\"currentColor\"/></svg>"
+    ],
+    [
+     "Q15. Find the value of 9 × 16 + 27 × 12 − 3 × 48. (tính nhanh) Answer: {}",
+     [
+      "324"
+     ],
+     [
+      "Tách cho có chung thừa số 9: 27 × 12 = 9 × 3 × 12 = 9 × 36; 3 × 48 = 3 × 3 × 16 = 9 × 16.",
+      "9 × 16 + 9 × 36 − 9 × 16 = 9 × 36 = 324."
+     ]
+    ],
+    [
+     "Q16. Numbers are drawn from the 60 integers 4 to 63. At least how many numbers must be drawn to ensure that there are two numbers whose sum is 40? (chắc chắn có hai số có tổng 40) Answer: {}",
+     [
+      "45"
+     ],
+     [
+      "Các cặp hai số khác nhau có tổng 40: 4 + 36, 5 + 35, ..., 19 + 21. Số đầu đi từ 4 đến 19 nên có 16 cặp.",
+      "Số không có bạn cặp: số 20 (chỉ ghép được với chính nó) và các số từ 37 đến 63 (bạn cặp nhỏ hơn 4, không có trong dãy): 1 + 27 = 28 số.",
+      "Xui nhất: lấy hết 28 số không có cặp và mỗi cặp 1 số: 28 + 16 = 44 số mà chưa có hai số nào tổng 40.",
+      "Lấy thêm 1 số nữa là chắc chắn có: 44 + 1 = 45."
+     ]
+    ],
+    [
+     "Q17. Find the value of 8 + 15 + 22 + ... + 113 + 120. (tổng dãy cách đều) Answer: {}",
+     [
+      "1088",
+      "1,088",
+      "1.088",
+      "1 088"
+     ],
+     [
+      "Các số cách nhau 7. Số các số: (120 − 8) : 7 + 1 = 16 + 1 = 17.",
+      "Tổng = (số đầu + số cuối) × số các số : 2 = (8 + 120) × 17 : 2 = 64 × 17 = 1088."
+     ]
+    ],
+    [
+     "Q18. Find the unit digit of 2 × 2 × 2 × ... × 2 (30 twos). (chữ số hàng đơn vị) Answer: {}",
+     [
+      "4"
+     ],
+     [
+      "Nhân dần các số 2 và chỉ giữ chữ số cuối: 2, 4, 8, 6, rồi lại 2, 4, 8, 6... Cứ 4 số 2 thì lặp lại.",
+      "30 : 4 = 7 dư 2, nên lấy chữ số thứ 2 của nhóm 2, 4, 8, 6.",
+      "Chữ số hàng đơn vị là 4."
+     ]
+    ],
+    [
+     "Q19. In a Mathematics test, the average mark of 24 students is 80. If we do not count the 4 students who got 0 marks, what is the average mark? (không tính 4 bạn 0 điểm) Answer: {}",
+     [
+      "96"
+     ],
+     [
+      "Đổi trung bình ra tổng: tổng điểm cả lớp là 24 × 80 = 1920.",
+      "4 bạn được 0 điểm không làm tổng thay đổi, chỉ bớt số bạn: còn 24 − 4 = 20 bạn.",
+      "Trung bình mới: 1920 : 20 = 96."
+     ]
+    ],
+    [
+     "Q20. A 9-digit number 2026A453B is divisible by 36. Find the greatest value of A × B. (chia hết cho 36 = chia hết cho 4 và 9) Answer: {}",
+     [
+      "48"
+     ],
+     [
+      "36 = 4 × 9, nên số đó chia hết cho 4 và cho 9.",
+      "Chia hết cho 4: số 3B (hai chữ số cuối) chia hết cho 4, nên B = 2 hoặc B = 6.",
+      "Chia hết cho 9: tổng các chữ số 2 + 0 + 2 + 6 + A + 4 + 5 + 3 + B = 22 + A + B chia hết cho 9.",
+      "B = 2: 24 + A chia hết cho 9, A = 3, tích 3 × 2 = 6. B = 6: 28 + A chia hết cho 9, A = 8, tích 8 × 6 = 48.",
+      "Tích lớn nhất là 48."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Section C",
+   "vi": "Phần C · câu 21 đến 25 · mỗi câu 7 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 7,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Câu khó, nhiều điểm. Chưa ra sau 4 phút thì ghi tạm đáp án và làm câu sau.",
+   "wide": true,
+   "items": [
+    [
+     "Q21. A bag has 15 red, 24 blue and 31 yellow socks. At least how many socks must be drawn to ensure 3 pairs of EVERY colour? (3 đôi của mỗi màu) Answer: {}",
+     [
+      "61"
+     ],
+     [
+      "3 đôi là 6 chiếc. Cần mỗi màu có ít nhất 6 chiếc.",
+      "Xui nhất: lấy hết 24 chiếc xanh và 31 chiếc vàng, còn màu đỏ (màu ít nhất) mới có 5 chiếc: 24 + 31 + 5 = 60 chiếc mà vẫn chưa đủ.",
+      "Lấy thêm 1 chiếc nữa (chỉ còn tất đỏ) là đủ: 60 + 1 = 61."
+     ]
+    ],
+    [
+     "Q22. Between 7:00 am and 9:00 pm on the same day, how many times do the hour hand and the minute hand overlap? (kim giờ và kim phút trùng nhau) Answer: {}",
+     [
+      "13"
+     ],
+     [
+      "Hai kim trùng nhau khoảng một lần mỗi giờ, nhưng trong 12 giờ chỉ trùng 11 lần (không có lần nào giữa 11 giờ và 1 giờ, trừ lúc đúng 12 giờ).",
+      "Các lúc trùng nhau: khoảng 12:00, 1:05, 2:11, 3:16, 4:22, 5:27, 6:33, 7:38, 8:44, 9:49, 10:55.",
+      "Từ 7 giờ sáng đến 9 giờ tối: 7:38, 8:44, 9:49, 10:55 (buổi sáng), 12:00, 1:05, 2:11, 3:16, 4:22, 5:27, 6:33, 7:38, 8:44 (buổi chiều tối).",
+      "Đếm được 13 lần."
+     ]
+    ],
+    [
+     "Q23. Look at the picture. A big square is made of 4 equal rectangles around a small square. The big square has area 100 cm² and the small square has area 16 cm². Find the perimeter of one rectangle in cm. (hình vuông ghép từ 4 hình chữ nhật) Answer: {}",
+     [
+      "20"
+     ],
+     [
+      "Cạnh hình vuông lớn: 10 cm (vì 10 × 10 = 100). Cạnh hình vuông nhỏ: 4 cm (vì 4 × 4 = 16).",
+      "Nhìn một cạnh của hình vuông lớn: chiều dài + chiều rộng của hình chữ nhật = 10 cm.",
+      "Nhìn hình vuông nhỏ: chiều dài − chiều rộng = 4 cm.",
+      "Chiều dài = (10 + 4) : 2 = 7 cm; chiều rộng = 10 − 7 = 3 cm. Chu vi một hình chữ nhật: (7 + 3) × 2 = 20 cm."
+     ],
+     null,
+     "<svg viewBox=\"0 0 230 220\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"25\" y=\"20\" width=\"126\" height=\"54\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"151\" y=\"20\" width=\"54\" height=\"126\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"79\" y=\"146\" width=\"126\" height=\"54\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"25\" y=\"74\" width=\"54\" height=\"126\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2.5\"/></svg>"
+    ],
+    [
+     "Q24. A and B are prime numbers and A + B = 39. Find the value of A × B. (số nguyên tố) Answer: {}",
+     [
+      "74"
+     ],
+     [
+      "Số nguyên tố là số lớn hơn 1 chỉ chia hết cho 1 và chính nó (2, 3, 5, 7, 11, ...). Chỉ có số 2 là số nguyên tố chẵn.",
+      "39 là số lẻ. Hai số lẻ cộng lại thành số chẵn, nên phải có một số chẵn, đó là số 2.",
+      "Số kia: 39 − 2 = 37, đúng là số nguyên tố.",
+      "A × B = 2 × 37 = 74."
+     ]
+    ],
+    [
+     "Q25. Look at the picture. Moving only right or up along the lines, how many ways are there from A to B? (đường đi, có đoạn bị thiếu) Answer: {}",
+     [
+      "11"
+     ],
+     [
+      "Ghi số cách đi đến mỗi giao điểm: các điểm ở cạnh dưới và cạnh trái ghi 1.",
+      "Mỗi điểm = số ở điểm bên trái + số ở điểm bên dưới; chỗ thiếu đoạn nối thì chỉ cộng phía có đoạn nối.",
+      "Ghi từng hàng từ dưới lên: 1, 1, 1, 1 / 1, 2, 2, 3 / 1, 3, 2, 5 / 1, 4, 6, 11.",
+      "Chỗ thiếu đoạn: ở hàng thứ hai, điểm thứ ba chỉ nhận 2 từ bên trái; ở hàng thứ ba, điểm thứ ba chỉ nhận 2 từ bên dưới.",
+      "Điểm B có số 11."
+     ],
+     null,
+     "<svg viewBox=\"0 0 225 210\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"30\" y1=\"185\" x2=\"85\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"185\" x2=\"30\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"130\" x2=\"85\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"130\" x2=\"30\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"75\" x2=\"85\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"75\" x2=\"30\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"30\" y1=\"20\" x2=\"85\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"85\" y1=\"185\" x2=\"140\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"85\" y1=\"185\" x2=\"85\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"85\" y1=\"130\" x2=\"140\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"85\" y1=\"130\" x2=\"85\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"85\" y1=\"75\" x2=\"85\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"85\" y1=\"20\" x2=\"140\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"185\" x2=\"195\" y2=\"185\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"130\" x2=\"195\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"130\" x2=\"140\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"75\" x2=\"195\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"75\" x2=\"140\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"140\" y1=\"20\" x2=\"195\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"195\" y1=\"185\" x2=\"195\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"195\" y1=\"130\" x2=\"195\" y2=\"75\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"195\" y1=\"75\" x2=\"195\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2.5\"/><circle cx=\"30\" cy=\"185\" r=\"5\" fill=\"currentColor\"/><text x=\"14\" y=\"203\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><circle cx=\"195\" cy=\"20\" r=\"5\" fill=\"currentColor\"/><text x=\"209\" y=\"24\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text></svg>"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "20261208201605",
+ "version": "20261208211230",
  "subjects": [
   {
    "id": "english",
@@ -366,6 +366,68 @@
    ],
    "chiTiet": "content/timo4/chi_tiet.json",
    "skills": "content/timo4/skills.json"
+  },
+  {
+   "id": "bbb4",
+   "name": "BBB 4",
+   "icon": "award",
+   "color": "blue",
+   "exams": [
+    {
+     "id": "bbb4_vqg_1",
+     "title": "BBB 4 · Thi thử Vòng Quốc gia số 1",
+     "subtitle": "Giống đề thật: 25 câu · 75 phút · 125 điểm · Phần A 4 điểm, Phần B 5 điểm, Phần C 7 điểm mỗi câu",
+     "minutes": 75,
+     "group": "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)",
+     "file": "content/bbb4/de/bbb4_vqg_1.json",
+     "points": 125
+    },
+    {
+     "id": "bbb4_vqg_2",
+     "title": "BBB 4 · Thi thử Vòng Quốc gia số 2",
+     "subtitle": "Giống đề thật: 25 câu · 75 phút · 125 điểm · Phần A 4 điểm, Phần B 5 điểm, Phần C 7 điểm mỗi câu",
+     "minutes": 75,
+     "group": "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)",
+     "file": "content/bbb4/de/bbb4_vqg_2.json",
+     "points": 125
+    },
+    {
+     "id": "bbb4_vqg_3",
+     "title": "BBB 4 · Thi thử Vòng Quốc gia số 3",
+     "subtitle": "Giống đề thật: 25 câu · 75 phút · 125 điểm · Phần A 4 điểm, Phần B 5 điểm, Phần C 7 điểm mỗi câu",
+     "minutes": 75,
+     "group": "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)",
+     "file": "content/bbb4/de/bbb4_vqg_3.json",
+     "points": 125
+    },
+    {
+     "id": "bbb4_luyen_1",
+     "title": "BBB 4 · Đề luyện theo dạng số 1",
+     "subtitle": "25 câu chia theo 5 mảng · 75 phút · mỗi câu 5 điểm · nhiều câu thuộc dạng An Chi hay sai ở TIMO",
+     "minutes": 75,
+     "group": "Đề luyện theo dạng (25 câu, 75 phút)",
+     "file": "content/bbb4/de/bbb4_luyen_1.json",
+     "points": 125
+    },
+    {
+     "id": "bbb4_luyen_2",
+     "title": "BBB 4 · Đề luyện theo dạng số 2",
+     "subtitle": "25 câu chia theo 5 mảng · 75 phút · mỗi câu 5 điểm · nhiều câu thuộc dạng An Chi hay sai ở TIMO",
+     "minutes": 75,
+     "group": "Đề luyện theo dạng (25 câu, 75 phút)",
+     "file": "content/bbb4/de/bbb4_luyen_2.json",
+     "points": 125
+    }
+   ],
+   "phieu": [
+    {
+     "title": "Phiếu cô đọng BBB 4 (2 mặt)",
+     "html": "content/bbb4/phieu_1.html",
+     "pdf": "content/bbb4/phieu_1.pdf"
+    }
+   ],
+   "chiTiet": "content/bbb4/chi_tiet.json",
+   "skills": "content/bbb4/skills.json"
   },
   {
    "id": "violympic",

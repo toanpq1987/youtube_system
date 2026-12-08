@@ -1,0 +1,94 @@
+{
+ "b01": {
+  "name": "1. Tìm quy luật dãy số",
+  "doc": "1. Tìm quy luật dãy số"
+ },
+ "b02": {
+  "name": "2. Thứ trong tuần, ngày tháng",
+  "doc": "2. Thứ trong tuần, ngày tháng"
+ },
+ "b03": {
+  "name": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ",
+  "doc": "3. Tính ngược từ cuối, xếp hàng, cưa gỗ"
+ },
+ "b04": {
+  "name": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp",
+  "doc": "4. Giả thiết tạm: gà thỏ, tiền xu, hộp"
+ },
+ "b05": {
+  "name": "5. Bài toán về tuổi",
+  "doc": "5. Bài toán về tuổi"
+ },
+ "b06": {
+  "name": "6. Trung bình cộng",
+  "doc": "6. Trung bình cộng"
+ },
+ "b07": {
+  "name": "7. Tính nhanh: thừa số chung, gộp phép chia",
+  "doc": "7. Tính nhanh: thừa số chung, gộp phép chia"
+ },
+ "b08": {
+  "name": "8. Dãy số cách đều, tổng dãy số",
+  "doc": "8. Dãy số cách đều, tổng dãy số"
+ },
+ "b09": {
+  "name": "9. Phép toán mới",
+  "doc": "9. Phép toán mới"
+ },
+ "b10": {
+  "name": "10. Viết nhầm số, chữ thay chữ số",
+  "doc": "10. Viết nhầm số, chữ thay chữ số"
+ },
+ "b11": {
+  "name": "11. Tổng – tỉ, hiệu – tỉ",
+  "doc": "11. Tổng – tỉ, hiệu – tỉ"
+ },
+ "b12": {
+  "name": "12. Bội chung, ước chung, tìm số theo số dư",
+  "doc": "12. Bội chung, ước chung, tìm số theo số dư"
+ },
+ "b13": {
+  "name": "13. Đếm số chia hết, tìm chữ số theo dấu hiệu chia hết",
+  "doc": "13. Đếm số chia hết, tìm chữ số theo dấu hiệu chia hết"
+ },
+ "b14": {
+  "name": "14. Ước số, số nguyên tố",
+  "doc": "14. Ước số, số nguyên tố"
+ },
+ "b15": {
+  "name": "15. Chữ số tận cùng",
+  "doc": "15. Chữ số tận cùng"
+ },
+ "b16": {
+  "name": "16. Đếm hình",
+  "doc": "16. Đếm hình"
+ },
+ "b17": {
+  "name": "17. Chu vi, diện tích, hình khối",
+  "doc": "17. Chu vi, diện tích, hình khối"
+ },
+ "b18": {
+  "name": "18. Lập số, xếp hàng, đường đi trên lưới",
+  "doc": "18. Lập số, xếp hàng, đường đi trên lưới"
+ },
+ "b19": {
+  "name": "19. Trường hợp xấu nhất: bốc bi, lấy tất",
+  "doc": "19. Trường hợp xấu nhất: bốc bi, lấy tất"
+ },
+ "b20": {
+  "name": "20. Chọn số bảo đảm có hai số có tổng cho trước",
+  "doc": "20. Chọn số bảo đảm có hai số có tổng cho trước"
+ },
+ "b21": {
+  "name": "21. Quả cân, bài toán về tiền",
+  "doc": "21. Quả cân, bài toán về tiền"
+ },
+ "b22": {
+  "name": "22. Kim đồng hồ trùng nhau",
+  "doc": "22. Kim đồng hồ trùng nhau"
+ },
+ "b23": {
+  "name": "23. Tách một số thành tổng",
+  "doc": "23. Tách một số thành tổng"
+ }
+}

@@ -1,0 +1,364 @@
+{
+ "pageTitle": "BBB 4 bbb4_luyen_2 - An Chi",
+ "heading": "BBB 4 · Đề luyện theo dạng số 2 · An Chi",
+ "subtitle": "25 câu chia theo 5 mảng · 75 phút · mỗi câu 5 điểm · nhiều câu thuộc dạng An Chi hay sai ở TIMO",
+ "key": "anchi_bbb4_luyen_2_v1",
+ "minutes": 75,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: chiến thuật 75 phút của đề BBB",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đề luyện theo dạng:</b> 5 câu mỗi mảng, giống đề TIMO con đã làm. Làm xong mỗi câu thì thử lại. Câu sai thì mở \"Xem cách giải\" và làm lại theo từng bước.</div>",
+   "<div class='rule'><b>Đề BBB Vòng Quốc gia:</b> 25 câu, 75 phút, 125 điểm. Phần A (câu 1 đến 10) mỗi câu 4 điểm, Phần B (câu 11 đến 20) mỗi câu 5 điểm, Phần C (câu 21 đến 25) mỗi câu <b>7 điểm</b>. <mark>Sai hay bỏ trống đều không bị trừ điểm, nên câu nào cũng phải ghi một đáp án.</mark></div>",
+   "<div class='rule'><b>Chia thời gian:</b> Phần A khoảng 20 phút (2 phút mỗi câu), Phần B khoảng 30 phút (3 phút mỗi câu), Phần C khoảng 20 phút (4 phút mỗi câu), 5 phút cuối soát lại đủ 25 ô. Câu nào làm quá 4 phút mà chưa ra thì ghi tạm một đáp án, đánh dấu, làm câu sau rồi quay lại.</div>",
+   "<table><tr><th>Cụm từ trong đề</th><th>Nghĩa đúng</th></tr><tr><td>highest common factor</td><td>ước chung lớn nhất: số lớn nhất mà cả hai số đều chia hết</td></tr><tr><td>lowest (least) common multiple</td><td>bội chung nhỏ nhất: số nhỏ nhất (khác 0) chia hết cho cả hai số</td></tr><tr><td>remainder</td><td>số dư</td></tr><tr><td>divisible by either 2 or 3</td><td>chia hết cho 2 hoặc cho 3 (đếm hai nhóm rồi trừ phần đếm trùng)</td></tr><tr><td>A is 7 times of B</td><td>A gấp 7 lần B</td></tr><tr><td>at least how many ... to ensure</td><td>nghĩ trường hợp xui nhất, rồi cộng thêm 1</td></tr><tr><td>pairs of socks</td><td>đôi tất: 1 đôi là 2 chiếc</td></tr><tr><td>overlap (hour hand, minute hand)</td><td>kim giờ và kim phút trùng nhau</td></tr></table>",
+   "<div class='rule'><b>Ghi đáp án:</b> chỉ ghi số, không ghi đơn vị. Thứ trong tuần ghi bằng <b>tiếng Anh</b> (Monday, Tuesday...).</div>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Logical thinking",
+   "vi": "Tư duy logic (câu 1 đến 5)",
+   "time": 15,
+   "type": "fill",
+   "pts": 5,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Tóm tắt đề bằng sơ đồ. Gà – thỏ, tiền xu: giả sử tất cả là một loại. Tính ngược: đi từ cuối lên.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. What is the number \"?\" in the sequence 2, 6, 12, 20, 30, ?, 56? (quy luật dãy số) Answer: {}",
+     [
+      "42"
+     ],
+     [
+      "Khoảng cách giữa hai số liền nhau: 4, 6, 8, 10, tăng thêm 2 mỗi lần.",
+      "Tiếp theo là 12: ? = 30 + 12 = 42. Thử lại: 42 + 14 = 56. Đúng.",
+      "(Cách khác: 1 × 2, 2 × 3, 3 × 4, 4 × 5, 5 × 6, 6 × 7 = 42.)"
+     ]
+    ],
+    [
+     "Q2. A parking lot has 30 motorbikes and cars with 92 wheels in total. How many cars are there? (xe máy 2 bánh, ô tô 4 bánh) Answer: {}",
+     [
+      "16"
+     ],
+     [
+      "Đề hỏi số ô tô, nên giả sử cả 30 xe đều là xe máy: 30 × 2 = 60 bánh.",
+      "Thiếu: 92 − 60 = 32 bánh. Mỗi ô tô hơn xe máy 2 bánh.",
+      "Số ô tô: 32 : 2 = 16."
+     ]
+    ],
+    [
+     "Q3. Today is Saturday. Which day of the week will it be 1000 days later? Write the answer in English. (1000 ngày sau) Answer: {}",
+     [
+      "Friday"
+     ],
+     [
+      "1000 = 7 × 142 + 6: qua 142 tuần tròn vẫn là thứ Bảy.",
+      "Đếm tiếp 6 ngày: Chủ nhật, thứ Hai, Ba, Tư, Năm, Sáu.",
+      "Đáp án Friday."
+     ]
+    ],
+    [
+     "Q4. Michael chose a number, multiplied it by 5, added 15, divided by 4, then subtracted 2. The result was 13. What number did he choose? (tính ngược) Answer: {}",
+     [
+      "9"
+     ],
+     [
+      "Đi ngược từ kết quả, đổi phép tính ngược lại.",
+      "Trước khi trừ 2: 13 + 2 = 15. Trước khi chia 4: 15 × 4 = 60. Trước khi cộng 15: 60 − 15 = 45. Trước khi nhân 5: 45 : 5 = 9.",
+      "Số Michael chọn là 9."
+     ]
+    ],
+    [
+     "Q5. It takes 25 seconds to cut a ribbon into 6 pieces. At the same speed, how many seconds does it take to cut the same ribbon into 11 pieces? (cắt ruy băng) Answer: {}",
+     [
+      "50"
+     ],
+     [
+      "6 đoạn thì cắt 6 − 1 = 5 lần, mỗi lần mất 25 : 5 = 5 giây.",
+      "11 đoạn thì cắt 11 − 1 = 10 lần: 10 × 5 = 50 giây."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Arithmetic",
+   "vi": "Số học (câu 6 đến 10)",
+   "time": 15,
+   "type": "fill",
+   "pts": 5,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Tìm cách tính nhanh trước: thừa số chung, ghép cặp. Dãy cách đều: số các số = (số cuối − số đầu) : khoảng cách + 1.",
+   "wide": true,
+   "items": [
+    [
+     "Q6. Find the value of 100 − 97 + 94 − 91 + ... + 4 − 1. (cộng trừ xen kẽ) Answer: {}",
+     [
+      "51"
+     ],
+     [
+      "Dãy 100, 97, ..., 1 cách nhau 3, có (100 − 1) : 3 + 1 = 34 số, ghép được 17 cặp.",
+      "Mỗi cặp (100 − 97), (94 − 91), ... bằng 3.",
+      "Kết quả: 17 × 3 = 51."
+     ]
+    ],
+    [
+     "Q7. Find the value of 4 + 8 + 12 + ... + 196 + 200. (tổng dãy cách đều) Answer: {}",
+     [
+      "5100",
+      "5,100",
+      "5.100",
+      "5 100"
+     ],
+     [
+      "Số các số: (200 − 4) : 4 + 1 = 50.",
+      "Tổng = (4 + 200) × 50 : 2 = 204 × 25 = 5100."
+     ]
+    ],
+    [
+     "Q8. The sum of 6 consecutive even numbers is 186. Find the smallest number. (6 số chẵn liên tiếp) Answer: {}",
+     [
+      "26"
+     ],
+     [
+      "Trung bình 6 số: 186 : 6 = 31. 6 số chẵn liên tiếp đối xứng quanh 31: hai số giữa là 30 và 32.",
+      "6 số là 26, 28, 30, 32, 34, 36. Số nhỏ nhất là 26.",
+      "Thử lại: 26 + 28 + 30 + 32 + 34 + 36 = 186. Đúng."
+     ]
+    ],
+    [
+     "Q9. While doing division, Lok wrongly writes the dividend 568 as 586. The quotient is 32 and the remainder is 10. What is the correct quotient? (viết nhầm số bị chia) Answer: {}",
+     [
+      "31"
+     ],
+     [
+      "Số chia = (586 − 10) : 32 = 576 : 32 = 18.",
+      "Chia lại số đúng: 568 : 18 = 31 dư 10.",
+      "Thương đúng là 31."
+     ]
+    ],
+    [
+     "Q10. Find the value of 999 × 37 + 999 × 63. (tính nhanh) Answer: {}",
+     [
+      "99900",
+      "99,900",
+      "99.900",
+      "99 900"
+     ],
+     [
+      "Cả hai tích có chung 999: 999 × (37 + 63) = 999 × 100 = 99900."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Number theory",
+   "vi": "Lý thuyết số (câu 11 đến 15)",
+   "time": 15,
+   "type": "fill",
+   "pts": 5,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Tổng – tỉ, hiệu – tỉ: vẽ sơ đồ đoạn thẳng. Chia hết cho số lớn: tách thành hai số nhỏ (36 = 4 × 9).",
+   "wide": true,
+   "items": [
+    [
+     "Q11. The difference between A and B is 96. A is 9 times of B. Find the value of A. (hiệu – tỉ) Answer: {}",
+     [
+      "108"
+     ],
+     [
+      "B là 1 phần, A là 9 phần, A hơn B 8 phần.",
+      "1 phần (B) = 96 : 8 = 12. A = 12 × 9 = 108.",
+      "Đề hỏi A, đừng dừng ở 12."
+     ]
+    ],
+    [
+     "Q12. Find the smallest number greater than 100 which leaves a remainder of 2 when divided by 3, by 4 and by 5. (chia cho 3, 4, 5 đều dư 2) Answer: {}",
+     [
+      "122"
+     ],
+     [
+      "Bớt 2 thì số đó chia hết cho 3, 4 và 5, tức là chia hết cho 60 (số nhỏ nhất chia hết cho cả 3, 4, 5).",
+      "Các số chia hết cho 60: 60, 120, ... Thêm 2: 62, 122, ... Số đầu tiên lớn hơn 100 là 122."
+     ]
+    ],
+    [
+     "Q13. How many 2-digit numbers are divisible by neither 3 nor 4? (không chia hết cho 3, không chia hết cho 4) Answer: {}",
+     [
+      "46"
+     ],
+     [
+      "Có 90 số có 2 chữ số. Chia hết cho 3: từ 12 đến 99, có 30 số. Chia hết cho 4: từ 12 đến 96, có 22 số.",
+      "Chia hết cho cả 3 và 4 (cho 12): từ 12 đến 96, có 8 số.",
+      "Chia hết cho 3 hoặc 4: 30 + 22 − 8 = 44. Không chia hết cho cả hai: 90 − 44 = 46."
+     ]
+    ],
+    [
+     "Q14. Find the unit digit of 4 × 4 × 4 × ... × 4 (35 fours). (chữ số hàng đơn vị) Answer: {}",
+     [
+      "4"
+     ],
+     [
+      "Nhân dần các số 4, chữ số cuối là 4, 6, 4, 6, ... Số lẻ lần số 4 thì tận cùng 4, số chẵn lần thì tận cùng 6.",
+      "35 là số lẻ, nên chữ số hàng đơn vị là 4."
+     ]
+    ],
+    [
+     "Q15. A and B are prime numbers and A × B = 91. Find A + B. (số nguyên tố) Answer: {}",
+     [
+      "20"
+     ],
+     [
+      "Thử chia 91 cho các số nguyên tố 2, 3, 5, 7: 91 : 7 = 13.",
+      "91 = 7 × 13, cả 7 và 13 đều là số nguyên tố.",
+      "A + B = 7 + 13 = 20."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Geometry",
+   "vi": "Hình học (câu 16 đến 20)",
+   "time": 15,
+   "type": "fill",
+   "pts": 5,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Vẽ lại hình ra nháp, ghi số đo lên hình. Đếm hình chữ nhật: chọn 2 đường ngang và 2 đường dọc.",
+   "wide": true,
+   "items": [
+    [
+     "Q16. There are 10 points and no three of them are on the same straight line. How many line segments can be formed? (đoạn thẳng) Answer: {}",
+     [
+      "45"
+     ],
+     [
+      "Mỗi điểm nối với 9 điểm còn lại: 10 × 9 = 90; mỗi đoạn được đếm 2 lần.",
+      "Số đoạn thẳng: 90 : 2 = 45."
+     ]
+    ],
+    [
+     "Q17. Look at the picture. How many triangles are there? (đếm tam giác) Answer: {}",
+     [
+      "15"
+     ],
+     [
+      "Mọi tam giác có đỉnh trên cùng, đáy trên đường đáy có 6 điểm.",
+      "Chọn 2 điểm trên đáy: 5 + 4 + 3 + 2 + 1 = 15 cách.",
+      "Có 15 tam giác."
+     ],
+     null,
+     "<svg viewBox=\"0 0 340 225\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"30\" y1=\"200\" x2=\"310\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"30.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"86.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"142.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"198.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"254.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/><line x1=\"170\" y1=\"24\" x2=\"310.0\" y2=\"200\" stroke=\"currentColor\" stroke-width=\"2.5\"/></svg>"
+    ],
+    [
+     "Q18. A rectangle has a perimeter of 30 cm. Its length is 3 cm more than its width. Find its area in cm². (chu vi, diện tích) Answer: {}",
+     [
+      "54"
+     ],
+     [
+      "Nửa chu vi: 30 : 2 = 15 cm = dài + rộng.",
+      "Tổng 15, hiệu 3: dài = (15 + 3) : 2 = 9 cm; rộng = 15 − 9 = 6 cm.",
+      "Diện tích: 9 × 6 = 54 cm²."
+     ]
+    ],
+    [
+     "Q19. Look at the picture. A square with side 8 cm and a square with side 5 cm are placed side by side on the same line. Find the perimeter of the new figure in cm. (ghép hình vuông) Answer: {}",
+     [
+      "42"
+     ],
+     [
+      "Hình mới có mọi góc vuông. Đẩy các cạnh ra ngoài được hình chữ nhật dài 8 + 5 = 13 cm, cao 8 cm.",
+      "Chu vi: (13 + 8) × 2 = 42 cm."
+     ],
+     null,
+     "<svg viewBox=\"0 0 232 152\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"25\" y=\"20\" width=\"112\" height=\"112\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2.5\"/><rect x=\"137\" y=\"62\" width=\"70\" height=\"70\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2.5\"/><text x=\"81\" y=\"150.20000000000002\" fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\">8 cm</text><text x=\"172.0\" y=\"150.20000000000002\" fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\">5 cm</text></svg>"
+    ],
+    [
+     "Q20. Look at the picture (4 rows, 4 columns). How many rectangles contain the star? (hình chữ nhật chứa ngôi sao) Answer: {}",
+     [
+      "36"
+     ],
+     [
+      "Ngôi sao ở hàng 2, cột 2.",
+      "Cạnh trái: 2 cách. Cạnh phải: 3 cách. Cạnh trên: 2 cách. Cạnh dưới: 3 cách.",
+      "Số hình: 2 × 3 × 2 × 3 = 36."
+     ],
+     null,
+     "<svg viewBox=\"0 0 224 224\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"20\" y1=\"20\" x2=\"204\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"66\" x2=\"204\" y2=\"66\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"112\" x2=\"204\" y2=\"112\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"158\" x2=\"204\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"204\" x2=\"204\" y2=\"204\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"20\" x2=\"20\" y2=\"204\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"66\" y1=\"20\" x2=\"66\" y2=\"204\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"112\" y1=\"20\" x2=\"112\" y2=\"204\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"158\" y1=\"20\" x2=\"158\" y2=\"204\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"204\" y1=\"20\" x2=\"204\" y2=\"204\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"89.0\" y=\"98.0\" fill=\"currentColor\" font-size=\"26\" text-anchor=\"middle\">★</text></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Combinatorics",
+   "vi": "Tổ hợp (câu 21 đến 25)",
+   "time": 15,
+   "type": "fill",
+   "pts": 5,
+   "en": "Write the answer only (a number or one English word).",
+   "viHint": "Lập số: chữ số 0 không đứng đầu. \"Ensure\": nghĩ trường hợp xui nhất, rồi cộng thêm 1.",
+   "wide": true,
+   "items": [
+    [
+     "Q21. How many 2-digit numbers contain the digit 3 and have no repeated digits? (chứa chữ số 3, không lặp) Answer: {}",
+     [
+      "17"
+     ],
+     [
+      "Chữ số 3 ở hàng chục: 30 đến 39 có 10 số, bỏ số 33 vì lặp chữ số: còn 9 số.",
+      "Chữ số 3 ở hàng đơn vị (hàng chục khác 0 và khác 3): 13, 23, 43, 53, 63, 73, 83, 93: 8 số.",
+      "Tổng: 9 + 8 = 17."
+     ]
+    ],
+    [
+     "Q22. How many 3-digit odd numbers have a product of digits equal to 12? (số lẻ, tích các chữ số bằng 12) Answer: {}",
+     [
+      "7"
+     ],
+     [
+      "Số lẻ nên chữ số cuối là 1 hoặc 3 (5, 7, 9 không là ước của 12).",
+      "Cuối là 1: hai chữ số đầu có tích 12: 26, 62, 34, 43 (4 số: 261, 621, 341, 431).",
+      "Cuối là 3: hai chữ số đầu có tích 4: 14, 41, 22 (3 số: 143, 413, 223).",
+      "Tổng: 4 + 3 = 7."
+     ]
+    ],
+    [
+     "Q23. A bag has 6 red, 8 blue and 10 yellow balls. At least how many balls must be drawn to ensure 3 balls of the same colour? (chắc chắn có 3 quả cùng màu) Answer: {}",
+     [
+      "7"
+     ],
+     [
+      "Xui nhất: mỗi màu lấy 2 quả, 2 × 3 = 6 quả mà chưa có màu nào đủ 3.",
+      "Lấy thêm 1 quả: 6 + 1 = 7."
+     ]
+    ],
+    [
+     "Q24. A staircase has 8 steps. Each time you can climb 1 step or 2 steps. In how many ways can you reach the top? (bậc thang đi 1 hoặc 2 bậc) Answer: {}",
+     [
+      "34"
+     ],
+     [
+      "Số cách lên bậc 1 là 1, bậc 2 là 2. Mỗi bậc sau = số cách của 2 bậc ngay trước cộng lại (bước cuối là 1 bậc hoặc 2 bậc).",
+      "Bậc 3: 3; bậc 4: 5; bậc 5: 8; bậc 6: 13; bậc 7: 21; bậc 8: 34."
+     ]
+    ],
+    [
+     "Q25. 5 children stand in a row. Lan and Mai must stand next to each other. How many ways can they stand? (hai bạn đứng cạnh nhau) Answer: {}",
+     [
+      "48"
+     ],
+     [
+      "Buộc Lan và Mai thành 1 khối, xếp 4 \"người\": 4 × 3 × 2 × 1 = 24 cách.",
+      "Trong khối, Lan – Mai hoặc Mai – Lan: 2 cách.",
+      "Tổng: 24 × 2 = 48."
+     ]
+    ]
+   ]
+  }
+ ]
+}
