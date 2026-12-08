@@ -11,7 +11,19 @@ export function skillName(id, defs) {
 // Kỹ năng của một câu: ưu tiên trường skills trong đề, nếu chưa gắn thì dùng tên phần.
 export const skillsOfItem = it => (it.skills && it.skills.length ? it.skills : ['sec:' + (it.section_title || 'Phần ' + it.section_id)]);
 
+// Bài nộp mà mọi câu đều bỏ trống: nộp chỉ để xem đáp án, cách làm. Không tính vào thống kê.
+const isBlank = v => v == null || String(v).trim() === '';
+export function blankAttemptIds(items) {
+  const has = new Map();
+  for (const it of items) has.set(it.attempt_id, (has.get(it.attempt_id) || false) || !isBlank(it.given));
+  return new Set([...has].filter(([, any]) => !any).map(([id]) => id));
+}
+
 export function subjectStats(attempts, items, defs, now = Date.now()) {
+  const blank = blankAttemptIds(items);
+  const nBlank = attempts.filter(a => blank.has(a.id) && a.status === 'submitted').length;
+  attempts = attempts.filter(a => !blank.has(a.id));
+  items = items.filter(it => !blank.has(it.attempt_id));
   const done = attempts.filter(a => a.status === 'submitted' && a.max_score > 0);
   const exams = done.filter(a => a.kind !== 'practice');
   const inRange = (a, from, to) => { const t = Date.parse(a.submitted_at); return t >= now - from * DAY && t < now - to * DAY; };
@@ -63,7 +75,7 @@ export function subjectStats(attempts, items, defs, now = Date.now()) {
     .sort((a, b) => (b.created_at || '').localeCompare(a.created_at || ''));
   const fixed = [...latest.entries()].filter(([k, it]) => it.correct && wrongCount.get(k)).length;
 
-  return { avg30, prev30, allAvg, nAttempts: exams.length, nItems: items.length, timeline, skills, wrongNow, fixed };
+  return { nBlank, avg30, prev30, allAvg, nAttempts: exams.length, nItems: items.length, timeline, skills, wrongNow, fixed };
 }
 
 export function streak(attempts, now = Date.now()) {

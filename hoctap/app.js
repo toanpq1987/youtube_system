@@ -339,7 +339,7 @@ async function tabDe(sub, el) {
 async function tabTienBo(sub, el) {
   const [atts, items, defs, notes] = await Promise.all([S.db.listAttempts(S.profile.id, sub.id), S.db.listItems(S.profile.id, sub.id), skillDefs(sub), S.db.listNotes(S.profile.id, sub.id)]);
   const s = subjectStats(atts, items, defs);
-  if (!items.length) { el.innerHTML = empty('Chưa có dữ liệu. Làm một đề ở tab Đề ôn tập, kết quả sẽ hiện ở đây.') + notesHtml(notes, sub); bindNote(sub); return; }
+  if (!s.nItems) { el.innerHTML = empty(s.nBlank ? 'Chưa có dữ liệu để tính. Các lần nộp bài để trống hết (để xem đáp án) không được tính.' : 'Chưa có dữ liệu. Làm một đề ở tab Đề ôn tập, kết quả sẽ hiện ở đây.') + notesHtml(notes, sub); bindNote(sub); return; }
   const delta = s.avg30 != null && s.prev30 != null ? Math.round((s.avg30 - s.prev30) * 100) : null;
   const weak = s.skills.filter(k => k.n >= 3 && k.level < 0.6);
   const strong = s.skills.filter(k => k.n >= 4 && k.level >= 0.85).sort((a, b) => b.level - a.level).slice(0, 4);
@@ -373,6 +373,7 @@ async function tabTienBo(sub, el) {
     <div class="metric"><span>Đề đã nộp</span><b>${s.nAttempts}</b></div>
     <div class="metric"><span>Câu đã làm</span><b>${s.nItems}</b></div>
   </div>
+  ${s.nBlank ? `<p class="muted small"><i class="ti ti-info-circle"></i> Không tính ${s.nBlank} lần nộp bài để trống hết (nộp để xem đáp án và cách làm).</p>` : ''}
   ${s.timeline.length >= 2 ? `<div class="card"><h3>Điểm các lần làm đề</h3>${lineChart(s.timeline)}</div>` : ''}
   <div class="card"><div class="row between wrap"><h3>Theo kỹ năng</h3><a class="btn primary" href="#/m/${sub.id}/luyen"><i class="ti ti-refresh"></i> Luyện lại câu sai (${s.wrongNow.length})</a></div>
     <p class="muted small">Tính trên 3 lần làm gần nhất có kỹ năng đó. Xanh từ 80%, vàng 60-79%, đỏ dưới 60%.</p>
