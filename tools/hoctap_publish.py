@@ -62,7 +62,7 @@ SUBJECTS = [
      "exams": [(f"violympic_tv_{i}", "Đề thật các vòng trước (tham khảo)") for i in (1, 2)],
      "phieu": []},
     {"id": "violympic_ta", "name": "Violympic Tiếng Anh", "icon": "language", "color": "teal",
-     "exams": [(f"violympic_ta_{i}", "Đề con đã thi thử (dựng lại từ video)") for i in (1, 2)],
+     "exams": [(f"violympic_ta_{i}", "Đề con đã thi thử (dựng lại từ video)") for i in (1, 2)] + [("violympic_ta_3", "Đề thi thử cấp Cụm Trường (dựng lại từ video)")],
      "phieu": []},
 ]
 

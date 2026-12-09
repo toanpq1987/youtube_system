@@ -179,6 +179,73 @@
      ]
     }
    }
+  },
+  "violympic_ta_3": {
+   "1": {
+    "default": [
+     "ta.grammar"
+    ],
+    "items": {
+     "2": [
+      "ta.vocab"
+     ],
+     "3": [
+      "ta.prep"
+     ],
+     "6": [
+      "ta.vocab"
+     ],
+     "9": [
+      "ta.phonics"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ta.question"
+    ],
+    "items": {
+     "1": [
+      "ta.grammar"
+     ],
+     "2": [
+      "ta.phonics",
+      "ta.listen"
+     ],
+     "4": [
+      "ta.order"
+     ],
+     "5": [
+      "ta.listen"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ta.listen"
+    ]
+   },
+   "4": {
+    "default": [
+     "ta.read"
+    ]
+   },
+   "5": {
+    "default": [
+     "ta.grammar"
+    ],
+    "items": {
+     "0": [
+      "ta.listen"
+     ],
+     "1": [
+      "ta.question"
+     ],
+     "2": [
+      "ta.listen"
+     ]
+    }
+   }
   }
  }
 }
