@@ -109,7 +109,8 @@ S2 = [
     multi("Q13. Listen and choose ALL the correct sentences:",
           ["There isn't a garden.", "There are four buildings.", "There is a music room.", "There is a garden."],
           ["There isn't a garden.", "There are four buildings.", "There is a music room."],
-          ["Bài nghe nói trường không có vườn, có bốn tòa nhà và có một phòng âm nhạc.",
+          ["Lời bài nghe: \"My school has four buildings and a music room, but it doesn't have a garden.\"",
+           "Nghĩa: Trường tớ có bốn tòa nhà và một phòng âm nhạc, nhưng không có vườn.",
            "Vậy chọn 3 câu: There isn't a garden. There are four buildings. There is a music room.",
            "\"There is a garden.\" trái ngược với \"There isn't a garden.\", nên không chọn."],
           audio("listen_q13")),
@@ -130,28 +131,31 @@ S2 = [
 ]
 
 L = audio("listen_ben_school")
+BEN = ("Lời bài nghe: \"Hi everyone. My name is Ben. My school is in the village. It is a new school. "
+       "There are four buildings. We have a large computer room. There are two small gardens. "
+       "We don't have a playground. I love my school facilities very much.\"")
 S3 = [
     fill("Q17. Listen and answer. Fill in the blank with only ONE word:\nBen's school is in the ... .", ["village"],
-         ["Bài nghe nói trường của Ben ở trong làng: Ben's school is in the village.",
-          "village = làng, ngôi làng."], L),
+         ["Bài nghe có câu: \"My school is in the village.\" (Trường tớ ở trong làng.)",
+          "village = làng, ngôi làng.", BEN], L),
     mc("Q18. Listen and answer. Choose the correct answer:\nHow many buildings are there at Ben's school?",
        ["There are five.", "There are two.", "There are three.", "There are four."], "There are four.",
-       ["Bài nghe nói trường Ben có bốn tòa nhà: four buildings.",
-        "How many buildings = có bao nhiêu tòa nhà, trả lời There are + số."], L),
+       ["Bài nghe có câu: \"There are four buildings.\"",
+        "How many buildings = có bao nhiêu tòa nhà, trả lời There are + số.", BEN], L),
     mc("Q19. Listen and answer. True or False?\nThere are two small gardens at his school.", ["False", "True"], "True",
-       ["Bài nghe nói trường có hai khu vườn nhỏ: two small gardens. Câu này đúng (True)."], L),
+       ["Bài nghe có câu: \"There are two small gardens.\" Câu này đúng (True).", BEN], L),
     mc("Q20. Listen and answer. Choose the correct answer:\nWhat facility is mentioned as being \"large\"?",
        ["The building", "The computer room", "The playground", "The garden"], "The computer room",
        ["facility = nơi, phòng có trong trường. large = lớn, rộng.",
-        "Bài nghe nói phòng máy tính lớn: a large computer room.",
-        "Vườn thì nhỏ (small gardens), nên không chọn The garden."], L),
+        "Bài nghe có câu: \"We have a large computer room.\" (Chúng tớ có một phòng máy tính lớn.)",
+        "Vườn thì nhỏ (small gardens), nên không chọn The garden.", BEN], L),
     mc("Q21. Listen and answer. Which of the following is NOT TRUE according to the speaker?",
        ["There is a big playground for students.", "There are four buildings at the school.",
         "Ben's school is in the village.", "There is a computer room."],
        "There is a big playground for students.",
        ["NOT TRUE = KHÔNG đúng. Ta tìm câu sai so với bài nghe.",
         "Ba câu: bốn tòa nhà, trường ở trong làng, có phòng máy tính đều đúng với bài nghe (xem câu 17, 18, 20).",
-        "Bài nghe không nói có sân chơi lớn, nên câu \"There is a big playground for students.\" là câu không đúng."], L),
+        "Bài nghe có câu: \"We don't have a playground.\" (Trường không có sân chơi.) Nên câu \"There is a big playground for students.\" là câu không đúng.", BEN], L),
 ]
 
 PASSAGE = [
@@ -232,7 +236,7 @@ exam = {
     "pageTitle": "Violympic Tieng Anh lop 4 - Thi thu cap Truong - An Chi",
     "heading": "Violympic Tiếng Anh lớp 4 · Thi thử cấp Trường (09/12) · An Chi",
     "subtitle": "Đề con đã thi thử, dựng lại từ video · 30 câu (17-21 nghe, 22-26 đọc) · 30 phút",
-    "key": "anchi_violympic_ta_1_v1",
+    "key": "anchi_violympic_ta_1_v2",
     "minutes": 30,
     "mode": "oneByOne",
     "grade": 4,
