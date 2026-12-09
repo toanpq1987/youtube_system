@@ -1,0 +1,106 @@
+{
+ "defs": {
+  "ta.vocab": {
+   "name": "Từ vựng, sở thích, nhìn tranh"
+  },
+  "ta.prep": {
+   "name": "Giới từ ngày tháng (on, of), liên từ (but, and, so)"
+  },
+  "ta.grammar": {
+   "name": "Ngữ pháp: can + V, want to, hiện tại đơn -s/-es, Let's"
+  },
+  "ta.question": {
+   "name": "Câu hỏi và câu trả lời (What date, nationality, day...)"
+  },
+  "ta.order": {
+   "name": "Sắp xếp từ thành câu"
+  },
+  "ta.phonics": {
+   "name": "Phát âm và trọng âm"
+  },
+  "ta.listen": {
+   "name": "Nghe hiểu"
+  },
+  "ta.read": {
+   "name": "Đọc hiểu bài văn"
+  }
+ },
+ "map": {
+  "violympic_ta_1": {
+   "1": {
+    "default": [
+     "ta.grammar"
+    ],
+    "items": {
+     "1": [
+      "ta.prep"
+     ],
+     "2": [
+      "ta.prep"
+     ],
+     "3": [
+      "ta.vocab"
+     ],
+     "4": [
+      "ta.vocab"
+     ],
+     "6": [
+      "ta.question"
+     ],
+     "7": [
+      "ta.prep"
+     ],
+     "8": [
+      "ta.order"
+     ],
+     "9": [
+      "ta.question"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ta.grammar"
+    ],
+    "items": {
+     "0": [
+      "ta.question"
+     ],
+     "2": [
+      "ta.listen"
+     ],
+     "3": [
+      "ta.order",
+      "ta.question"
+     ],
+     "5": [
+      "ta.phonics"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ta.listen"
+    ]
+   },
+   "4": {
+    "default": [
+     "ta.read"
+    ]
+   },
+   "5": {
+    "default": [
+     "ta.phonics"
+    ],
+    "items": {
+     "1": [
+      "ta.vocab"
+     ],
+     "3": [
+      "ta.order"
+     ]
+    }
+   }
+  }
+ }
+}

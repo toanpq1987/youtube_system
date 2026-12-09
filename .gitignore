@@ -19,5 +19,7 @@ kss_tracker_backup_*.json
 !hoctap/**/*.jpeg
 !hoctap/**/*.webp
 !hoctap/**/*.gif
+# Đoạn nghe trong đề Violympic Tiếng Anh
+!hoctap/**/*.mp3
 .env
 baitap/bbb_nguon/

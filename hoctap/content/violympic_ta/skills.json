@@ -1,0 +1,26 @@
+{
+ "ta.vocab": {
+  "name": "Từ vựng, sở thích, nhìn tranh"
+ },
+ "ta.prep": {
+  "name": "Giới từ ngày tháng (on, of), liên từ (but, and, so)"
+ },
+ "ta.grammar": {
+  "name": "Ngữ pháp: can + V, want to, hiện tại đơn -s/-es, Let's"
+ },
+ "ta.question": {
+  "name": "Câu hỏi và câu trả lời (What date, nationality, day...)"
+ },
+ "ta.order": {
+  "name": "Sắp xếp từ thành câu"
+ },
+ "ta.phonics": {
+  "name": "Phát âm và trọng âm"
+ },
+ "ta.listen": {
+  "name": "Nghe hiểu"
+ },
+ "ta.read": {
+  "name": "Đọc hiểu bài văn"
+ }
+}

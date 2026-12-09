@@ -1,5 +1,5 @@
 {
- "version": "20261208212816",
+ "version": "20261209195025",
  "subjects": [
   {
    "id": "english",
@@ -493,6 +493,25 @@
    ],
    "phieu": [],
    "skills": "content/violympic_tv/skills.json"
+  },
+  {
+   "id": "violympic_ta",
+   "name": "Violympic Tiếng Anh",
+   "icon": "language",
+   "color": "teal",
+   "exams": [
+    {
+     "id": "violympic_ta_1",
+     "title": "Violympic Tiếng Anh lớp 4 · Thi thử cấp Trường (09/12)",
+     "subtitle": "Đề con đã thi thử, dựng lại từ video · 30 câu (17-21 nghe, 22-26 đọc) · 30 phút",
+     "minutes": 30,
+     "group": "Đề con đã thi thử (dựng lại từ video)",
+     "file": "content/violympic_ta/de/violympic_ta_1.json",
+     "points": 300
+    }
+   ],
+   "phieu": [],
+   "skills": "content/violympic_ta/skills.json"
   }
  ]
 }
