@@ -63,7 +63,7 @@ SUBJECTS = [
      "phieu": []},
     {"id": "violympic_ta", "name": "Violympic Tiếng Anh", "icon": "language", "color": "teal",
      "exams": [(f"violympic_ta_{i}", "Đề con đã thi thử (dựng lại từ video)") for i in (1, 2)] + [("violympic_ta_3", "Đề thi thử cấp Cụm Trường (dựng lại từ video)")],
-     "phieu": []},
+     "phieu": [{"title": "Phiếu cô đọng Violympic Tiếng Anh (2 mặt)", "src": "phieu_violympic_ta.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_Violympic_TA_AnChi.pdf"}]},
 ]
 
 # Từ khóa cho kỹ năng "auto" (môn Science). Câu nào không khớp thì dùng kỹ năng mặc định của phần (nếu có).

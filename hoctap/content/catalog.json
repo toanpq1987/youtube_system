@@ -1,5 +1,5 @@
 {
- "version": "20261209203618",
+ "version": "20261209204153",
  "subjects": [
   {
    "id": "english",
@@ -528,7 +528,13 @@
      "points": 300
     }
    ],
-   "phieu": [],
+   "phieu": [
+    {
+     "title": "Phiếu cô đọng Violympic Tiếng Anh (2 mặt)",
+     "html": "content/violympic_ta/phieu_1.html",
+     "pdf": "content/violympic_ta/phieu_1.pdf"
+    }
+   ],
    "skills": "content/violympic_ta/skills.json"
   }
  ]
