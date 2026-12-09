@@ -101,6 +101,84 @@
      ]
     }
    }
+  },
+  "violympic_ta_2": {
+   "1": {
+    "default": [
+     "ta.grammar"
+    ],
+    "items": {
+     "1": [
+      "ta.question"
+     ],
+     "2": [
+      "ta.question"
+     ],
+     "3": [
+      "ta.vocab"
+     ],
+     "5": [
+      "ta.prep"
+     ],
+     "6": [
+      "ta.prep"
+     ],
+     "7": [
+      "ta.listen"
+     ],
+     "8": [
+      "ta.prep"
+     ],
+     "9": [
+      "ta.prep"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ta.question"
+    ],
+    "items": {
+     "0": [
+      "ta.listen"
+     ],
+     "2": [
+      "ta.read"
+     ],
+     "4": [
+      "ta.phonics"
+     ],
+     "5": [
+      "ta.order"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ta.listen"
+    ]
+   },
+   "4": {
+    "default": [
+     "ta.read"
+    ]
+   },
+   "5": {
+    "default": [
+     "ta.phonics"
+    ],
+    "items": {
+     "0": [
+      "ta.vocab"
+     ],
+     "1": [
+      "ta.listen"
+     ],
+     "2": [
+      "ta.grammar"
+     ]
+    }
+   }
   }
  }
 }
