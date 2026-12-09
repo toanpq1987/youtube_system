@@ -351,7 +351,7 @@
       "True",
       "False"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de2_anna.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q18. Listen and answer:\nWhat do Anna and her friends play during break time? {}",
@@ -369,7 +369,7 @@
       "Badminton",
       "Football"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de2_anna.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q19. Listen and answer. Fill in the blank with ONE word:\nThe school ... at 4:30 p.m.\nAnswer: {}",
@@ -382,7 +382,7 @@
       "Lời bài nghe: \"Hi, I'm Anna. I study at Newton Primary School. I usually get up at 6:30 a.m. After breakfast, I walk to school at 6:45 a.m. My school starts at 8 a.m. My friends and I play chess during break time. We have lunch at school. I have maths and science in the afternoon. The school finishes at 4:30 p.m.\""
      ],
      null,
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de2_anna.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q20. Listen and answer. Choose ALL correct answers:\nWhich subjects does Anna have in the afternoon? {}",
@@ -400,7 +400,7 @@
       "Art",
       "Science"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de2_anna.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>",
+     "",
      "multi"
     ],
     [
@@ -420,9 +420,11 @@
       "Anna's school starts at 8:00 a.m.",
       "Anna goes home for lunch."
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de2_anna.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ]
-   ]
+   ],
+   "group": true,
+   "media": "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de2_anna.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
   },
   {
    "id": 4,
@@ -520,7 +522,8 @@
     "Hi! My name is Bella. I study at Starlight Primary School. Let's visit my school. Here is the library. It's open all day, from 8 a.m. in the morning to 5 p.m. in the afternoon. You can come to the library after your classes to do your homework. Inside, you'll find books, maps, and lots of computers you can use.",
     "Next, there's the laboratory. The lab is open only in the afternoon for science classes from 2:00 p.m. to 4:30 p.m. But remember, you can't be here alone. A teacher must be with you all the time. There are many tools and things we want to keep safe. Computers are here too, just like in the library.",
     "Lastly, there's the school canteen! It's open at lunchtime, from 11:30 a.m. to 12:30 p.m. If you have food you want to warm up, there's a microwave you can use."
-   ]
+   ],
+   "group": true
   },
   {
    "id": 5,

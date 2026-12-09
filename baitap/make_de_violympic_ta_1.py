@@ -137,25 +137,25 @@ BEN = ("Lời bài nghe: \"Hi everyone. My name is Ben. My school is in the vill
 S3 = [
     fill("Q17. Listen and answer. Fill in the blank with only ONE word:\nBen's school is in the ... .", ["village"],
          ["Bài nghe có câu: \"My school is in the village.\" (Trường tớ ở trong làng.)",
-          "village = làng, ngôi làng.", BEN], L),
+          "village = làng, ngôi làng.", BEN]),
     mc("Q18. Listen and answer. Choose the correct answer:\nHow many buildings are there at Ben's school?",
        ["There are five.", "There are two.", "There are three.", "There are four."], "There are four.",
        ["Bài nghe có câu: \"There are four buildings.\"",
-        "How many buildings = có bao nhiêu tòa nhà, trả lời There are + số.", BEN], L),
+        "How many buildings = có bao nhiêu tòa nhà, trả lời There are + số.", BEN]),
     mc("Q19. Listen and answer. True or False?\nThere are two small gardens at his school.", ["False", "True"], "True",
-       ["Bài nghe có câu: \"There are two small gardens.\" Câu này đúng (True).", BEN], L),
+       ["Bài nghe có câu: \"There are two small gardens.\" Câu này đúng (True).", BEN]),
     mc("Q20. Listen and answer. Choose the correct answer:\nWhat facility is mentioned as being \"large\"?",
        ["The building", "The computer room", "The playground", "The garden"], "The computer room",
        ["facility = nơi, phòng có trong trường. large = lớn, rộng.",
         "Bài nghe có câu: \"We have a large computer room.\" (Chúng tớ có một phòng máy tính lớn.)",
-        "Vườn thì nhỏ (small gardens), nên không chọn The garden.", BEN], L),
+        "Vườn thì nhỏ (small gardens), nên không chọn The garden.", BEN]),
     mc("Q21. Listen and answer. Which of the following is NOT TRUE according to the speaker?",
        ["There is a big playground for students.", "There are four buildings at the school.",
         "Ben's school is in the village.", "There is a computer room."],
        "There is a big playground for students.",
        ["NOT TRUE = KHÔNG đúng. Ta tìm câu sai so với bài nghe.",
         "Ba câu: bốn tòa nhà, trường ở trong làng, có phòng máy tính đều đúng với bài nghe (xem câu 17, 18, 20).",
-        "Bài nghe có câu: \"We don't have a playground.\" (Trường không có sân chơi.) Nên câu \"There is a big playground for students.\" là câu không đúng.", BEN], L),
+        "Bài nghe có câu: \"We don't have a playground.\" (Trường không có sân chơi.) Nên câu \"There is a big playground for students.\" là câu không đúng.", BEN]),
 ]
 
 PASSAGE = [
@@ -222,13 +222,17 @@ S5 = [
 ]
 
 
-def sec(i, title, vi, items, passage=None):
+def sec(i, title, vi, items, passage=None, group=False, media=None):
     s = {"id": i, "title": title, "vi": vi, "time": 6, "type": "fill", "pts": 10,
          "en": "Choose, drag or type the correct answer.",
          "viHint": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu nghe: bấm ▶ để nghe. Câu chọn nhiều đáp án phải chọn đủ các ô đúng.",
          "wide": True, "items": items}
     if passage:
         s["passage"] = passage
+    if group:  # cả bài nghe/bài đọc và các câu hỏi hiện chung một trang như đề gốc
+        s["group"] = True
+    if media:
+        s["media"] = media
     return s
 
 
@@ -252,8 +256,8 @@ exam = {
     "sections": [
         sec(1, "Từ vựng, giới từ, câu hỏi", "Câu 1-10", S1),
         sec(2, "Ngữ pháp, nghe, phát âm", "Câu 11-16", S2),
-        sec(3, "Nghe: Ben's school", "Câu 17-21 (5 câu hỏi của một bài nghe)", S3),
-        sec(4, "Đọc hiểu: Starlight Primary School", "Câu 22-26 (5 câu hỏi về bài đọc)", S4, passage=PASSAGE),
+        sec(3, "Nghe: Ben's school", "Câu 17-21 (5 câu hỏi của một bài nghe)", S3, group=True, media=L),
+        sec(4, "Đọc hiểu: Starlight Primary School", "Câu 22-26 (5 câu hỏi về bài đọc)", S4, passage=PASSAGE, group=True),
         sec(5, "Trọng âm, nhìn tranh, sắp xếp câu", "Câu 27-30", S5),
     ],
 }

@@ -49,6 +49,8 @@ export function mountExam(root, exam, opts = {}) {
   SECTIONS.forEach((sec, si) => {
     const no = si + 1;
     let body = `<p class="en">${esc(sec.en)}</p><p class="vi">${esc(sec.viHint)}</p>`;
+    // sec.media: hình/âm thanh dùng chung cho cả phần (VD một bài nghe có 5 câu hỏi), hiện một lần ở đầu phần.
+    if (sec.media) body += `<div class="qpic smedia">${sec.media}</div>`;
     if (sec.passage) body += `<div class="passage">${sec.passage.map(l => `<p>${esc(l)}</p>`).join('')}</div>`;
     if (sec.ex) body += `<div class="example">${sec.ex.map(l => `<div class="ln">${l}</div>`).join('')}</div>`;
     if (sec.pics) body += `<div class="pics${sec.picsSmall ? ' small' : ''}">${sec.pics.map(p => `<figure${p.wide ? ' class="wide"' : ''}>${p.svg ? p.svg : `<div class="pe">${p.emoji}</div>`}<figcaption>${p.cap || ''}</figcaption></figure>`).join('')}</div>`;
@@ -107,7 +109,7 @@ export function mountExam(root, exam, opts = {}) {
       <div class="sample"><b>Ví dụ tham khảo:</b> ${esc(sec.sample || '')}</div>`;
     }
     wrap.insertAdjacentHTML('beforeend',
-      `<section class="sec" id="sec${sec.id}"><div class="sec-h"><b>${no}. ${esc(sec.title)}</b><small>${esc(sec.vi)} · ${maxOf(sec)} điểm${sec.time ? ` · ~${sec.time} phút` : ''}</small></div>
+      `<section class="sec${sec.group ? ' grp' : ''}" id="sec${sec.id}"><div class="sec-h"><b>${no}. ${esc(sec.title)}</b><small>${esc(sec.vi)} · ${maxOf(sec)} điểm${sec.time ? ` · ~${sec.time} phút` : ''}</small></div>
     <div class="sec-b">${body}</div><div class="secscore" id="ss${sec.id}"></div></section>`);
   });
   prettyFrac(wrap);
@@ -477,11 +479,13 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
 
   /* ---------- Chế độ từng câu một (kiểu Violympic): exam.mode === 'oneByOne' ----------
      Mỗi lần hiện một câu, bấm Xác nhận là biết đúng/sai ngay, không quay lại câu trước.
-     Hết câu cuối hoặc hết giờ thì tự nộp; lúc đó hiện cả đề kèm lời giải như chế độ thường. */
+     Hết câu cuối hoặc hết giờ thì tự nộp; lúc đó hiện cả đề kèm lời giải như chế độ thường.
+     Phần có sec.group (bài nghe/bài đọc nhiều câu như đề gốc): cả phần hiện chung một trang, một nút Xác nhận.
+     cur luôn là chỉ số câu đầu tiên của trang đang làm; res vẫn chấm từng câu. */
   const QS = [], res = {};
   let cur = 0, nextT = null, ctl = null, noEl = null;
   if (OBO) {
-    SECTIONS.forEach(sec => { if (sec.type === 'fill') sec.items.forEach((it, i) => QS.push({ sec, i, it, el: $('#q' + sec.id + '_' + i) })); });
+    SECTIONS.forEach(sec => { if (sec.type === 'fill') sec.items.forEach((it, i) => QS.push({ sec, i, it, el: $('#q' + sec.id + '_' + i), g: sec.group ? 'g' + sec.id : 'q' + QS.length })); });
     $('.exam').classList.add('obo');
     $('#timer').insertAdjacentHTML('afterend', '<div class="obo-cnt" id="oboCnt"></div>');
     ctl = document.createElement('div'); ctl.className = 'obo-ctl'; ctl.innerHTML = '<button type="button" class="obo-ok">Xác nhận</button>';
@@ -490,14 +494,15 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
     root.addEventListener('keydown', e => { if (e.key === 'Enter' && !submitted && e.target.matches('.q.cur input')) { e.preventDefault(); oboConfirm(); } });
   }
   function oboAnswer(q) { return q.el.querySelector('input').value.trim(); }
+  const grp = k => QS.map((_, j) => j).filter(j => QS[k] && QS[j].g === QS[k].g);
   function oboCount() {
     const v = Object.values(res), ok = v.filter(Boolean).length;
     $('#oboCnt').innerHTML = `${v.length}/${QS.length} <span class="c-ok">✔ ${ok}</span> <span class="c-bad">✘ ${v.length - ok}</span>`;
   }
   function oboBtn() {
-    const b = ctl.firstChild, done = res[cur] !== undefined;
-    b.textContent = done ? (cur + 1 < QS.length ? 'Câu tiếp theo →' : 'Xem kết quả') : 'Xác nhận';
-    b.disabled = !done && !oboAnswer(QS[cur]);
+    const b = ctl.firstChild, G = grp(cur), done = G.every(j => res[j] !== undefined), last = G[G.length - 1];
+    b.textContent = done ? (last + 1 < QS.length ? 'Câu tiếp theo →' : 'Xem kết quả') : 'Xác nhận';
+    b.disabled = !done && G.some(j => !oboAnswer(QS[j]));
   }
   function oboReady() { if (OBO && !submitted && QS[cur]) oboBtn(); }
   function oboMark(k) {
@@ -507,22 +512,29 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
     paintOpts(q.el, q.it, oboAnswer(q));
   }
   function oboShow(k) {
-    cur = k; const q = QS[k];
-    QS.forEach((x, j) => x.el.classList.toggle('cur', j === k));
+    const G = grp(k); cur = k = G[0]; const q = QS[k], z = QS[G[G.length - 1]];
+    QS.forEach((x, j) => x.el.classList.toggle('cur', G.includes(j)));
     $$('.sec').forEach(s => s.classList.toggle('cur', s.contains(q.el)));
-    noEl.textContent = `Câu ${k + 1} / ${QS.length}`; q.el.prepend(noEl); q.el.appendChild(ctl);
+    if (G.length > 1) {
+      noEl.innerHTML = `Câu ${k + 1} đến ${k + G.length} / ${QS.length}<span>Làm hết ${G.length} câu dưới đây rồi bấm Xác nhận một lần.</span>`;
+      q.el.closest('.sec-b').prepend(noEl);
+    } else { noEl.textContent = `Câu ${k + 1} / ${QS.length}`; q.el.prepend(noEl); }
+    z.el.appendChild(ctl);
     oboBtn();
-    const inp = q.el.querySelector('input:not(.obo-hidden)'); if (inp && !inp.disabled) inp.focus();
+    if (G.length > 1) { const S = q.el.closest('.sec'), h = $('.ex-top').offsetHeight; window.scrollTo(0, S.getBoundingClientRect().top + window.scrollY - h - 8); }
+    const inp = q.el.querySelector('input:not(.obo-hidden)'); if (inp && !inp.disabled && G.length === 1) inp.focus();
   }
   function oboConfirm() {
     if (submitted || !QS[cur]) return;
-    if (res[cur] !== undefined) return oboNext();
-    const q = QS[cur]; if (!oboAnswer(q)) return;
-    res[cur] = fillOk(q.it, oboAnswer(q));
-    oboMark(cur); oboCount(); oboBtn(); changed();
-    const k = cur; if (res[k]) nextT = setTimeout(() => { if (cur === k && !submitted) oboNext(); }, 1200);
+    const G = grp(cur);
+    if (G.every(j => res[j] !== undefined)) return oboNext();
+    if (G.some(j => !oboAnswer(QS[j]))) return;
+    G.forEach(j => { res[j] = fillOk(QS[j].it, oboAnswer(QS[j])); oboMark(j); });
+    oboCount(); oboBtn(); changed();
+    // Trang một câu đúng thì tự sang câu sau; trang nhiều câu để con xem lại câu đúng/sai rồi tự bấm.
+    const k = cur; if (G.length === 1 && res[k]) nextT = setTimeout(() => { if (cur === k && !submitted) oboNext(); }, 1200);
   }
-  function oboNext() { clearTimeout(nextT); if (cur + 1 < QS.length) oboShow(cur + 1); else submit(); }
+  function oboNext() { clearTimeout(nextT); const G = grp(cur), n = G[G.length - 1] + 1; if (n < QS.length) oboShow(n); else submit(); }
 
   load(opts.state);
   syncOpts(); wc(); updateProgress();

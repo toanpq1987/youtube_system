@@ -137,26 +137,26 @@ CINDY = ("Lời bài nghe: \"Hi, my name is Cindy. Last summer holiday, in Augus
 S3 = [
     mc("Q17. Listen and answer:\nAccording to the speaker, where did Cindy's family go on summer holiday last August?",
        ["Da Lat", "London", "Sydney", "Tokyo"], "Sydney",
-       ["Bài nghe có câu: \"my family had a brilliant vacation in Sydney, Australia.\"", CINDY], L),
+       ["Bài nghe có câu: \"my family had a brilliant vacation in Sydney, Australia.\"", CINDY]),
     multi("Q18. Listen and answer. According to the speaker, choose ALL the activities Cindy and her family did in Sydney:",
           ["ate delicious ice cream", "visited the Opera House", "took many photos", "slept in a tent in the mountains"],
           ["ate delicious ice cream", "visited the Opera House", "took many photos"],
           ["Bài nghe: \"We visited famous places like the Opera House\" và \"ate delicious ice cream and took many photos.\"",
-           "Gia đình Cindy ở khách sạn gần biển, không ngủ lều trên núi. Vậy chọn 3 ô đầu.", CINDY], L),
+           "Gia đình Cindy ở khách sạn gần biển, không ngủ lều trên núi. Vậy chọn 3 ô đầu.", CINDY]),
     fill("Q19. Listen and answer. Fill in the blank with only ONE word according to the speaker:\nCindy's family had a brilliant ... in Sydney, Australia.",
          ["vacation"],
          ["Bài nghe có câu: \"my family had a brilliant vacation in Sydney, Australia.\"",
-          "vacation = kỳ nghỉ (giống holiday).", CINDY], L),
+          "vacation = kỳ nghỉ (giống holiday).", CINDY]),
     mc("Q20. Listen and answer:\nAccording to the speaker, how long did Cindy's family stay at the hotel near the beach?",
        ["For five days", "For two weeks", "For one month", "For ten days"], "For five days",
-       ["Bài nghe có câu: \"We stayed at a hotel near the beach for five days.\"", CINDY], L),
+       ["Bài nghe có câu: \"We stayed at a hotel near the beach for five days.\"", CINDY]),
     mc("Q21. Listen and answer. Which of the following statements is NOT TRUE according to the speaker?",
        ["The weather in Sydney was warm and sunny.", "Cindy went to Sydney with her family in August.",
         "Cindy's family visited Sydney in December.", "Cindy stayed at a hotel near the beach for five days."],
        "Cindy's family visited Sydney in December.",
        ["NOT TRUE = KHÔNG đúng.",
         "Bài nghe nói kỳ nghỉ hè vào tháng Tám: \"Last summer holiday, in August\". Không phải tháng Mười Hai (December).",
-        "Ba câu còn lại đều đúng với bài nghe.", CINDY], L),
+        "Ba câu còn lại đều đúng với bài nghe.", CINDY]),
 ]
 
 PASSAGE = [
@@ -217,13 +217,17 @@ S5 = [
 ]
 
 
-def sec(i, title, vi, items, passage=None):
+def sec(i, title, vi, items, passage=None, group=False, media=None):
     s = {"id": i, "title": title, "vi": vi, "time": 6, "type": "fill", "pts": 10,
          "en": "Choose, drag or type the correct answer.",
          "viHint": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu nghe: bấm ▶ để nghe. Câu chọn nhiều đáp án phải chọn đủ các ô đúng.",
          "wide": True, "items": items}
     if passage:
         s["passage"] = passage
+    if group:  # cả bài nghe/bài đọc và các câu hỏi hiện chung một trang như đề gốc
+        s["group"] = True
+    if media:
+        s["media"] = media
     return s
 
 
@@ -246,8 +250,8 @@ exam = {
     "sections": [
         sec(1, "Ngữ pháp, giới từ, từ vựng", "Câu 1-10", S1),
         sec(2, "Hỏi đáp, phát âm, sắp xếp câu", "Câu 11-16", S2),
-        sec(3, "Nghe: Cindy's holiday", "Câu 17-21 (5 câu hỏi của một bài nghe)", S3),
-        sec(4, "Đọc hiểu: Lucy's summer holiday", "Câu 22-26 (5 câu hỏi về bài đọc)", S4, passage=PASSAGE),
+        sec(3, "Nghe: Cindy's holiday", "Câu 17-21 (5 câu hỏi của một bài nghe)", S3, group=True, media=L),
+        sec(4, "Đọc hiểu: Lucy's summer holiday", "Câu 22-26 (5 câu hỏi về bài đọc)", S4, passage=PASSAGE, group=True),
         sec(5, "Nghe và hoàn thành hội thoại, was / were", "Câu 27-30", S5),
     ],
 }

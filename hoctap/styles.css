@@ -258,6 +258,9 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .exam.obo-run .q.cur{display:block;font-size:19px;padding:16px;min-height:220px}
 .exam.obo-run .sec-b>p,.exam.obo-run .example,.exam.obo-run .pics,.exam.obo-run .secscore,.exam.obo-run #exActions,.exam.obo-run .q .n{display:none}
 .obo-no{font-weight:700;color:var(--muted);font-size:15px;margin-bottom:10px}
+.obo-no span{display:block;font-weight:400;font-style:italic;margin-top:2px}
+.exam.obo-run .sec.grp .q.cur{min-height:0;font-size:18px;padding:12px 16px;border-top:1px solid #eee}
+.smedia{margin:6px 0 12px}
 .obo-ctl{display:flex;justify-content:flex-end;margin-top:14px}
 .obo-ctl button{font-size:17px;padding:10px 24px}
 .obo-cnt{font-weight:700;font-variant-numeric:tabular-nums;font-size:17px}

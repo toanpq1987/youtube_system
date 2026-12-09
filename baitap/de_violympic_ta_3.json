@@ -357,7 +357,7 @@
       "Sydney",
       "Tokyo"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de3_cindy.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q18. Listen and answer. According to the speaker, choose ALL the activities Cindy and her family did in Sydney: {}",
@@ -375,7 +375,7 @@
       "took many photos",
       "slept in a tent in the mountains"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de3_cindy.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>",
+     "",
      "multi"
     ],
     [
@@ -389,7 +389,7 @@
       "Lời bài nghe: \"Hi, my name is Cindy. Last summer holiday, in August, my family had a brilliant vacation in Sydney, Australia. The weather was warm and sunny. We visited famous places like the Opera House and walked around the beautiful harbour. My sister Lucy and I ate delicious ice cream and took many photos. We stayed at a hotel near the beach for five days. It was a wonderful summer holiday.\""
      ],
      null,
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de3_cindy.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q20. Listen and answer:\nAccording to the speaker, how long did Cindy's family stay at the hotel near the beach? {}",
@@ -406,7 +406,7 @@
       "For one month",
       "For ten days"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de3_cindy.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q21. Listen and answer. Which of the following statements is NOT TRUE according to the speaker? {}",
@@ -425,9 +425,11 @@
       "Cindy's family visited Sydney in December.",
       "Cindy stayed at a hotel near the beach for five days."
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de3_cindy.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ]
-   ]
+   ],
+   "group": true,
+   "media": "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/de3_cindy.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
   },
   {
    "id": 4,
@@ -526,7 +528,8 @@
    "passage": [
     "My name is Lucy. Last summer holiday, I went to Da Nang beach with my family by plane. We went jogging on the beach and went swimming. After that we ate seafood then we visited Ba Na Hills and played the games there. We bought some souvenirs for our friends.",
     "In the evening, we saw Rong Bridge and ate some local food. The weather was very cool, the sky had many stars and the Moon was very light. We took a minibus around Da Nang city at night. Our last summer holiday was very wonderful."
-   ]
+   ],
+   "group": true
   },
   {
    "id": 5,

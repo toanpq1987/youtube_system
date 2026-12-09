@@ -132,23 +132,23 @@ ANNA = ("Lời bài nghe: \"Hi, I'm Anna. I study at Newton Primary School. I us
         "We have lunch at school. I have maths and science in the afternoon. The school finishes at 4:30 p.m.\"")
 S3 = [
     mc("Q17. Listen and answer. True or False?\nAnna walks to school at 6:45 a.m.", ["True", "False"], "True",
-       ["Bài nghe có câu: \"After breakfast, I walk to school at 6:45 a.m.\" Câu này đúng (True).", ANNA], L),
+       ["Bài nghe có câu: \"After breakfast, I walk to school at 6:45 a.m.\" Câu này đúng (True).", ANNA]),
     mc("Q18. Listen and answer:\nWhat do Anna and her friends play during break time?", ["Chess", "Table tennis", "Badminton", "Football"], "Chess",
        ["Bài nghe có câu: \"My friends and I play chess during break time.\"",
-        "chess = cờ vua, break time = giờ ra chơi.", ANNA], L),
+        "chess = cờ vua, break time = giờ ra chơi.", ANNA]),
     fill("Q19. Listen and answer. Fill in the blank with ONE word:\nThe school ... at 4:30 p.m.", ["finishes"],
          ["Bài nghe có câu: \"The school finishes at 4:30 p.m.\" (Trường tan học lúc 4 giờ 30 chiều.)",
-          "Chủ ngữ \"The school\" là it, nên finish thêm -es: finishes.", ANNA], L),
+          "Chủ ngữ \"The school\" là it, nên finish thêm -es: finishes.", ANNA]),
     multi("Q20. Listen and answer. Choose ALL correct answers:\nWhich subjects does Anna have in the afternoon?",
           ["English", "Maths", "Art", "Science"], ["Maths", "Science"],
           ["Bài nghe có câu: \"I have maths and science in the afternoon.\"",
-           "Vậy chọn 2 ô: Maths và Science.", ANNA], L),
+           "Vậy chọn 2 ô: Maths và Science.", ANNA]),
     mc("Q21. Listen and answer. Which statement is NOT TRUE according to the audio?",
        ["Anna gets up at 6:30 a.m.", "Anna studies at Newton Primary School.", "Anna's school starts at 8:00 a.m.", "Anna goes home for lunch."],
        "Anna goes home for lunch.",
        ["NOT TRUE = KHÔNG đúng.",
         "Bài nghe có câu: \"We have lunch at school.\" (Chúng tớ ăn trưa ở trường.) Vậy Anna KHÔNG về nhà ăn trưa.",
-        "Ba câu còn lại đều đúng: get up at 6:30, Newton Primary School, school starts at 8 a.m.", ANNA], L),
+        "Ba câu còn lại đều đúng: get up at 6:30, Newton Primary School, school starts at 8 a.m.", ANNA]),
 ]
 
 PASSAGE = [
@@ -212,13 +212,17 @@ S5 = [
 ]
 
 
-def sec(i, title, vi, items, passage=None):
+def sec(i, title, vi, items, passage=None, group=False, media=None):
     s = {"id": i, "title": title, "vi": vi, "time": 6, "type": "fill", "pts": 10,
          "en": "Choose, drag or type the correct answer.",
          "viHint": "Câu có ô lựa chọn: bấm vào ô đúng. Câu kéo thả: kéo thẻ vào ô trống. Câu nghe: bấm ▶ để nghe. Câu chọn nhiều đáp án phải chọn đủ các ô đúng.",
          "wide": True, "items": items}
     if passage:
         s["passage"] = passage
+    if group:  # cả bài nghe/bài đọc và các câu hỏi hiện chung một trang như đề gốc
+        s["group"] = True
+    if media:
+        s["media"] = media
     return s
 
 
@@ -241,8 +245,8 @@ exam = {
     "sections": [
         sec(1, "Từ vựng, câu hỏi, giới từ", "Câu 1-10", S1),
         sec(2, "Nghe, đọc, phát âm, sắp xếp câu", "Câu 11-16", S2),
-        sec(3, "Nghe: Anna's day", "Câu 17-21 (5 câu hỏi của một bài nghe)", S3),
-        sec(4, "Đọc hiểu: Starlight Primary School", "Câu 22-26 (5 câu hỏi về bài đọc)", S4, passage=PASSAGE),
+        sec(3, "Nghe: Anna's day", "Câu 17-21 (5 câu hỏi của một bài nghe)", S3, group=True, media=L),
+        sec(4, "Đọc hiểu: Starlight Primary School", "Câu 22-26 (5 câu hỏi về bài đọc)", S4, passage=PASSAGE, group=True),
         sec(5, "Nhìn tranh, nghe, chia động từ, trọng âm", "Câu 27-30", S5),
     ],
 }

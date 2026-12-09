@@ -353,7 +353,7 @@
       "Lời bài nghe: \"Hi everyone. My name is Ben. My school is in the village. It is a new school. There are four buildings. We have a large computer room. There are two small gardens. We don't have a playground. I love my school facilities very much.\""
      ],
      null,
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/listen_ben_school.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q18. Listen and answer. Choose the correct answer:\nHow many buildings are there at Ben's school? {}",
@@ -371,7 +371,7 @@
       "There are three.",
       "There are four."
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/listen_ben_school.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q19. Listen and answer. True or False?\nThere are two small gardens at his school. {}",
@@ -386,7 +386,7 @@
       "False",
       "True"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/listen_ben_school.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q20. Listen and answer. Choose the correct answer:\nWhat facility is mentioned as being \"large\"? {}",
@@ -405,7 +405,7 @@
       "The playground",
       "The garden"
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/listen_ben_school.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ],
     [
      "Q21. Listen and answer. Which of the following is NOT TRUE according to the speaker? {}",
@@ -424,9 +424,11 @@
       "Ben's school is in the village.",
       "There is a computer room."
      ],
-     "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/listen_ben_school.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+     ""
     ]
-   ]
+   ],
+   "group": true,
+   "media": "<audio controls preload=\"none\" src=\"content/violympic_ta/audio/listen_ben_school.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
   },
   {
    "id": 4,
@@ -525,7 +527,8 @@
     "Hi! My name is Bella. I study at Starlight Primary School. Let's visit my school. Here is the library. It's open all day, from 8 a.m. in the morning to 5 p.m. in the afternoon. You can come to the library after your classes to do your homework. Inside, you'll find books, maps, and lots of computers you can use.",
     "Next, there's the laboratory. The lab is open only in the afternoon for science classes from 2:00 p.m. to 4:30 p.m. But remember, you can't be here alone. A teacher must be with you all the time. There are many tools and things we want to keep safe. Computers are here too, just like in the library.",
     "Lastly, there's the school canteen! It's open at lunchtime, from 11:30 a.m. to 12:30 p.m. If you have food you want to warm up, there's a microwave you can use."
-   ]
+   ],
+   "group": true
   },
   {
    "id": 5,
