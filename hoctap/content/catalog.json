@@ -1,5 +1,5 @@
 {
- "version": "20261210182458",
+ "version": "20261210183041",
  "subjects": [
   {
    "id": "english",
@@ -550,6 +550,15 @@
      "minutes": 30,
      "group": "Đề con đã thi thử cấp Trường (dựng lại từ video)",
      "file": "content/violympic_ls/de/violympic_ls_1.json",
+     "points": 300
+    },
+    {
+     "id": "violympic_ls_2",
+     "title": "Violympic Lịch sử và Địa lí lớp 4 · Thi thử cấp Trường lần 2 (10/12/2026)",
+     "subtitle": "Đề con đã thi thử, dựng lại từ video · 30 câu × 10 điểm = 300 điểm",
+     "minutes": 30,
+     "group": "Đề con đã thi thử cấp Trường (dựng lại từ video)",
+     "file": "content/violympic_ls/de/violympic_ls_2.json",
      "points": 300
     }
    ],

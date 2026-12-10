@@ -137,6 +137,123 @@
      ]
     }
    }
+  },
+  "violympic_ls_2": {
+   "1": {
+    "default": [
+     "ls.tdmn"
+    ],
+    "items": {
+     "0": [
+      "ls.bang",
+      "ls.hanoi"
+     ],
+     "1": [
+      "ls.lichsu"
+     ],
+     "2": [
+      "ls.doc",
+      "ls.lichsu"
+     ],
+     "3": [
+      "ls.tdmn"
+     ],
+     "4": [
+      "ls.doc"
+     ],
+     "5": [
+      "ls.lichsu"
+     ],
+     "6": [
+      "ls.lichsu"
+     ],
+     "7": [
+      "ls.dbbb"
+     ],
+     "8": [
+      "ls.tdmn"
+     ],
+     "9": [
+      "ls.tdmn"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ls.lichsu"
+    ],
+    "items": {
+     "0": [
+      "ls.tdmn"
+     ],
+     "1": [
+      "ls.lichsu"
+     ],
+     "2": [
+      "ls.lichsu"
+     ],
+     "3": [
+      "ls.hanoi",
+      "ls.lichsu"
+     ],
+     "4": [
+      "ls.dbbb"
+     ],
+     "5": [
+      "ls.tdmn"
+     ],
+     "6": [
+      "ls.lichsu"
+     ],
+     "7": [
+      "ls.hanoi"
+     ],
+     "8": [
+      "ls.hanoi"
+     ],
+     "9": [
+      "ls.doc"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ls.hanoi"
+    ],
+    "items": {
+     "0": [
+      "ls.doc"
+     ],
+     "1": [
+      "ls.dbbb"
+     ],
+     "2": [
+      "ls.tdmn"
+     ],
+     "3": [
+      "ls.dbbb",
+      "ls.lichsu"
+     ],
+     "4": [
+      "ls.dbbb"
+     ],
+     "5": [
+      "ls.dbbb"
+     ],
+     "6": [
+      "ls.hanoi"
+     ],
+     "7": [
+      "ls.hanoi"
+     ],
+     "8": [
+      "ls.lichsu"
+     ],
+     "9": [
+      "ls.tdmn"
+     ]
+    }
+   }
   }
  }
 }

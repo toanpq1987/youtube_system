@@ -111,12 +111,14 @@ S1 = [
            "Hạn chế tình trạng phá rừng làm nương rẫy.",
            "Giảm thiểu tình trạng xói mòn, sạt lở đất và tạo cảnh quan thu hút du lịch.",
            "Cung cấp nguồn sản lượng cao su, cà phê chất lượng cao cho vùng."],
-          ["Cung cấp gạo cho người dân trong vùng.",
+          ["Cung cấp gạo cho người dân trong vùng.", "Hạn chế tình trạng phá rừng làm nương rẫy.",
            "Giảm thiểu tình trạng xói mòn, sạt lở đất và tạo cảnh quan thu hút du lịch."],
           ["Ruộng bậc thang là ruộng làm thành từng bậc trên sườn đồi, sườn núi để trồng lúa.",
            "Lợi ích 1: trồng được lúa, cung cấp gạo cho người dân trong vùng.",
-           "Lợi ích 2: các bậc ruộng giữ đất và nước, giảm xói mòn, sạt lở; ruộng bậc thang rất đẹp nên thu hút khách du lịch.",
-           "Khai thác khoáng sản, thủy điện, cao su, cà phê không liên quan đến ruộng bậc thang. Đề tính đúng 2 ý trên (con đã chọn đúng)."],
+           "Lợi ích 2: có ruộng cố định để trồng lúa, người dân không phải đốt rừng làm nương rẫy nữa, nên hạn chế phá rừng.",
+           "Lợi ích 3: các bậc ruộng giữ đất và nước, giảm xói mòn, sạt lở; ruộng bậc thang rất đẹp nên thu hút khách du lịch.",
+           "Khai thác khoáng sản, thủy điện, cao su, cà phê không liên quan đến ruộng bậc thang.",
+           "Đề tính đúng cả 3 ý trên (con đã chọn đủ 3 ô). Câu chọn nhiều đáp án phải chọn đủ tất cả ô đúng."],
           img("ruong_bac_thang")),
     mc("Câu 7. Đọc và trả lời câu hỏi:\n"
        "Tôi là một vùng đất ở phía Bắc của Tổ quốc.\n"
