@@ -1,0 +1,142 @@
+{
+ "defs": {
+  "ls.tdmn": {
+   "name": "Vùng Trung du và miền núi Bắc Bộ"
+  },
+  "ls.dbbb": {
+   "name": "Vùng Đồng bằng Bắc Bộ"
+  },
+  "ls.hanoi": {
+   "name": "Thăng Long - Hà Nội"
+  },
+  "ls.lichsu": {
+   "name": "Nhân vật, sự kiện lịch sử"
+  },
+  "ls.doc": {
+   "name": "Đọc hiểu tư liệu lịch sử"
+  },
+  "ls.bang": {
+   "name": "Đọc bảng số liệu, khí hậu"
+  }
+ },
+ "map": {
+  "violympic_ls_1": {
+   "1": {
+    "default": [
+     "ls.tdmn"
+    ],
+    "items": {
+     "0": [
+      "ls.dbbb",
+      "ls.lichsu"
+     ],
+     "1": [
+      "ls.lichsu",
+      "ls.hanoi"
+     ],
+     "2": [
+      "ls.tdmn"
+     ],
+     "3": [
+      "ls.tdmn"
+     ],
+     "4": [
+      "ls.tdmn"
+     ],
+     "5": [
+      "ls.tdmn"
+     ],
+     "6": [
+      "ls.tdmn"
+     ],
+     "7": [
+      "ls.dbbb"
+     ],
+     "8": [
+      "ls.lichsu"
+     ],
+     "9": [
+      "ls.tdmn"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ls.dbbb"
+    ],
+    "items": {
+     "0": [
+      "ls.doc"
+     ],
+     "1": [
+      "ls.dbbb"
+     ],
+     "2": [
+      "ls.doc"
+     ],
+     "3": [
+      "ls.tdmn"
+     ],
+     "4": [
+      "ls.dbbb"
+     ],
+     "5": [
+      "ls.dbbb"
+     ],
+     "6": [
+      "ls.lichsu",
+      "ls.hanoi"
+     ],
+     "7": [
+      "ls.doc"
+     ],
+     "8": [
+      "ls.dbbb"
+     ],
+     "9": [
+      "ls.hanoi"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ls.hanoi"
+    ],
+    "items": {
+     "0": [
+      "ls.tdmn"
+     ],
+     "1": [
+      "ls.bang",
+      "ls.hanoi"
+     ],
+     "2": [
+      "ls.tdmn",
+      "ls.bang"
+     ],
+     "3": [
+      "ls.hanoi"
+     ],
+     "4": [
+      "ls.dbbb"
+     ],
+     "5": [
+      "ls.dbbb"
+     ],
+     "6": [
+      "ls.hanoi"
+     ],
+     "7": [
+      "ls.lichsu"
+     ],
+     "8": [
+      "ls.tdmn"
+     ],
+     "9": [
+      "ls.lichsu"
+     ]
+    }
+   }
+  }
+ }
+}
