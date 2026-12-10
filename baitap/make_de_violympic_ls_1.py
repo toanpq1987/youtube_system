@@ -5,7 +5,6 @@
     python baitap/make_de_violympic_ls_1.py   -> baitap/de_violympic_ls_1.json
 
 Câu 11, 13, 18 hỏi về bài đọc "Vị Xuyên - Bản hùng ca bất tử" (bài đọc hiện kèm từng câu như đề gốc).
-Câu 13 có 2 lựa chọn nằm dưới mép màn hình trong video (con không kéo xuống xem), được soạn lại theo bài đọc.
 Câu fill: [đề có {}, đáp án đúng, lời giải, (lựa chọn), (hình HTML), ('multi' | 'drag')].
 """
 import json
@@ -168,18 +167,16 @@ S2 = [
           "tại mặt trận Vị Xuyên? (Chọn nhiều đáp án.)",
           ["Quân ta phải bám trụ từng điểm cao, từng mỏm đá.",
            "Hàng chục nghìn dân công hỏa tuyến tham gia đào hào, làm đường và chi viện lương thực.",
-           "Có những quả đồi diễn ra hàng chục trận đánh giành giật giữa ta và địch.",
-           "Hơn 4.000 cán bộ, chiến sĩ, đồng bào ta đã anh dũng hi sinh."],
+           "Hàng nghìn chiến sĩ đã ngã xuống hoặc bị thương.",
+           "Cuộc chiến đấu tại mặt trận Vị Xuyên diễn ra trong giai đoạn 1979-1989."],
           ["Quân ta phải bám trụ từng điểm cao, từng mỏm đá.",
-           "Có những quả đồi diễn ra hàng chục trận đánh giành giật giữa ta và địch.",
-           "Hơn 4.000 cán bộ, chiến sĩ, đồng bào ta đã anh dũng hi sinh."],
-          ["\"Ác liệt\" nghĩa là trận đánh rất dữ dội, rất nhiều hi sinh, mất mát.",
-           "Bám trụ từng điểm cao, từng mỏm đá: phải giữ từng chút đất, rất gian khổ.",
-           "Một quả đồi mà có hàng chục trận đánh giành giật: chiến đấu rất dữ dội.",
-           "Hơn 4.000 người hi sinh: mất mát rất lớn.",
-           "Còn ý \"dân công hỏa tuyến đào hào, chi viện lương thực\" nói về sự đoàn kết, giúp đỡ của nhân dân, không phải mức độ ác liệt.",
-           "Câu chọn nhiều đáp án: phải chọn ĐỦ tất cả ô đúng. Lần thi thử con chỉ chọn 1 ô và không kéo xuống xem hết các lựa chọn nên bị sai.",
-           "Ghi chú: trong video chỉ thấy được 2 lựa chọn đầu; 2 lựa chọn sau được soạn lại theo bài đọc."],
+           "Hàng nghìn chiến sĩ đã ngã xuống hoặc bị thương."],
+          ["\"Ác liệt\" nghĩa là trận đánh rất dữ dội, gian khổ, có rất nhiều hi sinh, mất mát.",
+           "Ý 1 đúng: bài viết \"quân ta bám trụ từng điểm cao, từng mỏm đá, tấc đất\". Phải giữ từng chút đất, chiến đấu rất gian khổ.",
+           "Ý 3 đúng: bài viết \"Hàng nghìn chiến sĩ đã ngã xuống hoặc bỏ lại một phần cơ thể nơi rừng sâu núi thẳm\". Hi sinh, mất mát rất lớn.",
+           "Ý 2 sai: dân công đào hào, chi viện lương thực nói về sự đoàn kết, giúp đỡ của nhân dân, không nói lên mức độ ác liệt.",
+           "Ý 4 sai: \"giai đoạn 1979-1989\" chỉ cho biết THỜI GIAN diễn ra cuộc chiến, không nói lên mức độ ác liệt.",
+           "Câu chọn nhiều đáp án: phải chọn ĐỦ tất cả ô đúng. Lần thi thử con chỉ chọn ô \"bám trụ\" mà thiếu ô \"hàng nghìn chiến sĩ đã ngã xuống\" nên bị tính sai."],
           BAI_DOC),
     drag("Câu 14. Hãy sắp xếp các chữ cái cho sẵn sau thành từ chỉ đặc điểm địa hình của vùng Trung du và miền núi phía Bắc.\n"
          "[[1]] [[2]] [[3]] [[4]] [[5]] [[6]]",
