@@ -1,5 +1,5 @@
 {
- "version": "20261210183041",
+ "version": "20261215232329",
  "subjects": [
   {
    "id": "english",
@@ -536,6 +536,97 @@
     }
    ],
    "skills": "content/violympic_ta/skills.json"
+  },
+  {
+   "id": "ioe4",
+   "name": "IOE lớp 4",
+   "icon": "world",
+   "color": "blue",
+   "exams": [
+    {
+     "id": "ioe4_1",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 1",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 38 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_1.json",
+     "points": 380
+    },
+    {
+     "id": "ioe4_2",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 2",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 38 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_2.json",
+     "points": 380
+    },
+    {
+     "id": "ioe4_3",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 3",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 38 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_3.json",
+     "points": 380
+    },
+    {
+     "id": "ioe4_4",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 4",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 37 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_4.json",
+     "points": 370
+    },
+    {
+     "id": "ioe4_5",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 5",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 37 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_5.json",
+     "points": 370
+    },
+    {
+     "id": "ioe4_6",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 6",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 37 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_6.json",
+     "points": 370
+    },
+    {
+     "id": "ioe4_7",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 7",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 37 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_7.json",
+     "points": 370
+    },
+    {
+     "id": "ioe4_8",
+     "title": "IOE lớp 4 cấp Xã/Phường · Đề 8",
+     "subtitle": "Câu hỏi năm học 2025-2026 · 37 câu",
+     "minutes": 30,
+     "group": "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)",
+     "file": "content/ioe4/de/ioe4_8.json",
+     "points": 370
+    },
+    {
+     "id": "ioe4_nghe",
+     "title": "IOE lớp 4 cấp Xã/Phường · Luyện nghe",
+     "subtitle": "Câu hỏi năm học 2025-2026, bài nghe tự soạn · 32 câu",
+     "minutes": 30,
+     "group": "Luyện nghe (bài nghe tự soạn)",
+     "file": "content/ioe4/de/ioe4_nghe.json",
+     "points": 320
+    }
+   ],
+   "phieu": [],
+   "skills": "content/ioe4/skills.json"
   },
   {
    "id": "violympic_ls",

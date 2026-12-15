@@ -1,0 +1,47 @@
+{
+ "ioe.vocab": {
+  "name": "Từ vựng và chính tả"
+ },
+ "ioe.picture": {
+  "name": "Nhìn tranh chọn đáp án"
+ },
+ "ioe.order": {
+  "name": "Sắp xếp từ thành câu"
+ },
+ "ioe.grammar": {
+  "name": "Ngữ pháp chung: can, want to, there is/are, -ing, đại từ"
+ },
+ "ioe.present": {
+  "name": "Hiện tại đơn: do/does, động từ thêm -s/-es"
+ },
+ "ioe.past": {
+  "name": "Quá khứ: was/were, động từ thêm -ed"
+ },
+ "ioe.prep": {
+  "name": "Giới từ: in, on, at, from, next to"
+ },
+ "ioe.article": {
+  "name": "Mạo từ: a, an, the"
+ },
+ "ioe.conj": {
+  "name": "Từ nối: and, but, so, because"
+ },
+ "ioe.question": {
+  "name": "Câu hỏi và câu trả lời"
+ },
+ "ioe.know": {
+  "name": "Toán và hiểu biết chung bằng tiếng Anh"
+ },
+ "ioe.time": {
+  "name": "Xem đồng hồ, nói giờ"
+ },
+ "ioe.phonics": {
+  "name": "Phát âm và âm tiết"
+ },
+ "ioe.read": {
+  "name": "Đọc hiểu"
+ },
+ "ioe.listen": {
+  "name": "Nghe hiểu"
+ }
+}

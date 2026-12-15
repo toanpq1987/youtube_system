@@ -1,0 +1,684 @@
+{
+ "pageTitle": "IOE lớp 4 cấp Xã/Phường · Đề 8 - An Chi",
+ "heading": "IOE lớp 4 cấp Xã/Phường · Đề 8 · An Chi",
+ "subtitle": "Câu hỏi năm học 2025-2026 · 37 câu",
+ "key": "anchi_ioe4_8_v1",
+ "minutes": 30,
+ "mode": "oneByOne",
+ "grade": 4,
+ "tips": {
+  "title": "Lưu ý về đề này",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'>Các câu hỏi lấy từ đề IOE lớp 4 cấp Xã/Phường năm học 2025-2026. Tám đề không trùng câu nào, làm hết tám đề là con đã gặp đủ các câu.</div>",
+   "<div class='rule'><b>Câu điền chữ:</b> mỗi dấu _ là một chữ cái. Con đếm số dấu _ để biết từ có bao nhiêu chữ.</div>",
+   "<div class='rule'><b>Nhớ:</b> trước giờ dùng at, trước thứ trong tuần dùng on, trước tháng dùng in. He, she, it thì động từ thêm -s hoặc -es; sau does, can, let's thì động từ giữ nguyên mẫu.</div>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Điền chữ còn thiếu",
+   "vi": "10 câu",
+   "time": 7,
+   "type": "fill",
+   "pts": 10,
+   "en": "Fill in the missing letters.",
+   "viHint": "Mỗi dấu _ là một chữ cái. Con gõ các chữ còn thiếu, hoặc gõ cả từ, đều được tính đúng.",
+   "wide": true,
+   "items": [
+    [
+     "We learn to paint and draw in _ _ t lessons.\nAnswer: {}",
+     [
+      "ar",
+      "art"
+     ],
+     [
+      "Đáp án: art.",
+      "paint là tô màu, draw là vẽ. Học tô và vẽ là ở giờ Mĩ thuật: art lessons."
+     ],
+     null,
+     ""
+    ],
+    [
+     "She gets up at _ _ _ _ _ fifteen in the morning.\nAnswer: {}",
+     [
+      "seven"
+     ],
+     [
+      "Đáp án: seven.",
+      "Đồng hồ trong tranh: kim ngắn vừa qua số 7, kim dài chỉ số 3 nên là 7 giờ 15 phút: seven fifteen."
+     ],
+     null,
+     "<img src=\"content/ioe4/img/getup715.jpg\" alt=\"\">"
+    ],
+    [
+     "Is your sp _ _ ts day in October?\nAnswer: {}",
+     [
+      "or",
+      "sports"
+     ],
+     [
+      "Đáp án: sports.",
+      "Ngày hội thể thao là sports day."
+     ],
+     null,
+     ""
+    ],
+    [
+     "It's _ _ _ _ _ . Let's have a picnic today.\nAnswer: {}",
+     [
+      "sunny"
+     ],
+     [
+      "Đáp án: sunny.",
+      "Tranh vẽ mặt trời: trời nắng là sunny. Chú ý sunny có hai chữ n."
+     ],
+     null,
+     "<img src=\"content/ioe4/img/sunny.jpg\" alt=\"\">"
+    ],
+    [
+     "Lily comes from S _ _ _ _ _ _ re.\nAnswer: {}",
+     [
+      "ingapo",
+      "Singapore"
+     ],
+     [
+      "Đáp án: Singapore.",
+      "Lá cờ trong tranh có nửa đỏ, nửa trắng, trăng khuyết và năm ngôi sao: đó là cờ Singapore."
+     ],
+     null,
+     "<img src=\"content/ioe4/img/singapore.jpg\" alt=\"\">"
+    ],
+    [
+     "Mai always sings English songs _ _ _ _ because she practices every day.\nAnswer: {}",
+     [
+      "well"
+     ],
+     [
+      "Đáp án: well.",
+      "Bạn Mai hát hay vì ngày nào cũng tập. \"hát hay\" là sing well (well đi với động từ, không dùng good)."
+     ],
+     null,
+     ""
+    ],
+    [
+     "The library has sixty storybooks and twenty notebooks. Some students borrow fifteen storybooks. There are _ _ _ _ _ -five storybooks and twenty notebooks now.\nAnswer: {}",
+     [
+      "forty"
+     ],
+     [
+      "Đáp án: forty.",
+      "Thư viện có 60 quyển truyện, các bạn mượn 15 quyển. 60 trừ 15 còn 45: forty-five.",
+      "Chú ý forty không có chữ u."
+     ],
+     null,
+     ""
+    ],
+    [
+     "Lisa always goes to school _ _ _ _ her friend Linda.\nAnswer: {}",
+     [
+      "with"
+     ],
+     [
+      "Đáp án: with.",
+      "\"with\" nghĩa là cùng với: Lisa luôn đi học cùng với bạn Linda."
+     ],
+     null,
+     ""
+    ],
+    [
+     "We pl _ _ _ _ basketball in the schoolyard yesterday.\nAnswer: {}",
+     [
+      "ayed",
+      "played"
+     ],
+     [
+      "Đáp án: played.",
+      "\"yesterday\" là hôm qua nên động từ ở quá khứ: play thêm -ed thành played."
+     ],
+     null,
+     ""
+    ],
+    [
+     "My favourite subject is g _ _ _ raphy.\nAnswer: {}",
+     [
+      "eog",
+      "geography"
+     ],
+     [
+      "Đáp án: geography.",
+      "Môn Địa lí tiếng Anh là geography. Thứ tự chữ cái: g-e-o-g-r-a-p-h-y."
+     ],
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Chọn đáp án đúng",
+   "vi": "11 câu",
+   "time": 7,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc hết các lựa chọn rồi bấm vào ô đúng.",
+   "wide": true,
+   "items": [
+    [
+     "Choose the correct response:\nWhat does Lily want to drink after lunch? {}",
+     [
+      "She wants some milkshake or juice."
+     ],
+     [
+      "Lily là con gái nên trả lời bằng She, và câu hỏi hỏi về đồ uống (drink): milkshake là sữa lắc, juice là nước ép."
+     ],
+     [
+      "She wants to listen to music after lunch.",
+      "She wants some milkshake or juice.",
+      "She wants to eat rice and chicken.",
+      "He wants to drink a glass of milk."
+     ],
+     ""
+    ],
+    [
+     "Choose the correct question for the part in brackets:\nI like music. I can play (the piano) well. {}",
+     [
+      "What instrument can you play?"
+     ],
+     [
+      "\"the piano\" là một nhạc cụ (instrument), nên câu hỏi là What instrument can you play? (Bạn chơi được nhạc cụ gì?)"
+     ],
+     [
+      "What instrument can you play?",
+      "What do you like?",
+      "Why do you like music and play the piano?",
+      "How can you play the piano?"
+     ],
+     ""
+    ],
+    [
+     "Are you ____, Mai? - Yes. I want some noodles. {}",
+     [
+      "hungry"
+     ],
+     [
+      "Mai muốn ăn mì nên bạn ấy đang đói: hungry. thirsty là khát, full là no."
+     ],
+     [
+      "hungry",
+      "strong",
+      "full",
+      "thirsty"
+     ],
+     ""
+    ],
+    [
+     "Is that Ben? - Yes, ____. He ____ my new friend. {}",
+     [
+      "it is - is"
+     ],
+     [
+      "Câu hỏi Is that ...? trả lời là Yes, it is.",
+      "He đi với is: He is my new friend."
+     ],
+     [
+      "it is - is",
+      "that is - were",
+      "it is - are",
+      "that is - is"
+     ],
+     ""
+    ],
+    [
+     "Don't eat too ____ chocolate. It's not good ____ you. {}",
+     [
+      "much - for"
+     ],
+     [
+      "chocolate không đếm được nên dùng much.",
+      "\"good for you\" nghĩa là tốt cho bạn."
+     ],
+     [
+      "much - with",
+      "many - for",
+      "many - with",
+      "much - for"
+     ],
+     ""
+    ],
+    [
+     "A pet shop has 55 goldfish. They sell 15 goldfish in the morning. How many goldfish are left? {}",
+     [
+      "forty goldfish"
+     ],
+     [
+      "Cửa hàng có 55 con cá vàng, bán 15 con. 55 trừ 15 còn 40: forty goldfish."
+     ],
+     [
+      "twenty goldfish",
+      "forty goldfish",
+      "ten goldfish",
+      "thirty goldfish"
+     ],
+     ""
+    ],
+    [
+     "Which planet is called the \"red planet\" in the solar system? {}",
+     [
+      "Mars"
+     ],
+     [
+      "Hành tinh đỏ trong hệ Mặt Trời là Sao Hỏa: Mars."
+     ],
+     [
+      "Neptune",
+      "Mars",
+      "Earth",
+      "Jupiter"
+     ],
+     ""
+    ],
+    [
+     "Can you cook, Laura? - Yes, I ____. {}",
+     [
+      "can"
+     ],
+     [
+      "Hỏi Can you ...? thì trả lời Yes, I can."
+     ],
+     [
+      "can",
+      "am",
+      "do",
+      "does"
+     ],
+     ""
+    ],
+    [
+     "I am small. I love to eat cheese and I am scared of cats. Who am I? {}",
+     [
+      "a mouse"
+     ],
+     [
+      "Nhỏ bé, thích ăn phô mai và sợ mèo: đó là con chuột, a mouse."
+     ],
+     [
+      "a kitten",
+      "a turtle",
+      "a snake",
+      "a mouse"
+     ],
+     ""
+    ],
+    [
+     "She ____ on the beach yesterday. {}",
+     [
+      "wasn't"
+     ],
+     [
+      "\"yesterday\" là hôm qua nên dùng quá khứ. She đi với wasn't (was not)."
+     ],
+     [
+      "aren't",
+      "wasn't",
+      "isn't",
+      "weren't"
+     ],
+     ""
+    ],
+    [
+     "Choose the correct response:\nWere you at the campsite yesterday? {}",
+     [
+      "Yes, I was."
+     ],
+     [
+      "Hỏi Were you ...? thì trả lời với I: Yes, I was. hoặc No, I wasn't."
+     ],
+     [
+      "No, I am not.",
+      "No, I weren't.",
+      "Yes, I were.",
+      "Yes, I was."
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Nhìn tranh",
+   "vi": "5 câu",
+   "time": 4,
+   "type": "fill",
+   "pts": 10,
+   "en": "Look at the picture and choose.",
+   "viHint": "Nhìn kỹ tranh rồi bấm vào ô đúng.",
+   "wide": true,
+   "items": [
+    [
+     "In the morning, I take the dog for a walk. Then I do the shopping with Mum in the afternoon.\nChoose the correct picture. {}",
+     [
+      "D"
+     ],
+     [
+      "Buổi sáng (morning) dắt chó đi dạo, buổi chiều (afternoon) đi mua sắm với mẹ. Đó là tranh D."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "<img src=\"content/ioe4/img/s_dog.jpg\" alt=\"\" style=\"width:100%;max-width:870px;max-height:none;height:auto\">"
+    ],
+    [
+     "The boy on the swing is wearing glasses. {}",
+     [
+      "False (Sai)"
+     ],
+     [
+      "swing là xích đu. Các bạn đang chơi xích đu ở bên phải tranh không đeo kính. Câu này sai."
+     ],
+     [
+      "True (Đúng)",
+      "False (Sai)"
+     ],
+     "<img src=\"content/ioe4/img/swing.jpg\" alt=\"\">"
+    ],
+    [
+     "My favourite subjects are maths and science. I don't like PE.\nChoose the correct picture. {}",
+     [
+      "A"
+     ],
+     [
+      "Ngón tay chỉ lên là thích: Toán (maths) và Khoa học (science). Ngón tay chỉ xuống là không thích: Thể dục (PE). Đó là tranh A."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "<img src=\"content/ioe4/img/s_maths.jpg\" alt=\"\" style=\"width:100%;max-width:870px;max-height:none;height:auto\">"
+    ],
+    [
+     "In the morning, I go for a walk with Mary. In the afternoon, I go fishing.\nChoose the correct picture. {}",
+     [
+      "B"
+     ],
+     [
+      "Buổi sáng (morning) đi dạo: go for a walk. Buổi chiều (afternoon) đi câu cá: go fishing. Đó là tranh B. Tranh D sai vì hai bạn đang chạy."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D"
+     ],
+     "<img src=\"content/ioe4/img/s_walk.jpg\" alt=\"\" style=\"width:100%;max-width:870px;max-height:none;height:auto\">"
+    ],
+    [
+     "Look at the picture and choose the correct answer. {}",
+     [
+      "a painter"
+     ],
+     [
+      "Người trong tranh đang vẽ tranh nên là họa sĩ: a painter."
+     ],
+     [
+      "a teacher",
+      "a painter",
+      "a worker",
+      "a musician"
+     ],
+     "<img src=\"content/ioe4/img/painter.jpg\" alt=\"\">"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Sắp xếp thành câu",
+   "vi": "5 câu",
+   "time": 5,
+   "type": "fill",
+   "pts": 10,
+   "en": "Make a correct sentence.",
+   "viHint": "Kéo thẻ vào ô trống theo đúng thứ tự. Thẻ có dấu chấm hoặc dấu hỏi thường đứng ở cuối câu.",
+   "wide": true,
+   "items": [
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "Nam doesn't | have PE | and IT | on Fridays."
+     ],
+     [
+      "Câu đúng: Nam doesn't have PE and IT on Fridays.",
+      "Nghĩa: Nam không có môn Thể dục và Tin học vào các ngày thứ Sáu."
+     ],
+     [
+      "have PE",
+      "Nam doesn't",
+      "and IT",
+      "on Fridays."
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] [[5]] {}",
+     [
+      "Excuse | me. | Where | is | Winmart supermarket?"
+     ],
+     [
+      "Câu đúng: Excuse me. Where is Winmart supermarket?",
+      "Nghĩa: Xin lỗi cho tôi hỏi. Siêu thị Winmart ở đâu ạ?"
+     ],
+     [
+      "is",
+      "Where",
+      "me.",
+      "Winmart supermarket?",
+      "Excuse"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] [[5]] [[6]] {}",
+     [
+      "Look! | The clock | by his bed | reads | half past | eleven."
+     ],
+     [
+      "Câu đúng: Look! The clock by his bed reads half past eleven.",
+      "Nghĩa: Nhìn kìa! Đồng hồ cạnh giường bạn ấy chỉ mười một giờ rưỡi."
+     ],
+     [
+      "by his bed",
+      "half past",
+      "eleven.",
+      "The clock",
+      "Look!",
+      "reads"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] [[5]] {}",
+     [
+      "Were | you | in the village | last | Sunday?"
+     ],
+     [
+      "Câu đúng: Were you in the village last Sunday?",
+      "Nghĩa: Chủ nhật tuần trước bạn có ở làng không?"
+     ],
+     [
+      "last",
+      "you",
+      "Were",
+      "Sunday?",
+      "in the village"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] [[5]] {}",
+     [
+      "Can your | sister play | the piano? - Yes, | she | can."
+     ],
+     [
+      "Câu đúng: Can your sister play the piano? - Yes, she can.",
+      "Nghĩa: Chị của bạn có biết chơi đàn pi-a-nô không? Có, chị ấy biết."
+     ],
+     [
+      "sister play",
+      "the piano? - Yes,",
+      "can.",
+      "Can your",
+      "she"
+     ],
+     "",
+     "drag"
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Tìm lỗi sai, chọn câu đúng",
+   "vi": "3 câu",
+   "time": 3,
+   "type": "fill",
+   "pts": 10,
+   "en": "Find the mistake or the correct sentence.",
+   "viHint": "Đọc kỹ đề: CORRECT là câu đúng, INCORRECT là câu sai.",
+   "wide": true,
+   "items": [
+    [
+     "Choose the CORRECT sentence. {}",
+     [
+      "Ben is in Class 4D."
+     ],
+     [
+      "Tuổi dùng số đếm: ten years old. Anna là một người nên dùng is.",
+      "Nước Úc là Australia, còn Australian là người Úc."
+     ],
+     [
+      "Lucy is from Australian.",
+      "Ben is in Class 4D.",
+      "Alex is tenth years old.",
+      "Anna are very tall."
+     ],
+     ""
+    ],
+    [
+     "Choose the part that needs correction (chọn phần bị sai):\nCan you (see) the girl (in) green? (She) is from (Japanese). {}",
+     [
+      "Japanese"
+     ],
+     [
+      "Đến từ một nước thì dùng tên nước: Japan (Nhật Bản). Japanese là người Nhật, tiếng Nhật.",
+      "Câu đúng: She is from Japan."
+     ],
+     [
+      "in",
+      "She",
+      "Japanese",
+      "see"
+     ],
+     ""
+    ],
+    [
+     "Choose the CORRECT sentence. {}",
+     [
+      "Mai plays badminton at five thirty every day."
+     ],
+     [
+      "Trước giờ dùng at: at five thirty, at seven o'clock, at six forty-five.",
+      "Vào buổi chiều là in the afternoon, không dùng on."
+     ],
+     [
+      "Hoa gets up in six forty-five.",
+      "Hung plays football on the afternoon.",
+      "Mai plays badminton at five thirty every day.",
+      "Nam goes to school on seven o'clock."
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Phát âm",
+   "vi": "1 câu",
+   "time": 1,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc to từng từ lên để nghe âm.",
+   "wide": true,
+   "items": [
+    [
+     "Which part in brackets sounds like 'I' in MUSIC? {}",
+     [
+      "un(i)t"
+     ],
+     [
+      "Chữ i trong music và unit đọc là /ɪ/ (giống \"i\" ngắn).",
+      "Chữ i trong mice, spider, campsite đọc là /aɪ/ (giống \"ai\")."
+     ],
+     [
+      "sp(i)der",
+      "m(i)ce",
+      "camps(i)te",
+      "un(i)t"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Đọc hiểu",
+   "vi": "2 câu",
+   "time": 3,
+   "type": "fill",
+   "pts": 10,
+   "en": "Read and answer.",
+   "viHint": "Đọc câu hỏi trước, rồi tìm câu trả lời trong bài đọc.",
+   "wide": true,
+   "items": [
+    [
+     "Read. Is the sentence True or False?\nMia has breakfast at 6:30 a.m., then she goes to school at 7:00 a.m. {}",
+     [
+      "True (Đúng)"
+     ],
+     [
+      "\"half past six\" là 6 giờ rưỡi, và Mia đi học lúc 7 giờ (at seven). Câu này đúng."
+     ],
+     [
+      "True (Đúng)",
+      "False (Sai)"
+     ],
+     "<div class=\"passage\"><p>Hello, I am Mia. Every day, I get up at 6 o'clock. I brush my teeth and wash my face. Then, I have breakfast with my family at half past six. I go to school by bike at seven. My classes start at seven thirty and finish at ten fifteen. I love my school day.</p></div>"
+    ],
+    [
+     "Read. Is the sentence True or False?\nMimi doesn't like sleeping on the sofa. {}",
+     [
+      "False (Sai)"
+     ],
+     [
+      "Trong bài có câu: \"Mimi likes drinking milk and sleeping on the sofa.\" Mimi thích ngủ trên ghế sô-pha nên câu này sai."
+     ],
+     [
+      "True (Đúng)",
+      "False (Sai)"
+     ],
+     "<div class=\"passage\"><p>I am Linh. I have a kitten. Her name is Mimi. She is white and grey. Mimi likes drinking milk and sleeping on the sofa. She is very friendly. I love playing with her after school.</p></div>"
+    ]
+   ]
+  }
+ ]
+}

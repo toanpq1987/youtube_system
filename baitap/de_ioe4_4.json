@@ -1,0 +1,680 @@
+{
+ "pageTitle": "IOE lớp 4 cấp Xã/Phường · Đề 4 - An Chi",
+ "heading": "IOE lớp 4 cấp Xã/Phường · Đề 4 · An Chi",
+ "subtitle": "Câu hỏi năm học 2025-2026 · 37 câu",
+ "key": "anchi_ioe4_4_v1",
+ "minutes": 30,
+ "mode": "oneByOne",
+ "grade": 4,
+ "tips": {
+  "title": "Lưu ý về đề này",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'>Các câu hỏi lấy từ đề IOE lớp 4 cấp Xã/Phường năm học 2025-2026. Tám đề không trùng câu nào, làm hết tám đề là con đã gặp đủ các câu.</div>",
+   "<div class='rule'><b>Câu điền chữ:</b> mỗi dấu _ là một chữ cái. Con đếm số dấu _ để biết từ có bao nhiêu chữ.</div>",
+   "<div class='rule'><b>Nhớ:</b> trước giờ dùng at, trước thứ trong tuần dùng on, trước tháng dùng in. He, she, it thì động từ thêm -s hoặc -es; sau does, can, let's thì động từ giữ nguyên mẫu.</div>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Điền chữ còn thiếu",
+   "vi": "10 câu",
+   "time": 7,
+   "type": "fill",
+   "pts": 10,
+   "en": "Fill in the missing letters.",
+   "viHint": "Mỗi dấu _ là một chữ cái. Con gõ các chữ còn thiếu, hoặc gõ cả từ, đều được tính đúng.",
+   "wide": true,
+   "items": [
+    [
+     "We have an IT lesson now. Let's go to the _ _ _ _ _ _ _ _ room.\nAnswer: {}",
+     [
+      "computer"
+     ],
+     [
+      "Đáp án: computer.",
+      "Giờ Tin học (IT) thì đến phòng máy tính: computer room."
+     ],
+     null,
+     ""
+    ],
+    [
+     "Please get _ _ _ _ _ _ _ _ _ and put your dirty clothes in the basket.\nAnswer: {}",
+     [
+      "undressed"
+     ],
+     [
+      "Đáp án: undressed.",
+      "\"get undressed\" nghĩa là thay quần áo đang mặc ra.",
+      "Cả câu: Con hãy thay quần áo ra và bỏ quần áo bẩn vào giỏ nhé."
+     ],
+     null,
+     ""
+    ],
+    [
+     "Is milk your favourite _ _ _ _ _ ? - Yes, it is.\nAnswer: {}",
+     [
+      "drink"
+     ],
+     [
+      "Đáp án: drink.",
+      "milk (sữa) là một loại đồ uống: drink."
+     ],
+     null,
+     ""
+    ],
+    [
+     "It's December now. Lan's birthday is next m _ _ _ h.\nAnswer: {}",
+     [
+      "ont",
+      "month"
+     ],
+     [
+      "Đáp án: month.",
+      "December là tháng Mười Hai. \"next month\" nghĩa là tháng sau."
+     ],
+     null,
+     ""
+    ],
+    [
+     "Nam likes pasta, _ _ t he doesn't like rice.\nAnswer: {}",
+     [
+      "bu",
+      "but"
+     ],
+     [
+      "Đáp án: but.",
+      "Thích mì Ý nhưng không thích cơm: hai ý trái nhau nên dùng but (nhưng)."
+     ],
+     null,
+     ""
+    ],
+    [
+     "_ _ _ _ _ were you yesterday? - I was at home.\nAnswer: {}",
+     [
+      "Where"
+     ],
+     [
+      "Đáp án: Where.",
+      "Câu trả lời là nơi chốn (at home) nên câu hỏi dùng Where (ở đâu)."
+     ],
+     null,
+     ""
+    ],
+    [
+     "Lucas has thirty-six candies and ten cookies. He eats six candies. There are _ _ _ _ _ _ candies and ten cookies now.\nAnswer: {}",
+     [
+      "thirty"
+     ],
+     [
+      "Đáp án: thirty.",
+      "Lucas có 36 cái kẹo, ăn 6 cái: 36 trừ 6 còn 30, là thirty."
+     ],
+     null,
+     ""
+    ],
+    [
+     "My grandfather is _ _ _ _ y-five years old.\nAnswer: {}",
+     [
+      "sixt",
+      "sixty"
+     ],
+     [
+      "Đáp án: sixty.",
+      "Trong tranh có số 65: sixty-five."
+     ],
+     null,
+     "<img src=\"content/ioe4/img/grandpa.jpg\" alt=\"\">"
+    ],
+    [
+     "The computer room is _ _ _ _ _ _ n the library and the music room.\nAnswer: {}",
+     [
+      "betwee",
+      "between"
+     ],
+     [
+      "Đáp án: between.",
+      "\"between ... and ...\" nghĩa là ở giữa hai nơi."
+     ],
+     null,
+     ""
+    ],
+    [
+     "We need to wash our h _ _ _ s before having meals.\nAnswer: {}",
+     [
+      "and",
+      "hands"
+     ],
+     [
+      "Đáp án: hands.",
+      "Trước bữa ăn ta cần rửa tay. Hai bàn tay là hands."
+     ],
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Chọn đáp án đúng",
+   "vi": "11 câu",
+   "time": 7,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc hết các lựa chọn rồi bấm vào ô đúng.",
+   "wide": true,
+   "items": [
+    [
+     "____ Mai do her homework in the evening? - Yes, ____. {}",
+     [
+      "Does - she does"
+     ],
+     [
+      "Câu hỏi hiện tại đơn với Mai (she) dùng Does.",
+      "Hỏi bằng Does thì trả lời Yes, she does."
+     ],
+     [
+      "Is - she is",
+      "Does - she does",
+      "Does - she is",
+      "Does - she do"
+     ],
+     ""
+    ],
+    [
+     "Choose the correct question for the part in brackets:\nMia was at home yesterday afternoon (because she was tired). {}",
+     [
+      "Why was Mia at home yesterday afternoon?"
+     ],
+     [
+      "\"because ...\" là lí do nên câu hỏi dùng Why (tại sao): Tại sao chiều qua Mia ở nhà?"
+     ],
+     [
+      "Where was Mia yesterday afternoon?",
+      "Why was Mia at home yesterday afternoon?",
+      "When was Mia at home?",
+      "Why was Mia tired yesterday afternoon?"
+     ],
+     ""
+    ],
+    [
+     "Can your sister ____ badminton? {}",
+     [
+      "play"
+     ],
+     [
+      "Sau Can (có thể) động từ giữ nguyên mẫu: play."
+     ],
+     [
+      "played",
+      "plays",
+      "is playing",
+      "play"
+     ],
+     ""
+    ],
+    [
+     "Let's ____ some fish and chips for the party. {}",
+     [
+      "buy"
+     ],
+     [
+      "Sau Let's động từ giữ nguyên mẫu: Let's buy."
+     ],
+     [
+      "buys",
+      "to buy",
+      "buy",
+      "buying"
+     ],
+     ""
+    ],
+    [
+     "Make a correct sentence from the words:\nWe / science / nine / fifteen {}",
+     [
+      "We have science at nine fifteen."
+     ],
+     [
+      "Có môn học là have science. Trước giờ dùng at: at nine fifteen."
+     ],
+     [
+      "We are science at nine fifteen.",
+      "We have science on nine fifteen.",
+      "We have science at nine fifteen.",
+      "We have science in nine fifteen."
+     ],
+     ""
+    ],
+    [
+     "Lisa wants to be a ____ in the future. {}",
+     [
+      "singer"
+     ],
+     [
+      "Chỗ trống cần một nghề nghiệp. Ca sĩ là singer. sing là hát, song là bài hát."
+     ],
+     [
+      "singing",
+      "singer",
+      "sing",
+      "song"
+     ],
+     ""
+    ],
+    [
+     "Choose the correct response:\nHow many computer rooms are there at your school? {}",
+     [
+      "There are four computer rooms."
+     ],
+     [
+      "Câu hỏi hỏi có bao nhiêu phòng máy tính, nên trả lời số lượng phòng máy tính: There are four computer rooms."
+     ],
+     [
+      "They are on the second floor.",
+      "There are two music rooms.",
+      "There are four computer rooms.",
+      "Computer rooms at my school are big."
+     ],
+     ""
+    ],
+    [
+     "In 1010, King ____ moved the capital from Hoa Lu to Thang Long. {}",
+     [
+      "Ly Thai To"
+     ],
+     [
+      "Năm 1010, vua Lý Thái Tổ dời đô từ Hoa Lư ra Thăng Long."
+     ],
+     [
+      "Ly Nhan Tong",
+      "Ly Anh Tong",
+      "Ly Thai To",
+      "Ly Thai Tong"
+     ],
+     ""
+    ],
+    [
+     "It's too late. Let's ____ because we need to go to school early tomorrow. {}",
+     [
+      "go to bed"
+     ],
+     [
+      "Đã muộn rồi và mai phải đi học sớm, nên hãy đi ngủ: go to bed."
+     ],
+     [
+      "go to bed",
+      "take a test",
+      "watch cartoons",
+      "have breakfast"
+     ],
+     ""
+    ],
+    [
+     "Make a correct sentence from the words:\nLaura / make / gift / her brother {}",
+     [
+      "Laura is making a gift for her brother."
+     ],
+     [
+      "Một món quà là a gift. Làm quà cho ai là make a gift for. \"Laura make\" sai vì thiếu -s."
+     ],
+     [
+      "Laura make a gift for her brother.",
+      "Laura is making gift with her brother.",
+      "Laura is making a gift for her brother.",
+      "Laura is making an gift for her brother."
+     ],
+     ""
+    ],
+    [
+     "Which city/province is in the north of Viet Nam? {}",
+     [
+      "Thai Nguyen Province"
+     ],
+     [
+      "north là phía bắc. Thái Nguyên ở phía bắc nước ta.",
+      "Đà Nẵng và Quảng Ngãi ở miền Trung, Vĩnh Long ở miền Nam."
+     ],
+     [
+      "Quang Ngai Province",
+      "Da Nang City",
+      "Vinh Long Province",
+      "Thai Nguyen Province"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Nhìn tranh",
+   "vi": "6 câu",
+   "time": 4,
+   "type": "fill",
+   "pts": 10,
+   "en": "Look at the picture and choose.",
+   "viHint": "Nhìn kỹ tranh rồi bấm vào ô đúng.",
+   "wide": true,
+   "items": [
+    [
+     "Choose the INCORRECT sentence (chọn câu SAI). {}",
+     [
+      "Some children are swinging happily."
+     ],
+     [
+      "Trong tranh chỉ có một bạn chơi xích đu (swing). \"Some children\" là nhiều bạn nên câu này sai."
+     ],
+     [
+      "A girl is playing on the slide.",
+      "A boy is riding a bike.",
+      "There are eight children in the picture.",
+      "Some children are swinging happily."
+     ],
+     "<img src=\"content/ioe4/img/playground8.jpg\" alt=\"\">"
+    ],
+    [
+     "Look at the picture and choose the correct answer. {}",
+     [
+      "a clock"
+     ],
+     [
+      "Tranh vẽ chiếc đồng hồ: a clock."
+     ],
+     [
+      "a glass",
+      "a fridge",
+      "a clock",
+      "a bell"
+     ],
+     "<img src=\"content/ioe4/img/clock.jpg\" alt=\"\">"
+    ],
+    [
+     "Laura can play volleyball, but she can't play tennis. {}",
+     [
+      "False (Sai)"
+     ],
+     [
+      "Dấu đúng ở hình bóng chuyền (volleyball). Dấu sai ở hình bóng bàn (table tennis), không phải quần vợt (tennis). Câu này sai."
+     ],
+     [
+      "True (Đúng)",
+      "False (Sai)"
+     ],
+     "<img src=\"content/ioe4/img/volleytennis.jpg\" alt=\"\">"
+    ],
+    [
+     "I need soup and salad for lunch today. {}",
+     [
+      "True (Đúng)"
+     ],
+     [
+      "Tranh có chữ Lunch (bữa trưa), một bát súp và một bát sa lát. Câu này đúng."
+     ],
+     [
+      "True (Đúng)",
+      "False (Sai)"
+     ],
+     "<img src=\"content/ioe4/img/lunch.jpg\" alt=\"\">"
+    ],
+    [
+     "Look at the picture and choose the correct answer. {}",
+     [
+      "He sometimes rides a bike to school."
+     ],
+     [
+      "Trong tuần chỉ có hai ngày được đánh dấu (thứ Hai và thứ Năm), nên là thỉnh thoảng: sometimes.",
+      "usually là thường xuyên, always là luôn luôn, never là không bao giờ."
+     ],
+     [
+      "He usually rides a bike to school.",
+      "He never rides a bike to school.",
+      "He sometimes rides a bike to school.",
+      "He always rides a bike to school."
+     ],
+     "<img src=\"content/ioe4/img/bike.jpg\" alt=\"\">"
+    ],
+    [
+     "Look at the picture and choose the correct answer. {}",
+     [
+      "Ben's making models and Mary's writing a dictation."
+     ],
+     [
+      "Ben đang lắp mô hình: making models. Mary đang viết chính tả: writing a dictation."
+     ],
+     [
+      "Ben's making models and Mary's reading a letter.",
+      "Ben's making models and Mary's writing a dictation.",
+      "Ben's writing a dictation and Mary's making models.",
+      "Ben's writing stories and Mary's writing a dictation."
+     ],
+     "<img src=\"content/ioe4/img/benmary.jpg\" alt=\"\">"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Sắp xếp thành câu",
+   "vi": "4 câu",
+   "time": 5,
+   "type": "fill",
+   "pts": 10,
+   "en": "Make a correct sentence.",
+   "viHint": "Kéo thẻ vào ô trống theo đúng thứ tự. Thẻ có dấu chấm hoặc dấu hỏi thường đứng ở cuối câu.",
+   "wide": true,
+   "items": [
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "On Sundays, | I stay | at home | with my mum."
+     ],
+     [
+      "Câu đúng: On Sundays, I stay at home with my mum.",
+      "Nghĩa: Vào các ngày Chủ nhật, tôi ở nhà với mẹ."
+     ],
+     [
+      "at home",
+      "On Sundays,",
+      "with my mum.",
+      "I stay"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "There are | four buildings | at | Laura's school."
+     ],
+     [
+      "Câu đúng: There are four buildings at Laura's school.",
+      "Nghĩa: Có bốn tòa nhà ở trường của Laura."
+     ],
+     [
+      "four buildings",
+      "There are",
+      "at",
+      "Laura's school."
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "Does Max | have any | teddy bears | or trains?"
+     ],
+     [
+      "Câu đúng: Does Max have any teddy bears or trains?",
+      "Nghĩa: Max có con gấu bông hay tàu hỏa đồ chơi nào không?",
+      "Câu hỏi bắt đầu bằng Does, sau đó là động từ nguyên mẫu have."
+     ],
+     [
+      "Does Max",
+      "teddy bears",
+      "have any",
+      "or trains?"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] [[5]] {}",
+     [
+      "Does | Minh | want some | oranges | at his party?"
+     ],
+     [
+      "Câu đúng: Does Minh want some oranges at his party?",
+      "Nghĩa: Minh có muốn vài quả cam ở bữa tiệc của bạn ấy không?"
+     ],
+     [
+      "Minh",
+      "want some",
+      "at his party?",
+      "Does",
+      "oranges"
+     ],
+     "",
+     "drag"
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Tìm lỗi sai, chọn câu đúng",
+   "vi": "3 câu",
+   "time": 3,
+   "type": "fill",
+   "pts": 10,
+   "en": "Find the mistake or the correct sentence.",
+   "viHint": "Đọc kỹ đề: CORRECT là câu đúng, INCORRECT là câu sai.",
+   "wide": true,
+   "items": [
+    [
+     "Choose the CORRECT sentence. {}",
+     [
+      "Can Josh play badminton today?"
+     ],
+     [
+      "Sau Can động từ giữ nguyên mẫu: play. Trước tên môn thể thao không dùng the: play badminton."
+     ],
+     [
+      "Can Josh playing badminton today?",
+      "Can Josh plays badminton today?",
+      "Can Josh play the badminton today?",
+      "Can Josh play badminton today?"
+     ],
+     ""
+    ],
+    [
+     "Choose the part that needs correction (chọn phần bị sai):\nThere (is) a television (in) the living room. (It's) near (to) the table. {}",
+     [
+      "to"
+     ],
+     [
+      "near (gần) đi thẳng với danh từ, không cần to: It's near the table.",
+      "Chú ý next thì cần to: next to the table."
+     ],
+     [
+      "in",
+      "to",
+      "It's",
+      "is"
+     ],
+     ""
+    ],
+    [
+     "Choose the INCORRECT sentence (chọn câu SAI). {}",
+     [
+      "Linda wants to be singer because she enjoys singing."
+     ],
+     [
+      "Trước tên nghề nghiệp của một người phải có a hoặc an. Câu đúng: Linda wants to be a singer."
+     ],
+     [
+      "Julie does the housework with her sister in the evening.",
+      "Mary can sing many songs, but she can't dance.",
+      "Ben was at the campsite and had a lot of fun.",
+      "Linda wants to be singer because she enjoys singing."
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Phát âm",
+   "vi": "1 câu",
+   "time": 1,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc to từng từ lên để nghe âm.",
+   "wide": true,
+   "items": [
+    [
+     "Which day has a different number of syllables? {}",
+     [
+      "Saturday"
+     ],
+     [
+      "Thurs-day, Fri-day, Mon-day có 2 âm tiết.",
+      "Sat-ur-day có 3 âm tiết nên khác ba từ còn lại."
+     ],
+     [
+      "Saturday",
+      "Thursday",
+      "Friday",
+      "Monday"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Đọc hiểu",
+   "vi": "2 câu",
+   "time": 3,
+   "type": "fill",
+   "pts": 10,
+   "en": "Read and answer.",
+   "viHint": "Đọc câu hỏi trước, rồi tìm câu trả lời trong bài đọc.",
+   "wide": true,
+   "items": [
+    [
+     "Read and choose the correct answer.\nLucy's dad bought ____ for her. {}",
+     [
+      "a blue bicycle"
+     ],
+     [
+      "Trong bài có câu: \"Finally, my dad bought the blue bicycle.\" Xe đỏ là xe bố thích nhưng không mua."
+     ],
+     [
+      "a blue bicycle",
+      "a pink bicycle",
+      "a green bicycle",
+      "a red bicycle"
+     ],
+     "<div class=\"passage\"><p>I'm Lucy. My dad and I are in a shop. We're looking at the bicycles. My dad likes the red bicycle, but I like the blue one. Finally, my dad bought the blue bicycle. I love my new bike.</p></div>"
+    ],
+    [
+     "Read and choose the correct answer.\nWhere do Rio and his dad live? {}",
+     [
+      "in the village"
+     ],
+     [
+      "Trong bài có câu: \"They live in a small house in the village.\" Nhà nhỏ (small) nên không chọn in a big house."
+     ],
+     [
+      "in the village",
+      "in the town",
+      "in a big flat",
+      "in a big house"
+     ],
+     "<div class=\"passage\"><p>Rio is eight years old. Rio is Mr Rafa's son. They live in a small house in the village. Mr Rafa always takes care of his son. Rafa is a great father.</p></div>"
+    ]
+   ]
+  }
+ ]
+}
