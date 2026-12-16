@@ -75,6 +75,18 @@
   "m.pt5": {
    "name": "Phương trình bậc 5: lập phương trình từ bài toán",
    "doc": ""
+  },
+  "m.frac_same": {
+   "name": "Cộng trừ phân số cùng mẫu số",
+   "doc": "Dạng 1. Mẫu số giống nhau"
+  },
+  "m.frac_diff": {
+   "name": "Cộng trừ phân số khác mẫu số",
+   "doc": "Dạng 2. Mẫu số khác nhau"
+  },
+  "m.frac_mixed": {
+   "name": "Phép tính có hỗn số",
+   "doc": "Dạng 3. Có hỗn số"
   }
  },
  "map": {
@@ -210,6 +222,30 @@
   "pt_5": {
    "1": [
     "m.pt5"
+   ]
+  },
+  "math_frac_1": {
+   "1": [
+    "m.frac_same"
+   ],
+   "2": [
+    "m.frac_diff"
+   ],
+   "3": [
+    "m.frac_diff"
+   ],
+   "4": [
+    "m.frac_mixed"
+   ],
+   "5": [
+    "m.frac_diff"
+   ],
+   "6": [
+    "m.frac_diff"
+   ],
+   "7": [
+    "m.word",
+    "m.frac_diff"
    ]
   }
  }

@@ -23,6 +23,14 @@
   "name": "Phương pháp khoa học, fair test, đọc kết quả",
   "doc": "3.1 Phương pháp khoa học"
  },
+ "sci.digest": {
+  "name": "Hệ tiêu hoá: cơ quan và đường đi của thức ăn",
+  "doc": "Hệ tiêu hoá (digestive system)"
+ },
+ "sci.diet": {
+  "name": "Chế độ ăn cân bằng, nhóm thức ăn",
+  "doc": "Chế độ ăn cân bằng (balanced diet)"
+ },
  "sci.spelling": {
   "name": "Chính tả thuật ngữ",
   "doc": "Phần 5"

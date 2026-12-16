@@ -1,5 +1,5 @@
 {
- "version": "20261215232329",
+ "version": "20261216201524",
  "subjects": [
   {
    "id": "english",
@@ -102,6 +102,15 @@
    "color": "amber",
    "exams": [
     {
+     "id": "math_frac_1",
+     "title": "Cộng trừ phân số (Unit quiz)",
+     "subtitle": "Unit 9.1 · cùng mẫu số · mẫu số là bội của nhau · hỗn số",
+     "minutes": 45,
+     "group": "Ôn Unit quiz 17/12",
+     "file": "content/math/de/math_frac_1.json",
+     "points": 100
+    },
+    {
      "id": "math_1",
      "title": "Maths Practice 1",
      "subtitle": "End of Semester 1 · Units 1-7 · mức A (giống gói EoS 1 Wrap-up)",
@@ -188,6 +197,11 @@
      "title": "Phiếu cô đọng Math",
      "html": "content/math/phieu_1.html",
      "pdf": "content/math/phieu_1.pdf"
+    },
+    {
+     "title": "Phiếu ôn Unit quiz 17/12 (Science và Math, 2 mặt)",
+     "html": "content/math/phieu_2.html",
+     "pdf": "content/math/phieu_2.pdf"
     }
    ],
    "chiTiet": "content/math/chi_tiet.json",
@@ -199,6 +213,15 @@
    "icon": "flask",
    "color": "teal",
    "exams": [
+    {
+     "id": "science_7",
+     "title": "Digestive system and Balanced diet (Unit quiz)",
+     "subtitle": "Hệ tiêu hoá · Chế độ ăn cân bằng · Learner's Book trang 96 và 97",
+     "minutes": 40,
+     "group": "Ôn Unit quiz 17/12",
+     "file": "content/science/de/science_7.json",
+     "points": 100
+    },
     {
      "id": "science_1",
      "title": "Science Practice 1",
@@ -259,6 +282,11 @@
      "title": "Phiếu cô đọng Science",
      "html": "content/science/phieu_1.html",
      "pdf": "content/science/phieu_1.pdf"
+    },
+    {
+     "title": "Phiếu ôn Unit quiz 17/12 (Science và Math, 2 mặt)",
+     "html": "content/science/phieu_2.html",
+     "pdf": "content/science/phieu_2.pdf"
     }
    ],
    "chiTiet": "content/science/chi_tiet.json",

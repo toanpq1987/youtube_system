@@ -1,0 +1,660 @@
+{
+ "pageTitle": "Science Unit Quiz Practice - An Chi",
+ "heading": "Digestive system and Balanced diet (Unit quiz) · An Chi",
+ "subtitle": "Hệ tiêu hoá · Chế độ ăn cân bằng · Learner's Book trang 96 và 97",
+ "key": "anchi_science_07_v1",
+ "minutes": 40,
+ "grade": 4,
+ "sections": [
+  {
+   "id": 1,
+   "title": "Organs and their jobs",
+   "vi": "Nối cơ quan với việc nó làm",
+   "time": 3,
+   "type": "match",
+   "pts": 2,
+   "en": "Match each organ to its job.",
+   "viHint": "Kéo dây từ bên trái sang bên phải.",
+   "options": [
+    "A. absorbs nutrients into the blood",
+    "B. chews food and makes saliva",
+    "C. absorbs water and forms waste",
+    "D. pushes food down to the stomach",
+    "E. mixes food with digestive juices"
+   ],
+   "items": [
+    [
+     "mouth",
+     "B"
+    ],
+    [
+     "oesophagus",
+     "D"
+    ],
+    [
+     "stomach",
+     "E"
+    ],
+    [
+     "small intestine",
+     "A"
+    ],
+    [
+     "large intestine",
+     "C"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "What does it do for my body?",
+   "vi": "Nối chất với việc nó làm cho cơ thể",
+   "time": 4,
+   "type": "match",
+   "pts": 2,
+   "en": "Match each part of a balanced diet to what it does.",
+   "viHint": "Carbohydrates chỉ cho năng lượng. Fats vừa cho năng lượng vừa bảo vệ cơ thể.",
+   "options": [
+    "A. helps food move through our body",
+    "B. build and repair our bodies",
+    "C. give us energy and protect us",
+    "D. give us energy",
+    "E. help our bones, teeth and body",
+    "F. helps our body work well",
+    "G. keep us healthy and strong"
+   ],
+   "items": [
+    [
+     "carbohydrates",
+     "D"
+    ],
+    [
+     "proteins",
+     "B"
+    ],
+    [
+     "fats",
+     "C"
+    ],
+    [
+     "fibre",
+     "A"
+    ],
+    [
+     "vitamins",
+     "G"
+    ],
+    [
+     "minerals",
+     "E"
+    ],
+    [
+     "water",
+     "F"
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "The journey of food",
+   "vi": "Đường đi của thức ăn",
+   "time": 4,
+   "type": "fill",
+   "pts": 2,
+   "en": "Look at the picture. Choose the correct organ.",
+   "viHint": "Thứ tự: mouth, oesophagus, stomach, small intestine, large intestine.",
+   "items": [
+    [
+     "Number 2 is the {}",
+     [
+      "oesophagus"
+     ],
+     [
+      "Số 2 là cái ống nối từ miệng xuống dạ dày. Đó là oesophagus (thực quản)."
+     ],
+     [
+      "mouth",
+      "oesophagus",
+      "stomach",
+      "small intestine",
+      "large intestine"
+     ],
+     "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 460\" style=\"font-family:'Segoe UI',Arial,sans-serif\"><rect width=\"370\" height=\"460\" fill=\"#fff\"/><path d=\"M150 30 q55 -22 80 25 q12 28 2 50 q-6 18 -34 20 l0 25 q70 8 78 60 l8 225 l-200 0 l8 -225 q6 -50 62 -60 l0 -28 q-20 -10 -24 -40 q-12 -6 -2 -16 q0 -24 22 -36z\" fill=\"#fbe9dc\" stroke=\"#c9a58c\" stroke-width=\"2\"/><path d=\"M131 92 q22 -8 40 2\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M171 95 q14 6 14 30 L185 195\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M183 192 q52 -14 50 30 q-4 38 -48 36 q-16 -2 -14 -16 q24 -2 18 -26z\" fill=\"#e58a7d\" stroke=\"#8c2f26\" stroke-width=\"2.5\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#8c2f26\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M152 304 h62 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h52 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h40\" fill=\"none\" stroke=\"#f2b5a7\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"92\" x2=\"322\" y2=\"62\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"92\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"62\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"68\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1</text><line x1=\"188\" y1=\"150\" x2=\"322\" y2=\"138\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"188\" cy=\"150\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"138\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"144\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">2</text><line x1=\"226\" y1=\"224\" x2=\"322\" y2=\"214\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"224\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"214\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"220\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">3</text><line x1=\"214\" y1=\"331\" x2=\"322\" y2=\"296\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"214\" cy=\"331\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"296\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"302\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">4</text><line x1=\"250\" y1=\"378\" x2=\"322\" y2=\"378\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"378\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"378\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"384\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">5</text></svg>"
+    ],
+    [
+     "Number 3 is the {}",
+     [
+      "stomach"
+     ],
+     [
+      "Số 3 là cái túi ở cuối thực quản. Đó là stomach (dạ dày)."
+     ],
+     [
+      "mouth",
+      "oesophagus",
+      "stomach",
+      "small intestine",
+      "large intestine"
+     ],
+     "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 460\" style=\"font-family:'Segoe UI',Arial,sans-serif\"><rect width=\"370\" height=\"460\" fill=\"#fff\"/><path d=\"M150 30 q55 -22 80 25 q12 28 2 50 q-6 18 -34 20 l0 25 q70 8 78 60 l8 225 l-200 0 l8 -225 q6 -50 62 -60 l0 -28 q-20 -10 -24 -40 q-12 -6 -2 -16 q0 -24 22 -36z\" fill=\"#fbe9dc\" stroke=\"#c9a58c\" stroke-width=\"2\"/><path d=\"M131 92 q22 -8 40 2\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M171 95 q14 6 14 30 L185 195\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M183 192 q52 -14 50 30 q-4 38 -48 36 q-16 -2 -14 -16 q24 -2 18 -26z\" fill=\"#e58a7d\" stroke=\"#8c2f26\" stroke-width=\"2.5\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#8c2f26\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M152 304 h62 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h52 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h40\" fill=\"none\" stroke=\"#f2b5a7\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"92\" x2=\"322\" y2=\"62\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"92\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"62\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"68\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1</text><line x1=\"188\" y1=\"150\" x2=\"322\" y2=\"138\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"188\" cy=\"150\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"138\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"144\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">2</text><line x1=\"226\" y1=\"224\" x2=\"322\" y2=\"214\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"224\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"214\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"220\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">3</text><line x1=\"214\" y1=\"331\" x2=\"322\" y2=\"296\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"214\" cy=\"331\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"296\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"302\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">4</text><line x1=\"250\" y1=\"378\" x2=\"322\" y2=\"378\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"378\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"378\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"384\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">5</text></svg>"
+    ],
+    [
+     "Number 4 is the {}",
+     [
+      "small intestine"
+     ],
+     [
+      "Số 4 là ống nhỏ cuộn nhiều vòng ở giữa. Đó là small intestine (ruột non)."
+     ],
+     [
+      "mouth",
+      "oesophagus",
+      "stomach",
+      "small intestine",
+      "large intestine"
+     ],
+     "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 460\" style=\"font-family:'Segoe UI',Arial,sans-serif\"><rect width=\"370\" height=\"460\" fill=\"#fff\"/><path d=\"M150 30 q55 -22 80 25 q12 28 2 50 q-6 18 -34 20 l0 25 q70 8 78 60 l8 225 l-200 0 l8 -225 q6 -50 62 -60 l0 -28 q-20 -10 -24 -40 q-12 -6 -2 -16 q0 -24 22 -36z\" fill=\"#fbe9dc\" stroke=\"#c9a58c\" stroke-width=\"2\"/><path d=\"M131 92 q22 -8 40 2\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M171 95 q14 6 14 30 L185 195\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M183 192 q52 -14 50 30 q-4 38 -48 36 q-16 -2 -14 -16 q24 -2 18 -26z\" fill=\"#e58a7d\" stroke=\"#8c2f26\" stroke-width=\"2.5\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#8c2f26\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M152 304 h62 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h52 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h40\" fill=\"none\" stroke=\"#f2b5a7\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"92\" x2=\"322\" y2=\"62\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"92\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"62\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"68\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1</text><line x1=\"188\" y1=\"150\" x2=\"322\" y2=\"138\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"188\" cy=\"150\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"138\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"144\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">2</text><line x1=\"226\" y1=\"224\" x2=\"322\" y2=\"214\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"224\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"214\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"220\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">3</text><line x1=\"214\" y1=\"331\" x2=\"322\" y2=\"296\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"214\" cy=\"331\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"296\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"302\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">4</text><line x1=\"250\" y1=\"378\" x2=\"322\" y2=\"378\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"378\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"378\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"384\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">5</text></svg>"
+    ],
+    [
+     "Number 5 is the {}",
+     [
+      "large intestine"
+     ],
+     [
+      "Số 5 là ống to bao quanh bên ngoài. Đó là large intestine (ruột già)."
+     ],
+     [
+      "mouth",
+      "oesophagus",
+      "stomach",
+      "small intestine",
+      "large intestine"
+     ],
+     "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 370 460\" style=\"font-family:'Segoe UI',Arial,sans-serif\"><rect width=\"370\" height=\"460\" fill=\"#fff\"/><path d=\"M150 30 q55 -22 80 25 q12 28 2 50 q-6 18 -34 20 l0 25 q70 8 78 60 l8 225 l-200 0 l8 -225 q6 -50 62 -60 l0 -28 q-20 -10 -24 -40 q-12 -6 -2 -16 q0 -24 22 -36z\" fill=\"#fbe9dc\" stroke=\"#c9a58c\" stroke-width=\"2\"/><path d=\"M131 92 q22 -8 40 2\" fill=\"none\" stroke=\"#b3261e\" stroke-width=\"6\" stroke-linecap=\"round\"/><path d=\"M171 95 q14 6 14 30 L185 195\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"10\" stroke-linecap=\"round\"/><path d=\"M183 192 q52 -14 50 30 q-4 38 -48 36 q-16 -2 -14 -16 q24 -2 18 -26z\" fill=\"#e58a7d\" stroke=\"#8c2f26\" stroke-width=\"2.5\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#8c2f26\" stroke-width=\"24\" stroke-linejoin=\"round\"/><path d=\"M126 400 L126 290 q0 -14 14 -14 L232 276 q14 0 14 14 L246 385 q0 14 -30 14 L192 399 L192 425\" fill=\"none\" stroke=\"#d9776b\" stroke-width=\"19\" stroke-linejoin=\"round\"/><path d=\"M152 304 h62 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h52 q12 0 12 9 t-12 9 h-52 q-12 0 -12 9 t12 9 h40\" fill=\"none\" stroke=\"#f2b5a7\" stroke-width=\"10\" stroke-linecap=\"round\"/><line x1=\"150\" y1=\"92\" x2=\"322\" y2=\"62\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"150\" cy=\"92\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"62\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"68\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">1</text><line x1=\"188\" y1=\"150\" x2=\"322\" y2=\"138\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"188\" cy=\"150\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"138\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"144\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">2</text><line x1=\"226\" y1=\"224\" x2=\"322\" y2=\"214\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"226\" cy=\"224\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"214\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"220\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">3</text><line x1=\"214\" y1=\"331\" x2=\"322\" y2=\"296\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"214\" cy=\"331\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"296\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"302\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">4</text><line x1=\"250\" y1=\"378\" x2=\"322\" y2=\"378\" stroke=\"#1f2d3d\" stroke-width=\"2\" stroke-linecap=\"round\"/><circle cx=\"250\" cy=\"378\" r=\"4\" fill=\"#1f2d3d\"/><circle cx=\"338\" cy=\"378\" r=\"15\" fill=\"#1f2d3d\"/><text x=\"338\" y=\"384\" font-size=\"17\" text-anchor=\"middle\" font-weight=\"700\" fill=\"#fff\">5</text></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Sort the food groups",
+   "vi": "Xếp thức ăn vào đúng nhóm",
+   "time": 4,
+   "type": "fill",
+   "pts": 2,
+   "en": "Choose the correct food group.",
+   "viHint": "Cô Kiara chia 4 nhóm như trong bài Activity 1.",
+   "items": [
+    [
+     "rice: {}",
+     [
+      "carbohydrates"
+     ],
+     [
+      "Cơm, bánh mì, mì sợi, khoai tây là carbohydrates (tinh bột)."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ],
+    [
+     "beans: {}",
+     [
+      "protein"
+     ],
+     [
+      "Trong bài của cô, beans (đậu) thuộc nhóm protein (chất đạm)."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ],
+    [
+     "cheese: {}",
+     [
+      "healthy fats"
+     ],
+     [
+      "Trong bài của cô, cheese (phô mai) thuộc nhóm healthy fats (chất béo tốt)."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ],
+    [
+     "carrots: {}",
+     [
+      "fruit and vegetables"
+     ],
+     [
+      "Cà rốt là rau củ, thuộc nhóm fruit and vegetables."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ],
+    [
+     "chicken: {}",
+     [
+      "protein"
+     ],
+     [
+      "Thịt gà là protein (chất đạm)."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ],
+    [
+     "nuts: {}",
+     [
+      "healthy fats"
+     ],
+     [
+      "Trong bài của cô, nuts (các loại hạt) thuộc nhóm healthy fats."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ],
+    [
+     "potato: {}",
+     [
+      "carbohydrates"
+     ],
+     [
+      "Khoai tây là carbohydrates: cô ghi rice, bread, noodles, potato."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ],
+    [
+     "apple: {}",
+     [
+      "fruit and vegetables"
+     ],
+     [
+      "Táo là trái cây, thuộc nhóm fruit and vegetables."
+     ],
+     [
+      "carbohydrates",
+      "protein",
+      "fruit and vegetables",
+      "healthy fats"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Choose the correct answer",
+   "vi": "Chọn đáp án đúng",
+   "time": 7,
+   "type": "fill",
+   "pts": 2,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc hết các lựa chọn rồi mới chọn.",
+   "items": [
+    [
+     "Which organ absorbs water? {}",
+     [
+      "large intestine"
+     ],
+     [
+      "Large intestine (ruột già) hút nước. Small intestine (ruột non) hút chất dinh dưỡng (nutrients)."
+     ],
+     [
+      "small intestine",
+      "large intestine",
+      "stomach"
+     ]
+    ],
+    [
+     "Which is the correct food path? {}",
+     [
+      "mouth, oesophagus, stomach"
+     ],
+     [
+      "Thức ăn vào miệng (mouth) trước, rồi xuống thực quản (oesophagus), rồi tới dạ dày (stomach)."
+     ],
+     [
+      "oesophagus, mouth, stomach",
+      "mouth, oesophagus, stomach",
+      "oesophagus, stomach, mouth"
+     ]
+    ],
+    [
+     "Which system digests food? {}",
+     [
+      "digestive system"
+     ],
+     [
+      "Digest là tiêu hoá, nên hệ làm việc này là digestive system (hệ tiêu hoá)."
+     ],
+     [
+      "nervous system",
+      "endocrine system",
+      "digestive system"
+     ]
+    ],
+    [
+     "What does fibre need to help food move through the body? {}",
+     [
+      "water"
+     ],
+     [
+      "Chất xơ (fibre) cần nước (water) để giúp thức ăn đi qua hệ tiêu hoá dễ dàng."
+     ],
+     [
+      "water",
+      "sugar",
+      "fat"
+     ]
+    ],
+    [
+     "Where does fibre come from? {}",
+     [
+      "plants"
+     ],
+     [
+      "Sách viết: Fibre comes from plants. Chất xơ có từ thực vật, ví dụ rau, trái cây, đậu, gạo lứt."
+     ],
+     [
+      "meat",
+      "plants",
+      "milk"
+     ]
+    ],
+    [
+     "Which is an example of a bad carbohydrate? {}",
+     [
+      "sugar"
+     ],
+     [
+      "Sugar (đường) là carbohydrate không tốt nếu ăn nhiều. Brown rice và wholewheat bread là carbohydrates tốt."
+     ],
+     [
+      "brown rice",
+      "sugar",
+      "wholewheat bread"
+     ]
+    ],
+    [
+     "Which food should we eat the least of? {}",
+     [
+      "fats, oils and sugar"
+     ],
+     [
+      "Trong tháp thức ăn, fats, oils and sugar nằm trên đỉnh, phần nhỏ nhất, nên ăn ít nhất."
+     ],
+     [
+      "fruit and vegetables",
+      "proteins",
+      "fats, oils and sugar"
+     ]
+    ],
+    [
+     "Which mineral makes our bones and teeth strong? {}",
+     [
+      "calcium"
+     ],
+     [
+      "Calcium (canxi) làm xương và răng chắc. Iron (sắt) làm máu khoẻ. Sodium có trong muối."
+     ],
+     [
+      "iron",
+      "sodium",
+      "calcium"
+     ]
+    ],
+    [
+     "Which mineral makes our blood healthy? {}",
+     [
+      "iron"
+     ],
+     [
+      "Iron (sắt) làm máu khoẻ. Calcium làm xương và răng chắc."
+     ],
+     [
+      "iron",
+      "calcium",
+      "sodium"
+     ]
+    ],
+    [
+     "Which lunch is the most balanced? {}",
+     [
+      "rice, chicken, vegetables, fruit and water"
+     ],
+     [
+      "Bữa ăn cân bằng có đủ: carbohydrates (rice), protein (chicken), rau, trái cây và nước."
+     ],
+     [
+      "rice and noodles",
+      "rice, chicken, vegetables, fruit and water",
+      "cake and candy"
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Complete the sentences",
+   "vi": "Điền từ trong khung",
+   "time": 6,
+   "type": "fill",
+   "pts": 2,
+   "en": "Complete the sentences with the words in the box.",
+   "viHint": "Mỗi từ dùng một lần.",
+   "bank": [
+    "energy",
+    "fibre",
+    "nutrients",
+    "stomach",
+    "digestion",
+    "balanced diet",
+    "saliva",
+    "waste"
+   ],
+   "items": [
+    [
+     "Carbohydrates give us {}.",
+     [
+      "energy"
+     ],
+     [
+      "Carbohydrates cho cơ thể năng lượng (energy)."
+     ]
+    ],
+    [
+     "Fruit, vegetables and whole grains give us {}.",
+     [
+      "fibre",
+      "fiber"
+     ],
+     [
+      "Rau, trái cây và ngũ cốc nguyên hạt cho ta chất xơ (fibre)."
+     ]
+    ],
+    [
+     "The small intestine absorbs {} from food into the blood.",
+     [
+      "nutrients"
+     ],
+     [
+      "Ruột non hút chất dinh dưỡng (nutrients) vào máu."
+     ]
+    ],
+    [
+     "Food is mixed with digestive juices in the {}.",
+     [
+      "stomach"
+     ],
+     [
+      "Dạ dày (stomach) trộn thức ăn với dịch tiêu hoá."
+     ]
+    ],
+    [
+     "The process of breaking down food in the body is called {}.",
+     [
+      "digestion"
+     ],
+     [
+      "Quá trình làm nhỏ thức ăn trong cơ thể gọi là digestion (sự tiêu hoá)."
+     ]
+    ],
+    [
+     "We eat the right kinds and the right amount of food. This is a {}.",
+     [
+      "balanced diet"
+     ],
+     [
+      "Ăn đúng loại và đúng lượng gọi là balanced diet (chế độ ăn cân bằng)."
+     ]
+    ],
+    [
+     "The mouth chews food and makes {}.",
+     [
+      "saliva"
+     ],
+     [
+      "Miệng nhai thức ăn và tạo ra nước bọt (saliva)."
+     ]
+    ],
+    [
+     "The large intestine absorbs water and forms {}.",
+     [
+      "waste"
+     ],
+     [
+      "Ruột già hút nước và tạo chất thải (waste)."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Spelling",
+   "vi": "Viết đúng chính tả",
+   "time": 3,
+   "type": "fill",
+   "pts": 1,
+   "wide": true,
+   "en": "Write the whole word.",
+   "viHint": "Gõ cả từ, không chỉ chữ còn thiếu.",
+   "items": [
+    [
+     "oe _ oph _ gus (thực quản): {}",
+     [
+      "oesophagus"
+     ],
+     [
+      "Từ đúng là: oesophagus."
+     ]
+    ],
+    [
+     "st _ m _ ch (dạ dày): {}",
+     [
+      "stomach"
+     ],
+     [
+      "Từ đúng là: stomach."
+     ]
+    ],
+    [
+     "int _ st _ ne (ruột): {}",
+     [
+      "intestine"
+     ],
+     [
+      "Từ đúng là: intestine."
+     ]
+    ],
+    [
+     "d _ gest _ on (sự tiêu hoá): {}",
+     [
+      "digestion"
+     ],
+     [
+      "Từ đúng là: digestion."
+     ]
+    ],
+    [
+     "carb _ hydr _ tes (tinh bột): {}",
+     [
+      "carbohydrates"
+     ],
+     [
+      "Từ đúng là: carbohydrates."
+     ]
+    ],
+    [
+     "v _ t _ mins (chất vi ta min): {}",
+     [
+      "vitamins"
+     ],
+     [
+      "Từ đúng là: vitamins."
+     ]
+    ]
+   ]
+  },
+  {
+   "id": 8,
+   "type": "writing",
+   "title": "Writing: My balanced lunch",
+   "vi": "Viết về bữa trưa cân bằng của em",
+   "time": 9,
+   "en": "Write about your balanced lunch. Use all 4 ideas.",
+   "viHint": "Viết 4 đến 5 câu ngắn. Viết hoa đầu câu và có dấu chấm cuối câu.",
+   "task": "Write 30 words about a balanced lunch. Say what each food does for your body.",
+   "minWords": 30,
+   "ideas": [
+    [
+     "Carbohydrate",
+     "What gives you energy?",
+     "món cho năng lượng"
+    ],
+    [
+     "Protein",
+     "What builds and repairs your body?",
+     "món giúp cơ thể lớn lên"
+    ],
+    [
+     "Fruit or vegetables",
+     "What gives you fibre and vitamins?",
+     "rau hoặc trái cây"
+    ],
+    [
+     "Water",
+     "Why do you drink water?",
+     "vì sao cần uống nước"
+    ]
+   ],
+   "hint": "Gợi ý: My lunch has ___. ___ gives me ___. I drink water because ___.",
+   "grammarNote": "rice gives, chicken helps (một món thì động từ thêm -s); carrots give (nhiều món thì không thêm -s)",
+   "sample": "My balanced lunch has rice, chicken, carrots, an apple and water. Rice gives me energy. Chicken helps to build and repair my body. Carrots and apples give me fibre and vitamins. I drink water because it helps my body work well."
+  }
+ ]
+}
