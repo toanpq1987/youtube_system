@@ -1,5 +1,5 @@
 {
- "version": "20261216201524",
+ "version": "20261219133309",
  "subjects": [
   {
    "id": "english",
@@ -461,6 +461,11 @@
      "title": "Phiếu cô đọng BBB 4 (2 mặt)",
      "html": "content/bbb4/phieu_1.html",
      "pdf": "content/bbb4/phieu_1.pdf"
+    },
+    {
+     "title": "Tờ ôn tổng lực trước ngày thi 20/12 (cách làm và 17 câu luyện)",
+     "html": "content/bbb4/phieu_2.html",
+     "pdf": "content/bbb4/phieu_2.pdf"
     }
    ],
    "chiTiet": "content/bbb4/chi_tiet.json",
