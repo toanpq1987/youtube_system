@@ -1,5 +1,5 @@
 {
- "version": "20261219133309",
+ "version": "20261219230811",
  "subjects": [
   {
    "id": "english",
@@ -426,6 +426,24 @@
      "minutes": 75,
      "group": "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)",
      "file": "content/bbb4/de/bbb4_vqg_3.json",
+     "points": 125
+    },
+    {
+     "id": "bbb4_vqg_4",
+     "title": "BBB 4 · Thi thử Vòng Quốc gia số 4",
+     "subtitle": "Giống đề thật: 25 câu · 75 phút · 125 điểm · Phần A 4 điểm, Phần B 5 điểm, Phần C 7 điểm mỗi câu",
+     "minutes": 75,
+     "group": "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)",
+     "file": "content/bbb4/de/bbb4_vqg_4.json",
+     "points": 125
+    },
+    {
+     "id": "bbb4_vqg_5",
+     "title": "BBB 4 · Thi thử Vòng Quốc gia số 5",
+     "subtitle": "Giống đề thật: 25 câu · 75 phút · 125 điểm · Phần A 4 điểm, Phần B 5 điểm, Phần C 7 điểm mỗi câu",
+     "minutes": 75,
+     "group": "Thi thử Vòng Quốc gia (25 câu, 75 phút, 125 điểm)",
+     "file": "content/bbb4/de/bbb4_vqg_5.json",
      "points": 125
     },
     {

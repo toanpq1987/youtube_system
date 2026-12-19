@@ -6,7 +6,7 @@ Khuôn đề Vòng Quốc gia BBB khối 4 (Sổ tay BBB khối 4 của CodeMath
 Phần C câu 21-25 (7 điểm/câu). Các dạng trộn lẫn trong cả ba phần, phần sau khó hơn phần trước.
 
 Sinh ra:
-  de_bbb4_vqg_1..3.json  thi thử Vòng Quốc gia (giống đề thật)
+  de_bbb4_vqg_1..5.json  thi thử Vòng Quốc gia (giống đề thật)
   de_bbb4_luyen_1..2.json đề luyện theo 5 mảng, nặng các dạng An Chi hay sai ở TIMO
   hoctap/skills/bbb4.json  bảng kỹ năng (mã b01..b23 = các dạng trong noi_dung_bbb4.json)
 
@@ -679,6 +679,254 @@ l3 = luyen(3, [
 ], sub="các dạng có trong bộ đề TIMO của khóa mà đề 1, 2 chưa có: đoán số, thừa – thiếu, tam giác vuông, hiệu nhỏ nhất...")
 assert guess == ["468"] and mindiff == 47 and max_no_prod(1, 20, 24) + 1 == 18 and factors(1000) == 16
 
+# ------------------------------------------------------------------ đề 4, 5: cùng khuôn đề thi thử VQG 2026-2027 của CodeMath, số và hình viết mới
+def chia_chung(a, b):
+    """Các số chia chung liên tiếp của a, b và hai số còn lại (cách chia cột dùng trên tờ ôn)."""
+    ds = []
+    d = 2
+    while d <= min(a, b):
+        if a % d == 0 and b % d == 0:
+            ds.append(d)
+            a, b = a // d, b // d
+        else:
+            d += 1
+    return ds, a, b
+
+
+def path_rows(cols, rows, missing):
+    """Số cách đi đến từng giao điểm, từng hàng từ dưới lên."""
+    miss = {tuple(sorted(m)) for m in missing}
+    f = {}
+    for y in range(rows + 1):
+        for x in range(cols + 1):
+            f[x, y] = 1 if (x, y) == (0, 0) else (
+                (f[x - 1, y] if x and ((x - 1, y), (x, y)) not in miss else 0) + (f[x, y - 1] if y and ((x, y - 1), (x, y)) not in miss else 0))
+    return [[f[x, y] for x in range(cols + 1)] for y in range(rows + 1)]
+
+
+def count_truth(says):
+    """Các cách gán thật/dối hợp lý -> tập số người nói thật."""
+    names = list(says)
+    res = set()
+    for v in itertools.product([True, False], repeat=len(names)):
+        w = dict(zip(names, v))
+        if all(w[n] == says[n][1](w) for n in names):
+            res.add(sum(v))
+    return res
+
+
+def de_kieu_codemath(p):
+    qs = []
+    add = lambda *a: qs.append(Q(*a))
+    plus = lambda xs: " + ".join(map(str, xs))
+    # 1
+    a, b, c, d = p[1]
+    x = (d * c + b) // a
+    assert (x * a - b) == d * c
+    add("b03", f"Find the missing number: ( ? × {a} − {b} ) : {c} = {d}. (tìm số còn thiếu)", x,
+        ["Đi ngược từ kết quả về đầu, mỗi phép tính đổi thành phép ngược lại.", f"Trước khi chia cho {c}: {d} × {c} = {d * c}.",
+         f"Trước khi bớt {b}: {d * c} + {b} = {d * c + b}.", f"Trước khi nhân với {a}: {d * c + b} : {a} = {x}. Số cần tìm là {x}."])
+    # 2
+    days = list(VN_DAY)
+    y, n = p[2]
+    t = days[(days.index(y) + 1) % 7]
+    r = n % 7
+    an = days[(days.index(t) + r) % 7]
+    add("b02", f"Yesterday was {y}. Which day of the week will it be {n} days later? Write the answer in English. (hôm qua; {n} ngày sau)", an,
+        [f"Hôm qua là {VN_DAY[y]} nên hôm nay là {VN_DAY[t]}. Phải đếm từ hôm nay.", f"{n} = 7 × {n // 7} + {r}: qua {n // 7} tuần tròn vẫn là {VN_DAY[t]}.",
+         f"Đếm tiếp {r} ngày: " + ", ".join(VN_DAY[days[(days.index(t) + i) % 7]] for i in range(1, r + 1)) + ".", f"Đáp án {an}."])
+    # 3
+    xs = p[3]
+    s = sum(xs)
+    assert s % len(xs) == 0
+    add("b06", f"Find the average of these {len(xs)} numbers: {', '.join(map(str, xs))}. (trung bình cộng)", s // len(xs),
+        [f"Cộng {len(xs)} số: {plus(xs)} = {s}. Nên ghép các số có tổng tròn chục trước cho nhanh.", f"Trung bình cộng: {s} : {len(xs)} = {s // len(xs)}."])
+    # 4
+    a, b, n = p[4]
+    assert (a - b) % n == 0
+    add("b07", f"Find the value of {a} : {n} − {b} : {n}. (cùng số chia)", (a - b) // n,
+        ["Hai phép chia có cùng số chia nên trừ hai số bị chia trước, rồi mới chia.", f"({a} − {b}) : {n} = {a - b} : {n} = {(a - b) // n}."])
+    # 5
+    k1, pp, k2, m = p[5]
+    q = k1 + 2 * k2
+    add("b07", f"Find the value of {k1} × {pp} + {k2} × {2 * pp} + {q} × {m}. (tính nhanh, thừa số chung)", q * (pp + m),
+        [f"Tách {2 * pp} = 2 × {pp}, nên {k2} × {2 * pp} = {2 * k2} × {pp}.", f"{k1} × {pp} + {2 * k2} × {pp} = ({k1} + {2 * k2}) × {pp} = {q} × {pp}.",
+         f"Bây giờ có chung thừa số {q}: {q} × {pp} + {q} × {m} = {q} × ({pp} + {m}) = {q} × {pp + m} = {q * (pp + m)}."])
+    # 6
+    s, k = p[6]
+    assert s % (k + 1) == 0
+    u = s // (k + 1)
+    add("b11", f"The sum of A and B is {s}. B is {k} times of A. Find the difference between B and A. (tổng; B gấp {k} lần A; tìm hiệu)", u * (k - 1),
+        [f"Coi A là 1 phần thì B là {k} phần. Tổng số phần: {k} + 1 = {k + 1} phần.", f"1 phần: {s} : {k + 1} = {u}.",
+         f"Đề hỏi HIỆU: B hơn A {k} − 1 = {k - 1} phần, nên hiệu là {u} × {k - 1} = {u * (k - 1)}."])
+    # 7
+    r = p[7]
+    c2 = r * (r - 1) // 2
+    add("b16", "Look at the picture. How many triangles are there? (đếm tam giác, có đường cắt ngang)", 2 * c2,
+        [f"Từ đỉnh trên cùng có {r} đường đi xuống. Mỗi tam giác được tạo bởi 2 trong {r} đường đó và một đường ngang.",
+         f"Chọn 2 trong {r} đường: {plus(range(r - 1, 0, -1))} = {c2} cách.", f"Có 2 đường ngang (đường cắt ở giữa và đáy), nên có {c2} × 2 = {2 * c2} tam giác."], fan(r, cross=True))
+    # 8
+    a, b, n, w = p[8]
+    x = (w - n * b) // (a - b)
+    assert x * a + (n - x) * b == w
+    add("b04", f"Each red box is {a} kg and each blue box is {b} kg. There are {n} boxes weighing {w} kg in total. How many red boxes are there? (giả thiết tạm)", x,
+        [f"Đề hỏi hộp đỏ (red), nên giả sử cả {n} hộp đều là hộp xanh (blue): {n} × {b} = {n * b} kg.", f"Còn thiếu: {w} − {n * b} = {w - n * b} kg. Mỗi hộp đỏ nặng hơn hộp xanh: {a} − {b} = {a - b} kg.",
+         f"Số hộp đỏ: {w - n * b} : {a - b} = {x}. Thử lại: {x} × {a} + {n - x} × {b} = {w}. Đúng."])
+    # 9
+    a, b = p[9]
+    ds, ra, rb = chia_chung(a, b)
+    g, l = math.gcd(a, b), math.lcm(a, b)
+    steps, u, v = [], a, b
+    for dd in ds:
+        steps.append(f"cùng chia cho {dd}, còn {u // dd} và {v // dd}")
+        u, v = u // dd, v // dd
+    add("b12", f"Find the difference between the highest common factor and the lowest common multiple of {a} and {b}. (hiệu của ước chung lớn nhất và bội chung nhỏ nhất)", l - g,
+        [f"Chia cả {a} và {b} cho số chung đến khi hết chia được: " + "; ".join(steps) + ".", f"Ước chung lớn nhất: nhân các số đã chia, {' × '.join(map(str, ds))} = {g}.",
+         f"Bội chung nhỏ nhất: nhân tiếp với hai số còn lại, {g} × {ra} × {rb} = {l}.", f"Hiệu: {l} − {g} = {l - g}."])
+    # 10
+    a, b, r = p[10]
+    l = math.lcm(a, b)
+    x = next(i for i in range(999, 99, -1) if i % a == r and i % b == r)
+    add("b12", f"A 3-digit number is divided by {a} and by {b}, and the remainder is {r} each time. Find the maximum value of this 3-digit number. (chia cho {a} và cho {b} đều dư {r}; lớn nhất)", x,
+        [f"Bớt số dư {r} thì số đó chia hết cho cả {a} và {b}, tức là chia hết cho {l} (số nhỏ nhất chia hết cho cả {a} và {b}).",
+         f"Số đó bớt {r} thì nhiều nhất là 999 − {r} = {999 - r}. Ta có {999 - r} : {l} = {(999 - r) // l} dư {(999 - r) % l}, nên lấy {l} × {(999 - r) // l} = {x - r}.",
+         f"Số cần tìm: {x - r} + {r} = {x}."])
+    # 11
+    (s1, n1), (s2, n2), (s3, n3), st = p[11]
+    seq = lambda s0, n0: [s0 + st * i for i in range(n0)]
+    add("b09", f"Given that {s1} ⊕ {st} ⊗ {n1} = {plus(seq(s1, n1))} and {s2} ⊕ {st} ⊗ {n2} = {plus(seq(s2, n2))}, find the value of {s3} ⊕ {st} ⊗ {n3}. (phép toán mới cho bằng ví dụ)", sum(seq(s3, n3)),
+        [f"Nhìn ví dụ: số đầu ({s1}) là số bắt đầu, số giữa ({st}) là phần tăng thêm mỗi lần, số cuối ({n1}) cho biết cộng bao nhiêu số.",
+         f"{s3} ⊕ {st} ⊗ {n3}: bắt đầu từ {s3}, mỗi lần thêm {st}, cộng {n3} số.", f"{plus(seq(s3, n3))} = {sum(seq(s3, n3))}."])
+    # 12
+    good, bad, qt, r = p[12]
+    dv = (bad - r) // qt
+    assert dv * qt + r == bad and r < dv and good // dv != qt
+    add("b10", f"While doing a division, Tim wrongly writes the dividend {good} as {bad}. The quotient is {qt} and the remainder is {r}. What is the correct quotient? (viết nhầm số bị chia; thương đúng)", good // dv,
+        [f"Số chia không bị viết nhầm, nên tìm số chia từ phép tính nhầm: ({bad} − {r}) : {qt} = {bad - r} : {qt} = {dv}.", f"Chia lại số đúng: {good} : {dv} = {good // dv} dư {good % dv}.", f"Thương đúng là {good // dv}."])
+    # 13
+    a, b, c = p[13]
+    tot = 2 * a + b - c // 3
+    assert c % 3 == 0 and tot % 8 == 0
+    add("b07", f"Find the value of {a} : 4 + {b} : 8 − {c} : 24. (đưa về cùng số chia)", tot // 8,
+        ["Đưa tất cả về cùng chia cho 8. Nhân (hoặc chia) cả số bị chia và số chia với cùng một số thì kết quả không đổi.", f"{a} : 4 = {2 * a} : 8 (nhân cả hai với 2). {c} : 24 = {c // 3} : 8 (chia cả hai cho 3).",
+         f"({2 * a} + {b} − {c // 3}) : 8 = {tot} : 8 = {tot // 8}."])
+    # 14
+    a, st, n = p[14]
+    xs = [a + st * i for i in range(n)]
+    add("b08", f"Find the value of {plus(xs[:4])} + ... + {plus(xs[-3:])}. (tổng dãy cách đều)", sum(xs),
+        [f"Các số cách nhau {st}. Số các số: ({xs[-1]} − {a}) : {st} + 1 = {n - 1} + 1 = {n}.", f"Tổng = (số đầu + số cuối) × số các số : 2 = ({a} + {xs[-1]}) × {n} : 2 = {a + xs[-1]} × {n} : 2 = {sum(xs)}."])
+    # 15
+    R, C, dots = p[15]
+    rs, cs = [z[0] for z in dots], [z[1] for z in dots]
+    le, ri, to, bo = min(cs) + 1, C - max(cs), min(rs) + 1, R - max(rs)
+    ans = rects_containing(R, C, dots)
+    assert ans == le * ri * to * bo
+    add("b16", f"Look at the picture ({R} rows, {C} columns). How many rectangles contain BOTH black dots? (hình chữ nhật chứa cả hai dấu chấm)", ans,
+        ["Hình phải chứa cả hai chấm, nên đếm số cách chọn từng cạnh của hình. Lần nào cũng tính cả ô có chấm.",
+         f"Cạnh trái: nhìn chấm ở bên trái hơn, có {le} cách. Cạnh phải: nhìn chấm ở bên phải hơn, có {ri} cách.", f"Cạnh trên: nhìn chấm ở cao hơn, có {to} cách. Cạnh dưới: nhìn chấm ở thấp hơn, có {bo} cách.",
+         f"Số hình: {le} × {ri} × {to} × {bo} = {ans}."], grid(R, C, marks=dots))
+    # 16
+    b, n, word = p[16]
+    cyc = [pow(b, i, 10) for i in range(1, 5)]
+    assert len(set(cyc)) == 4
+    add("b15", f"Find the last digit of {b} × {b} × {b} × ... × {b} ({n} {word}). (chữ số tận cùng)", pow(b, n, 10),
+        [f"Nhân dần các số {b} và chỉ giữ chữ số cuối: {', '.join(map(str, cyc))}, rồi lặp lại. Mỗi nhóm có 4 số.", f"{n} : 4 = {n // 4} dư {n % 4}, nên lấy chữ số thứ {n % 4} của nhóm.", f"Chữ số tận cùng là {cyc[n % 4 - 1]}."])
+    # 17
+    pre, mid = p[17]
+    f0 = int(f"{pre}0{mid}0")
+    ok = [(a, b) for a in range(10) for b in range(10) if int(f"{pre}{a}{mid}{b}") % 21 == 0]
+    best = max(a * b for a, b in ok)
+    ds = sum(map(int, pre + mid))
+    by7 = [(a, b) for a in range(9, -1, -1) for b in range(10) if int(f"{pre}{a}{mid}{b}") % 7 == 0]
+    ba, bb = next(z for z in ok if z[0] * z[1] == best)
+    assert len(pre + mid) == 7 and [z for z in by7 if (ds + sum(z)) % 3 == 0] == sorted(ok, key=lambda z: (-z[0], z[1]))
+    add("b13", f"The 9-digit number {pre}A{mid}B is divisible by 21. Find the maximum value of A × B. (chia hết cho 21 = chia hết cho 3 và 7)", best,
+        ["21 = 3 × 7, nên số đó phải chia hết cho cả 3 và 7.", f"Chia hết cho 3: tổng các chữ số {' + '.join(pre)} + A + {' + '.join(mid)} + B = {ds} + A + B phải chia hết cho 3.",
+         "Muốn A × B lớn thì thử A lớn trước (A = 9, 8, 7, ...). Với mỗi A, chia số đó cho 7 để tìm B.",
+         "Các cặp (A, B) chia hết cho cả 3 và 7: " + ", ".join(f"({a}, {b})" for a, b in sorted(ok, reverse=True)) + ".",
+         f"Tích lớn nhất: {ba} × {bb} = {best}. Thử lại: {pre}{ba}{mid}{bb} : 21 = {int(f'{pre}{ba}{mid}{bb}') // 21}. Đúng."])
+    # 18
+    n = p[18]
+    prs = [(a, n // a) for a in range(1, n) if n % a == 0 and a < n // a]
+    a, b = prs[-1]
+    sq = math.isqrt(n)
+    add("b14", f"A × B = {n}, where A and B are whole numbers greater than 0 and B > A. Find the minimum value of B − A. (tích bằng {n}; hiệu nhỏ nhất)", b - a,
+        ["Tích không đổi, hai số càng gần nhau thì hiệu càng nhỏ.", f"{sq} × {sq} = {sq * sq} và {sq + 1} × {sq + 1} = {(sq + 1) ** 2}, nên số bé A không quá {sq}. Thử chia {n} cho {sq}, rồi các số nhỏ dần.",
+         f"{n} : {a} = {b}, chia hết. Vậy A = {a}, B = {b}.", f"Hiệu nhỏ nhất: {b} − {a} = {b - a}."])
+    # 19
+    (re, gr, bl), pairs = p[19]
+    k = 2 * pairs
+    top = sum(sorted((re, gr, bl))[1:])
+    worst = max(i + j + m for i in range(re + 1) for j in range(gr + 1) for m in range(bl + 1) if min(i, j, m) < k)
+    assert worst == top + k - 1
+    add("b19", f"A bag has {re} red, {gr} green and {bl} blue socks. At least how many socks must be drawn to ensure {pairs} pairs of socks of EACH colour? (mỗi màu đều có {pairs} đôi)", worst + 1,
+        [f"{pairs} đôi là {k} chiếc, nên mỗi màu cần ít nhất {k} chiếc.", f"Xui nhất: lấy hết hai màu nhiều tất nhất ({' + '.join(map(str, sorted((re, gr, bl))[1:]))} = {top} chiếc) mà màu còn lại mới có {k - 1} chiếc: {top} + {k - 1} = {worst} chiếc.",
+         f"Lấy thêm 1 chiếc nữa là chắc chắn đủ: {worst} + 1 = {worst + 1}."])
+    # 20
+    n, av, m = p[20]
+    assert n * av % m == 0 and n * av // m <= 100
+    add("b06", f"In a test, the average score of {n} students is {av}. The lowest possible score is 0. Find the maximum possible average score of {m} students among them. (trung bình lớn nhất của {m} bạn)", n * av // m,
+        [f"Đổi trung bình ra tổng: {n} × {av} = {n * av} điểm.", f"Muốn {m} bạn có trung bình lớn nhất thì {n - m} bạn còn lại phải được 0 điểm, để {m} bạn có hết {n * av} điểm.", f"Trung bình của {m} bạn: {n * av} : {m} = {n * av // m}."])
+    # 21
+    says, sol = p[21]
+    res = count_truth(says)
+    assert len(res) == 1
+    words = {4: "Four", 5: "Five"}[len(says)]
+    add("b24", f"{words} people make statements. " + " ".join(f"{k}: \"{v[0]}\"" for k, v in says.items()) + " How many people are telling the truth? (lying: nói dối; telling the truth: nói thật)", res.pop(), sol)
+    # 22
+    C, R, miss = p[22]
+    rows = path_rows(C, R, miss)
+    assert rows[-1][-1] == count_paths(C, R, miss) and all(min(z) > 0 for z in rows)
+    add("b18", "Look at the picture. Moving only right or up along the lines, how many ways are there from A to B? (đường đi, có đoạn bị thiếu)", rows[-1][-1],
+        ["Ghi số cách đi đến mỗi giao điểm. Các điểm ở cạnh dưới và cạnh trái ghi 1.", "Mỗi điểm = số ở điểm bên trái + số ở điểm bên dưới. Phía nào thiếu đoạn nối thì không cộng phía đó.",
+         "Ghi từng hàng từ dưới lên: " + " / ".join(", ".join(map(str, z)) for z in rows) + ".", f"Điểm B có số {rows[-1][-1]}."], path_grid(C, R, miss))
+    # 23
+    ago, k, frac, diff = p[23]
+    assert diff % (k - 1) == 0
+    u = diff // (k - 1)
+    add("b05", f"{ago} years ago, Tom's age was {frac} of Dad's age. Dad was {diff} years old when Tom was born. How old is Dad now? (tuổi; {frac} = một phần {k})", u * k + ago,
+        [f"Bố luôn hơn Tom {diff} tuổi, dù là năm nào.", f"{ago} năm trước: Tom 1 phần, bố {k} phần, bố hơn {k} − 1 = {k - 1} phần. 1 phần: {diff} : {k - 1} = {u} tuổi.", f"Lúc đó bố {u} × {k} = {u * k} tuổi. Bây giờ bố {u * k} + {ago} = {u * k + ago} tuổi."])
+    # 24
+    hi, s = p[24]
+    np_ = (s - 1) // 2
+    alone = hi - 2 * np_
+    ans = max_no_pair(1, hi, s) + 1
+    assert s % 2 == 1 and ans == np_ + alone + 1
+    add("b20", f"Numbers are drawn from the {hi} integers 1 to {hi}. At least how many numbers must be drawn to ensure that there are two numbers whose sum is {s}? (chắc chắn có hai số có tổng {s})", ans,
+        [f"Bước 1, đếm cặp: 1 + {s - 1}, 2 + {s - 2}, ..., {np_} + {s - np_}, có {np_} cặp.", f"Bước 2, đếm số không có bạn: các số từ {s} đến {hi}, có {alone} số.",
+         f"Bước 3: xui nhất là lấy hết {alone} số không có bạn và mỗi cặp 1 số, được {alone} + {np_} = {ans - 1} số. Thêm 1 số nữa: {ans}."])
+    # 25
+    a, n = p[25]
+    xs = [a - i for i in range(n)]
+    val = sum(x * x * (-1) ** i for i, x in enumerate(xs))
+    assert n % 2 == 0 and val == sum(xs)
+    add("b07", "Find the value of " + " ".join((("− " if i % 2 else "+ ") if i else "") + f"{x} × {x}" for i, x in enumerate(xs)) + ". (hiệu hai số nhân chính nó)", val,
+        [f"Mẹo: hai số liền nhau thì {a} × {a} − {a - 1} × {a - 1} = {a} + {a - 1}. Thử với số nhỏ: 5 × 5 − 4 × 4 = 25 − 16 = 9 = 5 + 4.",
+         f"Làm vậy với từng cặp, ta được tổng {n} số liên tiếp: {plus(xs)}.", f"Tổng = ({a} + {xs[-1]}) × {n} : 2 = {a + xs[-1]} × {n // 2} = {val}."])
+    return qs
+
+
+CM4 = {
+    1: (6, 18, 4, 15), 2: ("Tuesday", 250), 3: [23, 37, 45, 18, 52, 31, 29, 44, 27], 4: (5000, 8, 24), 5: (7, 17, 6, 13), 6: (1190, 13), 7: 5,
+    8: (8, 5, 28, 176), 9: (36, 60), 10: (7, 12, 5), 11: ((3, 3), (5, 2), (6, 5), 4), 12: (640, 604, 21, 16), 13: (21, 27, 39), 14: (13, 12, 15),
+    15: (6, 7, ((1, 2), (3, 4))), 16: (7, 2027, "sevens"), 17: ("20126", "04"), 18: 667, 19: ((25, 25, 25), 4), 20: (50, 64, 40),
+    21: ({"A": ("B is lying.", lambda w: not w["B"]), "B": ("A is lying.", lambda w: not w["A"]), "C": ("A and B are both lying.", lambda w: not w["A"] and not w["B"]),
+          "D": ("C is telling the truth.", lambda w: w["C"]), "E": ("D is lying.", lambda w: not w["D"])},
+         ["Nhìn A và B trước vì hai bạn nói về nhau. A nói B nói dối. Nếu A nói thật thì B nói dối; nếu A nói dối thì B nói thật. Vậy trong A và B luôn có đúng 1 người nói thật.",
+          "C nói A và B đều nói dối: sai, nên C nói dối.", "D nói C nói thật: sai, nên D nói dối.", "E nói D nói dối: đúng, nên E nói thật.", "Số người nói thật: 1 người trong A và B, thêm E, là 2 người."]),
+    22: (5, 3, (((1, 1), (2, 1)), ((3, 0), (3, 1)), ((2, 2), (2, 3)), ((3, 2), (4, 2)))), 23: (5, 3, "one third", 28), 24: (80, 63), 25: (151, 8)}
+CM5 = {
+    1: (8, 12, 6, 14), 2: ("Thursday", 300), 3: [36, 22, 48, 15, 51, 40, 41, 27], 4: (7000, 16, 36), 5: (11, 18, 5, 22), 6: (1134, 8), 7: 6,
+    8: (9, 4, 25, 165), 9: (45, 75), 10: (9, 10, 7), 11: ((1, 3), (4, 2), (5, 6), 6), 12: (730, 703, 18, 19), 13: (13, 35, 63), 14: (9, 13, 16),
+    15: (5, 7, ((1, 4), (3, 1))), 16: (8, 2026, "eights"), 17: ("41027", "08"), 18: 899, 19: ((20, 30, 40), 2), 20: (36, 70, 28),
+    21: ({"A": ("C is lying.", lambda w: not w["C"]), "B": ("A and C are both telling the truth.", lambda w: w["A"] and w["C"]), "C": ("A is lying.", lambda w: not w["A"]),
+          "D": ("B is lying.", lambda w: not w["B"]), "E": ("D is telling the truth.", lambda w: w["D"])},
+         ["Nhìn A và C trước vì hai bạn nói về nhau. A nói C nói dối. Nếu A nói thật thì C nói dối; nếu A nói dối thì C nói thật. Vậy trong A và C luôn có đúng 1 người nói thật.",
+          "B nói A và C đều nói thật: sai, nên B nói dối.", "D nói B nói dối: đúng, nên D nói thật.", "E nói D nói thật: đúng, nên E nói thật.", "Số người nói thật: 1 người trong A và C, thêm D và E, là 3 người."]),
+    22: (4, 4, (((0, 1), (1, 1)), ((2, 1), (2, 2)), ((3, 2), (4, 2)), ((1, 2), (1, 3)), ((2, 3), (3, 3)))), 23: (3, 5, "one fifth", 32), 24: (100, 85), 25: (121, 10)}
+t4 = vqg(4, de_kieu_codemath(CM4))
+t5 = vqg(5, de_kieu_codemath(CM5))
+
 # ------------------------------------------------------------------ kiểm lại các số trong lời giải
 assert a1_20 == 994 and cry1 == [(7, 5)] and ab1 == 48 and wd(d1) == "Sunday"
 assert rects_containing(3, 5, D1_dot) == 32 and max_no_pair(4, 63, 40) + 1 == 45 and count_paths(3, 3, P1_miss) == 11
@@ -701,8 +949,9 @@ DANG = {
     "b19": "19. Trường hợp xấu nhất: bốc bi, lấy tất, chia vào nhóm", "b20": "20. Chọn số bảo đảm có hai số có tổng (tích) cho trước",
     "b21": "21. Quả cân, bài toán về tiền", "b22": "22. Kim đồng hồ trùng nhau", "b23": "23. Tách một số thành tổng",
 }
-defs = {k: {"name": v, "doc": v} for k, v in DANG.items()}
-sk = {"defs": defs, "map": {"bbb4_vqg_1": t1, "bbb4_vqg_2": t2, "bbb4_vqg_3": t3, "bbb4_luyen_1": l1, "bbb4_luyen_2": l2, "bbb4_luyen_3": l3}}
+KHONG_MUC = {"b24": "24. Suy luận: ai nói thật, ai nói dối"}  # chưa có mục trong noi_dung_bbb4.json nên không gắn "doc"
+defs = {k: {"name": v, "doc": v} for k, v in DANG.items()} | {k: {"name": v} for k, v in KHONG_MUC.items()}
+sk = {"defs": defs, "map": {"bbb4_vqg_1": t1, "bbb4_vqg_2": t2, "bbb4_vqg_3": t3, "bbb4_vqg_4": t4, "bbb4_vqg_5": t5, "bbb4_luyen_1": l1, "bbb4_luyen_2": l2, "bbb4_luyen_3": l3}}
 used = {s for m in sk["map"].values() for sec in m.values() for v in sec["items"].values() for s in v}
 assert used <= defs.keys(), used - defs.keys()
 (BT.parent / "hoctap" / "skills" / "bbb4.json").write_text(json.dumps(sk, ensure_ascii=False, indent=1), encoding="utf-8")
