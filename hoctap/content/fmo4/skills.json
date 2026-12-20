@@ -1,0 +1,98 @@
+{
+ "f01": {
+  "name": "1. Quy luật dãy số, dãy lặp lại",
+  "doc": "1. Quy luật dãy số, dãy lặp lại"
+ },
+ "f02": {
+  "name": "2. Hình thứ mấy: đếm que diêm, đếm ô",
+  "doc": "2. Hình thứ mấy: đếm que diêm, đếm ô"
+ },
+ "f03": {
+  "name": "3. Quy luật hình: xoay, dịch chuyển",
+  "doc": "3. Quy luật hình: xoay, dịch chuyển"
+ },
+ "f04": {
+  "name": "4. Thứ trong tuần, ngày tháng",
+  "doc": "4. Thứ trong tuần, ngày tháng"
+ },
+ "f05": {
+  "name": "5. Giờ phút: ca làm, tiết học, giờ nghỉ",
+  "doc": "5. Giờ phút: ca làm, tiết học, giờ nghỉ"
+ },
+ "f06": {
+  "name": "6. Tính ngược từ cuối",
+  "doc": "6. Tính ngược từ cuối"
+ },
+ "f07": {
+  "name": "7. Giả thiết tạm: hai loại đồ vật, câu đúng câu sai",
+  "doc": "7. Giả thiết tạm: hai loại đồ vật, câu đúng câu sai"
+ },
+ "f08": {
+  "name": "8. Suy luận: nói thật nói dối, chỗ ngồi",
+  "doc": "8. Suy luận: nói thật nói dối, chỗ ngồi"
+ },
+ "f09": {
+  "name": "9. Trung bình cộng và bài toán về tuổi",
+  "doc": "9. Trung bình cộng và bài toán về tuổi"
+ },
+ "f10": {
+  "name": "10. Phép toán mới",
+  "doc": "10. Phép toán mới"
+ },
+ "f11": {
+  "name": "11. Dãy số cách đều, cộng trừ xen kẽ",
+  "doc": "11. Dãy số cách đều, cộng trừ xen kẽ"
+ },
+ "f12": {
+  "name": "12. Chữ thay chữ số",
+  "doc": "12. Chữ thay chữ số"
+ },
+ "f13": {
+  "name": "13. Tổng – tỉ: gấp mấy lần",
+  "doc": "13. Tổng – tỉ: gấp mấy lần"
+ },
+ "f14": {
+  "name": "14. Thay thế: cân thăng bằng, hình thay số",
+  "doc": "14. Thay thế: cân thăng bằng, hình thay số"
+ },
+ "f15": {
+  "name": "15. Chia hết: đếm số, tìm chữ số",
+  "doc": "15. Chia hết: đếm số, tìm chữ số"
+ },
+ "f16": {
+  "name": "16. Đếm số, lập số theo điều kiện chữ số",
+  "doc": "16. Đếm số, lập số theo điều kiện chữ số"
+ },
+ "f17": {
+  "name": "17. Bốc chắc chắn: nghĩ trường hợp xui nhất",
+  "doc": "17. Bốc chắc chắn: nghĩ trường hợp xui nhất"
+ },
+ "f18": {
+  "name": "18. Chắc chắn có hai số có tổng hoặc hiệu cho trước",
+  "doc": "18. Chắc chắn có hai số có tổng hoặc hiệu cho trước"
+ },
+ "f19": {
+  "name": "19. Đếm hình",
+  "doc": "19. Đếm hình"
+ },
+ "f20": {
+  "name": "20. Gấp giấy rồi cắt",
+  "doc": "20. Gấp giấy rồi cắt"
+ },
+ "f21": {
+  "name": "21. Chu vi, diện tích",
+  "doc": "21. Chu vi, diện tích"
+ },
+ "f22": {
+  "name": "22. Khối lập phương, xúc xắc",
+  "doc": "22. Khối lập phương, xúc xắc"
+ },
+ "f23": {
+  "name": "23. Đọc biểu đồ",
+  "doc": "23. Đọc biểu đồ"
+ },
+ "f24": {
+  "name": "24. Toán thực tế: mua rẻ nhất, chia nhóm, trồng cây",
+  "doc": "24. Toán thực tế: mua rẻ nhất, chia nhóm, trồng cây"
+ }
+}

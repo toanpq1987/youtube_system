@@ -294,3 +294,9 @@ section.sec{background:var(--card);border:1px solid var(--line);border-radius:14
 .sk-q{margin:6px 0;line-height:1.6} .w-item .passage{margin-top:6px}
 .sk-opts{display:flex;flex-wrap:wrap;gap:6px;margin:6px 0} .sk-opts span{padding:4px 10px;border-radius:8px;border:1px solid var(--line,#ddd);background:var(--card,#fff);font-size:14px}
 .sk-opts span.ok{border-color:var(--green);background:var(--greenbg);font-weight:600} .sk-opts span.bad{border-color:#c0392b;background:#fdecea;text-decoration:line-through}
+/* Câu Ngôi sao hi vọng (FMO): chọn rồi mới hiện đề */
+.star-ask{text-align:center;padding:6px 0}
+.star-btn{background:var(--amberbg);color:var(--ink);border:2px solid var(--amber);border-radius:12px;padding:14px 20px;font-size:18px;font-weight:600;cursor:pointer}
+.sec:not(.star-off) .star-btn{display:none}
+.star-off .star-body{display:none}
+.locked .star-ask .star-btn{display:none}.locked .star-off .star-body{display:block}

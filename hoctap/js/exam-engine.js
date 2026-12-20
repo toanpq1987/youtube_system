@@ -108,6 +108,11 @@ export function mountExam(root, exam, opts = {}) {
       <div class="fb-list" id="fbw"></div>
       <div class="sample"><b>Ví dụ tham khảo:</b> ${esc(sec.sample || '')}</div>`;
     }
+    // sec.star: câu "Ngôi sao hi vọng" như đề FMO. Con được chọn hoặc bỏ. Đã chọn thì đúng được cộng điểm,
+    // sai hoặc bỏ trống bị trừ đúng số điểm đó; không chọn thì không cộng, không trừ. Chỉ chọn rồi mới thấy đề.
+    if (sec.star) body = `<div class="star-ask"><button type="button" class="star-btn">⭐ Con chọn Ngôi sao hi vọng</button>
+      <p class="vi">Đúng: cộng ${sec.pts} điểm. Sai hoặc bỏ trống: trừ ${sec.pts} điểm. Không chọn: không cộng, không trừ. Bấm chọn rồi thì không đổi lại được.</p></div>
+      <input type="text" class="obo-hidden" id="star${sec.id}" tabindex="-1" aria-hidden="true"><div class="star-body">${body}</div>`;
     wrap.insertAdjacentHTML('beforeend',
       `<section class="sec${sec.group ? ' grp' : ''}" id="sec${sec.id}"><div class="sec-h"><b>${no}. ${esc(sec.title)}</b><small>${esc(sec.vi)} · ${maxOf(sec)} điểm${sec.time ? ` · ~${sec.time} phút` : ''}</small></div>
     <div class="sec-b">${body}</div><div class="secscore" id="ss${sec.id}"></div></section>`);
@@ -162,6 +167,12 @@ export function mountExam(root, exam, opts = {}) {
     });
     box.addEventListener('pointercancel', () => { drag = null; draw(); });
   }
+  const starOn = sec => !sec.star || $('#star' + sec.id).value === '1';
+  function syncStar() { SECTIONS.filter(s => s.star).forEach(s => $('#sec' + s.id).classList.toggle('star-off', !starOn(s))); }
+  root.addEventListener('click', e => {
+    const b = e.target.closest('.star-btn'); if (!b || submitted) return;
+    b.closest('.sec').querySelector('input[id^=star]').value = '1'; syncStar(); changed();
+  });
   SECTIONS.filter(s => s.type === 'match').forEach(mInit);
   const redraw = () => MDRAW.forEach(f => f());
   window.addEventListener('resize', redraw);
@@ -322,6 +333,12 @@ export function mountExam(root, exam, opts = {}) {
       } else if (sec.type === 'fill') {
         sec.items.forEach((it, i) => {
           const raw = $('#a' + sec.id + '_' + i).value; const ok = fillOk(it, raw);
+          if (sec.star && !starOn(sec)) {
+            const q = $('#q' + sec.id + '_' + i);
+            q.classList.remove('ok', 'bad'); q.querySelector('.fb').textContent = `Con không chọn câu này nên không cộng, không trừ điểm. Đáp án: ${shownAns(it)}`; showSol(q, it[2], false);
+            return;
+          }
+          if (sec.star && !ok) got -= sec.pts; // điểm kỹ năng vẫn ghi 0, chỉ tổng điểm bị trừ
           if (ok) got += sec.pts; mark($('#q' + sec.id + '_' + i), ok, ok ? 'Đúng rồi!' : `Đáp án: ${shownAns(it)}`); showSol($('#q' + sec.id + '_' + i), it[2], ok);
           paintOpts($('#q' + sec.id + '_' + i), it, raw);
           rec(sec, i, { correct: ok, points: ok ? sec.pts : 0, max_points: sec.pts, prompt: it[0], given: raw, expected: it[1][0] });
@@ -364,7 +381,7 @@ export function mountExam(root, exam, opts = {}) {
         rec(sec, 0, { correct: s >= mx * 0.7, points: s, max_points: mx, prompt: sec.task, given: txt, expected: sec.sample || '' });
       }
       per[sec.id] = got;
-      const mx = maxOf(sec); const el = $('#ss' + sec.id); el.textContent = `Điểm phần này: ${got} / ${mx}`;
+      const mx = maxOf(sec); const el = $('#ss' + sec.id); el.textContent = sec.star && !starOn(sec) ? 'Không chọn Ngôi sao: 0 điểm' : `Điểm phần này: ${got} / ${mx}`;
       el.style.color = got === mx ? 'var(--ok)' : (got >= mx * 0.6 ? 'var(--warn)' : 'var(--bad)');
       $('#sec' + sec.id).classList.add('done');
     });
@@ -377,13 +394,14 @@ export function mountExam(root, exam, opts = {}) {
     $('#total').textContent = `${r.total} / ${r.max}`;
     $('#msg').textContent = pct >= .9 ? 'Rất tốt! Con làm xuất sắc 🎉' : pct >= .75 ? 'Tốt! Xem lại các câu sai rồi làm lại nhé.' : pct >= .6 ? 'Khá ổn. Cần ôn lại các phần mất điểm bên dưới.' : 'Cần ôn thêm. Học lại các phần mất điểm rồi làm lại nhé.';
     $('#breakdown').innerHTML = SECTIONS.map((s, i) => `<tr><td>${i + 1}. ${esc(s.title)}</td><td><b>${r.per[s.id]} / ${maxOf(s)}</b></td></tr>`).join('');
-    const weak = SECTIONS.map((s, i) => [s, i]).filter(([s]) => r.per[s.id] < maxOf(s) * 0.7).map(([s, i]) => `${i + 1}. ${s.title}`);
+    const weak = SECTIONS.map((s, i) => [s, i]).filter(([s]) => starOn(s) && r.per[s.id] < maxOf(s) * 0.7).map(([s, i]) => `${i + 1}. ${s.title}`);
     $('#review').textContent = weak.length ? 'Cần ôn lại: ' + weak.join(' · ') : '';
     $('#result').classList.add('show');
   }
 
   function lockInputs() {
-    $$('input,textarea,select,button.obtn,button.dtile').forEach(e => { if (e.id === 'aiPrompt') return; if (opts.parentMode && e.id === 'w_g') return; e.disabled = true; });
+    $$('input,textarea,select,button.obtn,button.dtile,button.star-btn').forEach(e => { if (e.id === 'aiPrompt') return; if (opts.parentMode && e.id === 'w_g') return; e.disabled = true; });
+    $('.exam').classList.add('locked');
     $('#submitBtn').style.display = 'none'; $('#submitTop').style.display = 'none';
   }
 
@@ -426,6 +444,7 @@ export function mountExam(root, exam, opts = {}) {
     let done = 0, total = 0;
     SECTIONS.forEach(sec => {
       if (sec.type === 'writing') { total++; if ($('#w_text').value.trim()) done++; return; }
+      if (!starOn(sec)) return;
       const n = sec.type === 'para' ? sec.answers.length : sec.items.length;
       if (sec.type === 'match') { total += n; done += Object.keys(MATCH[sec.id] || {}).length; return; }
       for (let i = 0; i < n; i++) {
@@ -537,7 +556,7 @@ Trả lời bằng tiếng Việt đơn giản, câu ngắn, giọng khích lệ
   function oboNext() { clearTimeout(nextT); const G = grp(cur), n = G[G.length - 1] + 1; if (n < QS.length) oboShow(n); else submit(); }
 
   load(opts.state);
-  syncOpts(); wc(); updateProgress();
+  syncOpts(); syncStar(); wc(); updateProgress();
   if (opts.state && opts.state.submitted || opts.readOnly) {
     submitted = true; const r = grade(); showResult(r); lockInputs();
     $('#timer').textContent = fmt(opts.state?.elapsed || 0);
@@ -603,7 +622,7 @@ export function buildPractice(title, wrong, maxItems = 20) {
       n += sec.answers.length; continue;
     }
     pick = pick.filter(i => i < sec.items.length).slice(0, maxItems - n); if (!pick.length) continue;
-    sections.push({ ...sec, id: id++, time: 0, items: pick.map(i => sec.items[i]), _src: { exam_id: exam.id, section_id: sec.id, idx: pick } });
+    sections.push({ ...sec, star: false, id: id++, time: 0, items: pick.map(i => sec.items[i]), _src: { exam_id: exam.id, section_id: sec.id, idx: pick } });
     n += pick.length;
   }
   return { id: 'practice', heading: title, subtitle: `${n} câu con từng làm sai. Làm lại thật cẩn thận nhé!`, minutes: 0, grade: 4, sections };

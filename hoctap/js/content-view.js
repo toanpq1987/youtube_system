@@ -6,7 +6,7 @@ export const slug = s => String(s).toLowerCase().normalize('NFD').replace(/[̀-�
   .replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '').slice(0, 60);
 
 // Các dòng lời giải -> "Bước 1:", "Bước 2:"…; dòng "Thử lại…" / "Cách 2…" giữ nhãn riêng, không đánh số.
-const SPECIAL = /^(Thử lại|Cách \d+|Kiểm tra|Dễ sai)\s*:?\s*/;
+const SPECIAL = /^(Thử lại|Cách \d+|Kiểm tra|Dễ sai|Nghĩa)\s*:?\s*/;
 export function stepsHtml(lines) {
   let n = 0;
   return lines.map(l => {

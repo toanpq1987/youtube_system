@@ -1,5 +1,5 @@
 {
- "version": "20261219230811",
+ "version": "20261220232535",
  "subjects": [
   {
    "id": "english",
@@ -488,6 +488,77 @@
    ],
    "chiTiet": "content/bbb4/chi_tiet.json",
    "skills": "content/bbb4/skills.json"
+  },
+  {
+   "id": "fmo4",
+   "name": "FMO 4",
+   "icon": "star",
+   "color": "purple",
+   "exams": [
+    {
+     "id": "fmo4_luyen_1",
+     "title": "FMO 4 · Đề luyện số 1: hình, gấp giấy, khối lập phương",
+     "subtitle": "20 câu theo dạng con hay sai · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "minutes": 90,
+     "group": "Đề luyện theo dạng con hay sai (20 câu, làm trước)",
+     "file": "content/fmo4/de/fmo4_luyen_1.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_luyen_2",
+     "title": "FMO 4 · Đề luyện số 2: chia hết, ngày giờ, bốc chắc chắn",
+     "subtitle": "20 câu theo dạng con hay sai · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "minutes": 90,
+     "group": "Đề luyện theo dạng con hay sai (20 câu, làm trước)",
+     "file": "content/fmo4/de/fmo4_luyen_2.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_thu_1",
+     "title": "FMO 4 · Thi thử Vòng Quốc tế số 1",
+     "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)",
+     "file": "content/fmo4/de/fmo4_thu_1.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_thu_2",
+     "title": "FMO 4 · Thi thử Vòng Quốc tế số 2",
+     "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)",
+     "file": "content/fmo4/de/fmo4_thu_2.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_thu_3",
+     "title": "FMO 4 · Thi thử Vòng Quốc tế số 3",
+     "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)",
+     "file": "content/fmo4/de/fmo4_thu_3.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_thu_4",
+     "title": "FMO 4 · Thi thử Vòng Quốc tế số 4",
+     "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)",
+     "file": "content/fmo4/de/fmo4_thu_4.json",
+     "points": 100
+    }
+   ],
+   "phieu": [
+    {
+     "title": "Phiếu cô đọng FMO 4 (2 mặt)",
+     "html": "content/fmo4/phieu_1.html",
+     "pdf": "content/fmo4/phieu_1.pdf"
+    }
+   ],
+   "chiTiet": "content/fmo4/chi_tiet.json",
+   "skills": "content/fmo4/skills.json"
   },
   {
    "id": "violympic",
