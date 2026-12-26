@@ -62,21 +62,30 @@ S.append({"heading": "Phần 1. Thông tin kỳ thi và lịch ôn", "level": 1,
         ["Thời gian", "75 phút cho 25 câu", "90 phút cho 20 hoặc 21 câu: mỗi câu được khoảng 4 phút, đủ để vẽ hình và thử lại"],
         ["Dạng mới cần học", "", "Gấp giấy rồi cắt, đọc biểu đồ, quy luật hình xoay, mua hàng rẻ nhất, giờ làm và giờ nghỉ, Ngôi sao hi vọng"],
     ], [3, 5, 9]),
-    H("Lịch ôn gợi ý (từ 21/12 đến 12/01, mỗi ngày 40 đến 60 phút)"),
+    H("Muốn được 90 điểm trở lên thì phải làm được gì?"),
+    B(["20 câu đầu cộng lại đúng 90 điểm: ", "10 câu Khởi động là 30 điểm, 5 câu Tăng tốc là 25 điểm, 5 câu Thử thách là 35 điểm."],
+      ["Cách 1, không chọn Ngôi sao: ", "phải đúng cả 20 câu mới được 90 điểm."],
+      ["Cách 2, chọn Ngôi sao và làm đúng: ", "được cộng 10 điểm, nên 20 câu đầu chỉ cần 80 điểm. Con được phép sai một câu Thử thách, hoặc sai ba câu Khởi động, hoặc sai hai câu Tăng tốc."],
+      ["Nếu chọn Ngôi sao mà sai: ", "bị trừ 10 điểm, nhiều nhất chỉ còn 80 điểm. Vì vậy phải thử lại đáp số hai lần trước khi ghi."],
+      ["Việc quan trọng nhất: ", "không mất điểm ở 10 câu Khởi động vì đọc vội. Mỗi câu gạch chân đề hỏi cái gì, tính xong thì thử lại."]),
+    P("Mốc để biết con đang ở đâu khi thi thử: từ 60 điểm là đã chắc các câu dễ; từ 75 điểm là đã làm được câu Thử thách; từ 85 điểm trở lên hai lần liền thì tập chọn Ngôi sao."),
+    H("Lịch ôn gợi ý (từ 26/12 đến 12/01, mỗi ngày 45 đến 60 phút)"),
     TB(["Ngày", "Ôn kiến thức", "Làm đề trên web"], [
-        ["21/12 đến 22/12", "Nghỉ ngơi sau kỳ thi BBB. Đọc Phần 1 và bảng từ khóa ở Phần 3", ""],
-        ["23/12 đến 25/12", "Dạng 2, 3, 19, 20 (quy luật hình, đếm hình, gấp giấy)", "Đề luyện số 1: câu 1 đến 10"],
-        ["26/12 đến 27/12", "Dạng 21, 22 (chu vi, diện tích, khối lập phương)", "Đề luyện số 1: câu 11 đến 20. Luyện lại câu sai"],
-        ["28/12 đến 30/12", "Dạng 4, 5, 15, 16 (ngày, giờ, chia hết, lập số)", "Đề luyện số 2: câu 1 đến 10"],
-        ["31/12 đến 01/01", "Dạng 17, 18, 11 (bốc chắc chắn, dãy cách đều)", "Đề luyện số 2: câu 11 đến 20. Luyện lại câu sai"],
-        ["02/01 hoặc 03/01", "Đọc chiến thuật 90 phút ở Phần 3", "Thi thử số 1, làm một mạch 90 phút"],
-        ["04/01 đến 05/01", "Ôn các dạng sai ở đề 1. Dạng 8, 12, 14, 23, 24", "Luyện lại câu sai"],
-        ["06/01", "", "Thi thử số 2"],
-        ["07/01 đến 08/01", "Ôn các dạng sai ở đề 2", "Luyện lại câu sai"],
-        ["09/01", "Làm vào buổi sáng, lúc 9 giờ 30, cho giống giờ thi thật", "Thi thử số 3"],
-        ["10/01", "Đọc các hộp \"An Chi chú ý\"", "Thi thử số 4"],
-        ["11/01 đến 12/01", "Phiếu cô đọng FMO. Chuẩn bị bút, thước, từ điển giấy. Ngủ sớm", "Luyện lại câu sai, không làm đề mới"],
+        ["26/12 đến 27/12", "Phần 2: bài 1 và bài 2 của Fermat (số học, quy luật, thứ ngày)", "Đề Fermat số 1, mỗi ngày 10 câu"],
+        ["28/12 đến 29/12", "Phần 2: bài 3 và bài 4 (giả thiết tạm, gấp cắt giấy, thay thế, biểu đồ)", "Đề Fermat số 2, mỗi ngày 10 câu"],
+        ["30/12 đến 31/12", "Phần 2: bài 5 và bài 6 (quan sát, suy luận, tổng tỉ, mặt khối)", "Đề Fermat số 3, mỗi ngày 10 câu"],
+        ["01/01 đến 02/01", "Phần 2: bài 7 và bài 8 (chu vi, liệt kê, thời gian)", "Đề Fermat số 4, mỗi ngày 10 câu"],
+        ["03/01", "Đọc chiến thuật 90 phút ở Phần 4", "Thi thử số 5, làm một mạch 90 phút"],
+        ["04/01", "Ôn các dạng vừa sai", "Luyện lại câu sai. Đề luyện số 2: câu 1 đến 10 (chia hết, ngày giờ)"],
+        ["05/01", "Dạng 17, 18 (bốc chắc chắn), dạng 11 (dãy cách đều)", "Đề luyện số 2: câu 11 đến 20"],
+        ["06/01", "", "Thi thử số 1"],
+        ["07/01", "Dạng 19, 20 (đếm hình, gấp giấy)", "Luyện lại câu sai. Đề luyện số 1: câu 6 đến 15"],
+        ["08/01", "Ôn các dạng sai ở đề thi thử số 1", "Thi thử số 2"],
+        ["09/01", "Làm vào buổi sáng, lúc 9 giờ 30, cho giống giờ thi thật", "Thi thử số 6"],
+        ["10/01", "Đọc các hộp \"An Chi chú ý\". Luyện lại câu sai", "Thi thử số 3 (nếu còn sức)"],
+        ["11/01 đến 12/01", "Hai tờ phiếu cô đọng. Chuẩn bị bút, thước, từ điển giấy. Ngủ sớm", "Luyện lại câu sai, không làm đề mới"],
     ], [4, 7, 6]),
+    P("Đề thi thử số 4 để dành: làm khi còn thời gian, hoặc thay cho một đề trên nếu con muốn thử lại điểm. Ngày nào bận thì bỏ đề luyện số 1 và số 2 trước, giữ lại bốn đề Fermat và các đề thi thử."),
 ]})
 
 I = []
@@ -177,9 +186,98 @@ I += dang("24. Toán thực tế: mua rẻ nhất, chia nhóm, trồng cây", "t
     ["Mua rẻ nhất: thử lần lượt, mỗi lần bớt một hộp to, thay bằng hộp nhỏ. Được phép mua thừa.", "Chia nhóm có cả nam và nữ: tính riêng số nhóm theo nam và theo nữ, lấy số NHỎ hơn.", "Mỗi ngày làm một trong hai việc: tìm số ngày của việc đã biết trước.", "Trồng cây hai đầu: số cây bằng số khoảng cách cộng 1."],
     [vd("A small pack has 4 pens for $3, a big pack has 10 pens for $6. What is the cheapest price for at least 23 pens?", "Gói nhỏ 4 bút giá 3 đô la, gói to 10 bút giá 6 đô la. Mua ít nhất 23 bút, rẻ nhất hết bao nhiêu?", "3 gói to: 30 bút, 18 đô la.", "2 gói to và 1 gói nhỏ: 24 bút, 15 đô la.", "1 gói to và 4 gói nhỏ: 26 bút, 18 đô la. Vậy rẻ nhất là 15 đô la.", ds="15 đô la")],
     "chỉ thử một cách rồi chọn luôn.", "Con từng sai câu mua hộp khăn giấy và câu chia nhóm 4 nam 2 nữ. Kẻ bảng hai cột: số hộp to, số hộp nhỏ.")
-S.append({"heading": "Phần 2. 24 dạng toán của đề FMO", "level": 1, "blocks": I})
+I += dang("25. Quan sát hình: loại trừ, chồng hình, đổi chỗ", "replace the question mark (thay dấu hỏi), pattern (quy luật), look at the first two rows (nhìn hai hàng đầu).",
+    ["Loại trừ: mỗi hàng có đủ các hình, không hình nào lặp lại. Tìm hình bên ngoài còn thiếu trước, rồi tìm hình bên trong còn thiếu.", "Chồng hình: đặt hai hình lên nhau rồi so từng ô. Thường gặp nhất là ô trùng nhau thì mất, ô chỉ có ở một hình thì giữ.", "Đổi chỗ: so hình trước và hình sau mũi tên. Hình ngoài đứng yên hay hình trong đổi chỗ?", "Quy luật phải đúng với CẢ HAI hàng đầu rồi mới dùng cho hàng có dấu hỏi."],
+    [vd("In every row there are a circle, a square and a triangle. The last row has a square and a circle. What is missing?", "Mỗi hàng có một hình tròn, một hình vuông, một hình tam giác. Hàng cuối đã có hình vuông và hình tròn. Còn thiếu hình gì?", "Ba hình cần có là tròn, vuông, tam giác. Đã có vuông và tròn, nên còn thiếu tam giác.", ds="hình tam giác"),
+     vd("Two grids are put on top of each other. The cells that are coloured in both grids become white. The first grid has cells 1, 2, 5. The second grid has cells 2, 6. Which cells are coloured?", "Chồng hai lưới. Ô được tô ở cả hai lưới thì thành trắng. Lưới một tô ô 1, 2, 5. Lưới hai tô ô 2, 6. Còn những ô nào được tô?", "Ô 2 trùng nhau nên mất. Giữ lại ô 1, 5 và 6.", ds="ô 1, 5, 6")],
+    "mới thử quy luật với một hàng đã chọn đáp án; gộp hết các ô mà không xóa ô trùng.")
+I += dang("26. Suy luận từ gợi ý: kẻ bảng rồi loại dần", "exactly one of them is wrong (chỉ đúng một bạn sai), is correct about (nói đúng về), in the right place (đúng vị trí), between (ở giữa).",
+    ["Kẻ bảng: hàng là tên, cột là vị trí, ngày hoặc đồ vật.", "Điền gợi ý chắc chắn nhất trước (ví dụ \"the bear is the last toy\").", "Tìm hai câu cãi nhau (hai bạn cùng nói mình đứng đầu): chắc chắn có một câu sai trong hai câu đó.", "Còn hai, ba trường hợp thì thử từng trường hợp. Gặp chỗ vô lý thì gạch bỏ.", "Có đáp số rồi thì đọc lại từng gợi ý để thử."],
+    [vd("Tom writes a 2-digit number. Guess 52: one digit is correct but in the wrong place. Guess 82: one digit is correct and in the right place. What is the number?", "Tom viết một số có hai chữ số. Đoán 52: đúng một chữ số nhưng sai vị trí. Đoán 82: đúng một chữ số và đúng vị trí. Tìm số đó.", "Chữ số 2 đứng cùng một chỗ ở hai lần đoán mà câu trả lời khác nhau, nên 2 không phải chữ số đúng.", "Lần 1: 5 đúng nhưng sai chỗ, nên 5 ở hàng đơn vị. Lần 2: 8 đúng chỗ, nên 8 ở hàng chục.", ds="85"),
+     vd("Ann, Bill and Cam run a race. Ann says: \"I am first.\" Bill says: \"I am first.\" Cam says: \"Bill is right behind me.\" Exactly one of them is wrong. Who is last?", "Ba bạn chạy thi. Ann: mình về nhất. Bill: mình về nhất. Cam: Bill về ngay sau mình. Đúng một bạn nói sai. Ai về cuối?", "Ann và Bill không thể cùng về nhất, nên một trong hai bạn nói sai. Vậy Cam nói đúng.", "Bill về ngay sau Cam nên Bill không về nhất. Ann về nhất, Cam thứ hai, Bill thứ ba.", ds="Bill")],
+    "nghĩ trong đầu mà không kẻ bảng; tìm được một cách rồi không thử lại với mọi gợi ý.")
+I += dang("27. Đồng hồ nhanh chậm, lịch trình, xe buýt", "ahead of / behind the real time (nhanh hơn / chậm hơn giờ thật), timetable (bảng giờ), every 25 minutes (cứ 25 phút một lần), on the next day (ngày hôm sau), late / early (muộn / sớm).",
+    ["Vẽ một đường thẳng, ghi các mốc giờ từ trái sang phải.", "Cứ mấy phút một lần: xe thứ 7 cách xe thứ 1 là 6 khoảng, không phải 7.", "Đồng hồ nhanh: số giờ trên đồng hồ LỚN hơn giờ thật. Đồng hồ chậm: số giờ trên đồng hồ NHỎ hơn giờ thật.", "Qua nửa đêm: tính từ giờ đi đến 24 giờ, rồi cộng thêm phần sau nửa đêm.", "Đổi giờ ra phút: nhân 60."],
+    [vd("The first bus comes at 7:15. A bus comes every 20 minutes. What time does the 5th bus come?", "Xe đầu tiên đến lúc 7:15, cứ 20 phút có một xe. Xe thứ 5 đến lúc mấy giờ?", "Từ xe thứ 1 đến xe thứ 5 có 4 khoảng: 4 × 20 = 80 phút, là 1 giờ 20 phút.", "7 giờ 15 phút thêm 1 giờ 20 phút là 8 giờ 35 phút.", ds="8:35"),
+     vd("A train leaves at 22:30 and arrives at 6:10 on the next day. How long is the trip?", "Tàu đi lúc 22:30, đến lúc 6:10 hôm sau. Chuyến đi dài bao lâu?", "Từ 22:30 đến 24 giờ là 1 giờ 30 phút. Từ nửa đêm đến 6:10 là 6 giờ 10 phút.", "Tất cả: 7 giờ 40 phút, bằng 7 × 60 + 40 = 460 phút.", ds="7 giờ 40 phút"),
+     vd("A watch is correct at 8:00. Every hour it falls 3 minutes behind. What time does it show when the real time is 14:00?", "Đồng hồ đúng lúc 8:00, mỗi giờ chậm 3 phút. Khi giờ thật là 14:00, đồng hồ chỉ mấy giờ?", "Từ 8:00 đến 14:00 là 6 giờ. Đồng hồ chậm 6 × 3 = 18 phút.", "14 giờ bớt 18 phút là 13 giờ 42 phút.", ds="13:42")],
+    "lấy số xe nhân với số phút (thừa một khoảng); trừ giờ như trừ số thường, quên rằng 1 giờ là 60 phút.", "Con hay sai câu ngày và giờ. Câu nào có giờ cũng vẽ đường thẳng rồi mới tính.")
 
-S.append({"heading": "Phần 3. Chiến thuật 90 phút và từ khóa tiếng Anh", "level": 1, "blocks": [
+# ------------------------------------------------------------------ 8 bài của Fermat
+bai = lambda no, ten, de, rows: [H(f"Bài {no}. {ten}"), P(de), TB(["Dạng", "Cách làm nhanh", "Ví dụ (số mới)"], rows, [3.6, 7, 6.4])]
+FM = [P("Đây là 8 bài trong khóa ôn riêng cho Vòng Quốc tế mà An Chi học với Fermat, đơn vị tổ chức kỳ thi. Các dạng ở đây được ưu tiên ôn trước. Mỗi bài có cách làm ngắn và ví dụ mới; muốn đọc kỹ hơn thì mở 27 dạng ở Phần 3.")]
+FM += bai(1, "Số học", "Luyện ở: đề Fermat số 1, câu 1 đến 10.", [
+    ["Máy tính ngược", "Đi từ số cuối về số đầu. Cộng đổi thành trừ, nhân đổi thành chia. Gặp \"multiplied by itself\" (nhân với chính nó) thì hỏi: số nào nhân với chính nó ra số này?", "? × 2, + 6, : 5 được 4. Đi ngược: 4 × 5 = 20; 20 − 6 = 14; 14 : 2 = 7"],
+    ["Tháp số", "Số trên bằng tổng hai số ngay dưới. Muốn tìm số dưới thì lấy số trên trừ số bên cạnh", "Số trên 15, một số dưới 6, số kia là 9"],
+    ["3 ô liền nhau cùng tổng", "Cứ sau 3 ô thì số lặp lại. Số thứ ba bằng tổng trừ hai số đã biết", "Tổng 30, có 8 và 12, số còn lại là 10"],
+    ["Giấy che số", "Tờ dưới cùng là tờ đặt đầu tiên. Lấy tổng trừ số nhìn thấy đủ, rồi đặt tính dọc", "24?? + ??17 = 6000: hai số cuối là 83, vì 83 + 17 = 100"],
+    ["Đếm số trong dãy", "Số các số = (số cuối − số đầu) : khoảng cách + 1. Nhà số lẻ và nhà số chẵn tính riêng", "Nhà số lẻ từ 3 đến 41: (41 − 3) : 2 + 1 = 20 nhà"],
+    ["Trang có số tận cùng là 3", "Dãy 3, 13, 23... cách đều 10", "Sách 200 trang: 3 đến 193, có 20 trang"],
+    ["Phép toán mới", "Đoán xem số trước và số sau nghĩa là gì, thử với TẤT CẢ ví dụ trong đề", "2 ⊙ 3 = 2 + 4 + 6: bắt đầu từ 2, cách 2, có 3 số"],
+    ["Trung bình hai nhóm", "Tính tổng điểm từng nhóm, cộng lại, chia cho tổng số người", "10 bạn được 6 điểm, 30 bạn được 10 điểm: (60 + 300) : 40 = 9; không phải 8"],
+])
+FM += bai(2, "Quy luật, lặp lại, thứ ngày", "Luyện ở: đề Fermat số 1, câu 11 đến 20.", [
+    ["Số ở hình thứ mấy", "Số ở hình thứ nhất + (số thứ tự − 1) × số thêm mỗi lần", "3, 7, 11...: hình thứ 20 là 3 + 19 × 4 = 79"],
+    ["Que diêm xếp nhà, xếp lưới", "Que dùng chung chỉ đếm một lần. Lưới thì đếm riêng que ngang, que đứng, que chéo", "Lưới 4 × 4 có chéo: 20 + 20 + 16 = 56 que"],
+    ["Dải hình bắt đầu ở chỗ khác", "Viết lại một nhóm bắt đầu từ hình ĐỀ BÀI nói, rồi mới chia lấy số dư", "Nhóm bắt đầu từ trái tim, không phải từ hình đầu tiên nhìn thấy"],
+    ["Chồng sách chuyển xuống dưới", "7 quyển thì sau 7 lần trở lại như cũ. Chia lấy số dư rồi làm thử", "30 lần, 7 quyển: 30 : 7 dư 2, chỉ cần chuyển 2 lần"],
+    ["Hình vuông xoay", "Xoay 4 lần thì trở lại như cũ. Chia cho 4 lấy số dư", "Xoay 22 lần giống xoay 2 lần"],
+    ["Buổi học có ngày nghỉ", "Nghỉ 3 ngày ở giữa thì hai buổi cách nhau 4 ngày. 20 buổi có 19 khoảng", "19 × 4 = 76 ngày; 76 : 7 dư 6"],
+    ["Ngày cuối tháng", "Lấy ngày cuối trừ ngày hôm nay, chia 7 lấy số dư, đếm tiến", "Thứ Hai ngày 5, tháng có 31 ngày: 26 : 7 dư 5, là thứ Bảy"],
+])
+FM += bai(3, "Giả thiết tạm, gấp và cắt giấy", "Luyện ở: đề Fermat số 2, câu 1 đến 10.", [
+    ["Giả thiết tạm, 5 bước", "Hỏi loại này thì giả sử tất cả là loại KIA. Tính tổng giả sử. Tìm chênh lệch với tổng thật. Tìm chênh lệch của một cái. Chia", "20 con gà và thỏ, 56 chân, hỏi thỏ: giả sử toàn gà 40 chân, thiếu 16, mỗi con thiếu 2, có 8 con thỏ"],
+    ["Đục lỗ rồi mở ra", "Mở từng bước, vẽ lỗ đối xứng qua chỗ gấp như soi gương. Gấp 2 lần thì 1 lỗ thành 4 lỗ", "Miếng gấp có 3 lỗ, mở ra có 12 lỗ"],
+    ["Đếm mảnh", "Mảnh ở góc tâm: 1. Mảnh ở góc nằm trên một chỗ gấp: 2. Mảnh ở góc ngoài: 4. Rồi cộng phần còn lại", "Cắt góc tâm và góc ngoài: 1 + 4 + 1 = 6 mảnh"],
+    ["Hình tròn gấp 2 lần, cắt từ tâm", "Mỗi đường cắt mở ra thành 4 đường. Có bao nhiêu đường thì có bấy nhiêu mảnh", "Cắt 2 đường: 8 mảnh"],
+])
+FM += bai(4, "Thay thế và biểu đồ", "Luyện ở: đề Fermat số 2, câu 11 đến 20.", [
+    ["Hình thay số", "Tìm dòng chỉ có một loại hình để tính trước, rồi thay vào các dòng khác", "3 quả táo là 24 thì 1 quả là 8"],
+    ["Cân thăng bằng", "Bỏ vật giống nhau ở hai bên. Thay một vật bằng những vật nặng bằng nó", "Nho = dâu + chanh; chanh = 2 dâu, vậy nho = 3 dâu"],
+    ["Biểu đồ không ghi số", "Đếm số khoảng của mỗi cột. Tìm xem 1 khoảng là bao nhiêu", "Hơn nhau 3 khoảng là 45, vậy 1 khoảng là 15"],
+    ["Tổng gấp mấy lần cột bị thiếu", "Tổng gấp 4 lần cột thiếu thì các cột còn lại gấp 3 lần cột thiếu", "Các cột còn lại 90, cột thiếu 90 : 3 = 30"],
+    ["Chỉ được một phần quà", "\"Only a pen\": đủ điểm được bút nhưng CHƯA đủ điểm được sách", "Từ 10 điểm được bút, từ 20 điểm thêm sách: đếm các bạn 10 đến 19 điểm"],
+    ["Cột dừng ở giữa hai vạch", "Lấy số ở chính giữa hai vạch", "Giữa 20 và 30 là 25"],
+])
+FM += bai(5, "Quan sát và suy luận", "Luyện ở: đề Fermat số 3, câu 1 đến 10.", [
+    ["Loại trừ", "Mỗi hàng đủ các hình, không lặp lại. Tìm phần ngoài, rồi phần trong", "Xem dạng 25 ở Phần 3"],
+    ["Chồng hình", "Ô trùng nhau thì mất, ô riêng thì giữ. Thử với hai hàng đầu", "Xem dạng 25 ở Phần 3"],
+    ["Kim quay, hình xoay", "Theo dõi từng kim: mỗi lần quay mấy nấc, chiều nào", "Kim đỏ quay 3 nấc theo chiều kim đồng hồ, kim xanh quay 1 nấc ngược chiều"],
+    ["Ai đúng, ai sai", "Hai câu cãi nhau thì có một câu sai. Các câu còn lại xét theo số người đúng đề cho", "Xem dạng 26 ở Phần 3"],
+    ["Mỗi bạn chỉ đúng một điều", "Chọn câu của một bạn, giả sử đúng điều thứ nhất, các điều khác của bạn đó sai. Gặp vô lý thì đổi sang điều thứ hai", "Kẻ bảng 3 bạn, 3 loại đồ vật"],
+    ["Hôm nay thứ mấy", "Kẻ bảng 7 ngày, đánh dấu ngày làm cho từng câu nói đúng, rồi đếm dấu ở mỗi cột", "\"Yesterday was Sunday\" nghĩa là hôm nay thứ Hai"],
+    ["Va li xếp chồng", "Va li ở dưới là của người đến trước", "Loại những người có va li nằm dưới người đã đến"],
+])
+FM += bai(6, "Tổng và tỉ số, mặt khối lập phương", "Luyện ở: đề Fermat số 3, câu 11 đến 20.", [
+    ["Tổng và gấp mấy lần", "Gấp 4 lần thì tất cả có 5 phần. Tính 1 phần, rồi xem đề hỏi số bé hay số lớn", "Tổng 60, gấp 4 lần: 60 : 5 = 12 và 48"],
+    ["Có đến, có đi", "Tính tổng LÚC SAU trước, chia phần, rồi quay lại lúc đầu", "Đề hỏi \"at first\" thì nhớ cộng lại số đã đi"],
+    ["Tuổi nhiều năm trước", "Hai người cùng bớt đi số năm đó, nên tổng bớt HAI lần", "Tổng 50, 5 năm trước tổng là 40"],
+    ["Dây cắt hai lần", "Tính từng đoạn rồi so sánh, vì đoạn ngắn nhất có thể là đoạn mới cắt", "Đoạn 20 cm và các đoạn 15 cm: ngắn nhất 15 cm"],
+    ["Đếm mặt khối", "(Mặt trước + mặt bên + mặt trên) × 2 là tất cả các mặt, kể cả đáy. Trừ đáy thì bớt số mặt trên", "2 khối dính nhau: (2 + 1 + 2) × 2 = 10 mặt"],
+])
+FM += bai(7, "Chu vi, diện tích", "Luyện ở: đề Fermat số 4, câu 1 đến 10.", [
+    ["Hình ghép ô vuông", "Từ diện tích hoặc chu vi một ô tìm ra cạnh, rồi đếm số cạnh ở viền ngoài", "Ô có diện tích 25 cm² thì cạnh 5 cm"],
+    ["Hai hình vuông trong hình vuông lớn", "Cạnh hình lớn bằng tổng hai cạnh nhỏ. Đi một vòng quanh phần trắng, cộng từng đoạn", "Đừng quên đoạn bậc ngang"],
+    ["Khung ảnh", "Khung rộng 3 cm thì mỗi chiều dài thêm 3 + 3 = 6 cm", "Ảnh 10 × 8, khung 3 cm: 16 × 14 − 80 = 144 cm²"],
+    ["Giấy chồng lên nhau", "Phần chồng chỉ tính một lần", "Hai tờ rộng 10 cm chồng 2 cm: dài 18 cm"],
+    ["Ghép và xếp lại", "Coi cạnh ngắn nhất là 1 phần, viết mọi cạnh theo số phần. Chu vi giảm mấy phần ứng với mấy cm", "Giảm 4 phần là 20 cm, 1 phần là 5 cm"],
+    ["Hình có góc vuông, thiếu số", "Các đoạn ngang phía trên cộng lại bằng đáy. Có khe lõm thì cộng thêm 2 lần độ sâu", "Hình 20 × 10 có khe sâu 3: 60 + 6 = 66"],
+])
+FM += bai(8, "Liệt kê và thời gian", "Luyện ở: đề Fermat số 4, câu 11 đến 20.", [
+    ["Lập số theo điều kiện", "Hàng đầu khác 0. Viết theo thứ tự hàng trăm từ bé đến lớn để không sót", "Tổng chữ số là 3, có 3 chữ số: 102, 111, 120, 201, 210, 300: 6 số"],
+    ["Tích các chữ số", "Tìm các bộ chữ số trước, rồi đổi chỗ", "Tích 4: bộ 1, 1, 4 có 3 số; bộ 1, 2, 2 có 3 số"],
+    ["Ghép thẻ số", "Mỗi thẻ dùng một lần, nên chữ số phải khác nhau", "Thẻ 1, 2, 3: ghép được 6 số có 3 chữ số"],
+    ["Ít hơn, sớm hơn", "\"Less\" là chạy ít phút hơn. \"Earlier\" là xong sớm hơn", "Tính giờ xong trước, rồi lùi lại số phút đã chạy"],
+    ["Đồng hồ nhanh, chậm, chết", "Tính giờ thật trước, rồi so với giờ trên đồng hồ", "Xem dạng 27 ở Phần 3"],
+    ["Nến thắp lần lượt", "Cây thắp trước thì ngắn hơn. Xếp từ ngắn đến cao là ra thứ tự thắp", "Cây cao nhất được thắp cuối cùng"],
+    ["Đèn đỏ, xe buýt", "Đếm số lần thì cộng 1 cho lần đầu tiên. Đổi phút ra giây: nhân 60", "Từ 8:00 đến 8:10, cứ 60 giây một lần: 11 lần"],
+    ["Chạy quanh sân", "Tìm thời gian một vòng và giờ tới cờ lần đầu. Lần thứ 5 là thêm 4 vòng", "Lần đầu 9:10, một vòng 12 phút, lần thứ 3 là 9:34"],
+])
+S.append({"heading": "Phần 2. Tám bài ôn Vòng Quốc tế của Fermat", "level": 1, "blocks": FM})
+
+S.append({"heading": "Phần 3. 27 dạng toán của đề FMO", "level": 1, "blocks": I})
+
+S.append({"heading": "Phần 4. Chiến thuật 90 phút và từ khóa tiếng Anh", "level": 1, "blocks": [
     H("Chiến thuật 90 phút"),
     B(["Khởi động, 35 phút: ", "10 câu, mỗi câu khoảng 3 phút. Đây là 30 điểm dễ lấy nhất, phải làm thật chắc."],
       ["Tăng tốc, 20 phút: ", "5 câu, mỗi câu 4 phút. Vẽ hình và viết các bước ra nháp."],
@@ -191,7 +289,7 @@ S.append({"heading": "Phần 3. Chiến thuật 90 phút và từ khóa tiếng 
     B(["Nên chọn khi: ", "đã làm xong 20 câu, đã soát lại, còn ít nhất 10 phút, và con đang thấy bình tĩnh."],
       ["Không nên chọn khi: ", "còn câu Thử thách chưa làm. Một câu Thử thách đúng được 7 điểm mà không sợ bị trừ."],
       ["Đã chọn thì: ", "phải ghi đáp số và thử lại hai lần. Bỏ trống cũng bị trừ 10 điểm."],
-      ["Tập trước ở nhà: ", "bốn đề thi thử trên web có câu Ngôi sao chấm đúng như thi thật. Ghi lại xem con chọn mấy lần, đúng mấy lần, để biết khi đi thi có nên chọn không."]),
+      ["Tập trước ở nhà: ", "sáu đề thi thử trên web có câu Ngôi sao chấm đúng như thi thật. Ghi lại xem con chọn mấy lần, đúng mấy lần, để biết khi đi thi có nên chọn không."]),
     H("Từ khóa tiếng Anh cần thuộc"),
     TB(["Tiếng Anh", "Nghĩa", "Tiếng Anh", "Nghĩa"], [
         ["pattern", "quy luật", "figure", "hình"],
@@ -212,10 +310,14 @@ S.append({"heading": "Phần 3. Chiến thuật 90 phút và từ khóa tiếng 
         ["tells the truth", "nói thật", "tells lies", "nói dối"],
         ["opposite", "đối diện", "neighbour, next to", "bên cạnh"],
         ["clockwise", "theo chiều kim đồng hồ", "at first", "lúc đầu"],
+        ["ahead of / behind", "nhanh hơn / chậm hơn", "timetable", "bảng giờ"],
+        ["exactly one", "đúng một", "in the right place", "đúng vị trí"],
+        ["overlap", "chồng lên nhau", "frame", "khung"],
+        ["scales are balanced", "cân thăng bằng", "weigh the same as", "nặng bằng"],
         ["remaining, left", "còn lại", "None of the above", "không đáp án nào ở trên đúng"],
     ], [4, 4.5, 4, 4.5]),
 ]})
-S.append({"heading": "Phần 4. Điểm yếu của An Chi cần ôn trước", "level": 1, "blocks": [
+S.append({"heading": "Phần 5. Điểm yếu của An Chi cần ôn trước", "level": 1, "blocks": [
     P("Lấy từ sổ lỗi sai khóa FMO khối 4 trên CodeMath (tháng 8 và 9/2026) và các đề BBB trên web này (tháng 12/2026). Làm từ trên xuống, dòng nào xong thì đánh dấu."),
     TB(["Dạng", "Con đã sai thế nào", "Luyện ở đâu"], [
         ["20. Gấp giấy rồi cắt", "Sai bốn câu ở đề FMO", "Đề luyện số 1, câu 6 đến 10"],
@@ -231,20 +333,20 @@ S.append({"heading": "Phần 4. Điểm yếu của An Chi cần ôn trước", 
     ], [5, 7, 5]),
     P("Về thời gian: bốn đề BBB trên web con đều làm từ 87 đến 97 phút. Đề FMO có đúng 90 phút, nên khi thi thử phải tập dừng ở 90 phút và tập chọn tạm đáp án khi quá 4 phút."),
 ]})
-S.append({"heading": "Phần 5. Việc cần nhớ trước ngày thi", "level": 1, "blocks": [
+S.append({"heading": "Phần 6. Việc cần nhớ trước ngày thi", "level": 1, "blocks": [
     B(["Đồ dùng: ", "2 bút chì, 2 bút bi xanh hoặc đen, thước thẳng, tẩy, từ điển Anh - Việt bằng giấy (không viết gì thêm vào)."],
-      ["Từ điển: ", "tập tra trước ở nhà. Thuộc bảng từ khóa ở Phần 3 thì gần như không phải tra."],
+      ["Từ điển: ", "tập tra trước ở nhà. Thuộc bảng từ khóa ở Phần 4 thì gần như không phải tra."],
       ["Trang phục: ", "mặc áo phông kỳ thi và đeo thẻ dự thi mới được vào phòng. Áo và thẻ nhận lúc báo danh ngày 13/01 (16 giờ đến 17 giờ 30)."],
       ["Buổi thi thử 13/01: ", "dùng để làm quen phòng thi, cách ghi đáp án và cách giơ tay xin câu Ngôi sao."],
       ["Tối 13/01: ", "ngủ sớm. Sáng 14/01 ăn sáng đủ, có mặt trước 9 giờ."],
       ["Lễ trao giải 15/01: ", "Ban Tổ chức đề nghị thí sinh mặc trang phục truyền thống; có thể mang quà nhỏ để đổi với bạn quốc tế."]),
 ]})
-S.append({"heading": "Phần 6. Nguồn tài liệu", "level": 1, "blocks": [
-    P("Thông báo tổ chức Vòng quốc tế FMO 2026-2027, khung chương trình, kế hoạch ôn tập và đề mẫu Vòng quốc tế khối 4 (2023-2024) trong thư mục của Ban Tổ chức FMO; lộ trình 61 dạng bài, đề FMO 2021 và sổ lỗi sai của An Chi trong khóa \"Luyện thi Toán FMO khối 4\" trên codemath.vn; kết quả các đề BBB trên web này. Câu hỏi và ví dụ ở đây viết mới với số liệu khác, không chép đề gốc."),
+S.append({"heading": "Phần 7. Nguồn tài liệu", "level": 1, "blocks": [
+    P("Thông báo tổ chức Vòng quốc tế FMO 2026-2027, khung chương trình, kế hoạch ôn tập và đề mẫu Vòng quốc tế khối 4 (2023-2024) trong thư mục của Ban Tổ chức FMO; lộ trình 61 dạng bài, đề FMO 2021 và sổ lỗi sai của An Chi trong khóa \"Luyện thi Toán FMO khối 4\" trên codemath.vn; kết quả các đề BBB trên web này. Phần 2 tổng hợp từ 16 tài liệu (bài chữa và bài tập về nhà) của 8 buổi học ôn Vòng Quốc tế với Fermat mà An Chi đang theo. Câu hỏi và ví dụ ở đây viết mới với số liệu khác, không chép đề gốc."),
 ]})
 
 doc = {"title": "ÔN THI FMO KHỐI 4 - VÒNG QUỐC TẾ", "subtitle": "An Chi - Thi chính thức thứ Năm 14/01/2027 - 20 câu chọn đáp án và câu Ngôi sao hi vọng, 90 phút, 100 điểm",
-       "note": "Bản 20/12/2026. Đi kèm: 4 đề thi thử, 2 đề luyện theo dạng con hay sai (mỗi câu có cách giải) và phiếu cô đọng 2 mặt.", "sections": S}
+       "note": "Bản 26/12/2026. Đi kèm: 4 đề theo 8 bài học của Fermat, 6 đề thi thử, 2 đề luyện theo dạng con hay sai (mỗi câu có cách giải) và hai tờ phiếu cô đọng.", "sections": S}
 out = BT / "noi_dung_fmo4.json"
 out.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
 sk = json.loads((ROOT / "hoctap" / "skills" / "fmo4.json").read_text(encoding="utf-8"))

@@ -1,0 +1,506 @@
+{
+ "pageTitle": "FMO 4 fmo4_fermat_3 - An Chi",
+ "heading": "FMO 4 · Fermat số 3: quan sát, suy luận, tổng tỉ, mặt khối · An Chi",
+ "subtitle": "20 câu theo bài học của Fermat · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+ "key": "anchi_fmo4_fermat_3_v1",
+ "minutes": 90,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: luật thi và chiến thuật 90 phút của đề FMO",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đề theo khóa ôn Vòng Quốc tế của Fermat:</b> Bài 5 (Quan sát và suy luận) và Bài 6 (Tổng tỉ, mặt khối lập phương). Số liệu và hình đều mới. Có nghĩa tiếng Việt dưới mỗi câu. Có thể làm từng phần 5 câu, nhưng mỗi câu chỉ nên nghĩ 4 phút.</div>",
+   "<div class='rule'><b>Đề Vòng Quốc tế FMO:</b> 90 phút, đề hoàn toàn bằng tiếng Anh. Khởi động 10 câu (mỗi câu 3 điểm), Tăng tốc 5 câu (5 điểm), Thử thách 5 câu (7 điểm): chọn A, B, C, D hoặc E. <mark>Sai hay bỏ trống 20 câu này đều không bị trừ điểm, nên câu nào cũng phải chọn một đáp án.</mark></div>",
+   "<div class='rule'><b>Câu 21, Ngôi sao hi vọng:</b> con được chọn làm hoặc không. Đã chọn thì đúng được cộng 10 điểm, sai hoặc bỏ trống bị <b>trừ 10 điểm</b>. Không chọn thì không sao cả. Khi thi thật con chỉ nhận đề câu 21 sau khi giơ tay chọn, nên không được xem đề trước.</div>",
+   "<div class='rule'><b>Chia thời gian:</b> Khởi động 35 phút, Tăng tốc 20 phút, Thử thách 25 phút, 10 phút cuối soát lại đủ 20 câu. Câu nào quá 4 phút chưa ra thì chọn tạm, đánh dấu, làm câu sau. Chỉ chọn Ngôi sao khi đã làm xong 20 câu và còn ít nhất 10 phút.</div>",
+   "<table><tr><th>Từ trong đề</th><th>Nghĩa</th></tr><tr><td>at least / at most</td><td>ít nhất / nhiều nhất</td></tr><tr><td>to ensure, to make sure</td><td>để chắc chắn: nghĩ trường hợp xui nhất rồi cộng 1</td></tr><tr><td>divisible by</td><td>chia hết cho</td></tr><tr><td>perimeter / area</td><td>chu vi / diện tích</td></tr><tr><td>identical</td><td>giống hệt nhau</td></tr><tr><td>consecutive</td><td>liên tiếp, liền nhau</td></tr><tr><td>except for the bottom</td><td>trừ mặt đáy</td></tr><tr><td>None of the above</td><td>không có đáp án nào ở trên đúng</td></tr></table>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Lesson 5: Observation",
+   "vi": "Bài 5: quan sát hình (câu 1 đến 5)",
+   "time": 22,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. Which figure should replace the question mark?\n(Hình nào thay cho dấu hỏi?) {}",
+     [
+      "C"
+     ],
+     [
+      "Nghĩa: Hình nào thay cho dấu hỏi?",
+      "Đây là quy luật loại trừ: mỗi hàng có đủ ba hình bên ngoài và đủ ba hình bên trong, không hình nào lặp lại.",
+      "Hàng cuối đã có hình ngoài là hình thoi và hình tròn, nên còn thiếu hình vuông.",
+      "Hàng cuối đã có hình trong là dấu cộng và hình tròn, nên còn thiếu hình tam giác.",
+      "Chọn hình C: bên ngoài là hình vuông, bên trong là hình tam giác."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "<svg viewBox=\"0 0 390 268\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"89\" y=\"7\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"120\" cy=\"38\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"120,30 128,44.4 112,44.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"151\" y=\"7\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"163.1\" y=\"19.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"174\" y1=\"38\" x2=\"190\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"182\" y1=\"30\" x2=\"182\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"213\" y=\"7\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"244,13.85 268.15,38 244,62.15 219.85,38\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"244\" cy=\"38\" r=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"89\" y=\"69\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"101.1\" y=\"81.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"100\" r=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"151\" y=\"69\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"182,75.85 206.15,100 182,124.15 157.85,100\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"182,92 190,106.4 174,106.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"213\" y=\"69\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"244\" cy=\"100\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"236\" y1=\"100\" x2=\"252\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"92\" x2=\"244\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"89\" y=\"131\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"120,137.85 144.15,162 120,186.15 95.85,162\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"112\" y1=\"162\" x2=\"128\" y2=\"162\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"154\" x2=\"120\" y2=\"170\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"151\" y=\"131\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"182\" cy=\"162\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"182\" cy=\"162\" r=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"213\" y=\"131\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"244\" y=\"172\" fill=\"currentColor\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"14\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><circle cx=\"48\" cy=\"232\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"48,224 56,238.4 40,238.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"90\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text><rect x=\"105.1\" y=\"213.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"124\" cy=\"232\" r=\"8\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"166\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">C</text><rect x=\"181.1\" y=\"213.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"200,224 208,238.4 192,238.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"242\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">D</text><rect x=\"257.1\" y=\"213.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"268\" y1=\"232\" x2=\"284\" y2=\"232\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"276\" y1=\"224\" x2=\"276\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"318\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">E</text><polygon points=\"352,207.85 376.15,232 352,256.15 327.85,232\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"352,224 360,238.4 344,238.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q2. Look at the first two rows to find the rule. Which figure should replace the question mark?\n(Nhìn hai hàng đầu để tìm quy luật. Hình nào thay cho dấu hỏi?) {}",
+     [
+      "C"
+     ],
+     [
+      "Nghĩa: Nhìn hai hàng đầu để tìm quy luật. Hình nào thay cho dấu hỏi?",
+      "Chồng hai hình lên nhau rồi so từng ô.",
+      "Ô được tô ở CẢ HAI hình thì biến mất (thành trắng). Ô chỉ được tô ở MỘT hình thì giữ lại.",
+      "Hàng cuối: có 2 ô bị trùng nên mất, còn lại 4 ô.",
+      "Đáp án là hình C.",
+      "Dễ sai: gộp tất cả các ô lại mà không xóa ô trùng. Phải kiểm tra quy luật với cả hai hàng đầu."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "<svg viewBox=\"0 0 410 286\" style=\"max-width:420px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"50\" y=\"8\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"8\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"8\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"28\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"28\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"28\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"48\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"48\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"48\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"135\" y=\"46\" fill=\"currentColor\" font-size=\"24\" text-anchor=\"middle\">+</text><rect x=\"160\" y=\"8\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"8\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"8\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"28\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"28\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"28\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"48\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"48\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"48\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"236\" y1=\"38\" x2=\"262\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"262,32 270,38 262,44\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"286\" y=\"8\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"306\" y=\"8\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"326\" y=\"8\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"286\" y=\"28\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"306\" y=\"28\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"326\" y=\"28\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"286\" y=\"48\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"306\" y=\"48\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"326\" y=\"48\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"78\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"78\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"78\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"98\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"98\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"98\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"118\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"118\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"118\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"135\" y=\"116\" fill=\"currentColor\" font-size=\"24\" text-anchor=\"middle\">+</text><rect x=\"160\" y=\"78\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"78\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"78\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"98\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"98\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"98\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"118\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"118\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"118\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"236\" y1=\"108\" x2=\"262\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"262,102 270,108 262,114\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"286\" y=\"78\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"306\" y=\"78\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"326\" y=\"78\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"286\" y=\"98\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"306\" y=\"98\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"326\" y=\"98\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"286\" y=\"118\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"306\" y=\"118\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"326\" y=\"118\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"148\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"148\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"148\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"168\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"168\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"168\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"50\" y=\"188\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"70\" y=\"188\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"90\" y=\"188\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"135\" y=\"186\" fill=\"currentColor\" font-size=\"24\" text-anchor=\"middle\">+</text><rect x=\"160\" y=\"148\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"148\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"148\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"168\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"168\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"168\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"160\" y=\"188\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"180\" y=\"188\" width=\"20\" height=\"20\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"188\" width=\"20\" height=\"20\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><line x1=\"236\" y1=\"178\" x2=\"262\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"262,172 270,178 262,184\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"316\" y=\"190\" fill=\"currentColor\" font-size=\"34\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"12\" y=\"250\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><rect x=\"24\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"40\" y=\"228\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"56\" y=\"228\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"40\" y=\"244\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"56\" y=\"244\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"24\" y=\"260\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"40\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"56\" y=\"260\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"92\" y=\"250\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text><rect x=\"104\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"228\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"104\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"244\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"104\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"120\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"136\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"172\" y=\"250\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">C</text><rect x=\"184\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"216\" y=\"228\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"184\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"216\" y=\"244\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"184\" y=\"260\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"200\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"216\" y=\"260\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"252\" y=\"250\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">D</text><rect x=\"264\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"280\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"296\" y=\"228\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"264\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"280\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"296\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"264\" y=\"260\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"280\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"296\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"332\" y=\"250\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">E</text><rect x=\"344\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"360\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"376\" y=\"228\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"344\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"360\" y=\"244\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"376\" y=\"244\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"344\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"360\" y=\"260\" width=\"16\" height=\"16\" fill=\"none\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"376\" y=\"260\" width=\"16\" height=\"16\" fill=\"#3b82f6\" fill-opacity=\"0.85\" stroke=\"currentColor\" stroke-width=\"1.3\"/></svg>"
+    ],
+    [
+     "Q3. Which figure comes next in the pattern below?\n(Hình nào tiếp theo trong quy luật dưới đây?) {}",
+     [
+      "E"
+     ],
+     [
+      "Nghĩa: Hình nào tiếp theo trong quy luật dưới đây?",
+      "Nhìn từng kim một. Vòng tròn có 8 nấc.",
+      "Kim dài màu đỏ mỗi lần quay 3 nấc theo chiều kim đồng hồ.",
+      "Kim ngắn màu xanh mỗi lần quay 1 nấc ngược chiều kim đồng hồ.",
+      "Quay thêm một lần từ hình thứ ba thì được hình E.",
+      "Dễ sai: chỉ kiểm tra một kim. Gạch bỏ đáp án sai kim đỏ trước, rồi xem kim xanh."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "<svg viewBox=\"0 0 430 162\" style=\"max-width:440px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"50\" cy=\"42\" r=\"32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"50\" cy=\"14\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"69.799\" cy=\"22.201\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"78\" cy=\"42\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"69.799\" cy=\"61.799\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"50\" cy=\"70\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"30.201\" cy=\"61.799\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"22\" cy=\"42\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"30.201\" cy=\"22.201\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"50\" y1=\"42\" x2=\"50\" y2=\"17\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"50\" y1=\"42\" x2=\"66\" y2=\"42\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"50\" cy=\"42\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"146\" cy=\"42\" r=\"32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"146\" cy=\"14\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"165.799\" cy=\"22.201\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"174\" cy=\"42\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"165.799\" cy=\"61.799\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"146\" cy=\"70\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"126.201\" cy=\"61.799\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"118\" cy=\"42\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"126.201\" cy=\"22.201\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"146\" y1=\"42\" x2=\"163.678\" y2=\"59.6777\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"146\" y1=\"42\" x2=\"157.314\" y2=\"30.6863\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"146\" cy=\"42\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"242\" cy=\"42\" r=\"32\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"242\" cy=\"14\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"261.799\" cy=\"22.201\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"270\" cy=\"42\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"261.799\" cy=\"61.799\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"242\" cy=\"70\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"222.201\" cy=\"61.799\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"214\" cy=\"42\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"222.201\" cy=\"22.201\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"242\" y1=\"42\" x2=\"217\" y2=\"42\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"242\" y1=\"42\" x2=\"242\" y2=\"26\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"242\" cy=\"42\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"338\" y=\"54\" fill=\"currentColor\" font-size=\"34\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"10\" y=\"130\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><circle cx=\"48\" cy=\"126\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"48\" cy=\"104\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"63.5563\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"70\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"63.5563\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"48\" cy=\"148\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"32.4437\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"26\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"32.4437\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"48\" y1=\"126\" x2=\"61.435\" y2=\"112.565\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"48\" y1=\"126\" x2=\"35\" y2=\"126\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"48\" cy=\"126\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"94\" y=\"130\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text><circle cx=\"132\" cy=\"126\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"132\" cy=\"104\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"147.556\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"154\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"147.556\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"132\" cy=\"148\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"116.444\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"110\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"116.444\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"132\" y1=\"126\" x2=\"145.435\" y2=\"112.565\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"132\" y1=\"126\" x2=\"132\" y2=\"113\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"132\" cy=\"126\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"178\" y=\"130\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">C</text><circle cx=\"216\" cy=\"126\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"216\" cy=\"104\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"231.556\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"238\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"231.556\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"216\" cy=\"148\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"200.444\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"194\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"200.444\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"216\" y1=\"126\" x2=\"216\" y2=\"145\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"216\" y1=\"126\" x2=\"206.808\" y2=\"116.808\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"216\" cy=\"126\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"262\" y=\"130\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">D</text><circle cx=\"300\" cy=\"126\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"300\" cy=\"104\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"315.556\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"322\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"315.556\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"300\" cy=\"148\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"284.444\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"278\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"284.444\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"300\" y1=\"126\" x2=\"281\" y2=\"126\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"300\" y1=\"126\" x2=\"290.808\" y2=\"116.808\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"300\" cy=\"126\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"346\" y=\"130\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">E</text><circle cx=\"384\" cy=\"126\" r=\"26\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"384\" cy=\"104\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"399.556\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"406\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"399.556\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"384\" cy=\"148\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"368.444\" cy=\"141.556\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"362\" cy=\"126\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"368.444\" cy=\"110.444\" r=\"1.6\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"0\"/><line x1=\"384\" y1=\"126\" x2=\"397.435\" y2=\"112.565\" stroke=\"#e11d48\" stroke-width=\"4\" stroke-linecap=\"round\"/><line x1=\"384\" y1=\"126\" x2=\"374.808\" y2=\"116.808\" stroke=\"#3b82f6\" stroke-width=\"6\" stroke-linecap=\"round\"/><circle cx=\"384\" cy=\"126\" r=\"3\" fill=\"currentColor\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    ],
+    [
+     "Q4. Look at the first two rows to find the rule. Which pair of figures should replace the question mark?\n(Nhìn hai hàng đầu để tìm quy luật. Cặp hình nào thay cho dấu hỏi?) {}",
+     [
+      "C"
+     ],
+     [
+      "Nghĩa: Nhìn hai hàng đầu để tìm quy luật. Cặp hình nào thay cho dấu hỏi?",
+      "Hình bên ngoài giữ nguyên chỗ, hai hình nhỏ bên trong ĐỔI CHỖ cho nhau.",
+      "Hàng cuối: hình thoi đang chứa hình tam giác, hình vuông đang chứa hình tròn.",
+      "Đổi chỗ: hình thoi chứa hình tròn, hình vuông chứa hình tam giác. Đó là hình C."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "<svg viewBox=\"0 0 520 246\" style=\"max-width:480px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"60\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"52.8\" y=\"24.8\" width=\"14.4\" height=\"14.4\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"120,9 143,32 120,55 97,32\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"120\" cy=\"32\" r=\"8\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"32\" x2=\"196\" y2=\"32\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"196,26 204,32 196,38\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"245\" cy=\"32\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"245\" cy=\"32\" r=\"8\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"305,9 328,32 305,55 282,32\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"297.8\" y=\"24.8\" width=\"14.4\" height=\"14.4\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"42\" y=\"72\" width=\"36\" height=\"36\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"60,82 68,96.4 52,96.4\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"120\" cy=\"90\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"120,80.8 129.2,90 120,99.2 110.8,90\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"160\" y1=\"90\" x2=\"196\" y2=\"90\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"196,84 204,90 196,96\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"227\" y=\"72\" width=\"36\" height=\"36\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"245,80.8 254.2,90 245,99.2 235.8,90\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"305\" cy=\"90\" r=\"20\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"305,82 313,96.4 297,96.4\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60,125 83,148 60,171 37,148\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"60,140 68,154.4 52,154.4\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"102\" y=\"130\" width=\"36\" height=\"36\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"120\" cy=\"148\" r=\"8\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"160\" y1=\"148\" x2=\"196\" y2=\"148\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"196,142 204,148 196,154\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"275\" y=\"160\" fill=\"currentColor\" font-size=\"34\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"10\" y=\"224\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><polygon points=\"40,200.75 57.25,218 40,235.25 22.75,218\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"40\" cy=\"218\" r=\"6\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"64.5\" y=\"204.5\" width=\"27\" height=\"27\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"78\" cy=\"218\" r=\"6\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"114\" y=\"224\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text><polygon points=\"144,200.75 161.25,218 144,235.25 126.75,218\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"144,212 150,222.8 138,222.8\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"168.5\" y=\"204.5\" width=\"27\" height=\"27\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"182\" cy=\"218\" r=\"6\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"218\" y=\"224\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">C</text><polygon points=\"248,200.75 265.25,218 248,235.25 230.75,218\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><circle cx=\"248\" cy=\"218\" r=\"6\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"272.5\" y=\"204.5\" width=\"27\" height=\"27\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"286,212 292,222.8 280,222.8\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"322\" y=\"224\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">D</text><polygon points=\"352,200.75 369.25,218 352,235.25 334.75,218\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"352,212 358,222.8 346,222.8\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"376.5\" y=\"204.5\" width=\"27\" height=\"27\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"390,212 396,222.8 384,222.8\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"426\" y=\"224\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">E</text><rect x=\"442.5\" y=\"204.5\" width=\"27\" height=\"27\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"456\" cy=\"218\" r=\"6\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"494,200.75 511.25,218 494,235.25 476.75,218\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"494,212 500,222.8 488,222.8\" fill=\"#f59e0b\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q5. Tom writes a 2-digit number with two different digits. Mia guesses 79. Tom says: \"One digit is correct, but it is in the wrong place.\" Mia guesses 49. Tom says: \"One digit is correct, and it is in the right place.\" What is Tom's number?\n(Tom viết một số có hai chữ số khác nhau. Mia đoán 79: đúng một chữ số nhưng sai vị trí. Mia đoán 49: đúng một chữ số và đúng vị trí. Tìm số của Tom.) {}",
+     [
+      "E) 47"
+     ],
+     [
+      "Nghĩa: Tom viết một số có hai chữ số khác nhau. Mia đoán 79: đúng một chữ số nhưng sai vị trí. Mia đoán 49: đúng một chữ số và đúng vị trí. Tìm số của Tom.",
+      "Hai lần đoán đều có chữ số 9 ở hàng đơn vị. Nếu 9 đúng thì hai lần phải được trả lời giống nhau (cùng đúng vị trí hoặc cùng sai vị trí). Tom trả lời khác nhau, nên 9 không phải chữ số đúng.",
+      "Lần 1: chữ số 7 đúng nhưng sai vị trí, nên 7 ở hàng đơn vị.",
+      "Lần 2: chữ số 4 đúng và đúng vị trí, nên 4 ở hàng chục.",
+      "Số cần tìm là 47."
+     ],
+     [
+      "A) 49",
+      "B) 79",
+      "C) 94",
+      "D) 74",
+      "E) 47"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Lesson 5: Reasoning",
+   "vi": "Bài 5: suy luận (câu 6 đến 10)",
+   "time": 22,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q6. 6 friends are talking about the day of the week. Amy says: \"Today is Monday.\" Ben says: \"Yesterday was Monday.\" Carl says: \"Tomorrow is Wednesday.\" Dan says: \"Today is not at the weekend.\" Emma says: \"Today is Saturday or Sunday.\" Finn says: \"Tomorrow is not Monday.\" Exactly 3 of them are correct. Which day of the week is it today?\n(6 bạn nói về thứ trong tuần. Amy: hôm nay là thứ Hai. Ben: hôm qua là thứ Hai. Carl: ngày mai là thứ Tư. Dan: hôm nay không phải cuối tuần. Emma: hôm nay là thứ Bảy hoặc Chủ nhật. Finn: ngày mai không phải thứ Hai. Đúng 3 bạn nói đúng. Hôm nay là thứ mấy?) {}",
+     [
+      "A) Monday"
+     ],
+     [
+      "Nghĩa: 6 bạn nói về thứ trong tuần. Amy: hôm nay là thứ Hai. Ben: hôm qua là thứ Hai. Carl: ngày mai là thứ Tư. Dan: hôm nay không phải cuối tuần. Emma: hôm nay là thứ Bảy hoặc Chủ nhật. Finn: ngày mai không phải thứ Hai. Đúng 3 bạn nói đúng. Hôm nay là thứ mấy?",
+      "Kẻ bảng 7 ngày. Với mỗi bạn, đánh dấu vào những ngày làm cho câu nói đúng.",
+      "Amy: đúng nếu hôm nay là thứ Hai.",
+      "Ben: đúng nếu hôm nay là thứ Ba.",
+      "Carl: đúng nếu hôm nay là thứ Ba.",
+      "Dan: đúng nếu hôm nay là thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu.",
+      "Emma: đúng nếu hôm nay là thứ Bảy, Chủ nhật.",
+      "Finn: đúng nếu hôm nay là thứ Hai, thứ Ba, thứ Tư, thứ Năm, thứ Sáu, thứ Bảy.",
+      "Cột có đúng 3 dấu là thứ Hai. Hôm nay là Monday.",
+      "Dễ sai: \"Yesterday was Monday\" nghĩa là hôm nay thứ Ba, không phải thứ Hai."
+     ],
+     [
+      "A) Monday",
+      "B) Wednesday",
+      "C) Sunday",
+      "D) Saturday",
+      "E) Tuesday"
+     ],
+     ""
+    ],
+    [
+     "Q7. Amy, Ben and Carl talk about the things in a box. Amy says: \"There are 5 pens, 4 rulers and 7 erasers.\" Ben says: \"There are 3 pens, 4 rulers and 2 erasers.\" Carl says: \"There are 5 pens, 6 rulers and 2 erasers.\" Each of them is correct about exactly ONE thing and wrong about the other two. How many things are there in the box altogether?\n(Ba bạn nói về đồ vật trong hộp. Amy: có 5 cái bút, 4 cái thước và 7 cục tẩy. Ben: có 3 cái bút, 4 cái thước và 2 cục tẩy. Carl: có 5 cái bút, 6 cái thước và 2 cục tẩy. Mỗi bạn chỉ nói đúng về MỘT loại, sai về hai loại kia. Hỏi trong hộp có tất cả bao nhiêu đồ vật?) {}",
+     [
+      "E) 16"
+     ],
+     [
+      "Nghĩa: Ba bạn nói về đồ vật trong hộp. Amy: có 5 cái bút, 4 cái thước và 7 cục tẩy. Ben: có 3 cái bút, 4 cái thước và 2 cục tẩy. Carl: có 5 cái bút, 6 cái thước và 2 cục tẩy. Mỗi bạn chỉ nói đúng về MỘT loại, sai về hai loại kia. Hỏi trong hộp có tất cả bao nhiêu đồ vật?",
+      "Kẻ bảng ba bạn, ba loại đồ vật. Amy chỉ đúng một loại, nên thử từng loại.",
+      "Thử 1: có 5 cái bút. Khi đó Amy và Carl đều đã đúng một lần, nên các số còn lại của hai bạn phải sai. Ben chỉ còn có thể đúng ở số cái thước (4) hoặc số cục tẩy (2), nhưng 4 là số Amy nói, 2 là số Carl nói, nên bạn đó sẽ đúng hai lần. Loại.",
+      "Thử 2: có 4 cái thước. Khi đó Amy và Ben đều đã đúng một lần. Carl phải đúng ở 5 cái bút hoặc 2 cục tẩy, nhưng hai số này trùng với Amy hoặc Ben. Loại.",
+      "Thử 3: có 7 cục tẩy. Khi đó Ben sai về cục tẩy và cái thước, nên đúng về cái bút: 3. Carl đúng về cái thước: 6. Mọi điều kiện đều hợp.",
+      "Tổng: 3 + 6 + 7 = 16."
+     ],
+     [
+      "A) 15",
+      "B) 13",
+      "C) 17",
+      "D) 9",
+      "E) 16"
+     ],
+     ""
+    ],
+    [
+     "Q8. Anna, Ben, Cara, Dan and Eve each choose a different number from 24, 36, 45, 60, 72. Cara's number is the sum of Anna's number and Ben's number. Anna's number is smaller than Ben's number. Find Ben's number.\n(Mỗi bạn chọn một số khác nhau trong 24, 36, 45, 60, 72. Số của Cara bằng tổng số của Anna và Ben. Số của Anna nhỏ hơn số của Ben. Tìm số của Ben.) {}",
+     [
+      "E) 36"
+     ],
+     [
+      "Nghĩa: Mỗi bạn chọn một số khác nhau trong 24, 36, 45, 60, 72. Số của Cara bằng tổng số của Anna và Ben. Số của Anna nhỏ hơn số của Ben. Tìm số của Ben.",
+      "Tìm hai số có tổng cũng là một số trong danh sách. Thử lần lượt: 24 + 36 = 60, có trong danh sách. 24 + 45 = 69, 36 + 45 = 81 thì không có, các cặp khác còn lớn hơn 72.",
+      "Vậy Cara là 60, Anna và Ben là 24 và 36.",
+      "Số của Anna nhỏ hơn, nên Anna là 24 và Ben là 36."
+     ],
+     [
+      "A) 72",
+      "B) 24",
+      "C) 45",
+      "D) 60",
+      "E) 36"
+     ],
+     ""
+    ],
+    [
+     "Q9. 8 passengers put their suitcases on piles one by one when they arrive at a station, as shown below. The table shows the time when each person arrived, but some names are missing. Who was the 7th person to arrive?\n(8 hành khách đến ga, lần lượt xếp va li thành chồng. Bảng cho biết giờ đến của từng người nhưng thiếu vài tên. Ai đến thứ 7?) {}",
+     [
+      "A) Carl"
+     ],
+     [
+      "Nghĩa: 8 hành khách đến ga, lần lượt xếp va li thành chồng. Bảng cho biết giờ đến của từng người nhưng thiếu vài tên. Ai đến thứ 7?",
+      "Va li nằm dưới được đặt trước, nên người đó đến trước.",
+      "Những người chưa có trong bảng: Amy, Carl, Dan, Finn.",
+      "Va li của Amy nằm dưới va li của Ben, nên Amy đến trước Ben, không thể là người thứ 7.",
+      "Va li của Dan nằm dưới va li của Emma, nên Dan đến trước Emma, không thể là người thứ 7.",
+      "Va li của Finn nằm dưới va li của Gina, nên Finn đến trước Gina, không thể là người thứ 7.",
+      "Chỉ còn Carl. Người đến thứ 7 là Carl."
+     ],
+     [
+      "A) Carl",
+      "B) Ben",
+      "C) Amy",
+      "D) Emma",
+      "E) Dan"
+     ],
+     "<svg viewBox=\"0 0 372 196\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"24\" y=\"92\" width=\"90\" height=\"28\" fill=\"#facc15\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"69\" y=\"112\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Amy</text><rect x=\"24\" y=\"60\" width=\"90\" height=\"28\" fill=\"#f9a8d4\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"69\" y=\"80\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Ben</text><rect x=\"24\" y=\"28\" width=\"90\" height=\"28\" fill=\"#22c55e\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"69\" y=\"48\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Carl</text><rect x=\"134\" y=\"92\" width=\"90\" height=\"28\" fill=\"#facc15\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"179\" y=\"112\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Dan</text><rect x=\"134\" y=\"60\" width=\"90\" height=\"28\" fill=\"#f9a8d4\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"179\" y=\"80\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Emma</text><rect x=\"244\" y=\"92\" width=\"90\" height=\"28\" fill=\"#facc15\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"289\" y=\"112\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Finn</text><rect x=\"244\" y=\"60\" width=\"90\" height=\"28\" fill=\"#f9a8d4\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"289\" y=\"80\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Gina</text><rect x=\"244\" y=\"28\" width=\"90\" height=\"28\" fill=\"#22c55e\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"289\" y=\"48\" fill=\"#111827\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">Hugo</text><line x1=\"10\" y1=\"122\" x2=\"354\" y2=\"122\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"10\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"32.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:05</text><rect x=\"10\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"32.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"54\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"76.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:12</text><rect x=\"54\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"76.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Ben</text><rect x=\"98\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"120.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:20</text><rect x=\"98\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"120.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"142\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"164.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:26</text><rect x=\"142\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"164.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Emma</text><rect x=\"186\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"208.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:31</text><rect x=\"186\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"208.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"230\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"252.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:40</text><rect x=\"230\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"252.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Gina</text><rect x=\"274\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"296.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:48</text><rect x=\"274\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"296.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">?</text><rect x=\"318\" y=\"136\" width=\"44\" height=\"26\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"340.0\" y=\"154\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">7:55</text><rect x=\"318\" y=\"162\" width=\"44\" height=\"26\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"340.0\" y=\"180\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\" font-weight=\"bold\">Hugo</text></svg>"
+    ],
+    [
+     "Q10. Five friends stand in a line. Nam says: \"I am first.\" Lan says: \"I am first.\" Hoa says: \"I am second.\" Minh says: \"Lan is right in front of me.\" Vy says: \"I am last.\" Exactly one of them is wrong. Who is in the middle of the line?\n(Năm bạn xếp một hàng. Nam: mình đứng đầu. Lan: mình đứng đầu. Hoa: mình đứng thứ hai. Minh: Lan đứng ngay trước mình. Vy: mình đứng cuối. Chỉ có đúng một bạn nói sai. Ai đứng chính giữa hàng?) {}",
+     [
+      "D) Lan"
+     ],
+     [
+      "Nghĩa: Năm bạn xếp một hàng. Nam: mình đứng đầu. Lan: mình đứng đầu. Hoa: mình đứng thứ hai. Minh: Lan đứng ngay trước mình. Vy: mình đứng cuối. Chỉ có đúng một bạn nói sai. Ai đứng chính giữa hàng?",
+      "Nam và Lan đều nói mình đứng đầu, nên một trong hai bạn nói sai. Vì chỉ có một bạn nói sai, ba bạn Hoa, Minh, Vy nói đúng.",
+      "Hoa đứng thứ hai, Vy đứng cuối (thứ năm).",
+      "Nếu Lan đứng đầu thì Minh phải đứng thứ hai, nhưng chỗ đó của Hoa. Vậy Nam đứng đầu, Lan nói sai.",
+      "Còn chỗ thứ ba và thứ tư: Lan ngay trước Minh, nên Lan thứ ba, Minh thứ tư.",
+      "Đứng chính giữa là Lan."
+     ],
+     [
+      "A) Minh",
+      "B) Hoa",
+      "C) Vy",
+      "D) Lan",
+      "E) Nam"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Lesson 6: Sum and ratio",
+   "vi": "Bài 6: tổng và tỉ số (câu 11 đến 15)",
+   "time": 22,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q11. The sum of Anna's age and her mother's age is 48. Her mother's age is 5 times Anna's age. How old is her mother?\n(Tổng tuổi Anna và mẹ là 48. Tuổi mẹ gấp 5 lần tuổi Anna. Mẹ bao nhiêu tuổi?) {}",
+     [
+      "C) 40"
+     ],
+     [
+      "Nghĩa: Tổng tuổi Anna và mẹ là 48. Tuổi mẹ gấp 5 lần tuổi Anna. Mẹ bao nhiêu tuổi?",
+      "Tuổi Anna là 1 phần, tuổi mẹ là 5 phần, tất cả 6 phần.",
+      "1 phần: 48 : 6 = 8, là tuổi Anna.",
+      "Tuổi mẹ: 8 × 5 = 40.",
+      "Dễ sai: chọn 8, đó là tuổi Anna. Đề hỏi tuổi mẹ."
+     ],
+     [
+      "A) 9",
+      "B) 45",
+      "C) 40",
+      "D) 8",
+      "E) 35"
+     ],
+     ""
+    ],
+    [
+     "Q12. At first, there were 75 cars and motorbikes in a parking lot. After 12 cars arrived and 7 motorbikes left, the number of cars is 4 times the number of motorbikes. How many motorbikes were there at first?\n(Lúc đầu bãi xe có 75 ô tô và xe máy. Thêm 12 ô tô đến và 7 xe máy đi thì số ô tô gấp 4 lần số xe máy. Lúc đầu có bao nhiêu xe máy?) {}",
+     [
+      "B) 23"
+     ],
+     [
+      "Nghĩa: Lúc đầu bãi xe có 75 ô tô và xe máy. Thêm 12 ô tô đến và 7 xe máy đi thì số ô tô gấp 4 lần số xe máy. Lúc đầu có bao nhiêu xe máy?",
+      "Số xe lúc sau: 75 + 12 − 7 = 80.",
+      "Lúc sau xe máy là 1 phần, ô tô là 4 phần: 80 : 5 = 16 xe máy.",
+      "Lúc đầu có thêm 7 xe máy chưa đi: 16 + 7 = 23.",
+      "Dễ sai: chọn 16, đó là số xe máy LÚC SAU."
+     ],
+     [
+      "A) 16",
+      "B) 23",
+      "C) 52",
+      "D) 64",
+      "E) 25"
+     ],
+     ""
+    ],
+    [
+     "Q13. Kayla cuts a 96 cm rope into 2 pieces. The longer piece is 3 times as long as the shorter piece. Then she cuts the longer piece into 4 equal pieces. What is the length of the SHORTEST piece she has now?\n(Kayla cắt sợi dây 96 cm thành 2 đoạn, đoạn dài gấp 3 lần đoạn ngắn. Rồi cắt đoạn dài thành 4 phần bằng nhau. Đoạn NGẮN NHẤT bây giờ dài bao nhiêu?) {}",
+     [
+      "E) 18 cm"
+     ],
+     [
+      "Nghĩa: Kayla cắt sợi dây 96 cm thành 2 đoạn, đoạn dài gấp 3 lần đoạn ngắn. Rồi cắt đoạn dài thành 4 phần bằng nhau. Đoạn NGẮN NHẤT bây giờ dài bao nhiêu?",
+      "Đoạn ngắn 1 phần, đoạn dài 3 phần: 96 : 4 = 24 cm là đoạn ngắn.",
+      "Đoạn dài: 24 × 3 = 72 cm. Cắt làm 4 phần, mỗi phần 72 : 4 = 18 cm.",
+      "So sánh 24 cm và 18 cm: ngắn nhất là 18 cm.",
+      "Dễ sai: chọn luôn đoạn ngắn lúc đầu mà không so sánh với các phần mới cắt."
+     ],
+     [
+      "A) 24 cm",
+      "B) 17 cm",
+      "C) 72 cm",
+      "D) 20 cm",
+      "E) 18 cm"
+     ],
+     ""
+    ],
+    [
+     "Q14. A boy counts the heads and the legs of his sheep. The total number of heads and legs is 85. How many EYES do his sheep have altogether?\n(Cậu bé đếm đầu và chân của đàn cừu, tất cả 85. Đàn cừu có bao nhiêu con MẮT?) {}",
+     [
+      "D) 34"
+     ],
+     [
+      "Nghĩa: Cậu bé đếm đầu và chân của đàn cừu, tất cả 85. Đàn cừu có bao nhiêu con MẮT?",
+      "Mỗi con cừu có 1 đầu và 4 chân, là 5.",
+      "Số cừu: 85 : 5 = 17 con.",
+      "Mỗi con 2 mắt: 17 × 2 = 34 con mắt.",
+      "Dễ sai: chọn 17, đó là số con cừu."
+     ],
+     [
+      "A) 17",
+      "B) 68",
+      "C) 32",
+      "D) 34",
+      "E) 36"
+     ],
+     ""
+    ],
+    [
+     "Q15. The sum of the ages of Ashley and her teacher is 52 now. 6 years ago, the teacher's age was 4 times Ashley's age. How old is Ashley now?\n(Tổng tuổi Ashley và cô giáo bây giờ là 52. 6 năm trước, tuổi cô gấp 4 lần tuổi Ashley. Ashley bây giờ mấy tuổi?) {}",
+     [
+      "B) 14"
+     ],
+     [
+      "Nghĩa: Tổng tuổi Ashley và cô giáo bây giờ là 52. 6 năm trước, tuổi cô gấp 4 lần tuổi Ashley. Ashley bây giờ mấy tuổi?",
+      "6 năm trước, CẢ HAI người đều kém đi 6 tuổi, nên tổng tuổi là 52 − 6 − 6 = 40.",
+      "Lúc đó Ashley là 1 phần, cô là 4 phần: 40 : 5 = 8 tuổi.",
+      "Bây giờ Ashley: 8 + 6 = 14 tuổi.",
+      "Dễ sai: chỉ bớt 6 một lần, hoặc quên cộng lại 6 năm."
+     ],
+     [
+      "A) 10",
+      "B) 14",
+      "C) 8",
+      "D) 15",
+      "E) 13"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Lesson 6: Surfaces of cubes",
+   "vi": "Bài 6: tổng tỉ và mặt khối lập phương (câu 16 đến 20)",
+   "time": 22,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q16. To make one picture, Amy uses 7 red sticks and 4 green sticks. She uses 132 sticks in total. How many more red sticks than green sticks does she use?\n(Mỗi hình Amy dùng 7 que đỏ và 4 que xanh. Bạn dùng tất cả 132 que. Số que đỏ nhiều hơn số que xanh bao nhiêu?) {}",
+     [
+      "D) 36"
+     ],
+     [
+      "Nghĩa: Mỗi hình Amy dùng 7 que đỏ và 4 que xanh. Bạn dùng tất cả 132 que. Số que đỏ nhiều hơn số que xanh bao nhiêu?",
+      "Mỗi hình dùng 7 + 4 = 11 que.",
+      "Số hình: 132 : 11 = 12 hình.",
+      "Mỗi hình có que đỏ nhiều hơn que xanh 7 − 4 = 3 que. Tất cả: 12 × 3 = 36 que."
+     ],
+     [
+      "A) 84",
+      "B) 48",
+      "C) 12",
+      "D) 36",
+      "E) 39"
+     ],
+     ""
+    ],
+    [
+     "Q17. 5 identical cubes are glued together to make the solid below. All the outside surfaces, including the bottom, are painted. How many cube faces are painted?\n(Dán 5 khối lập phương giống nhau thành hình dưới đây rồi sơn hết mặt ngoài, kể cả mặt đáy. Có bao nhiêu mặt vuông nhỏ được sơn?) {}",
+     [
+      "C) 20"
+     ],
+     [
+      "Nghĩa: Dán 5 khối lập phương giống nhau thành hình dưới đây rồi sơn hết mặt ngoài, kể cả mặt đáy. Có bao nhiêu mặt vuông nhỏ được sơn?",
+      "Nhìn từ trước có 3 mặt, từ sau cũng 3 mặt.",
+      "Nhìn từ bên phải có 3 mặt, từ bên trái cũng 3 mặt.",
+      "Nhìn từ trên có 4 mặt, từ dưới cũng 4 mặt.",
+      "Tất cả: (3 + 3 + 4) × 2 = 20 mặt.",
+      "Dễ sai: đọc lướt đề. Câu này sơn CẢ mặt đáy; câu nào ghi \"except for the bottom\" thì mới bỏ mặt đáy."
+     ],
+     [
+      "A) 10",
+      "B) 30",
+      "C) 20",
+      "D) 22",
+      "E) 16"
+     ],
+     "<svg viewBox=\"0 0 114 112\" style=\"max-width:159.6px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"24,88 56,88 56,56 24,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 70,42 38,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 70,74 70,42 56,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 56,24 24,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,24 56,24 70,10 38,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 70,42 70,10 56,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 88,56 56,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 88,56 102,42 70,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,88 102,74 102,42 88,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 42,70 10,70\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,70 42,70 56,56 24,56\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 56,88 56,56 42,70\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 74,102 74,70 42,70\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,70 74,70 88,56 56,56\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"74,102 88,88 88,56 74,70\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q18. 5 identical cubes are glued together to make the solid below. All the faces seen from the front and from the back are painted red. All the remaining outside faces, including the bottom, are painted green. How many small square faces are green?\n(Dán 5 khối lập phương thành hình dưới đây. Mọi mặt nhìn thấy từ phía trước và phía sau sơn đỏ, các mặt ngoài còn lại (kể cả đáy) sơn xanh lá. Có bao nhiêu mặt vuông nhỏ màu xanh lá?) {}",
+     [
+      "A) 14"
+     ],
+     [
+      "Nghĩa: Dán 5 khối lập phương thành hình dưới đây. Mọi mặt nhìn thấy từ phía trước và phía sau sơn đỏ, các mặt ngoài còn lại (kể cả đáy) sơn xanh lá. Có bao nhiêu mặt vuông nhỏ màu xanh lá?",
+      "Không tính mặt trước và mặt sau vì đã sơn đỏ.",
+      "Mặt trên có 3, mặt dưới có 3.",
+      "Mặt bên phải: nhìn từ bên phải thấy 4 mặt, bên trái cũng 4 mặt.",
+      "Tất cả: (3 + 4) × 2 = 14 mặt."
+     ],
+     [
+      "A) 14",
+      "B) 11",
+      "C) 8",
+      "D) 7",
+      "E) 22"
+     ],
+     "<svg viewBox=\"0 0 114 144\" style=\"max-width:159.6px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"24,120 56,120 56,88 24,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 70,74 38,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 70,106 70,74 56,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 56,56 24,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 70,42 38,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 70,74 70,42 56,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 56,24 24,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,24 56,24 70,10 38,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 70,42 70,10 56,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 88,120 88,88 56,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 102,74 70,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,120 102,106 102,74 88,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,134 42,134 42,102 10,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 56,88 24,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,134 56,120 56,88 42,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q19. Leo stacks 7 identical cubes of side 2 cm as shown below and paints all the outside surfaces, except for the bottom. Find the total painted area.\n(Leo xếp 7 khối lập phương cạnh 2 cm như hình rồi sơn tất cả các mặt bên ngoài, trừ mặt đáy. Tính diện tích được sơn.) {}",
+     [
+      "A) 88 cm²"
+     ],
+     [
+      "Nghĩa: Leo xếp 7 khối lập phương cạnh 2 cm như hình rồi sơn tất cả các mặt bên ngoài, trừ mặt đáy. Tính diện tích được sơn.",
+      "Đếm số mặt vuông nhỏ nhìn thấy từ 5 phía.",
+      "Nhìn từ trên xuống: 4 mặt.",
+      "Nhìn từ phía trước: 4 mặt. Nhìn từ phía sau cũng 4 mặt.",
+      "Nhìn từ bên phải: 5 mặt. Nhìn từ bên trái cũng 5 mặt.",
+      "Tất cả: 4 + 4 × 2 + 5 × 2 = 22 mặt.",
+      "Mỗi mặt: 2 × 2 = 4 cm². Diện tích: 22 × 4 = 88 cm².",
+      "Dễ sai: tính cả mặt đáy, hoặc quên mặt sau và mặt bên trái (không nhìn thấy trong hình)."
+     ],
+     [
+      "A) 88 cm²",
+      "B) 72 cm²",
+      "C) 96 cm²",
+      "D) 22 cm²",
+      "E) 104 cm²"
+     ],
+     "<svg viewBox=\"0 0 114 144\" style=\"max-width:159.6px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"24,120 56,120 56,88 24,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 70,74 38,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 70,106 70,74 56,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 56,56 24,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 70,42 38,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 70,74 70,42 56,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 56,24 24,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,24 56,24 70,10 38,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 70,42 70,10 56,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 88,120 88,88 56,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 102,74 70,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,120 102,106 102,74 88,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,134 42,134 42,102 10,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 56,88 24,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,134 56,120 56,88 42,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 42,70 10,70\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,70 42,70 56,56 24,56\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 56,88 56,56 42,70\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,134 74,134 74,102 42,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 74,102 88,88 56,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"74,134 88,120 88,88 74,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q20. 7 identical cubes are glued together to make the solid below. All the outside surfaces, including the bottom, are painted. How many cube faces are painted?\n(Dán 7 khối lập phương giống nhau thành hình dưới đây rồi sơn hết mặt ngoài, kể cả mặt đáy. Có bao nhiêu mặt vuông nhỏ được sơn?) {}",
+     [
+      "B) 28"
+     ],
+     [
+      "Nghĩa: Dán 7 khối lập phương giống nhau thành hình dưới đây rồi sơn hết mặt ngoài, kể cả mặt đáy. Có bao nhiêu mặt vuông nhỏ được sơn?",
+      "Nhìn từ trước có 6 mặt, từ sau cũng 6 mặt.",
+      "Nhìn từ bên phải có 4 mặt, từ bên trái cũng 4 mặt.",
+      "Nhìn từ trên có 4 mặt, từ dưới cũng 4 mặt.",
+      "Tất cả: (6 + 4 + 4) × 2 = 28 mặt.",
+      "Dễ sai: đọc lướt đề. Câu này sơn CẢ mặt đáy; câu nào ghi \"except for the bottom\" thì mới bỏ mặt đáy."
+     ],
+     [
+      "A) 24",
+      "B) 28",
+      "C) 42",
+      "D) 30",
+      "E) 14"
+     ],
+     "<svg viewBox=\"0 0 146 144\" style=\"max-width:204.39999999999998px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"24,120 56,120 56,88 24,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 70,74 38,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 70,106 70,74 56,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 56,56 24,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 70,42 38,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 70,74 70,42 56,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 56,24 24,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,24 56,24 70,10 38,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 70,42 70,10 56,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 88,120 88,88 56,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 102,74 70,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,120 102,106 102,74 88,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 88,56 56,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 88,56 102,42 70,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,88 102,74 102,42 88,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,120 120,120 120,88 88,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,88 120,88 134,74 102,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"120,120 134,106 134,74 120,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,134 42,134 42,102 10,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 56,88 24,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,134 56,120 56,88 42,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,0 +1,520 @@
+{
+ "pageTitle": "FMO 4 fmo4_thu_5 - An Chi",
+ "heading": "FMO 4 · Thi thử Vòng Quốc tế số 5 · An Chi",
+ "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+ "key": "anchi_fmo4_thu_5_v1",
+ "minutes": 90,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: luật thi và chiến thuật 90 phút của đề FMO",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đây là đề THI THỬ Vòng Quốc tế FMO</b>, đúng số câu, số điểm và thời gian của đề thật. Đề chỉ có tiếng Anh; con được dùng một quyển từ điển giấy như khi đi thi. Làm một mạch 90 phút, có giấy nháp, không dùng máy tính. Nộp bài xong sẽ có nghĩa tiếng Việt và cách giải từng câu.</div>",
+   "<div class='rule'><b>Đề Vòng Quốc tế FMO:</b> 90 phút, đề hoàn toàn bằng tiếng Anh. Khởi động 10 câu (mỗi câu 3 điểm), Tăng tốc 5 câu (5 điểm), Thử thách 5 câu (7 điểm): chọn A, B, C, D hoặc E. <mark>Sai hay bỏ trống 20 câu này đều không bị trừ điểm, nên câu nào cũng phải chọn một đáp án.</mark></div>",
+   "<div class='rule'><b>Câu 21, Ngôi sao hi vọng:</b> con được chọn làm hoặc không. Đã chọn thì đúng được cộng 10 điểm, sai hoặc bỏ trống bị <b>trừ 10 điểm</b>. Không chọn thì không sao cả. Khi thi thật con chỉ nhận đề câu 21 sau khi giơ tay chọn, nên không được xem đề trước.</div>",
+   "<div class='rule'><b>Chia thời gian:</b> Khởi động 35 phút, Tăng tốc 20 phút, Thử thách 25 phút, 10 phút cuối soát lại đủ 20 câu. Câu nào quá 4 phút chưa ra thì chọn tạm, đánh dấu, làm câu sau. Chỉ chọn Ngôi sao khi đã làm xong 20 câu và còn ít nhất 10 phút.</div>",
+   "<table><tr><th>Từ trong đề</th><th>Nghĩa</th></tr><tr><td>at least / at most</td><td>ít nhất / nhiều nhất</td></tr><tr><td>to ensure, to make sure</td><td>để chắc chắn: nghĩ trường hợp xui nhất rồi cộng 1</td></tr><tr><td>divisible by</td><td>chia hết cho</td></tr><tr><td>perimeter / area</td><td>chu vi / diện tích</td></tr><tr><td>identical</td><td>giống hệt nhau</td></tr><tr><td>consecutive</td><td>liên tiếp, liền nhau</td></tr><tr><td>except for the bottom</td><td>trừ mặt đáy</td></tr><tr><td>None of the above</td><td>không có đáp án nào ở trên đúng</td></tr></table>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Warm-up",
+   "vi": "Khởi động · câu 1 đến 10 · mỗi câu 3 điểm",
+   "time": 35,
+   "type": "fill",
+   "pts": 3,
+   "en": "Choose the correct answer.",
+   "viHint": "Mỗi câu khoảng 3 phút. Câu dễ nhưng hay mất điểm vì vội: đọc kỹ đề hỏi cái gì.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. Find the number in the circle with the question mark. {}",
+     [
+      "B) 31"
+     ],
+     [
+      "Nghĩa: Tìm số ở hình tròn có dấu hỏi.",
+      "Đi ngược từ số cuối về số đầu, mỗi bước làm phép tính ngược lại: cộng đổi thành trừ, nhân đổi thành chia.",
+      "Bước \"× 6\" đi ngược là 48 : 6 = 8.",
+      "Bước \": 5\" đi ngược là 8 × 5 = 40.",
+      "Bước \"+ 9\" đi ngược là 40 − 9 = 31.",
+      "Số đầu tiên là 31. Thử lại: làm xuôi từ 31 thì được đúng 48."
+     ],
+     [
+      "A) 33",
+      "B) 31",
+      "C) 342",
+      "D) 32",
+      "E) 30"
+     ],
+     "<svg viewBox=\"0 0 404 92\" style=\"max-width:440px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"34\" cy=\"46\" r=\"24\" fill=\"#f59e0b\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"34\" y=\"53\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"bold\">?</text><line x1=\"62\" y1=\"46\" x2=\"100\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"100,40 106,46 100,52\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"82\" y=\"34\" fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">+ 9</text><circle cx=\"130\" cy=\"46\" r=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"130\" y=\"53\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"bold\"></text><line x1=\"158\" y1=\"46\" x2=\"196\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"196,40 202,46 196,52\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"178\" y=\"34\" fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">: 5</text><circle cx=\"226\" cy=\"46\" r=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"226\" y=\"53\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"bold\"></text><line x1=\"254\" y1=\"46\" x2=\"292\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\"/><polygon points=\"292,40 298,46 292,52\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"274\" y=\"34\" fill=\"currentColor\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">× 6</text><circle cx=\"322\" cy=\"46\" r=\"24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"322\" y=\"53\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\" font-weight=\"bold\">48</text></svg>"
+    ],
+    [
+     "Q2. On the left side of a street, the houses have all the odd numbers from 17 to 125. On the right side, the houses have all the even numbers from 8 to 94. How many houses are there on the street? {}",
+     [
+      "D) 99"
+     ],
+     [
+      "Nghĩa: Bên trái đường là các nhà số lẻ từ 17 đến 125. Bên phải là các nhà số chẵn từ 8 đến 94. Có tất cả bao nhiêu nhà?",
+      "Số lẻ liền nhau cách nhau 2. Bên trái: (125 − 17) : 2 + 1 = 55 nhà.",
+      "Số chẵn liền nhau cũng cách nhau 2. Bên phải: (94 − 8) : 2 + 1 = 44 nhà.",
+      "Tất cả: 55 + 44 = 99 nhà.",
+      "Dễ sai: quên cộng 1 ở mỗi bên."
+     ],
+     [
+      "A) 98",
+      "B) 97",
+      "C) 100",
+      "D) 99",
+      "E) 55"
+     ],
+     ""
+    ],
+    [
+     "Q3. Based on the pattern below, how many squares are there in the 31st figure? {}",
+     [
+      "C) 121"
+     ],
+     [
+      "Nghĩa: Theo quy luật dưới đây, hình thứ 31 có bao nhiêu ô vuông?",
+      "Hình 1 có 1 ô, hình 2 có 5 ô, hình 3 có 9 ô. Mỗi lần thêm 4 ô (mỗi cánh dài thêm 1 ô).",
+      "Từ hình 1 đến hình 31 có 30 lần thêm: 1 + 30 × 4 = 121 ô.",
+      "Dễ sai: lấy 31 × 4. Hình 1 chỉ có 1 ô, nên chỉ có 30 lần thêm."
+     ],
+     [
+      "A) 124",
+      "B) 125",
+      "C) 121",
+      "D) 123",
+      "E) 117"
+     ],
+     "<svg viewBox=\"0 0 271 124\" style=\"max-width:330px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"26\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"34.5\" y=\"116\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Figure 1</text><rect x=\"94\" y=\"29\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"77\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"94\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"111\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"94\" y=\"63\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"102.5\" y=\"116\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Figure 2</text><rect x=\"196\" y=\"12\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"196\" y=\"29\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"162\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"179\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"196\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"213\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"230\" y=\"46\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"196\" y=\"63\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><rect x=\"196\" y=\"80\" width=\"17\" height=\"17\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"1.3\"/><text x=\"204.5\" y=\"116\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Figure 3</text></svg>"
+    ],
+    [
+     "Q4. There are 28 chickens and rabbits on a farm. They have 80 legs in total. How many rabbits are there? {}",
+     [
+      "E) 12"
+     ],
+     [
+      "Nghĩa: Trang trại có 28 con gà và thỏ, tất cả 80 cái chân. Có bao nhiêu con thỏ?",
+      "Hỏi số thỏ, nên giả sử tất cả 28 con đều là gà: 28 × 2 = 56 chân.",
+      "Thiếu so với thật: 80 − 56 = 24 chân.",
+      "Mỗi con thỏ bị coi là gà thì thiếu 4 − 2 = 2 chân.",
+      "Số thỏ: 24 : 2 = 12 con.",
+      "Thử lại: 16 × 2 + 12 × 4 = 80. Đúng."
+     ],
+     [
+      "A) 14",
+      "B) 11",
+      "C) 13",
+      "D) 16",
+      "E) 12"
+     ],
+     ""
+    ],
+    [
+     "Q5. Today is Saturday, 12 December. Which day of the week is the last day of this month? {}",
+     [
+      "D) Thursday"
+     ],
+     [
+      "Nghĩa: Hôm nay là thứ Bảy, ngày 12 tháng 12. Ngày cuối cùng của tháng này là thứ mấy?",
+      "Tháng 12 có 31 ngày, nên ngày cuối là ngày 31.",
+      "Từ ngày 12 đến ngày 31: 31 − 12 = 19 ngày.",
+      "19 : 7 = 2 dư 5. Từ Saturday đếm tiến 5 ngày: Thursday (thứ Năm).",
+      "Mẹo nhớ tháng có 31 ngày: nắm tay lại, khớp ngón tay nhô lên là 31 ngày, chỗ lõm là 30 ngày (riêng tháng 2 có 28 hoặc 29)."
+     ],
+     [
+      "A) Monday",
+      "B) Sunday",
+      "C) Friday",
+      "D) Thursday",
+      "E) Wednesday"
+     ],
+     ""
+    ],
+    [
+     "Q6. Eve is waiting for Amy at a bus stop. The first bus comes at 8:10, and then a bus comes every 25 minutes. Amy is on the 7th bus. What time does Amy's bus come? {}",
+     [
+      "C) 10:40"
+     ],
+     [
+      "Nghĩa: Eve chờ Amy ở bến xe. Xe thứ nhất đến lúc 8:10, sau đó cứ 25 phút có một xe. Amy ở xe thứ 7. Xe của Amy đến lúc mấy giờ?",
+      "Từ xe thứ 1 đến xe thứ 7 có 6 khoảng thời gian.",
+      "6 × 25 = 150 phút, là 2 giờ 30 phút.",
+      "8 giờ 10 phút thêm 2 giờ 30 phút là 10 giờ 40 phút.",
+      "Dễ sai: lấy 7 khoảng. Xe đầu tiên đã đến lúc 8:10 rồi."
+     ],
+     [
+      "A) 10:15",
+      "B) 10:45",
+      "C) 10:40",
+      "D) 11:05",
+      "E) None of the above"
+     ],
+     ""
+    ],
+    [
+     "Q7. Each fruit stands for a number: 🍋 + 🍋 + 🍋 = 36 ; 🍓 + 🍓 + 🍋 = 22 ; 🍐 + 🍓 + 🍋 = 25. Find the value of 🍋 + 🍐 − 🍓. {}",
+     [
+      "C) 15"
+     ],
+     [
+      "Nghĩa: Mỗi loại quả thay cho một số. Tính giá trị của dòng cuối.",
+      "Dòng 1: 3 quả 🍋 là 36, nên 🍋 = 36 : 3 = 12.",
+      "Dòng 2: 2 quả 🍓 là 22 − 12 = 10, nên 🍓 = 5.",
+      "Dòng 3: 🍐 = 25 − 12 − 5 = 8.",
+      "12 + 8 − 5 = 15."
+     ],
+     [
+      "A) 16",
+      "B) 25",
+      "C) 15",
+      "D) 14",
+      "E) 20"
+     ],
+     ""
+    ],
+    [
+     "Q8. Which figure should replace the question mark? {}",
+     [
+      "A"
+     ],
+     [
+      "Nghĩa: Hình nào thay cho dấu hỏi?",
+      "Đây là quy luật loại trừ: mỗi hàng có đủ ba hình bên ngoài và đủ ba hình bên trong, không hình nào lặp lại.",
+      "Hàng cuối đã có hình ngoài là hình tam giác và hình tròn, nên còn thiếu hình vuông.",
+      "Hàng cuối đã có hình trong là hình thoi và hình vuông, nên còn thiếu dấu cộng.",
+      "Chọn hình A: bên ngoài là hình vuông, bên trong là dấu cộng."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "<svg viewBox=\"0 0 390 268\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"89\" y=\"7\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"120\" cy=\"38\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"112\" y1=\"38\" x2=\"128\" y2=\"38\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"120\" y1=\"30\" x2=\"120\" y2=\"46\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"151\" y=\"7\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"163.1\" y=\"19.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"182,28.8 191.2,38 182,47.2 172.8,38\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"213\" y=\"7\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"244,17 265,54.8 223,54.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"236.8\" y=\"30.8\" width=\"14.4\" height=\"14.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"89\" y=\"69\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><rect x=\"101.1\" y=\"81.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"112.8\" y=\"92.8\" width=\"14.4\" height=\"14.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"151\" y=\"69\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"182,79 203,116.8 161,116.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"174\" y1=\"100\" x2=\"190\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"182\" y1=\"92\" x2=\"182\" y2=\"108\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><rect x=\"213\" y=\"69\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"244\" cy=\"100\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"244,90.8 253.2,100 244,109.2 234.8,100\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"89\" y=\"131\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><polygon points=\"120,141 141,178.8 99,178.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><polygon points=\"120,152.8 129.2,162 120,171.2 110.8,162\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><rect x=\"151\" y=\"131\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"182\" cy=\"162\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"174.8\" y=\"154.8\" width=\"14.4\" height=\"14.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"213\" y=\"131\" width=\"62\" height=\"62\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"244\" y=\"172\" fill=\"currentColor\" font-size=\"30\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"14\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><rect x=\"29.1\" y=\"213.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"40\" y1=\"232\" x2=\"56\" y2=\"232\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"48\" y1=\"224\" x2=\"48\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"90\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text><rect x=\"105.1\" y=\"213.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"116.8\" y=\"224.8\" width=\"14.4\" height=\"14.4\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"166\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">C</text><polygon points=\"200,211 221,248.8 179,248.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><line x1=\"192\" y1=\"232\" x2=\"208\" y2=\"232\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"224\" x2=\"200\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"242\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">D</text><circle cx=\"276\" cy=\"232\" r=\"21\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"268\" y1=\"232\" x2=\"284\" y2=\"232\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><line x1=\"276\" y1=\"224\" x2=\"276\" y2=\"240\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><text x=\"318\" y=\"238\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">E</text><rect x=\"333.1\" y=\"213.1\" width=\"37.8\" height=\"37.8\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><polygon points=\"352,222.8 361.2,232 352,241.2 342.8,232\" fill=\"currentColor\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q9. How many 2-digit odd numbers have both digits smaller than 5? {}",
+     [
+      "E) 8"
+     ],
+     [
+      "Nghĩa: Có bao nhiêu số lẻ có 2 chữ số mà cả hai chữ số đều nhỏ hơn 5?",
+      "Hàng chục nhỏ hơn 5 và khác 0: từ 1 đến 4, có 4 cách.",
+      "Hàng đơn vị nhỏ hơn 5 và là số lẻ: 1, 3, có 2 cách.",
+      "4 × 2 = 8.",
+      "Có 8 số."
+     ],
+     [
+      "A) 9",
+      "B) 10",
+      "C) 7",
+      "D) 16",
+      "E) 8"
+     ],
+     ""
+    ],
+    [
+     "Q10. The graph shows the marks of students in an English contest. Every student with 15 marks or more gets a pen, and every student with 25 marks or more also gets a book. How many students get ONLY a pen? {}",
+     [
+      "D) 50"
+     ],
+     [
+      "Nghĩa: Biểu đồ điểm thi Tiếng Anh. Từ 15 điểm trở lên được một cái bút, từ 25 điểm trở lên được thêm một quyển sách. Có bao nhiêu bạn CHỈ được bút?",
+      "Chỉ được bút nghĩa là từ 15 điểm trở lên nhưng chưa tới 25 điểm.",
+      "Các cột đó: 30 + 20 = 50 bạn.",
+      "Dễ sai: cộng cả các bạn từ 25 điểm (được cả bút và sách), ra 55."
+     ],
+     [
+      "A) 60",
+      "B) 45",
+      "C) 5",
+      "D) 50",
+      "E) 55"
+     ],
+     "<svg viewBox=\"0 0 358 188\" style=\"max-width:420px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"48\" y1=\"160\" x2=\"348\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"165\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"140\" x2=\"348\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"145\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">5</text><line x1=\"48\" y1=\"120\" x2=\"348\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"125\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"100\" x2=\"348\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"105\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">15</text><line x1=\"48\" y1=\"80\" x2=\"348\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"85\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"60\" x2=\"348\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"65\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">25</text><line x1=\"48\" y1=\"40\" x2=\"348\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"45\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"20\" x2=\"348\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"25\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">35</text><rect x=\"62\" y=\"120\" width=\"28\" height=\"40\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"76\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">0-4</text><rect x=\"110\" y=\"100\" width=\"28\" height=\"60\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"124\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">5-9</text><rect x=\"158\" y=\"60\" width=\"28\" height=\"100\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"172\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">10-14</text><rect x=\"206\" y=\"40\" width=\"28\" height=\"120\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">15-19</text><rect x=\"254\" y=\"80\" width=\"28\" height=\"80\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"268\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">20-24</text><rect x=\"302\" y=\"140\" width=\"28\" height=\"20\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"316\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">25-29</text></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Speed-up",
+   "vi": "Tăng tốc · câu 11 đến 15 · mỗi câu 5 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Mỗi câu khoảng 4 phút. Vẽ hình, viết các bước ra nháp.",
+   "wide": true,
+   "items": [
+    [
+     "Q11. Numbers are written in the cells below so that the sum of any 3 consecutive cells is 46. Find the number in the cell with the question mark. {}",
+     [
+      "E) 8"
+     ],
+     [
+      "Nghĩa: Viết số vào các ô sao cho 3 ô liền nhau bất kỳ luôn có tổng 46. Tìm số ở ô có dấu hỏi.",
+      "Ba ô liền nhau luôn có cùng một tổng, nên cứ sau 3 ô thì số lặp lại.",
+      "Ô thứ 3 là 13, ô thứ 8 là 25. Hai ô này là hai số khác nhau trong nhóm ba số.",
+      "Số còn lại của nhóm: 46 − 13 − 25 = 8.",
+      "Số 8 nằm ở các ô thứ 1, 4, 7, 10, trong đó có ô dấu hỏi."
+     ],
+     [
+      "A) 25",
+      "B) 3",
+      "C) 33",
+      "D) 13",
+      "E) 8"
+     ],
+     "<svg viewBox=\"0 0 424 54\" style=\"max-width:420px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"8\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"25\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"42\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"59\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"76\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"93\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">13</text><rect x=\"110\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"127\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"144\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"161\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"178\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"195\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"212\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"229\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"246\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"263\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">25</text><rect x=\"280\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"297\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"314\" y=\"10\" width=\"34\" height=\"34\" fill=\"#f59e0b\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"331\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">?</text><rect x=\"348\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"365\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text><rect x=\"382\" y=\"10\" width=\"34\" height=\"34\" fill=\"none\" fill-opacity=\"0.5\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"399\" y=\"33\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\"></text></svg>"
+    ],
+    [
+     "Q12. Jack folds a square sheet of paper in half twice and cuts out some small holes as shown below. First the top half is folded down, then the left half is folded to the right. What does the paper look like after he unfolds it? {}",
+     [
+      "C"
+     ],
+     [
+      "Nghĩa: Jack gấp đôi tờ giấy vuông hai lần rồi cắt vài lỗ nhỏ. Lần một gấp nửa trên xuống, lần hai gấp nửa trái sang phải. Mở ra thì tờ giấy trông như thế nào?",
+      "Mở giấy từng bước, đi ngược lại thứ tự gấp. Mỗi lần mở, vẽ thêm lỗ ĐỐI XỨNG qua chỗ gấp (như soi gương).",
+      "Miếng gấp có 2 lỗ. Mở một lần được 4 lỗ, mở hai lần được 8 lỗ. Gạch bỏ hình không có đủ 8 lỗ.",
+      "Góc trên bên trái của miếng gấp là TÂM tờ giấy. Phần dưới bên phải của tờ giấy mở ra phải giống hệt miếng gấp.",
+      "Lỗ tròn: gần chỗ gấp dọc nên hai lỗ trái và phải nằm gần nhau; xa chỗ gấp ngang nên hai lỗ trên và dưới nằm xa nhau.",
+      "Lỗ vuông: xa chỗ gấp dọc nên hai lỗ trái và phải nằm xa nhau; gần chỗ gấp ngang nên hai lỗ trên và dưới nằm gần nhau.",
+      "Đáp án là hình C.",
+      "Dễ sai: chép y nguyên miếng gấp bốn lần. Phải lật ngược như soi gương."
+     ],
+     [
+      "A",
+      "B",
+      "C",
+      "D",
+      "E"
+     ],
+     "<svg viewBox=\"0 0 480 212\" style=\"max-width:500px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"20\" y=\"12\" width=\"80\" height=\"80\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"20\" y1=\"52\" x2=\"100\" y2=\"52\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><rect x=\"140\" y=\"52\" width=\"80\" height=\"40\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><line x1=\"180\" y1=\"52\" x2=\"180\" y2=\"92\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-dasharray=\"6 5\"/><rect x=\"262\" y=\"12\" width=\"80\" height=\"80\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"282\" cy=\"72\" r=\"6.5\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"308.15\" y=\"30.15\" width=\"11.7\" height=\"11.7\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"60\" y=\"118\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Fold 1</text><text x=\"180\" y=\"118\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Fold 2</text><text x=\"302\" y=\"118\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">Cut holes (bigger view)</text><text x=\"12\" y=\"152\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">A</text><rect x=\"24\" y=\"136\" width=\"66\" height=\"66\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"32.25\" cy=\"160.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"32.25\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"65.25\" cy=\"160.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"65.25\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"41.625\" y=\"142.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"41.625\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"74.625\" y=\"142.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"74.625\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"104\" y=\"152\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">B</text><rect x=\"116\" y=\"136\" width=\"66\" height=\"66\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"124.25\" cy=\"144.25\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"124.25\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"173.75\" cy=\"144.25\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"173.75\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"133.625\" y=\"155.275\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"133.625\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"156.725\" y=\"155.275\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"156.725\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"196\" y=\"152\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">C</text><rect x=\"208\" y=\"136\" width=\"66\" height=\"66\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"232.75\" cy=\"144.25\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"232.75\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"249.25\" cy=\"144.25\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"249.25\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"215.725\" y=\"155.275\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"215.725\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"258.625\" y=\"155.275\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"258.625\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"288\" y=\"152\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">D</text><rect x=\"300\" y=\"136\" width=\"66\" height=\"66\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"324.75\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"341.25\" cy=\"193.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"307.725\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"350.625\" y=\"175.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"380\" y=\"152\" fill=\"currentColor\" font-size=\"16\" text-anchor=\"middle\" font-weight=\"bold\">E</text><rect x=\"392\" y=\"136\" width=\"66\" height=\"66\" fill=\"#93c5fd\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><circle cx=\"400.25\" cy=\"160.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"400.25\" cy=\"177.25\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"449.75\" cy=\"160.75\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"449.75\" cy=\"177.25\" r=\"4.25\" fill=\"#fff\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"409.625\" y=\"142.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"409.625\" y=\"188.275\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"432.725\" y=\"142.075\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/><rect x=\"432.725\" y=\"188.275\" width=\"7.65\" height=\"7.65\" fill=\"#fff\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+    ],
+    [
+     "Q13. How many 3-digit numbers have digits whose product is 8? {}",
+     [
+      "E) 10"
+     ],
+     [
+      "Nghĩa: Có bao nhiêu số có 3 chữ số mà tích các chữ số là 8?",
+      "Tìm các bộ ba chữ số có tích 8, rồi đổi chỗ các chữ số.",
+      "Bộ 1, 1, 8: 118, 181, 811, có 3 số.",
+      "Bộ 1, 2, 4: 124, 142, 214, 241, 412, 421, có 6 số.",
+      "Bộ 2, 2, 2: 222, có 1 số.",
+      "Dễ sai: quên bộ có chữ số 1, hoặc bộ có hai chữ số giống nhau.",
+      "Có 10 số."
+     ],
+     [
+      "A) 11",
+      "B) 12",
+      "C) 9",
+      "D) 8",
+      "E) 10"
+     ],
+     ""
+    ],
+    [
+     "Q14. 7 identical cubes are glued together to make the solid below. All the faces seen from the front and from the back are painted red. All the remaining outside faces, including the bottom, are painted green. How many small square faces are green? {}",
+     [
+      "D) 16"
+     ],
+     [
+      "Nghĩa: Dán 7 khối lập phương thành hình dưới đây. Mọi mặt nhìn thấy từ phía trước và phía sau sơn đỏ, các mặt ngoài còn lại (kể cả đáy) sơn xanh lá. Có bao nhiêu mặt vuông nhỏ màu xanh lá?",
+      "Không tính mặt trước và mặt sau vì đã sơn đỏ.",
+      "Mặt trên có 5, mặt dưới có 5.",
+      "Mặt bên phải: nhìn từ bên phải thấy 3 mặt, bên trái cũng 3 mặt.",
+      "Tất cả: (5 + 3) × 2 = 16 mặt."
+     ],
+     [
+      "A) 26",
+      "B) 8",
+      "C) 10",
+      "D) 16",
+      "E) 11"
+     ],
+     "<svg viewBox=\"0 0 146 112\" style=\"max-width:204.39999999999998px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"24,88 56,88 56,56 24,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 70,42 38,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 70,74 70,42 56,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 56,24 24,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,24 56,24 70,10 38,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 70,42 70,10 56,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 88,56 56,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 88,56 102,42 70,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,88 102,74 102,42 88,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 88,56 88,24 56,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,24 88,24 102,10 70,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,56 102,42 102,10 88,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,88 120,88 120,56 88,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,56 120,56 134,42 102,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"120,88 134,74 134,42 120,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 42,70 10,70\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,70 42,70 56,56 24,56\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 56,88 56,56 42,70\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 74,102 74,70 42,70\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,70 74,70 88,56 56,56\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"74,102 88,88 88,56 74,70\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q15. There are 5 candles of the same height and they burn at the same speed. Starting from 19:10, Peter lights one candle every 15 minutes. The picture shows the candles now. What time did Peter light candle C? {}",
+     [
+      "C) 19:55"
+     ],
+     [
+      "Nghĩa: Có 5 cây nến cao bằng nhau, cháy nhanh như nhau. Từ 19:10, cứ 15 phút Peter thắp một cây. Hình vẽ các cây nến lúc này. Peter thắp cây C lúc mấy giờ?",
+      "Cây được thắp trước thì cháy lâu hơn nên NGẮN hơn.",
+      "Xếp từ ngắn đến cao: B, D, A, C, E. Đó cũng là thứ tự thắp.",
+      "Cây C được thắp thứ 4, cách cây đầu 3 lần 15 phút: 45 phút.",
+      "19 giờ 10 phút thêm 45 phút là 19 giờ 55 phút.",
+      "Dễ sai: nghĩ cây cao nhất được thắp đầu tiên."
+     ],
+     [
+      "A) 19:10",
+      "B) 19:40",
+      "C) 19:55",
+      "D) 19:25",
+      "E) 20:10"
+     ],
+     "<svg viewBox=\"0 0 260 142\" style=\"max-width:320px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"132\" x2=\"250\" y2=\"132\" stroke=\"currentColor\" stroke-width=\"5\" stroke-linecap=\"round\"/><rect x=\"24\" y=\"68\" width=\"24\" height=\"62\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><ellipse cx=\"36\" cy=\"60\" rx=\"5\" ry=\"8\" fill=\"#f97316\"/><text x=\"36\" y=\"124\" fill=\"#111827\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">A</text><rect x=\"68\" y=\"98\" width=\"24\" height=\"32\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><ellipse cx=\"80\" cy=\"90\" rx=\"5\" ry=\"8\" fill=\"#f97316\"/><text x=\"80\" y=\"124\" fill=\"#111827\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">B</text><rect x=\"112\" y=\"53\" width=\"24\" height=\"77\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><ellipse cx=\"124\" cy=\"45\" rx=\"5\" ry=\"8\" fill=\"#f97316\"/><text x=\"124\" y=\"124\" fill=\"#111827\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">C</text><rect x=\"156\" y=\"83\" width=\"24\" height=\"47\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><ellipse cx=\"168\" cy=\"75\" rx=\"5\" ry=\"8\" fill=\"#f97316\"/><text x=\"168\" y=\"124\" fill=\"#111827\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">D</text><rect x=\"200\" y=\"38\" width=\"24\" height=\"92\" fill=\"#fde68a\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/><ellipse cx=\"212\" cy=\"30\" rx=\"5\" ry=\"8\" fill=\"#f97316\"/><text x=\"212\" y=\"124\" fill=\"#111827\" font-size=\"15\" text-anchor=\"middle\" font-weight=\"bold\">E</text></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Challenge",
+   "vi": "Thử thách · câu 16 đến 20 · mỗi câu 7 điểm",
+   "time": 25,
+   "type": "fill",
+   "pts": 7,
+   "en": "Choose the correct answer.",
+   "viHint": "Mỗi câu khoảng 5 phút. Chưa ra thì chọn tạm một đáp án, không bỏ trống.",
+   "wide": true,
+   "items": [
+    [
+     "Q16. Gary, Hana and Ivy talk about the things in a box. Gary says: \"There are 6 dogs, 9 cats and 3 birds.\" Hana says: \"There are 6 dogs, 4 cats and 5 birds.\" Ivy says: \"There are 8 dogs, 9 cats and 5 birds.\" Each of them is correct about exactly ONE thing and wrong about the other two. How many things are there in the box altogether? {}",
+     [
+      "C) 15"
+     ],
+     [
+      "Nghĩa: Ba bạn nói về đồ vật trong hộp. Gary: có 6 con chó, 9 con mèo và 3 con chim. Hana: có 6 con chó, 4 con mèo và 5 con chim. Ivy: có 8 con chó, 9 con mèo và 5 con chim. Mỗi bạn chỉ nói đúng về MỘT loại, sai về hai loại kia. Hỏi trong hộp có tất cả bao nhiêu đồ vật?",
+      "Kẻ bảng ba bạn, ba loại đồ vật. Gary chỉ đúng một loại, nên thử từng loại.",
+      "Thử 1: có 9 con mèo. Khi đó Gary và Ivy đều đã đúng một lần, nên các số còn lại của hai bạn phải sai. Hana chỉ còn có thể đúng ở số con chó (6) hoặc số con chim (5), nhưng 6 là số Gary nói, 5 là số Ivy nói, nên bạn đó sẽ đúng hai lần. Loại.",
+      "Thử 2: có 6 con chó. Khi đó Gary và Hana đều đã đúng một lần. Ivy phải đúng ở 9 con mèo hoặc 5 con chim, nhưng hai số này trùng với Gary hoặc Hana. Loại.",
+      "Thử 3: có 3 con chim. Khi đó Hana sai về con chim và con chó, nên đúng về con mèo: 4. Ivy đúng về con chó: 8. Mọi điều kiện đều hợp.",
+      "Tổng: 4 + 8 + 3 = 15."
+     ],
+     [
+      "A) 22",
+      "B) 16",
+      "C) 15",
+      "D) 18",
+      "E) 14"
+     ],
+     ""
+    ],
+    [
+     "Q17. Jack puts one square and 5 identical rectangles together to make a big rectangle. Then Jane takes away three rectangles and rearranges the figure as shown below. The perimeter decreases by 24 cm. Find the perimeter of Jane's figure. {}",
+     [
+      "E) 96 cm"
+     ],
+     [
+      "Nghĩa: Jack ghép một hình vuông và 5 hình chữ nhật giống nhau thành hình chữ nhật lớn. Jane bỏ đi 3 hình chữ nhật rồi xếp lại như hình. Chu vi giảm 24 cm. Tính chu vi hình của Jane.",
+      "Coi chiều rộng hình chữ nhật nhỏ là 1 phần thì cạnh hình vuông là 5 phần, chiều dài hình chữ nhật nhỏ cũng 5 phần.",
+      "Hình của Jack: dài 5 + 5 = 10 phần, rộng 5 phần. Chu vi: (10 + 5) × 2 = 30 phần.",
+      "Hình của Jane: dài 1 + 5 + 1 = 7 phần, rộng 5 phần. Chu vi: (7 + 5) × 2 = 24 phần.",
+      "Giảm 30 − 24 = 6 phần, là 24 cm. Một phần: 24 : 6 = 4 cm.",
+      "Chu vi hình của Jane: 24 × 4 = 96 cm.",
+      "Dễ sai: chọn 120 cm, đó là chu vi hình của Jack."
+     ],
+     [
+      "A) 88 cm",
+      "B) 104 cm",
+      "C) 120 cm",
+      "D) 72 cm",
+      "E) 96 cm"
+     ],
+     "<svg viewBox=\"0 0 360 126\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"14\" y=\"12\" width=\"84\" height=\"84\" fill=\"#c4b5fd\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"12\" width=\"84\" height=\"16.8\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"28.8\" width=\"84\" height=\"16.8\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"45.6\" width=\"84\" height=\"16.8\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"62.4\" width=\"84\" height=\"16.8\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"79.2\" width=\"84\" height=\"16.8\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"98\" y=\"116\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\">Jack</text><rect x=\"230\" y=\"12\" width=\"16.8\" height=\"84\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"246.8\" y=\"12\" width=\"84\" height=\"84\" fill=\"#c4b5fd\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"330.8\" y=\"12\" width=\"16.8\" height=\"84\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"288.8\" y=\"116\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\">Jane</text></svg>"
+    ],
+    [
+     "Q18. At first, there were 94 cars and motorbikes in a parking lot. After 20 cars arrived and 9 motorbikes left, the number of cars is 6 times the number of motorbikes. How many motorbikes were there at first? {}",
+     [
+      "B) 24"
+     ],
+     [
+      "Nghĩa: Lúc đầu bãi xe có 94 ô tô và xe máy. Thêm 20 ô tô đến và 9 xe máy đi thì số ô tô gấp 6 lần số xe máy. Lúc đầu có bao nhiêu xe máy?",
+      "Số xe lúc sau: 94 + 20 − 9 = 105.",
+      "Lúc sau xe máy là 1 phần, ô tô là 6 phần: 105 : 7 = 15 xe máy.",
+      "Lúc đầu có thêm 9 xe máy chưa đi: 15 + 9 = 24.",
+      "Dễ sai: chọn 15, đó là số xe máy LÚC SAU."
+     ],
+     [
+      "A) 26",
+      "B) 24",
+      "C) 90",
+      "D) 15",
+      "E) 70"
+     ],
+     ""
+    ],
+    [
+     "Q19. Numbers are picked from 1 to 80. At least how many numbers must be picked to ensure that there are two numbers whose sum is 63? {}",
+     [
+      "C) 50"
+     ],
+     [
+      "Nghĩa: Lấy các số từ 1 đến 80. Phải lấy ít nhất bao nhiêu số để chắc chắn có hai số có tổng 63?",
+      "Ghép các cặp có tổng 63: 1 + 62, 2 + 61, ..., 31 + 32. Có 31 cặp.",
+      "Các số không ghép được cặp: 63 (ghép với chính nó thì không được) và các số từ 64 đến 80 (bạn cặp không có trong hộp). Có 80 − 62 = 18 số.",
+      "Xui nhất: lấy hết 18 số không có cặp và mỗi cặp 1 số: 18 + 31 = 49 số.",
+      "Lấy thêm 1 số nữa là chắc chắn có: 49 + 1 = 50.",
+      "Dễ sai: quên các số không ghép được cặp, kể cả số ở chính giữa."
+     ],
+     [
+      "A) 49",
+      "B) 41",
+      "C) 50",
+      "D) 51",
+      "E) 32"
+     ],
+     ""
+    ],
+    [
+     "Q20. Leo stacks 10 identical cubes of side 2 cm as shown below and paints all the outside surfaces, except for the bottom. Find the total painted area. {}",
+     [
+      "D) 112 cm²"
+     ],
+     [
+      "Nghĩa: Leo xếp 10 khối lập phương cạnh 2 cm như hình rồi sơn tất cả các mặt bên ngoài, trừ mặt đáy. Tính diện tích được sơn.",
+      "Đếm số mặt vuông nhỏ nhìn thấy từ 5 phía.",
+      "Nhìn từ trên xuống: 6 mặt.",
+      "Nhìn từ phía trước: 6 mặt. Nhìn từ phía sau cũng 6 mặt.",
+      "Nhìn từ bên phải: 5 mặt. Nhìn từ bên trái cũng 5 mặt.",
+      "Tất cả: 6 + 6 × 2 + 5 × 2 = 28 mặt.",
+      "Mỗi mặt: 2 × 2 = 4 cm². Diện tích: 28 × 4 = 112 cm².",
+      "Dễ sai: tính cả mặt đáy, hoặc quên mặt sau và mặt bên trái (không nhìn thấy trong hình)."
+     ],
+     [
+      "A) 136 cm²",
+      "B) 88 cm²",
+      "C) 120 cm²",
+      "D) 112 cm²",
+      "E) 28 cm²"
+     ],
+     "<svg viewBox=\"0 0 146 144\" style=\"max-width:204.39999999999998px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"24,120 56,120 56,88 24,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 70,74 38,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 70,106 70,74 56,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,88 56,88 56,56 24,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 70,42 38,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 70,74 70,42 56,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,56 56,56 56,24 24,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,24 56,24 70,10 38,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 70,42 70,10 56,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,120 88,120 88,88 56,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 102,74 70,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,120 102,106 102,74 88,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,88 88,88 88,56 56,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,56 88,56 102,42 70,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,88 102,74 102,42 88,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,120 120,120 120,88 88,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,88 120,88 134,74 102,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"120,120 134,106 134,74 120,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,134 42,134 42,102 10,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 56,88 24,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,134 56,120 56,88 42,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,102 42,102 42,70 10,70\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,70 42,70 56,56 24,56\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 56,88 56,56 42,70\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,134 74,134 74,102 42,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,102 74,102 88,88 56,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"74,134 88,120 88,88 74,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"74,134 106,134 106,102 74,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"74,102 106,102 120,88 88,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"106,134 120,120 120,88 106,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Star of hope",
+   "vi": "Ngôi sao hi vọng · câu 21 · đúng cộng 10, sai trừ 10",
+   "time": 10,
+   "type": "fill",
+   "pts": 10,
+   "en": "Write the answer only (a number).",
+   "viHint": "Chỉ chọn khi đã làm xong 20 câu và còn nhiều thời gian.",
+   "wide": true,
+   "items": [
+    [
+     "Q21. The sum of the ages of Ashley and her teacher is 70 now. 5 years ago, the teacher's age was 5 times Ashley's age. How old is Ashley now? Answer: {}",
+     [
+      "15"
+     ],
+     [
+      "Nghĩa: Tổng tuổi Ashley và cô giáo bây giờ là 70. 5 năm trước, tuổi cô gấp 5 lần tuổi Ashley. Ashley bây giờ mấy tuổi?",
+      "5 năm trước, CẢ HAI người đều kém đi 5 tuổi, nên tổng tuổi là 70 − 5 − 5 = 60.",
+      "Lúc đó Ashley là 1 phần, cô là 5 phần: 60 : 6 = 10 tuổi.",
+      "Bây giờ Ashley: 10 + 5 = 15 tuổi.",
+      "Dễ sai: chỉ bớt 5 một lần, hoặc quên cộng lại 5 năm."
+     ]
+    ]
+   ],
+   "star": true
+  }
+ ]
+}

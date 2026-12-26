@@ -94,5 +94,17 @@
  "f24": {
   "name": "24. Toán thực tế: mua rẻ nhất, chia nhóm, trồng cây",
   "doc": "24. Toán thực tế: mua rẻ nhất, chia nhóm, trồng cây"
+ },
+ "f25": {
+  "name": "25. Quan sát hình: loại trừ, chồng hình, đổi chỗ",
+  "doc": "25. Quan sát hình: loại trừ, chồng hình, đổi chỗ"
+ },
+ "f26": {
+  "name": "26. Suy luận từ gợi ý: kẻ bảng rồi loại dần",
+  "doc": "26. Suy luận từ gợi ý: kẻ bảng rồi loại dần"
+ },
+ "f27": {
+  "name": "27. Đồng hồ nhanh chậm, lịch trình, xe buýt",
+  "doc": "27. Đồng hồ nhanh chậm, lịch trình, xe buýt"
  }
 }

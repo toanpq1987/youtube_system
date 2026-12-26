@@ -1,5 +1,5 @@
 {
- "version": "20261220232535",
+ "version": "20261226101340",
  "subjects": [
   {
    "id": "english",
@@ -496,21 +496,57 @@
    "color": "purple",
    "exams": [
     {
-     "id": "fmo4_luyen_1",
-     "title": "FMO 4 · Đề luyện số 1: hình, gấp giấy, khối lập phương",
-     "subtitle": "20 câu theo dạng con hay sai · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "id": "fmo4_fermat_1",
+     "title": "FMO 4 · Fermat số 1: số học và quy luật",
+     "subtitle": "20 câu theo bài học của Fermat · có nghĩa tiếng Việt · mỗi câu 5 điểm",
      "minutes": 90,
-     "group": "Đề luyện theo dạng con hay sai (20 câu, làm trước)",
-     "file": "content/fmo4/de/fmo4_luyen_1.json",
+     "group": "Đề theo 8 bài học của Fermat (20 câu, làm trước)",
+     "file": "content/fmo4/de/fmo4_fermat_1.json",
      "points": 100
     },
     {
-     "id": "fmo4_luyen_2",
-     "title": "FMO 4 · Đề luyện số 2: chia hết, ngày giờ, bốc chắc chắn",
-     "subtitle": "20 câu theo dạng con hay sai · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "id": "fmo4_fermat_2",
+     "title": "FMO 4 · Fermat số 2: giả thiết tạm, gấp cắt, thay thế, biểu đồ",
+     "subtitle": "20 câu theo bài học của Fermat · có nghĩa tiếng Việt · mỗi câu 5 điểm",
      "minutes": 90,
-     "group": "Đề luyện theo dạng con hay sai (20 câu, làm trước)",
-     "file": "content/fmo4/de/fmo4_luyen_2.json",
+     "group": "Đề theo 8 bài học của Fermat (20 câu, làm trước)",
+     "file": "content/fmo4/de/fmo4_fermat_2.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_fermat_3",
+     "title": "FMO 4 · Fermat số 3: quan sát, suy luận, tổng tỉ, mặt khối",
+     "subtitle": "20 câu theo bài học của Fermat · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "minutes": 90,
+     "group": "Đề theo 8 bài học của Fermat (20 câu, làm trước)",
+     "file": "content/fmo4/de/fmo4_fermat_3.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_fermat_4",
+     "title": "FMO 4 · Fermat số 4: chu vi, diện tích, liệt kê, thời gian",
+     "subtitle": "20 câu theo bài học của Fermat · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "minutes": 90,
+     "group": "Đề theo 8 bài học của Fermat (20 câu, làm trước)",
+     "file": "content/fmo4/de/fmo4_fermat_4.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_thu_5",
+     "title": "FMO 4 · Thi thử Vòng Quốc tế số 5",
+     "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)",
+     "file": "content/fmo4/de/fmo4_thu_5.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_thu_6",
+     "title": "FMO 4 · Thi thử Vòng Quốc tế số 6",
+     "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+     "minutes": 90,
+     "group": "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)",
+     "file": "content/fmo4/de/fmo4_thu_6.json",
      "points": 100
     },
     {
@@ -548,6 +584,24 @@
      "group": "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)",
      "file": "content/fmo4/de/fmo4_thu_4.json",
      "points": 100
+    },
+    {
+     "id": "fmo4_luyen_1",
+     "title": "FMO 4 · Đề luyện số 1: hình, gấp giấy, khối lập phương",
+     "subtitle": "20 câu theo dạng con hay sai · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "minutes": 90,
+     "group": "Đề luyện theo dạng con hay sai (20 câu)",
+     "file": "content/fmo4/de/fmo4_luyen_1.json",
+     "points": 100
+    },
+    {
+     "id": "fmo4_luyen_2",
+     "title": "FMO 4 · Đề luyện số 2: chia hết, ngày giờ, bốc chắc chắn",
+     "subtitle": "20 câu theo dạng con hay sai · có nghĩa tiếng Việt · mỗi câu 5 điểm",
+     "minutes": 90,
+     "group": "Đề luyện theo dạng con hay sai (20 câu)",
+     "file": "content/fmo4/de/fmo4_luyen_2.json",
+     "points": 100
     }
    ],
    "phieu": [
@@ -555,6 +609,11 @@
      "title": "Phiếu cô đọng FMO 4 (2 mặt)",
      "html": "content/fmo4/phieu_1.html",
      "pdf": "content/fmo4/phieu_1.pdf"
+    },
+    {
+     "title": "Phiếu 8 bài học của Fermat (2 mặt)",
+     "html": "content/fmo4/phieu_2.html",
+     "pdf": "content/fmo4/phieu_2.pdf"
     }
    ],
    "chiTiet": "content/fmo4/chi_tiet.json",

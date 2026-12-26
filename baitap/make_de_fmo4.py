@@ -6,7 +6,8 @@ Khuôn đề theo Thông báo 080926/TB/FE-FMO ngày 04/09/2026 của Ban Tổ c
   Ngôi sao hi vọng (Star of hope) 1 câu điền đáp số: đúng +10, sai hoặc bỏ trống -10, không chọn thì 0.
 (Đề mẫu 2023-2024 trên Drive của Ban Tổ chức ghi 3/6/8 điểm; đề ở đây theo thông báo mới.)
 
-Sinh de_fmo4_thu_1..4.json, de_fmo4_luyen_1..2.json và hoctap/skills/fmo4.json. Kho dạng câu: fmo4_cauhoi.py (đổi bộ số là ra câu mới).
+Sinh de_fmo4_thu_1..6.json, de_fmo4_luyen_1..2.json, de_fmo4_fermat_1..4.json và hoctap/skills/fmo4.json.
+Kho dạng câu: fmo4_cauhoi.py và fmo4_fermat.py (các dạng trong 8 bài ôn Vòng Quốc tế của Fermat); đổi bộ số là ra câu mới.
 
     python baitap/make_de_fmo4.py
 """
@@ -14,6 +15,7 @@ import json
 import pathlib
 
 import fmo4_cauhoi as F
+import fmo4_fermat as G
 from fmo4_cauhoi import Q
 
 BT = pathlib.Path(__file__).resolve().parent
@@ -28,6 +30,7 @@ DANG = {
     "f18": "18. Chắc chắn có hai số có tổng hoặc hiệu cho trước",
     "f19": "19. Đếm hình", "f20": "20. Gấp giấy rồi cắt", "f21": "21. Chu vi, diện tích", "f22": "22. Khối lập phương, xúc xắc",
     "f23": "23. Đọc biểu đồ", "f24": "24. Toán thực tế: mua rẻ nhất, chia nhóm, trồng cây",
+    "f25": "25. Quan sát hình: loại trừ, chồng hình, đổi chỗ", "f26": "26. Suy luận từ gợi ý: kẻ bảng rồi loại dần", "f27": "27. Đồng hồ nhanh chậm, lịch trình, xe buýt",
 }
 
 TIPS = {
@@ -100,6 +103,13 @@ def luyen(no, ten, areas, note):
     assert len(qs) == 20 and all(len(g) == 5 for _, _, g in areas)
     return write_exam(f"fmo4_luyen_{no}", f"FMO 4 · Đề luyện số {no}: {ten}", "20 câu theo dạng con hay sai · có nghĩa tiếng Việt · mỗi câu 5 điểm", note,
                       [(t, f"{v} (câu {i * 5 + 1} đến {i * 5 + 5})", 5, 20, "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.", False, g) for i, (t, v, g) in enumerate(areas)], True)
+
+
+def fermat(no, ten, areas, note):
+    qs = [q for _, _, g in areas for q in g]
+    assert len(qs) == 20 and all(len(g) == 5 for _, _, g in areas)
+    return write_exam(f"fmo4_fermat_{no}", f"FMO 4 · Fermat số {no}: {ten}", "20 câu theo bài học của Fermat · có nghĩa tiếng Việt · mỗi câu 5 điểm", f"<b>Đề theo khóa ôn Vòng Quốc tế của Fermat:</b> {note} Số liệu và hình đều mới. Có nghĩa tiếng Việt dưới mỗi câu. Có thể làm từng phần 5 câu, nhưng mỗi câu chỉ nên nghĩ 4 phút.",
+                      [(t, f"{v} (câu {i * 5 + 1} đến {i * 5 + 5})", 5, 22, "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.", False, g) for i, (t, v, g) in enumerate(areas)], True)
 
 
 # ------------------------------------------------------------------ bộ số dùng lại
@@ -197,6 +207,58 @@ maps["fmo4_luyen_2"] = luyen(2, "chia hết, ngày giờ, bốc chắc chắn", 
     ("To be sure", "Bốc chắc chắn: trường hợp xui nhất", [F.g_same({"red": 9, "blue": 12, "yellow": 7, "black": 3}, 5), F.g_marbles({"red": 10, "blue": 14, "yellow": 8}, {"red": 3, "yellow": 4}), F.g_pair_diff(100, 8), F.g_pair_sum(50, 40), F.g_same({"red": 20, "green": 20, "white": 20}, 8)]),
     ("Sequences and word problems", "Dãy số, toán có lời văn", [F.g_arith_sum(7, 4, 99), F.g_alt(80), F.g_coins(36, 172, 3, 7, BOXK[0], "lo", BOXK[1]), F.g_seat(*seat2), F.g_books(128, 4, 3, 9, 7)])],
     "<b>Đề luyện theo dạng:</b> các dạng con còn sai nhiều ở đề BBB và FMO: chia hết, dãy số cách đều, thứ trong tuần, \"at least ... to ensure\". Có nghĩa tiếng Việt dưới mỗi câu. Có thể làm từng phần 5 câu.")
+
+# ================================================================== FERMAT 1 đến 4: theo 8 bài của khóa ôn Vòng Quốc tế
+sc = ["0-4", "5-9", "10-14", "15-19", "20-24", "25-29"]
+maps["fmo4_fermat_1"] = fermat(1, "số học và quy luật", [
+    ("Lesson 1: Arithmetic (1)", "Bài 1: tính ngược, tháp số, ô liền nhau", [G.g_machine([("×", 3), ("+", 7), (":", 4)], 10), G.g_tower(7, 5, 9, 4), G.g_triples((14, 9, 22), 11, (2, 7), 9), G.g_paper(3748, 2965, 1807), G.g_op_times((3, 2), (4, 3), 5, 6)]),
+    ("Lesson 1: Arithmetic (2)", "Bài 1: đếm số nhà, số trang, trung bình cộng", [G.g_house_no(5, 87, 12, 96), G.g_pages_end(347, 6), G.g_tri(15, "white"), G.g_avg_groups(24, 75, 16, 85), G.g_avg_need(78, 85, 84)]),
+    ("Lesson 2: Patterns with sticks and squares", "Bài 2: que diêm, ô vuông, dải hình", [G.g_arms(25), G.g_house_row(40), G.g_grid_diag(9), G.g_ribbon(["star", "circle", "square", "triangle", "heart"], 98, "square"), G.g_ribbon(["star", "heart", "star", "circle"], 75, "heart", "star")]),
+    ("Lesson 2: Repeating and dates", "Bài 2: lặp lại, thứ ngày", [G.g_pile(["red", "blue", "green", "yellow", "pink", "orange", "purple"], 45, "bottom"), G.g_spin(("red", "blue", "green", "yellow"), 23), G.g_course(16, 2, "Tuesday"), G.g_lastday("Wednesday", 9, "October", "tháng 10", 31), F.g_rate_day("Linh", "learning English", "Thursday", 25, 900, "minutes")])],
+    "Bài 1 (Số học) và Bài 2 (Quy luật, thứ ngày).")
+maps["fmo4_fermat_2"] = fermat(2, "giả thiết tạm, gấp cắt, thay thế, biểu đồ", [
+    ("Lesson 3: Assumption", "Bài 3: giả thiết tạm", [G.g_legs(35, 94, "rabbits"), G.g_legs(42, 130, "chickens"), F.g_coins(30, 99, 2, 5, COIN[0], "hi", COIN[1]), F.g_coins(45, 420, 8, 12, TICK[0], "lo", TICK[1]), F.g_score(20, 5, 2, 72)]),
+    ("Lesson 3: Fold and cut", "Bài 3: gấp giấy rồi cắt, đục lỗ", [G.g_punch([("o", .25, .3), ("s", .7, .65)]), G.g_punch([("s", .3, .7), ("o", .75, .25)]), G.g_punch([("o", .5, .2), ("s", .8, -.4)], True), G.g_circle(2), F.g_fold([CUT_C, CUT_D], lambda n: [CC, CD, f"Phần còn lại là 1 mảnh. Tất cả: 1 + 2 + 1 = {n} mảnh."])]),
+    ("Lesson 4: Replacement", "Bài 4: thay thế, cân thăng bằng", [G.g_chain(9, 6, 14), G.g_two_lines(13, 8, 2, 5), G.g_fruit(15, "five"), G.g_balls(6, 14), G.g_bags(16, 7)]),
+    ("Lesson 4: Graphs", "Bài 4: biểu đồ thiếu số, thiếu cột", [G.g_bar_all(["A", "B", "C", "D"], [3, 5, 2, 6], 3, 2, 48, "diff", "medals", "huy chương"), G.g_bar_all(["A", "B", "C", "D"], [4, 7, 5, 2], 1, 2, 96, "top2", "points", "điểm"),
+                                                               G.g_bar_times(["red", "blue", "green", "yellow", "pink"], [30, 40, 50, 60, 20], 2, 10, 4, "students", "bạn"), G.g_bar_times(["red", "blue", "green", "yellow", "pink"], [70, 40, 30, 50, 20], 3, 10, 3, "children", "bạn nhỏ", 0), G.g_scores(sc, [5, 10, 20, 25, 15, 10], 10, 20, 5)])],
+    "Bài 3 (Giả thiết tạm, gấp cắt giấy) và Bài 4 (Thay thế, biểu đồ).")
+maps["fmo4_fermat_3"] = fermat(3, "quan sát, suy luận, tổng tỉ, mặt khối", [
+    ("Lesson 5: Observation", "Bài 5: quan sát hình", [G.g_latin([(0, 1, 2), (1, 2, 0), (2, 0, 1)], [(0, 2, 1), (1, 0, 2), (2, 1, 0)], ("circle", "square", "diamond"), ("triangle", "circle", "plus")), G.g_overlay([("##..#..##", ".#..##..."), ("#.#.#.#.#", "..#...#.."), (".##.#.#..", ".#..##..#")]),
+                                                       G.g_needles(0, 3, 2, -1), G.g_swap([(("circle", "square"), ("diamond", "circle")), (("square", "triangle"), ("circle", "diamond")), (("diamond", "triangle"), ("square", "circle"))]),
+                                                       G.g_guess(7, 4, 9)]),
+    ("Lesson 5: Reasoning", "Bài 5: suy luận", [
+        G.g_daytalk([("Amy", "Today is Monday.", "hôm nay là thứ Hai", {0}), ("Ben", "Yesterday was Monday.", "hôm qua là thứ Hai", {1}), ("Carl", "Tomorrow is Wednesday.", "ngày mai là thứ Tư", {1}), ("Dan", "Today is not at the weekend.", "hôm nay không phải cuối tuần", {0, 1, 2, 3, 4}), ("Emma", "Today is Saturday or Sunday.", "hôm nay là thứ Bảy hoặc Chủ nhật", {5, 6}), ("Finn", "Tomorrow is not Monday.", "ngày mai không phải thứ Hai", {0, 1, 2, 3, 4, 5})], 3, ["Dễ sai: \"Yesterday was Monday\" nghĩa là hôm nay thứ Ba, không phải thứ Hai."]),
+        G.g_one_true(("Amy", "Ben", "Carl"), ("pens", "rulers", "erasers"), ("cái bút", "cái thước", "cục tẩy"), 5, 3, 4, 6, 7, 2),
+        G.g_assign(["Anna", "Ben", "Cara", "Dan", "Eve"], [24, 36, 45, 60, 72], [("Cara's number is the sum of Anna's number and Ben's number.", "Số của Cara bằng tổng số của Anna và Ben.", lambda p: p["Cara"] == p["Anna"] + p["Ben"]), ("Anna's number is smaller than Ben's number.", "Số của Anna nhỏ hơn số của Ben.", lambda p: p["Anna"] < p["Ben"])], "Ben",
+                   lambda a: ["Tìm hai số có tổng cũng là một số trong danh sách. Thử lần lượt: 24 + 36 = 60, có trong danh sách. 24 + 45 = 69, 36 + 45 = 81 thì không có, các cặp khác còn lớn hơn 72.", "Vậy Cara là 60, Anna và Ben là 24 và 36.", f"Số của Anna nhỏ hơn, nên Anna là 24 và Ben là {a}."]),
+        G.g_suitcase([["Amy", "Ben", "Carl"], ["Dan", "Emma"], ["Finn", "Gina", "Hugo"]], ["7:05", "7:12", "7:20", "7:26", "7:31", "7:40", "7:48", "7:55"], {2: "Ben", 4: "Emma", 6: "Gina", 8: "Hugo"}, 7),
+        G.g_line(lambda a: ["Nam và Lan đều nói mình đứng đầu, nên một trong hai bạn nói sai. Vì chỉ có một bạn nói sai, ba bạn Hoa, Minh, Vy nói đúng.", "Hoa đứng thứ hai, Vy đứng cuối (thứ năm).", "Nếu Lan đứng đầu thì Minh phải đứng thứ hai, nhưng chỗ đó của Hoa. Vậy Nam đứng đầu, Lan nói sai.", "Còn chỗ thứ ba và thứ tư: Lan ngay trước Minh, nên Lan thứ ba, Minh thứ tư.", f"Đứng chính giữa là {a}."])]),
+    ("Lesson 6: Sum and ratio", "Bài 6: tổng và tỉ số", [G.g_age_sum(48, 5), G.g_park(75, 12, 7, 4), G.g_rope(96, 3, 4), G.g_sheep(85), G.g_age_ago(52, 6, 4)]),
+    ("Lesson 6: Surfaces of cubes", "Bài 6: tổng tỉ và mặt khối lập phương", [G.g_sticks(7, 4, 132), G.g_faces([[2, 1], [1, 1]]), G.g_two_colour([[3, 1], [1, 0]]), F.g_paint([[3, 1], [2, 1]], 2), G.g_faces([[3, 2, 1], [1, 0, 0]])])],
+    "Bài 5 (Quan sát và suy luận) và Bài 6 (Tổng tỉ, mặt khối lập phương).")
+maps["fmo4_fermat_4"] = fermat(4, "chu vi, diện tích, liệt kê, thời gian", [
+    ("Lesson 7: Perimeter", "Bài 7: chu vi", [G.g_tiles([".##.", "####", ".#.."], 3, "each"), G.g_tiles(["#...", "###.", "..##"], 5, "per"), G.g_two_sq(4, 7), G.g_overlap(12, 3), G.g_u(20, 10, 8, 6)]),
+    ("Lesson 7: Area and rearranging", "Bài 7: diện tích, ghép hình", [G.g_frame(20, 14, 2), G.g_mix(3), G.g_corner(4), G.g_rearrange(4, 5), G.g_tiles(["###.", ".#..", ".###"], 4, "total")]),
+    ("Lesson 8: Listing", "Bài 8: liệt kê số", [G.g_small_digits(6, "even "), G.g_digit_sum2(11, "odd"), G.g_digit_prod(6), G.g_card3([0, 3, 5, 8], "less", 500), G.g_card3([1, 4, 6, 7], "odd", 450)]),
+    ("Lesson 8: Time", "Bài 8: thời gian", [G.g_run(390, 435, 15, 10), G.g_fast(480, 468, 25, 10), G.g_stopclock(140, 35, 10), G.g_train([("K1", 1190, 380), ("K2", 1275, 340), ("K3", 1350, 425), ("K4", 1390, 450)], 1245), G.g_yard(15 * 60 + 10, 6, 4, 5)])],
+    "Bài 7 (Chu vi, diện tích) và Bài 8 (Liệt kê, thời gian).")
+# ================================================================== THI THỬ 5, 6: thiên về các dạng của Fermat
+N = lambda q: dict(q, none=True)
+toys = G.g_order("Six toys are put in a row from left (1st) to right (6th): a car, a doll, a ball, a robot, a kite and a bear.", "Sáu đồ chơi xếp thành hàng từ trái (thứ 1) sang phải (thứ 6): ô tô, búp bê, bóng, rô-bốt, diều, gấu.", ["car", "doll", "ball", "robot", "kite", "bear"],
+    [("The robot is the 3rd toy.", "Rô-bốt đứng thứ 3.", lambda p: p["robot"] == 3), ("The doll is right next to the robot, on its left.", "Búp bê ngay sát bên trái rô-bốt.", lambda p: p["doll"] == 2), ("The bear is the last toy.", "Gấu đứng cuối.", lambda p: p["bear"] == 6),
+     ("The kite is somewhere between the robot and the car.", "Diều ở đâu đó giữa rô-bốt và ô tô.", lambda p: min(p["robot"], p["car"]) < p["kite"] < max(p["robot"], p["car"]))], "car", (" In which place is the car?", " Ô tô đứng thứ mấy?"),
+    lambda a: ["Kẻ 6 ô. Rô-bốt ở ô 3, búp bê ở ô 2, gấu ở ô 6. Còn các ô 1, 4, 5.", "Diều nằm giữa rô-bốt và ô tô. Nếu ô tô ở ô 1 thì giữa ô 1 và ô 3 chỉ có ô 2, đã có búp bê, nên không được.", "Nếu ô tô ở ô 4 thì giữa hai đồ chơi không còn ô nào. Vậy ô tô ở ô 5, diều ở ô 4.", f"Ô tô đứng thứ {a}. Bóng ở ô 1."])
+maps["fmo4_thu_5"] = thu(5, [
+    G.g_machine([("+", 9), (":", 5), ("×", 6)], 48), G.g_house_no(17, 125, 8, 94), G.g_arms(31), G.g_legs(28, 80, "rabbits"), G.g_lastday("Saturday", 12, "December", "tháng 12", 31), N(G.g_bus(8 * 60 + 10, 25, 7)), G.g_chain(12, 5, 8, ("🍋", "🍓", "🍐")),
+    G.g_latin([(2, 0, 1), (0, 1, 2), (1, 2, 0)], [(1, 0, 2), (2, 1, 0), (0, 2, 1)], ("square", "triangle", "circle"), ("diamond", "plus", "square")), G.g_small_digits(5, "odd "), G.g_scores(sc, [10, 15, 25, 30, 20, 5], 15, 25, 5),
+    G.g_triples((8, 25, 13), 12, (3, 8), 10), G.g_punch([("o", .25, .75), ("s", .65, .3)]), G.g_digit_prod(8), G.g_two_colour([[2, 2, 1], [1, 1, 0]]), G.g_candle({"A": 62, "B": 32, "C": 77, "D": 47, "E": 92}, 19 * 60 + 10, 15, "C"),
+    G.g_one_true(("Gary", "Hana", "Ivy"), ("cats", "dogs", "birds"), ("con mèo", "con chó", "con chim"), 9, 4, 6, 8, 3, 5, (1, 0, 2)), G.g_rearrange(5, 4), G.g_park(94, 20, 9, 6), F.g_pair_sum(80, 63), F.g_paint([[3, 2, 1], [2, 1, 1]], 2), G.g_age_ago(70, 5, 5)])
+maps["fmo4_thu_6"] = thu(6, [
+    G.g_tower(6, 8, 3, 9), G.g_pages_end(428, 7), G.g_course(12, 3, "Friday"), G.g_avg_groups(15, 72, 25, 88), G.g_overlay([(".#.###.#.", "...#.#..#"), ("###......", "#.#...#.#"), ("#...##.#.", "#.#..#..#")]), G.g_tiles(["##..", ".###", ".#.#"], 4, "each"), G.g_plant(8, 12, 11 * 60),
+    N(G.g_age_sum(56, 6)), G.g_circle(3), toys,
+    G.g_needles(1, -2, 3, 3), G.g_slow(9 * 60, 8, 4), G.g_card3([2, 3, 6, 9], "even", 350), G.g_balls(9, 8), G.g_ribbon(["circle", "heart", "circle", "star", "circle"], 118, "heart", "circle"),
+    G.g_paper(2694, 4358, 1275), G.g_two_sq(5, 9), G.g_late(21 * 60 + 40, 515, 45), F.g_marbles({"red": 11, "blue": 15, "green": 8}, {"red": 4, "blue": 5}), F.g_match("rowdiag", 35), G.g_digit_sum3(5, "even")])
 
 # ------------------------------------------------------------------ bảng kỹ năng
 sk = {"defs": {k: {"name": v, "doc": v} for k, v in DANG.items()}, "map": maps}
