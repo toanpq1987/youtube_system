@@ -1,0 +1,244 @@
+{
+ "pageTitle": "FMO 4 fmo4_goc_7a - An Chi",
+ "heading": "FMO 4 · Đề theo sát bản gốc FMO, bài 7 (bài học) · An Chi",
+ "subtitle": "Chu vi, diện tích · 9 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+ "key": "anchi_fmo4_goc_7a_v1",
+ "minutes": 36,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: luật thi và chiến thuật 90 phút của đề FMO",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đề theo sát bản gốc FMO:</b> câu số mấy ở đây cùng dạng với câu số đó trong phiếu \"Bài học, bài 7\" của Fermat, nhưng số liệu và hình đều mới. Nếu một câu làm chưa được, con mở phiếu gốc, xem lại câu cùng số rồi làm lại. Mỗi câu nghĩ khoảng 4 phút.</div>",
+   "<div class='rule'><b>Đề Vòng Quốc tế FMO:</b> 90 phút, đề hoàn toàn bằng tiếng Anh. Khởi động 10 câu (mỗi câu 3 điểm), Tăng tốc 5 câu (5 điểm), Thử thách 5 câu (7 điểm): chọn A, B, C, D hoặc E. <mark>Sai hay bỏ trống 20 câu này đều không bị trừ điểm, nên câu nào cũng phải chọn một đáp án.</mark></div>",
+   "<div class='rule'><b>Câu 21, Ngôi sao hi vọng:</b> con được chọn làm hoặc không. Đã chọn thì đúng được cộng 10 điểm, sai hoặc bỏ trống bị <b>trừ 10 điểm</b>. Không chọn thì không sao cả. Khi thi thật con chỉ nhận đề câu 21 sau khi giơ tay chọn, nên không được xem đề trước.</div>",
+   "<div class='rule'><b>Chia thời gian:</b> Khởi động 35 phút, Tăng tốc 20 phút, Thử thách 25 phút, 10 phút cuối soát lại đủ 20 câu. Câu nào quá 4 phút chưa ra thì chọn tạm, đánh dấu, làm câu sau. Chỉ chọn Ngôi sao khi đã làm xong 20 câu và còn ít nhất 10 phút.</div>",
+   "<table><tr><th>Từ trong đề</th><th>Nghĩa</th></tr><tr><td>at least / at most</td><td>ít nhất / nhiều nhất</td></tr><tr><td>to ensure, to make sure</td><td>để chắc chắn: nghĩ trường hợp xui nhất rồi cộng 1</td></tr><tr><td>divisible by</td><td>chia hết cho</td></tr><tr><td>perimeter / area</td><td>chu vi / diện tích</td></tr><tr><td>identical</td><td>giống hệt nhau</td></tr><tr><td>consecutive</td><td>liên tiếp, liền nhau</td></tr><tr><td>except for the bottom</td><td>trừ mặt đáy</td></tr><tr><td>None of the above</td><td>không có đáp án nào ở trên đúng</td></tr></table>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Questions 1-5",
+   "vi": "Câu 1 đến 5 · mỗi câu 5 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. The figure below is made of 4 identical squares. The perimeter of each square is 48 cm. Find the perimeter of the figure.\n(Hình dưới đây ghép từ 4 ô vuông giống nhau. Chu vi mỗi ô vuông là 48 cm. Tính chu vi của hình.) {}",
+     [
+      "D) 120 cm"
+     ],
+     [
+      "Nghĩa: Hình dưới đây ghép từ 4 ô vuông giống nhau. Chu vi mỗi ô vuông là 48 cm. Tính chu vi của hình.",
+      "Cạnh mỗi ô: 48 : 4 = 12 cm.",
+      "Đếm số cạnh ô vuông ở viền ngoài: 10 cạnh.",
+      "Chu vi: 10 × 12 = 120 cm.",
+      "Dễ sai: lấy chu vi một ô nhân với 4. Các cạnh nằm bên trong không thuộc chu vi."
+     ],
+     [
+      "A) 144 cm",
+      "B) 96 cm",
+      "C) 192 cm",
+      "D) 120 cm",
+      "E) 48 cm"
+     ],
+     "<svg viewBox=\"0 0 144 54\" style=\"max-width:160px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"12\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"42\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"72\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"102\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    ],
+    [
+     "Q2. The figure below is made of 5 identical squares. The area of each square is 16 cm². Find the perimeter of the figure.\n(Hình dưới đây ghép từ 5 ô vuông giống nhau. Diện tích mỗi ô vuông là 16 cm². Tính chu vi của hình.) {}",
+     [
+      "E) 48 cm"
+     ],
+     [
+      "Nghĩa: Hình dưới đây ghép từ 5 ô vuông giống nhau. Diện tích mỗi ô vuông là 16 cm². Tính chu vi của hình.",
+      "4 × 4 = 16, nên cạnh mỗi ô là 4 cm.",
+      "Đếm số cạnh ô vuông ở viền ngoài: 12 cạnh.",
+      "Chu vi: 12 × 4 = 48 cm.",
+      "Dễ sai: lấy chu vi một ô nhân với 5. Các cạnh nằm bên trong không thuộc chu vi."
+     ],
+     [
+      "A) 40 cm",
+      "B) 80 cm",
+      "C) 20 cm",
+      "D) 56 cm",
+      "E) 48 cm"
+     ],
+     "<svg viewBox=\"0 0 114 114\" style=\"max-width:130px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"42\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"12\" y=\"42\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"42\" y=\"42\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"72\" y=\"42\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"42\" y=\"72\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    ],
+    [
+     "Q3. The figure below is made of 7 identical squares. The total area of the figure is 112 cm². Find the perimeter of the figure.\n(Hình dưới đây ghép từ 7 ô vuông giống nhau. Tổng diện tích của hình là 112 cm². Tính chu vi của hình.) {}",
+     [
+      "A) 64 cm"
+     ],
+     [
+      "Nghĩa: Hình dưới đây ghép từ 7 ô vuông giống nhau. Tổng diện tích của hình là 112 cm². Tính chu vi của hình.",
+      "Hình có 7 ô vuông. Mỗi ô: 112 : 7 = 16 cm².",
+      "4 × 4 = 16, nên cạnh mỗi ô là 4 cm.",
+      "Đếm số cạnh ô vuông ở viền ngoài: 16 cạnh.",
+      "Chu vi: 16 × 4 = 64 cm.",
+      "Dễ sai: lấy chu vi một ô nhân với 7. Các cạnh nằm bên trong không thuộc chu vi."
+     ],
+     [
+      "A) 64 cm",
+      "B) 28 cm",
+      "C) 56 cm",
+      "D) 112 cm",
+      "E) 72 cm"
+     ],
+     "<svg viewBox=\"0 0 174 114\" style=\"max-width:190px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"12\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"42\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"72\" y=\"12\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"72\" y=\"42\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"72\" y=\"72\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"102\" y=\"72\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"132\" y=\"72\" width=\"30\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.35\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    ],
+    [
+     "Q4. A square playground has side 9 m. Inside it, there is a square sandpit with side 6 m. Find the area of the rest of the playground.\n(Sân chơi hình vuông cạnh 9 m, bên trong có hố cát hình vuông cạnh 6 m. Tính diện tích phần sân còn lại.) {}",
+     [
+      "E) 45 m²"
+     ],
+     [
+      "Nghĩa: Sân chơi hình vuông cạnh 9 m, bên trong có hố cát hình vuông cạnh 6 m. Tính diện tích phần sân còn lại.",
+      "Diện tích cả sân: 9 × 9 = 81 m².",
+      "Diện tích hố cát: 6 × 6 = 36 m².",
+      "Phần còn lại: 81 − 36 = 45 m².",
+      "Dễ sai: lấy 9 − 6 = 3 rồi nhân 3 × 3. Phải trừ hai DIỆN TÍCH."
+     ],
+     [
+      "A) 9 m²",
+      "B) 36 m²",
+      "C) 47 m²",
+      "D) 81 m²",
+      "E) 45 m²"
+     ],
+     "<svg viewBox=\"0 0 160 154\" style=\"max-width:180px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"14\" y=\"12\" width=\"130\" height=\"130\" fill=\"#86efac\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"35.6667\" y=\"33.6667\" width=\"86.6667\" height=\"86.6667\" fill=\"#38bdf8\" fill-opacity=\"0.9\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    ],
+    [
+     "Q5. Helen paints a rocket on a grid as shown below. Each cell of the grid is a square of side 3 cm. Find the painted area.\n(Helen tô hình tên lửa trên lưới ô vuông, mỗi ô có cạnh 3 cm. Tính diện tích phần được tô.) {}",
+     [
+      "A) 108 cm²"
+     ],
+     [
+      "Nghĩa: Helen tô hình tên lửa trên lưới ô vuông, mỗi ô có cạnh 3 cm. Tính diện tích phần được tô.",
+      "Đếm số ô: chia hình thành đầu, thân và hai cánh.",
+      "Đầu: tam giác bằng một nửa hình chữ nhật 2 × 2, là 2 ô.",
+      "Thân: 2 × 4 = 8 ô.",
+      "Mỗi cánh: một nửa hình chữ nhật 1 × 2, là 1 ô. Hai cánh là 2 ô.",
+      "Tất cả: 2 + 8 + 2 = 12 ô.",
+      "Mỗi ô: 3 × 3 = 9 cm².",
+      "Diện tích: 12 × 9 = 108 cm²."
+     ],
+     [
+      "A) 108 cm²",
+      "B) 12 cm²",
+      "C) 99 cm²",
+      "D) 117 cm²",
+      "E) 36 cm²"
+     ],
+     "<svg viewBox=\"0 0 164 188\" style=\"max-width:260px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"10\" x2=\"154\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"34\" x2=\"154\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"58\" x2=\"154\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"82\" x2=\"154\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"106\" x2=\"154\" y2=\"106\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"154\" x2=\"154\" y2=\"154\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"178\" x2=\"154\" y2=\"178\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"58,58 82,10 106,58\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"58,58 106,58 106,154 58,154\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"58,106 58,154 34,154\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"106,106 106,154 130,154\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Questions 6-9",
+   "vi": "Câu 6 đến 9 · mỗi câu 5 điểm",
+   "time": 16,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q6. Helen paints a crown on a grid as shown below. Each cell of the grid is a square of side 1 cm. Find the painted area.\n(Helen tô hình vương miện trên lưới ô vuông, mỗi ô có cạnh 1 cm. Tính diện tích phần được tô.) {}",
+     [
+      "C) 21 cm²"
+     ],
+     [
+      "Nghĩa: Helen tô hình vương miện trên lưới ô vuông, mỗi ô có cạnh 1 cm. Tính diện tích phần được tô.",
+      "Chia hình thành ba đỉnh nhọn và phần đế.",
+      "Mỗi đỉnh nhọn là tam giác bằng một nửa hình chữ nhật 2 × 3: 6 : 2 = 3 ô. Ba đỉnh: 9 ô.",
+      "Đế: 6 × 2 = 12 ô.",
+      "Tất cả: 9 + 12 = 21 ô.",
+      "Mỗi ô là 1 cm² nên diện tích là 21 cm²."
+     ],
+     [
+      "A) 22 cm²",
+      "B) 19 cm²",
+      "C) 21 cm²",
+      "D) 23 cm²",
+      "E) 20 cm²"
+     ],
+     "<svg viewBox=\"0 0 164 140\" style=\"max-width:260px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"10\" y1=\"10\" x2=\"10\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"34\" y1=\"10\" x2=\"34\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"58\" y1=\"10\" x2=\"58\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"10\" x2=\"82\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"106\" y1=\"10\" x2=\"106\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"130\" y1=\"10\" x2=\"130\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"154\" y1=\"10\" x2=\"154\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"10\" x2=\"154\" y2=\"10\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"34\" x2=\"154\" y2=\"34\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"58\" x2=\"154\" y2=\"58\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"82\" x2=\"154\" y2=\"82\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"106\" x2=\"154\" y2=\"106\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"10\" y1=\"130\" x2=\"154\" y2=\"130\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><polygon points=\"10,82 34,10 58,82\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"58,82 82,10 106,82\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"106,82 130,10 154,82\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/><polygon points=\"10,82 154,82 154,130 10,130\" fill=\"#f59e0b\" fill-opacity=\"0.6\" stroke=\"currentColor\" stroke-width=\"2.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q7. Two small squares fit exactly along one side of a big square, as shown below. The areas of the small squares are 9 cm² and 64 cm². Find the perimeter of the white part.\n(Hai hình vuông nhỏ đặt vừa khít dọc một cạnh hình vuông lớn. Diện tích hai hình nhỏ là 9 cm² và 64 cm². Tính chu vi phần màu trắng.) {}",
+     [
+      "A) 38 cm"
+     ],
+     [
+      "Nghĩa: Hai hình vuông nhỏ đặt vừa khít dọc một cạnh hình vuông lớn. Diện tích hai hình nhỏ là 9 cm² và 64 cm². Tính chu vi phần màu trắng.",
+      "Cạnh hai hình vuông nhỏ: 3 cm và 8 cm (vì 3 × 3 = 9, 8 × 8 = 64). Cạnh hình lớn: 3 + 8 = 11 cm.",
+      "Đi một vòng quanh phần trắng, bắt đầu từ cạnh trên: 11 − 3 = 8; cạnh phải 11; cạnh dưới 11 − 8 = 3; đi lên 8; bậc ngang 8 − 3 = 5; đi lên 3.",
+      "Chu vi: 8 + 11 + 3 + 8 + 5 + 3 = 38 cm.",
+      "Dễ sai: quên đoạn bậc ngang ở giữa. Dùng bút đánh dấu từng đoạn đã cộng."
+     ],
+     [
+      "A) 38 cm",
+      "B) 32 cm",
+      "C) 44 cm",
+      "D) 33 cm",
+      "E) 48 cm"
+     ],
+     "<svg viewBox=\"0 0 190 176\" style=\"max-width:210px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"20\" y=\"12\" width=\"150\" height=\"150\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"20\" y=\"12\" width=\"40.9091\" height=\"40.9091\" fill=\"#fca5a5\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"20\" y=\"52.9091\" width=\"109.091\" height=\"109.091\" fill=\"#fdba74\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"40.45454545454545\" y=\"37.45454545454545\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"middle\">9 cm²</text><text x=\"74.54545454545455\" y=\"112.45454545454545\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">64 cm²</text></svg>"
+    ],
+    [
+     "Q8. Felix puts 2 identical small rectangles and 4 identical squares together to make the big rectangle below. The perimeter of one small rectangle is 40 cm. Find the area of the big rectangle.\n(Felix ghép 2 hình chữ nhật nhỏ giống nhau và 4 hình vuông giống nhau thành hình chữ nhật lớn. Chu vi một hình chữ nhật nhỏ là 40 cm. Tính diện tích hình lớn.) {}",
+     [
+      "B) 384 cm²"
+     ],
+     [
+      "Nghĩa: Felix ghép 2 hình chữ nhật nhỏ giống nhau và 4 hình vuông giống nhau thành hình chữ nhật lớn. Chu vi một hình chữ nhật nhỏ là 40 cm. Tính diện tích hình lớn.",
+      "Coi chiều rộng hình chữ nhật nhỏ là 1 phần. Hai hình chữ nhật chồng lên nhau cao bằng một hình vuông, nên cạnh hình vuông là 2 phần.",
+      "Chiều dài hình chữ nhật nhỏ bằng 2 hình vuông, là 4 phần.",
+      "Chu vi hình chữ nhật nhỏ: (4 + 1) × 2 = 10 phần. Một phần: 40 : 10 = 4 cm.",
+      "Hình lớn: dài 6 phần là 24 cm, rộng 4 phần là 16 cm.",
+      "Diện tích: 24 × 16 = 384 cm²."
+     ],
+     [
+      "A) 256 cm²",
+      "B) 384 cm²",
+      "C) 448 cm²",
+      "D) 192 cm²",
+      "E) 320 cm²"
+     ],
+     "<svg viewBox=\"0 0 208 144\" style=\"max-width:230px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"14\" y=\"12\" width=\"60\" height=\"60\" fill=\"#a5b4fc\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"74\" y=\"12\" width=\"60\" height=\"60\" fill=\"#a5b4fc\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"134\" y=\"12\" width=\"60\" height=\"60\" fill=\"#a5b4fc\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"134\" y=\"72\" width=\"60\" height=\"60\" fill=\"#a5b4fc\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"72\" width=\"120\" height=\"30\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"14\" y=\"102\" width=\"120\" height=\"30\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    ],
+    [
+     "Q9. Kevin puts one square and 3 identical rectangles together to make a big rectangle. Then Lara takes away one rectangle and rearranges the figure as shown below. The perimeter decreases by 10 cm. Find the perimeter of Lara's figure.\n(Kevin ghép một hình vuông và 3 hình chữ nhật giống nhau thành hình chữ nhật lớn. Lara bỏ đi 1 hình chữ nhật rồi xếp lại như hình. Chu vi giảm 10 cm. Tính chu vi hình của Lara.) {}",
+     [
+      "A) 80 cm"
+     ],
+     [
+      "Nghĩa: Kevin ghép một hình vuông và 3 hình chữ nhật giống nhau thành hình chữ nhật lớn. Lara bỏ đi 1 hình chữ nhật rồi xếp lại như hình. Chu vi giảm 10 cm. Tính chu vi hình của Lara.",
+      "Coi chiều rộng hình chữ nhật nhỏ là 1 phần thì cạnh hình vuông là 3 phần, chiều dài hình chữ nhật nhỏ cũng 3 phần.",
+      "Hình của Kevin: dài 3 + 3 = 6 phần, rộng 3 phần. Chu vi: (6 + 3) × 2 = 18 phần.",
+      "Hình của Lara: dài 1 + 3 + 1 = 5 phần, rộng 3 phần. Chu vi: (5 + 3) × 2 = 16 phần.",
+      "Giảm 18 − 16 = 2 phần, là 10 cm. Một phần: 10 : 2 = 5 cm.",
+      "Chu vi hình của Lara: 16 × 5 = 80 cm.",
+      "Dễ sai: chọn 90 cm, đó là chu vi hình của Kevin."
+     ],
+     [
+      "A) 80 cm",
+      "B) 92 cm",
+      "C) 90 cm",
+      "D) 81 cm",
+      "E) 70 cm"
+     ],
+     "<svg viewBox=\"0 0 382 126\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"14\" y=\"12\" width=\"84\" height=\"84\" fill=\"#c4b5fd\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"12\" width=\"84\" height=\"28\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"40\" width=\"84\" height=\"28\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"98\" y=\"68\" width=\"84\" height=\"28\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"98\" y=\"116\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\">Kevin</text><rect x=\"230\" y=\"12\" width=\"28\" height=\"84\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"258\" y=\"12\" width=\"84\" height=\"84\" fill=\"#c4b5fd\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><rect x=\"342\" y=\"12\" width=\"28\" height=\"84\" fill=\"#fde047\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"300.0\" y=\"116\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\">Lara</text></svg>"
+    ]
+   ]
+  }
+ ]
+}

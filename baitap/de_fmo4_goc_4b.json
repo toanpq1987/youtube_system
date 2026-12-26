@@ -1,0 +1,378 @@
+{
+ "pageTitle": "FMO 4 fmo4_goc_4b - An Chi",
+ "heading": "FMO 4 · Đề theo sát bản gốc FMO, bài 4 (bài về nhà) · An Chi",
+ "subtitle": "Cân thăng bằng, hình thay số, biểu đồ · 15 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+ "key": "anchi_fmo4_goc_4b_v1",
+ "minutes": 60,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: luật thi và chiến thuật 90 phút của đề FMO",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đề theo sát bản gốc FMO:</b> câu số mấy ở đây cùng dạng với câu số đó trong phiếu \"Bài về nhà, bài 4\" của Fermat, nhưng số liệu và hình đều mới. Nếu một câu làm chưa được, con mở phiếu gốc, xem lại câu cùng số rồi làm lại. Mỗi câu nghĩ khoảng 4 phút.</div>",
+   "<div class='rule'><b>Đề Vòng Quốc tế FMO:</b> 90 phút, đề hoàn toàn bằng tiếng Anh. Khởi động 10 câu (mỗi câu 3 điểm), Tăng tốc 5 câu (5 điểm), Thử thách 5 câu (7 điểm): chọn A, B, C, D hoặc E. <mark>Sai hay bỏ trống 20 câu này đều không bị trừ điểm, nên câu nào cũng phải chọn một đáp án.</mark></div>",
+   "<div class='rule'><b>Câu 21, Ngôi sao hi vọng:</b> con được chọn làm hoặc không. Đã chọn thì đúng được cộng 10 điểm, sai hoặc bỏ trống bị <b>trừ 10 điểm</b>. Không chọn thì không sao cả. Khi thi thật con chỉ nhận đề câu 21 sau khi giơ tay chọn, nên không được xem đề trước.</div>",
+   "<div class='rule'><b>Chia thời gian:</b> Khởi động 35 phút, Tăng tốc 20 phút, Thử thách 25 phút, 10 phút cuối soát lại đủ 20 câu. Câu nào quá 4 phút chưa ra thì chọn tạm, đánh dấu, làm câu sau. Chỉ chọn Ngôi sao khi đã làm xong 20 câu và còn ít nhất 10 phút.</div>",
+   "<table><tr><th>Từ trong đề</th><th>Nghĩa</th></tr><tr><td>at least / at most</td><td>ít nhất / nhiều nhất</td></tr><tr><td>to ensure, to make sure</td><td>để chắc chắn: nghĩ trường hợp xui nhất rồi cộng 1</td></tr><tr><td>divisible by</td><td>chia hết cho</td></tr><tr><td>perimeter / area</td><td>chu vi / diện tích</td></tr><tr><td>identical</td><td>giống hệt nhau</td></tr><tr><td>consecutive</td><td>liên tiếp, liền nhau</td></tr><tr><td>except for the bottom</td><td>trừ mặt đáy</td></tr><tr><td>None of the above</td><td>không có đáp án nào ở trên đúng</td></tr></table>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Questions 1-5",
+   "vi": "Câu 1 đến 5 · mỗi câu 5 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. The three scales below are balanced. The same shapes have the same weight. Find the weight of one circle ●.\n(Ba cân đều thăng bằng. Các hình giống nhau thì nặng bằng nhau. Tìm cân nặng của một hình tròn.) {}",
+     [
+      "A) 20 kg"
+     ],
+     [
+      "Nghĩa: Ba cân đều thăng bằng. Các hình giống nhau thì nặng bằng nhau. Tìm cân nặng của một hình tròn.",
+      "Cân 1: 5 hình vuông nặng 60 kg, nên một hình vuông nặng 60 : 5 = 12 kg.",
+      "Cân 2: 3 hình tam giác nặng bằng 1 hình vuông, nên một tam giác nặng 12 : 3 = 4 kg.",
+      "Cân 3: hình tròn nặng bằng 5 tam giác: 4 × 5 = 20 kg."
+     ],
+     [
+      "A) 20 kg",
+      "B) 60 kg",
+      "C) 15 kg",
+      "D) 4 kg",
+      "E) 12 kg"
+     ],
+     "<svg viewBox=\"0 0 518 90\" style=\"max-width:520px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"12\" y1=\"50\" x2=\"162\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87,50 71,80 103,80\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"46.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">60 kg</text><text x=\"127.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">■■■■■</text><line x1=\"184\" y1=\"50\" x2=\"334\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"259,50 243,80 275,80\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"218.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">■</text><text x=\"299.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">▲▲▲</text><line x1=\"356\" y1=\"50\" x2=\"506\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"431,50 415,80 447,80\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"390.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">▲▲▲▲▲</text><text x=\"471.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">●</text></svg>"
+    ],
+    [
+     "Q2. The three scales below are balanced. The same shapes have the same weight. Find the weight of one triangle ▲.\n(Ba cân đều thăng bằng. Các hình giống nhau thì nặng bằng nhau. Tìm cân nặng của một hình tam giác.) {}",
+     [
+      "E) 12 kg"
+     ],
+     [
+      "Nghĩa: Ba cân đều thăng bằng. Các hình giống nhau thì nặng bằng nhau. Tìm cân nặng của một hình tam giác.",
+      "Cân 1: một hình tròn nặng 32 : 4 = 8 kg.",
+      "Cân 2: bỏ một hình tròn ở hai bên, còn 1 hình tròn nặng bằng 2 hình vuông. Một hình vuông nặng 8 : 2 = 4 kg.",
+      "Cân 3: 2 hình vuông và 2 hình tròn nặng 4 × 2 + 8 × 2 = 24 kg, bằng 2 tam giác.",
+      "Một tam giác nặng 24 : 2 = 12 kg.",
+      "Dễ sai: dừng ở 24 kg, đó là hai tam giác."
+     ],
+     [
+      "A) 8 kg",
+      "B) 24 kg",
+      "C) 4 kg",
+      "D) 16 kg",
+      "E) 12 kg"
+     ],
+     "<svg viewBox=\"0 0 518 90\" style=\"max-width:520px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"12\" y1=\"50\" x2=\"162\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"87,50 71,80 103,80\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"46.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">32 kg</text><text x=\"127.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">●●●●</text><line x1=\"184\" y1=\"50\" x2=\"334\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"259,50 243,80 275,80\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"218.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">●●</text><text x=\"299.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">●■■</text><line x1=\"356\" y1=\"50\" x2=\"506\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"431,50 415,80 447,80\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"390.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">■■●●</text><text x=\"471.5\" y=\"42\" fill=\"currentColor\" font-size=\"20\" text-anchor=\"middle\">▲▲</text></svg>"
+    ],
+    [
+     "Q3. Each picture stands for a number: 🚀 + 🚀 + 🚀 = 18 ; 🌍 + 🚀 = 15 ; 👾 − 🌍 = 4. Find the value of 🚀 + 👾 + 🌍.\n(Mỗi hình thay cho một số. Tính giá trị của dòng cuối.) {}",
+     [
+      "D) 28"
+     ],
+     [
+      "Nghĩa: Mỗi hình thay cho một số. Tính giá trị của dòng cuối.",
+      "Dòng 1: tên lửa là 18 : 3 = 6.",
+      "Dòng 2: trái đất là 15 − 6 = 9.",
+      "Dòng 3: quái vật là 9 + 4 = 13.",
+      "Tổng: 6 + 13 + 9 = 28."
+     ],
+     [
+      "A) 30",
+      "B) 26",
+      "C) 24",
+      "D) 28",
+      "E) 19"
+     ],
+     ""
+    ],
+    [
+     "Q4. Each picture stands for a number: 🐸 + 🐸 + 🐵 = 144 ; 🐵 + 👦 + 🐸 = 110 ; 🐸 = 🐵 ; 👓 ÷ 👦 = 5. Find the value of 🐵 + 🐵 − 👓 + 👦.\n(Mỗi hình thay cho một số. Tính giá trị của dòng cuối.) {}",
+     [
+      "E) 40"
+     ],
+     [
+      "Nghĩa: Mỗi hình thay cho một số. Tính giá trị của dòng cuối.",
+      "Ếch và khỉ bằng nhau, nên dòng 1 là 3 con ếch: 144 : 3 = 48. Ếch là 48, khỉ là 48.",
+      "Dòng 2: bạn nhỏ là 110 − 48 − 48 = 14.",
+      "Dòng 4: kính là 14 × 5 = 70.",
+      "Dòng cuối: 48 + 48 − 70 + 14 = 40. Làm lần lượt từ trái sang phải.",
+      "Dễ sai: lấy 70 + 14 rồi mới trừ. Chỉ trừ 70, còn 14 thì cộng."
+     ],
+     [
+      "A) 54",
+      "B) 70",
+      "C) 48",
+      "D) 12",
+      "E) 40"
+     ],
+     ""
+    ],
+    [
+     "Q5. Each shape stands for a number: 🔴 + 🟦 = 15 ; 🔴 + 🔴 + 🟦 + 🟦 + 🟦 + 🟦 = 42. Find the value of 🔴.\n(Mỗi hình thay cho một số. Tìm giá trị của hình tròn đỏ.) {}",
+     [
+      "E) 9"
+     ],
+     [
+      "Nghĩa: Mỗi hình thay cho một số. Tìm giá trị của hình tròn đỏ.",
+      "Trong dòng 2 lấy ra 2 cặp, mỗi cặp có một hình tròn và một hình vuông: 2 × 15 = 30.",
+      "Còn lại 2 hình vuông: 42 − 30 = 12, nên một hình vuông là 6.",
+      "Hình tròn: 15 − 6 = 9.",
+      "Dễ sai: chọn 6, đó là số của hình vuông."
+     ],
+     [
+      "A) 10",
+      "B) 8",
+      "C) 12",
+      "D) 6",
+      "E) 9"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Questions 6-10",
+   "vi": "Câu 6 đến 10 · mỗi câu 5 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q6. The scales below are balanced: one strawberry and one lemon weigh the same as a bunch of grapes; two lemons weigh the same as one strawberry and a bunch of grapes. Two strawberries and a bunch of grapes weigh 90 g together. What is the weight of the bunch of grapes?\n(Hai cân đều thăng bằng: một dâu và một chanh nặng bằng một chùm nho; hai chanh nặng bằng một dâu và một chùm nho. Hai quả dâu và một chùm nho nặng tất cả 90 g. Chùm nho nặng bao nhiêu?) {}",
+     [
+      "D) 54 g"
+     ],
+     [
+      "Nghĩa: Hai cân đều thăng bằng: một dâu và một chanh nặng bằng một chùm nho; hai chanh nặng bằng một dâu và một chùm nho. Hai quả dâu và một chùm nho nặng tất cả 90 g. Chùm nho nặng bao nhiêu?",
+      "Cân 1: nho = dâu + chanh.",
+      "Cân 2: chanh + chanh = dâu + nho. Thay nho bằng dâu + chanh: chanh + chanh = dâu + dâu + chanh.",
+      "Bỏ một quả chanh ở cả hai bên: chanh = dâu + dâu. Một quả chanh nặng bằng 2 quả dâu.",
+      "Vậy nho = dâu + chanh, nặng bằng 3 quả dâu.",
+      "Hai quả dâu và chùm nho nặng bằng 5 quả dâu, là 90 g. Một quả dâu: 90 : 5 = 18 g.",
+      "Nho nặng 3 × 18 = 54 g."
+     ],
+     [
+      "A) 18 g",
+      "B) 72 g",
+      "C) 36 g",
+      "D) 54 g",
+      "E) 49 g"
+     ],
+     "<svg viewBox=\"0 0 360 92\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"14\" y1=\"50\" x2=\"164\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"89,50 72,82 106,82\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"44\" y=\"42\" fill=\"currentColor\" font-size=\"26\" text-anchor=\"middle\">🍓🍋</text><text x=\"134\" y=\"42\" fill=\"currentColor\" font-size=\"26\" text-anchor=\"middle\">🍇</text><line x1=\"204\" y1=\"50\" x2=\"354\" y2=\"50\" stroke=\"currentColor\" stroke-width=\"3\" stroke-linecap=\"round\"/><polygon points=\"279,50 262,82 296,82\" fill=\"#f59e0b\" fill-opacity=\"0.45\" stroke=\"currentColor\" stroke-width=\"2\" stroke-linejoin=\"round\"/><text x=\"234\" y=\"42\" fill=\"currentColor\" font-size=\"26\" text-anchor=\"middle\">🍋🍋</text><text x=\"324\" y=\"42\" fill=\"currentColor\" font-size=\"26\" text-anchor=\"middle\">🍓🍇</text></svg>"
+    ],
+    [
+     "Q7. Three bags A, B and C are put on balanced scales. Bags A, B and C together weigh the same as bag B and a 33 kg weight. Bag A weighs the same as bag C and a 15 kg weight. Two bags like A weigh the same as bag B. Find the total weight of A, B and C.\n(Ba túi A, B, C trên các cân thăng bằng. A, B, C cộng lại nặng bằng túi B và quả cân 33 kg. Túi A nặng bằng túi C và quả cân 15 kg. Hai túi A nặng bằng túi B. Tìm tổng cân nặng của A, B và C.) {}",
+     [
+      "D) 81 kg"
+     ],
+     [
+      "Nghĩa: Ba túi A, B, C trên các cân thăng bằng. A, B, C cộng lại nặng bằng túi B và quả cân 33 kg. Túi A nặng bằng túi C và quả cân 15 kg. Hai túi A nặng bằng túi B. Tìm tổng cân nặng của A, B và C.",
+      "Cân 1: bỏ túi B ở hai bên, A + C = 33 kg.",
+      "Cân 2: A hơn C 15 kg. Biết tổng và hiệu: A = (33 + 15) : 2 = 24 kg, C = 33 − 24 = 9 kg.",
+      "Cân 3: B = 2 × 24 = 48 kg.",
+      "Tổng: 24 + 48 + 9 = 81 kg."
+     ],
+     [
+      "A) 91 kg",
+      "B) 72 kg",
+      "C) 48 kg",
+      "D) 81 kg",
+      "E) 33 kg"
+     ],
+     ""
+    ],
+    [
+     "Q8. Each picture stands for a number: 👜 + 🎒 = 🧺 ; 👜 + 🎒 + 🎒 = 13 ; 🎒 + 🧺 + 🧺 = 22. Find the value of 👜 + 👜 + 🧺.\n(Mỗi hình thay cho một số. Tính giá trị của dòng cuối.) {}",
+     [
+      "B) 19"
+     ],
+     [
+      "Nghĩa: Mỗi hình thay cho một số. Tính giá trị của dòng cuối.",
+      "Dòng 3: thay mỗi cái giỏ bằng túi + ba lô. Được 2 túi và 3 ba lô bằng 22.",
+      "Dòng 2 lấy hai lần: 2 túi và 4 ba lô bằng 13 × 2 = 26.",
+      "Nhiều hơn đúng 1 ba lô: ba lô = 26 − 22 = 4.",
+      "Túi = 13 − 4 − 4 = 5. Giỏ = 5 + 4 = 9.",
+      "Dòng cuối: 5 + 5 + 9 = 19."
+     ],
+     [
+      "A) 17",
+      "B) 19",
+      "C) 18",
+      "D) 22",
+      "E) 21"
+     ],
+     ""
+    ],
+    [
+     "Q9. Each picture stands for a number: 👜 + 🎒 + 🧺 = 19 ; 👜 + 🎒 + 🎒 = 16 ; 🎒 + 🧺 + 🧺 = 15. Find the value of 👜 + 👜 + 🧺.\n(Mỗi hình thay cho một số. Tính giá trị của dòng cuối.) {}",
+     [
+      "B) 26"
+     ],
+     [
+      "Nghĩa: Mỗi hình thay cho một số. Tính giá trị của dòng cuối.",
+      "So sánh dòng 1 và dòng 2: khác nhau ở giỏ và ba lô. Giỏ hơn ba lô 19 − 16 = 3.",
+      "Dòng 3: ba lô + giỏ + giỏ. Thay mỗi cái giỏ bằng ba lô + 3: 3 ba lô + 6 = 15, nên 3 ba lô = 9, ba lô = 3.",
+      "Giỏ = 3 + 3 = 6. Túi = 16 − 3 − 3 = 10.",
+      "Dòng cuối: 10 + 10 + 6 = 26."
+     ],
+     [
+      "A) 23",
+      "B) 26",
+      "C) 22",
+      "D) 29",
+      "E) 25"
+     ],
+     ""
+    ],
+    [
+     "Q10. The bar graph shows the favourite colours of the students in a class. The numbers on the graph are missing. 15 students chose green. How many students chose red?\n(Biểu đồ màu yêu thích của các bạn trong lớp. Biểu đồ bị mất các con số. Có 15 bạn chọn green. Có bao nhiêu bạn chọn red?) {}",
+     [
+      "C) 21"
+     ],
+     [
+      "Nghĩa: Biểu đồ màu yêu thích của các bạn trong lớp. Biểu đồ bị mất các con số. Có 15 bạn chọn green. Có bao nhiêu bạn chọn red?",
+      "Đếm số khoảng: green dài 5 khoảng, red dài 7 khoảng.",
+      "5 khoảng là 15 bạn, nên 1 khoảng là 15 : 5 = 3 bạn.",
+      "red: 7 × 3 = 21 bạn.",
+      "Dễ sai: chọn 7, đó mới là số khoảng."
+     ],
+     [
+      "A) 7",
+      "B) 36",
+      "C) 21",
+      "D) 24",
+      "E) 18"
+     ],
+     "<svg viewBox=\"0 0 308 166\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"90\" y1=\"12\" x2=\"90\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"12\" x2=\"112\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"12\" x2=\"134\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"12\" x2=\"156\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"178\" y1=\"12\" x2=\"178\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"12\" x2=\"200\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"222\" y1=\"12\" x2=\"222\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"12\" x2=\"244\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"266\" y1=\"12\" x2=\"266\" y2=\"158\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"84\" y=\"30\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">blue</text><rect x=\"90\" y=\"18\" width=\"44\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"54\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">yellow</text><rect x=\"90\" y=\"42\" width=\"88\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"78\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">red</text><rect x=\"90\" y=\"66\" width=\"154\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"102\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">green</text><rect x=\"90\" y=\"90\" width=\"110\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"126\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">black</text><rect x=\"90\" y=\"114\" width=\"22\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"150\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">white</text><rect x=\"90\" y=\"138\" width=\"66\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Questions 11-15",
+   "vi": "Câu 11 đến 15 · mỗi câu 5 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q11. The bar graph shows the favourite colours of some visitors. The bar of red is missing. The total number of visitors is 2 times the number of visitors who chose brown. How many visitors chose red?\n(Biểu đồ màu yêu thích, thiếu cột red. Tổng số khách gấp 2 lần số người chọn brown. Có bao nhiêu người chọn red?) {}",
+     [
+      "B) 10"
+     ],
+     [
+      "Nghĩa: Biểu đồ màu yêu thích, thiếu cột red. Tổng số khách gấp 2 lần số người chọn brown. Có bao nhiêu người chọn red?",
+      "Số người chọn brown là 60, nên tổng là 60 × 2 = 120.",
+      "Các cột đã biết: 20 + 30 + 60 = 110.",
+      "Cột bị thiếu: 120 − 110 = 10."
+     ],
+     [
+      "A) 110",
+      "B) 10",
+      "C) 0",
+      "D) 120",
+      "E) 20"
+     ],
+     "<svg viewBox=\"0 0 262 188\" style=\"max-width:420px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"48\" y1=\"160\" x2=\"252\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"165\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"140\" x2=\"252\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"145\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"120\" x2=\"252\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"125\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"100\" x2=\"252\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"105\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"80\" x2=\"252\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"85\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"60\" x2=\"252\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"65\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">50</text><line x1=\"48\" y1=\"40\" x2=\"252\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"45\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"20\" x2=\"252\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"25\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">70</text><rect x=\"62\" y=\"120\" width=\"28\" height=\"40\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"76\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">green</text><rect x=\"110\" y=\"100\" width=\"28\" height=\"60\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"124\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">black</text><rect x=\"158\" y=\"40\" width=\"28\" height=\"120\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"172\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">brown</text><text x=\"220\" y=\"152\" fill=\"currentColor\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"220\" y=\"178\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">red</text></svg>"
+    ],
+    [
+     "Q12. The bar graph shows the favourite colours of some visitors. The bar of red is missing. The total number of visitors is 3 times the number of visitors who chose red. How many visitors chose red?\n(Biểu đồ màu yêu thích, thiếu cột red. Tổng số khách gấp 3 lần số người chọn red. Có bao nhiêu người chọn red?) {}",
+     [
+      "E) 50"
+     ],
+     [
+      "Nghĩa: Biểu đồ màu yêu thích, thiếu cột red. Tổng số khách gấp 3 lần số người chọn red. Có bao nhiêu người chọn red?",
+      "Coi số người chọn red là 1 phần thì tổng là 3 phần. Các cột còn lại là 3 − 1 = 2 phần.",
+      "Các cột còn lại: 20 + 30 + 50 = 100.",
+      "1 phần: 100 : 2 = 50.",
+      "Dễ sai: lấy 100 : 3. Tổng có cả cột bị thiếu."
+     ],
+     [
+      "A) 150",
+      "B) 33",
+      "C) 60",
+      "D) 100",
+      "E) 50"
+     ],
+     "<svg viewBox=\"0 0 262 168\" style=\"max-width:420px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"48\" y1=\"140\" x2=\"252\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"145\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"120\" x2=\"252\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"125\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"100\" x2=\"252\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"105\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"80\" x2=\"252\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"85\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"60\" x2=\"252\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"65\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"40\" x2=\"252\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"45\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">50</text><line x1=\"48\" y1=\"20\" x2=\"252\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"25\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">60</text><rect x=\"62\" y=\"100\" width=\"28\" height=\"40\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"76\" y=\"158\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">green</text><rect x=\"110\" y=\"80\" width=\"28\" height=\"60\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"124\" y=\"158\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">black</text><rect x=\"158\" y=\"40\" width=\"28\" height=\"100\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"172\" y=\"158\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">brown</text><text x=\"220\" y=\"132\" fill=\"currentColor\" font-size=\"22\" text-anchor=\"middle\" font-weight=\"bold\">?</text><text x=\"220\" y=\"158\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">red</text></svg>"
+    ],
+    [
+     "Q13. The table shows how many boxes of cookies some children sold. For every 3 boxes, a child draws one cookie next to their name. Kevin sold the fewest boxes: only 6. How many boxes did the TWO best sellers sell altogether?\n(Bảng cho biết số hộp bánh các bạn bán được. Cứ bán 3 hộp thì vẽ một cái bánh cạnh tên. Kevin bán ít nhất, chỉ 6 hộp. Hai bạn bán nhiều nhất bán được tất cả bao nhiêu hộp?) {}",
+     [
+      "A) 39"
+     ],
+     [
+      "Nghĩa: Bảng cho biết số hộp bánh các bạn bán được. Cứ bán 3 hộp thì vẽ một cái bánh cạnh tên. Kevin bán ít nhất, chỉ 6 hộp. Hai bạn bán nhiều nhất bán được tất cả bao nhiêu hộp?",
+      "Mỗi cái bánh trong bảng là 3 hộp.",
+      "Hai bạn bán nhiều nhất là Peter (7 cái bánh) và Emily (6 cái bánh).",
+      "Tất cả 7 + 6 = 13 cái bánh trong bảng.",
+      "Số hộp: 13 × 3 = 39 hộp.",
+      "Dễ sai: đếm số cái bánh rồi quên nhân."
+     ],
+     [
+      "A) 39",
+      "B) 72",
+      "C) 42",
+      "D) 13",
+      "E) 36"
+     ],
+     "<svg viewBox=\"0 0 320 166\" style=\"max-width:360px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"10\" y=\"8\" width=\"70\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"45\" y=\"28\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Anna</text><rect x=\"80\" y=\"8\" width=\"230\" height=\"30\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"98\" cy=\"23\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"20\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"101\" cy=\"26\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"126\" cy=\"23\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"123\" cy=\"20\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"129\" cy=\"26\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"154\" cy=\"23\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"151\" cy=\"20\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"157\" cy=\"26\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"182\" cy=\"23\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"179\" cy=\"20\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"185\" cy=\"26\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"10\" y=\"38\" width=\"70\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"45\" y=\"58\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Peter</text><rect x=\"80\" y=\"38\" width=\"230\" height=\"30\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"98\" cy=\"53\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"50\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"101\" cy=\"56\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"126\" cy=\"53\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"123\" cy=\"50\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"129\" cy=\"56\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"154\" cy=\"53\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"151\" cy=\"50\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"157\" cy=\"56\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"182\" cy=\"53\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"179\" cy=\"50\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"185\" cy=\"56\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"210\" cy=\"53\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"207\" cy=\"50\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"213\" cy=\"56\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"238\" cy=\"53\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"50\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"241\" cy=\"56\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"266\" cy=\"53\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"263\" cy=\"50\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"269\" cy=\"56\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"10\" y=\"68\" width=\"70\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"45\" y=\"88\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Kevin</text><rect x=\"80\" y=\"68\" width=\"230\" height=\"30\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"98\" cy=\"83\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"80\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"101\" cy=\"86\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"126\" cy=\"83\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"123\" cy=\"80\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"129\" cy=\"86\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"10\" y=\"98\" width=\"70\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"45\" y=\"118\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Amy</text><rect x=\"80\" y=\"98\" width=\"230\" height=\"30\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"98\" cy=\"113\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"110\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"101\" cy=\"116\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"126\" cy=\"113\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"123\" cy=\"110\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"129\" cy=\"116\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"154\" cy=\"113\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"151\" cy=\"110\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"157\" cy=\"116\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"182\" cy=\"113\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"179\" cy=\"110\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"185\" cy=\"116\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"210\" cy=\"113\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"207\" cy=\"110\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"213\" cy=\"116\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><rect x=\"10\" y=\"128\" width=\"70\" height=\"30\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"1.2\"/><text x=\"45\" y=\"148\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"middle\" font-weight=\"bold\">Emily</text><rect x=\"80\" y=\"128\" width=\"230\" height=\"30\" fill=\"none\" fill-opacity=\"1\" stroke=\"currentColor\" stroke-width=\"1.2\"/><circle cx=\"98\" cy=\"143\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"95\" cy=\"140\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"101\" cy=\"146\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"126\" cy=\"143\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"123\" cy=\"140\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"129\" cy=\"146\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"154\" cy=\"143\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"151\" cy=\"140\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"157\" cy=\"146\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"182\" cy=\"143\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"179\" cy=\"140\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"185\" cy=\"146\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"210\" cy=\"143\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"207\" cy=\"140\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"213\" cy=\"146\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"238\" cy=\"143\" r=\"10\" fill=\"#d6a15c\" stroke=\"currentColor\" stroke-width=\"1.5\"/><circle cx=\"235\" cy=\"140\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/><circle cx=\"241\" cy=\"146\" r=\"1.6\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"0\"/></svg>"
+    ],
+    [
+     "Q14. The bar graph shows the favourite seasons of some students. The numbers on the graph are missing. 14 students chose winter. How many students chose summer?\n(Biểu đồ mùa yêu thích của các bạn. Biểu đồ bị mất các con số. Có 14 bạn chọn winter. Có bao nhiêu bạn chọn summer?) {}",
+     [
+      "B) 42"
+     ],
+     [
+      "Nghĩa: Biểu đồ mùa yêu thích của các bạn. Biểu đồ bị mất các con số. Có 14 bạn chọn winter. Có bao nhiêu bạn chọn summer?",
+      "Đếm số khoảng: winter dài 2 khoảng, summer dài 6 khoảng.",
+      "2 khoảng là 14 bạn, nên 1 khoảng là 14 : 2 = 7 bạn.",
+      "summer: 6 × 7 = 42 bạn.",
+      "Dễ sai: chọn 6, đó mới là số khoảng."
+     ],
+     [
+      "A) 35",
+      "B) 42",
+      "C) 56",
+      "D) 49",
+      "E) 6"
+     ],
+     "<svg viewBox=\"0 0 286 118\" style=\"max-width:400px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"90\" y1=\"12\" x2=\"90\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"112\" y1=\"12\" x2=\"112\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"134\" y1=\"12\" x2=\"134\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"156\" y1=\"12\" x2=\"156\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"178\" y1=\"12\" x2=\"178\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"200\" y1=\"12\" x2=\"200\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"222\" y1=\"12\" x2=\"222\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><line x1=\"244\" y1=\"12\" x2=\"244\" y2=\"110\" stroke=\"currentColor\" stroke-width=\"1\" stroke-linecap=\"round\"/><text x=\"84\" y=\"30\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">winter</text><rect x=\"90\" y=\"18\" width=\"44\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"54\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">spring</text><rect x=\"90\" y=\"42\" width=\"66\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"78\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">summer</text><rect x=\"90\" y=\"66\" width=\"132\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"84\" y=\"102\" fill=\"currentColor\" font-size=\"14\" text-anchor=\"end\">autumn</text><rect x=\"90\" y=\"90\" width=\"88\" height=\"15\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/></svg>"
+    ],
+    [
+     "Q15. The graph shows the marks of students in an English contest. Every student with 40 marks or more gets a pen, and every student with 70 marks or more also gets a book. How many students get ONLY a pen?\n(Biểu đồ điểm thi Tiếng Anh. Từ 40 điểm trở lên được một cái bút, từ 70 điểm trở lên được thêm một quyển sách. Có bao nhiêu bạn CHỈ được bút?) {}",
+     [
+      "C) 180"
+     ],
+     [
+      "Nghĩa: Biểu đồ điểm thi Tiếng Anh. Từ 40 điểm trở lên được một cái bút, từ 70 điểm trở lên được thêm một quyển sách. Có bao nhiêu bạn CHỈ được bút?",
+      "Chỉ được bút nghĩa là từ 40 điểm trở lên nhưng chưa tới 70 điểm.",
+      "Các cột đó: 50 + 70 + 60 = 180 bạn.",
+      "Dễ sai: cộng cả các bạn từ 70 điểm (được cả bút và sách), ra 270."
+     ],
+     [
+      "A) 90",
+      "B) 190",
+      "C) 180",
+      "D) 170",
+      "E) 270"
+     ],
+     "<svg viewBox=\"0 0 502 208\" style=\"max-width:420px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><line x1=\"48\" y1=\"180\" x2=\"492\" y2=\"180\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"185\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">0</text><line x1=\"48\" y1=\"160\" x2=\"492\" y2=\"160\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"165\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">10</text><line x1=\"48\" y1=\"140\" x2=\"492\" y2=\"140\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"145\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">20</text><line x1=\"48\" y1=\"120\" x2=\"492\" y2=\"120\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"125\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">30</text><line x1=\"48\" y1=\"100\" x2=\"492\" y2=\"100\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"105\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">40</text><line x1=\"48\" y1=\"80\" x2=\"492\" y2=\"80\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"85\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">50</text><line x1=\"48\" y1=\"60\" x2=\"492\" y2=\"60\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"65\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">60</text><line x1=\"48\" y1=\"40\" x2=\"492\" y2=\"40\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"45\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">70</text><line x1=\"48\" y1=\"20\" x2=\"492\" y2=\"20\" stroke=\"currentColor\" stroke-width=\"0.8\" stroke-linecap=\"round\"/><text x=\"42\" y=\"25\" fill=\"currentColor\" font-size=\"12\" text-anchor=\"end\">80</text><rect x=\"62\" y=\"160\" width=\"28\" height=\"20\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"76\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">10-19</text><rect x=\"110\" y=\"140\" width=\"28\" height=\"40\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"124\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">20-29</text><rect x=\"158\" y=\"100\" width=\"28\" height=\"80\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"172\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">30-39</text><rect x=\"206\" y=\"80\" width=\"28\" height=\"100\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"220\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">40-49</text><rect x=\"254\" y=\"40\" width=\"28\" height=\"140\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"268\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">50-59</text><rect x=\"302\" y=\"60\" width=\"28\" height=\"120\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"316\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">60-69</text><rect x=\"350\" y=\"80\" width=\"28\" height=\"100\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"364\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">70-79</text><rect x=\"398\" y=\"120\" width=\"28\" height=\"60\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"412\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">80-89</text><rect x=\"446\" y=\"160\" width=\"28\" height=\"20\" fill=\"#f59e0b\" fill-opacity=\"0.8\" stroke=\"currentColor\" stroke-width=\"1.5\"/><text x=\"460\" y=\"198\" fill=\"currentColor\" font-size=\"13\" text-anchor=\"middle\">90-99</text></svg>"
+    ]
+   ]
+  }
+ ]
+}

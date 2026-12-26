@@ -1,0 +1,306 @@
+{
+ "pageTitle": "FMO 4 fmo4_goc_6b - An Chi",
+ "heading": "FMO 4 · Đề theo sát bản gốc FMO, bài 6 (bài về nhà) · An Chi",
+ "subtitle": "Tổng và tỉ số, mặt khối lập phương · 12 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+ "key": "anchi_fmo4_goc_6b_v1",
+ "minutes": 48,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: luật thi và chiến thuật 90 phút của đề FMO",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đề theo sát bản gốc FMO:</b> câu số mấy ở đây cùng dạng với câu số đó trong phiếu \"Bài về nhà, bài 6\" của Fermat, nhưng số liệu và hình đều mới. Nếu một câu làm chưa được, con mở phiếu gốc, xem lại câu cùng số rồi làm lại. Mỗi câu nghĩ khoảng 4 phút.</div>",
+   "<div class='rule'><b>Đề Vòng Quốc tế FMO:</b> 90 phút, đề hoàn toàn bằng tiếng Anh. Khởi động 10 câu (mỗi câu 3 điểm), Tăng tốc 5 câu (5 điểm), Thử thách 5 câu (7 điểm): chọn A, B, C, D hoặc E. <mark>Sai hay bỏ trống 20 câu này đều không bị trừ điểm, nên câu nào cũng phải chọn một đáp án.</mark></div>",
+   "<div class='rule'><b>Câu 21, Ngôi sao hi vọng:</b> con được chọn làm hoặc không. Đã chọn thì đúng được cộng 10 điểm, sai hoặc bỏ trống bị <b>trừ 10 điểm</b>. Không chọn thì không sao cả. Khi thi thật con chỉ nhận đề câu 21 sau khi giơ tay chọn, nên không được xem đề trước.</div>",
+   "<div class='rule'><b>Chia thời gian:</b> Khởi động 35 phút, Tăng tốc 20 phút, Thử thách 25 phút, 10 phút cuối soát lại đủ 20 câu. Câu nào quá 4 phút chưa ra thì chọn tạm, đánh dấu, làm câu sau. Chỉ chọn Ngôi sao khi đã làm xong 20 câu và còn ít nhất 10 phút.</div>",
+   "<table><tr><th>Từ trong đề</th><th>Nghĩa</th></tr><tr><td>at least / at most</td><td>ít nhất / nhiều nhất</td></tr><tr><td>to ensure, to make sure</td><td>để chắc chắn: nghĩ trường hợp xui nhất rồi cộng 1</td></tr><tr><td>divisible by</td><td>chia hết cho</td></tr><tr><td>perimeter / area</td><td>chu vi / diện tích</td></tr><tr><td>identical</td><td>giống hệt nhau</td></tr><tr><td>consecutive</td><td>liên tiếp, liền nhau</td></tr><tr><td>except for the bottom</td><td>trừ mặt đáy</td></tr><tr><td>None of the above</td><td>không có đáp án nào ở trên đúng</td></tr></table>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Questions 1-5",
+   "vi": "Câu 1 đến 5 · mỗi câu 5 điểm",
+   "time": 20,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. The sum of Anna's age and her mother's age is 65. Her mother's age is 4 times Anna's age. How old is her mother?\n(Tổng tuổi Anna và mẹ là 65. Tuổi mẹ gấp 4 lần tuổi Anna. Mẹ bao nhiêu tuổi?) {}",
+     [
+      "D) 52"
+     ],
+     [
+      "Nghĩa: Tổng tuổi Anna và mẹ là 65. Tuổi mẹ gấp 4 lần tuổi Anna. Mẹ bao nhiêu tuổi?",
+      "Tuổi Anna là 1 phần, tuổi mẹ là 4 phần, tất cả 5 phần.",
+      "1 phần: 65 : 5 = 13, là tuổi Anna.",
+      "Tuổi mẹ: 13 × 4 = 52.",
+      "Dễ sai: chọn 13, đó là tuổi Anna. Đề hỏi tuổi mẹ."
+     ],
+     [
+      "A) 13",
+      "B) 16",
+      "C) 56",
+      "D) 52",
+      "E) 48"
+     ],
+     ""
+    ],
+    [
+     "Q2. A club has 35 members at first. After 5 boys join the club, the number of girls is 3 times the number of boys. How many girls are there at first?\n(Lúc đầu câu lạc bộ có 35 bạn. Thêm 5 bạn nam thì số nữ gấp 3 lần số nam. Lúc đầu có bao nhiêu bạn nữ?) {}",
+     [
+      "A) 30"
+     ],
+     [
+      "Nghĩa: Lúc đầu câu lạc bộ có 35 bạn. Thêm 5 bạn nam thì số nữ gấp 3 lần số nam. Lúc đầu có bao nhiêu bạn nữ?",
+      "Lúc sau có 35 + 5 = 40 bạn.",
+      "Lúc sau số nam là 1 phần, số nữ là 3 phần: 40 : 4 = 10 bạn nam.",
+      "Số nữ: 10 × 3 = 30.",
+      "Chỉ có bạn nam vào thêm nên số nữ lúc đầu cũng là 30.",
+      "Dễ sai: trừ đi 5. Số nữ không thay đổi nên không phải trừ."
+     ],
+     [
+      "A) 30",
+      "B) 35",
+      "C) 25",
+      "D) 10",
+      "E) 5"
+     ],
+     ""
+    ],
+    [
+     "Q3. A box has 56 chocolates: milk chocolates and dark chocolates. After Tom eats 5 dark chocolates, the number of milk chocolates is 2 times the number of dark chocolates. How many dark chocolates are there at first?\n(Hộp có 56 viên sô cô la sữa và sô cô la đen. Tom ăn 5 viên đen thì số viên sữa gấp 2 lần số viên đen. Lúc đầu có bao nhiêu viên đen?) {}",
+     [
+      "B) 22"
+     ],
+     [
+      "Nghĩa: Hộp có 56 viên sô cô la sữa và sô cô la đen. Tom ăn 5 viên đen thì số viên sữa gấp 2 lần số viên đen. Lúc đầu có bao nhiêu viên đen?",
+      "Số viên còn lại: 56 − 5 = 51.",
+      "Lúc sau số viên đen là 1 phần, số viên sữa là 2 phần: 51 : 3 = 17 viên đen.",
+      "Lúc đầu có thêm 5 viên đen Tom đã ăn: 17 + 5 = 22.",
+      "Dễ sai: chọn 17, đó là số viên đen LÚC SAU."
+     ],
+     [
+      "A) 18",
+      "B) 22",
+      "C) 23",
+      "D) 17",
+      "E) 34"
+     ],
+     ""
+    ],
+    [
+     "Q4. A pirate has a box of 75 gold rings and silver rings. After he sells 3 gold rings, the number of gold rings is 7 times the number of silver rings. How many silver rings are there in the box?\n(Tên cướp biển có hộp 75 chiếc nhẫn vàng và nhẫn bạc. Bán đi 3 nhẫn vàng thì số nhẫn vàng gấp 7 lần số nhẫn bạc. Có bao nhiêu nhẫn bạc?) {}",
+     [
+      "C) 9"
+     ],
+     [
+      "Nghĩa: Tên cướp biển có hộp 75 chiếc nhẫn vàng và nhẫn bạc. Bán đi 3 nhẫn vàng thì số nhẫn vàng gấp 7 lần số nhẫn bạc. Có bao nhiêu nhẫn bạc?",
+      "Số nhẫn còn lại: 75 − 3 = 72.",
+      "Nhẫn bạc là 1 phần, nhẫn vàng là 7 phần, tất cả 8 phần.",
+      "Nhẫn bạc: 72 : 8 = 9 chiếc. Số nhẫn bạc không thay đổi.",
+      "Thử lại: nhẫn vàng còn 63, và 63 + 9 = 72. Đúng."
+     ],
+     [
+      "A) 12",
+      "B) 63",
+      "C) 9",
+      "D) 10",
+      "E) 8"
+     ],
+     ""
+    ],
+    [
+     "Q5. A boy counts the heads and the legs of his sheep. The total number of heads and legs is 115. How many EYES do his sheep have altogether?\n(Cậu bé đếm đầu và chân của đàn cừu, tất cả 115. Đàn cừu có bao nhiêu con MẮT?) {}",
+     [
+      "A) 46"
+     ],
+     [
+      "Nghĩa: Cậu bé đếm đầu và chân của đàn cừu, tất cả 115. Đàn cừu có bao nhiêu con MẮT?",
+      "Mỗi con cừu có 1 đầu và 4 chân, là 5.",
+      "Số cừu: 115 : 5 = 23 con.",
+      "Mỗi con 2 mắt: 23 × 2 = 46 con mắt.",
+      "Dễ sai: chọn 23, đó là số con cừu."
+     ],
+     [
+      "A) 46",
+      "B) 92",
+      "C) 48",
+      "D) 44",
+      "E) 23"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Questions 6-12",
+   "vi": "Câu 6 đến 12 · mỗi câu 5 điểm",
+   "time": 28,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q6. To make one picture, Amy uses 9 red sticks and 4 green sticks. She uses 182 sticks in total. How many more red sticks than green sticks does she use?\n(Mỗi hình Amy dùng 9 que đỏ và 4 que xanh. Bạn dùng tất cả 182 que. Số que đỏ nhiều hơn số que xanh bao nhiêu?) {}",
+     [
+      "D) 70"
+     ],
+     [
+      "Nghĩa: Mỗi hình Amy dùng 9 que đỏ và 4 que xanh. Bạn dùng tất cả 182 que. Số que đỏ nhiều hơn số que xanh bao nhiêu?",
+      "Mỗi hình dùng 9 + 4 = 13 que.",
+      "Số hình: 182 : 13 = 14 hình.",
+      "Mỗi hình có que đỏ nhiều hơn que xanh 9 − 4 = 5 que. Tất cả: 14 × 5 = 70 que."
+     ],
+     [
+      "A) 14",
+      "B) 56",
+      "C) 126",
+      "D) 70",
+      "E) 75"
+     ],
+     ""
+    ],
+    [
+     "Q7. The sum of the ages of Molly and her teacher is 58 now. 4 years ago, the teacher's age was 4 times Molly's age. How old is Molly now?\n(Tổng tuổi Molly và cô giáo bây giờ là 58. 4 năm trước, tuổi cô gấp 4 lần tuổi Molly. Molly bây giờ mấy tuổi?) {}",
+     [
+      "D) 14"
+     ],
+     [
+      "Nghĩa: Tổng tuổi Molly và cô giáo bây giờ là 58. 4 năm trước, tuổi cô gấp 4 lần tuổi Molly. Molly bây giờ mấy tuổi?",
+      "4 năm trước, CẢ HAI người đều kém đi 4 tuổi, nên tổng tuổi là 58 − 4 − 4 = 50.",
+      "Lúc đó Molly là 1 phần, cô là 4 phần: 50 : 5 = 10 tuổi.",
+      "Bây giờ Molly: 10 + 4 = 14 tuổi.",
+      "Dễ sai: chỉ bớt 4 một lần, hoặc quên cộng lại 4 năm."
+     ],
+     [
+      "A) 11",
+      "B) 15",
+      "C) 10",
+      "D) 14",
+      "E) 13"
+     ],
+     ""
+    ],
+    [
+     "Q8. At first, there were 82 cars and motorbikes in a parking lot. After 10 cars arrived and 8 motorbikes left, the number of cars is 5 times the number of motorbikes. How many motorbikes were there at first?\n(Lúc đầu bãi xe có 82 ô tô và xe máy. Thêm 10 ô tô đến và 8 xe máy đi thì số ô tô gấp 5 lần số xe máy. Lúc đầu có bao nhiêu xe máy?) {}",
+     [
+      "B) 22"
+     ],
+     [
+      "Nghĩa: Lúc đầu bãi xe có 82 ô tô và xe máy. Thêm 10 ô tô đến và 8 xe máy đi thì số ô tô gấp 5 lần số xe máy. Lúc đầu có bao nhiêu xe máy?",
+      "Số xe lúc sau: 82 + 10 − 8 = 84.",
+      "Lúc sau xe máy là 1 phần, ô tô là 5 phần: 84 : 6 = 14 xe máy.",
+      "Lúc đầu có thêm 8 xe máy chưa đi: 14 + 8 = 22.",
+      "Dễ sai: chọn 14, đó là số xe máy LÚC SAU."
+     ],
+     [
+      "A) 70",
+      "B) 22",
+      "C) 14",
+      "D) 24",
+      "E) 60"
+     ],
+     ""
+    ],
+    [
+     "Q9. 7 cubes are glued together to make the solid below. The whole surface of the solid, including the bottom, is painted. How many cube faces are painted?\n(Dán 7 khối lập phương thành hình dưới đây rồi sơn hết mặt ngoài, kể cả mặt đáy. Có bao nhiêu mặt vuông nhỏ được sơn?) {}",
+     [
+      "D) 30"
+     ],
+     [
+      "Nghĩa: Dán 7 khối lập phương thành hình dưới đây rồi sơn hết mặt ngoài, kể cả mặt đáy. Có bao nhiêu mặt vuông nhỏ được sơn?",
+      "Mặt nhìn về phía trước: 5, phía sau cũng 5.",
+      "Mặt nhìn về bên phải: 5, bên trái cũng 5. Nhớ đếm cả các mặt nằm trong khe, kể cả mặt bị che khuất trong hình.",
+      "Mặt nhìn lên trên: 5, nhìn xuống dưới cũng 5.",
+      "Tất cả: (5 + 5 + 5) × 2 = 30 mặt."
+     ],
+     [
+      "A) 32",
+      "B) 25",
+      "C) 28",
+      "D) 30",
+      "E) 42"
+     ],
+     "<svg viewBox=\"0 0 136 106\" style=\"max-width:190px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"23,83 53,83 53,53 23,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,83 83,83 83,53 53,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,53 83,53 96,40 66,40\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,83 113,83 113,53 83,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"113,83 126,70 126,40 113,53\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"23,53 53,53 53,23 23,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"23,23 53,23 66,10 36,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,53 66,40 66,10 53,23\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,53 113,53 113,23 83,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,23 113,23 126,10 96,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"113,53 126,40 126,10 113,23\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,96 40,96 40,66 10,66\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,66 40,66 53,53 23,53\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"40,96 53,83 53,53 40,66\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,96 100,96 100,66 70,66\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,66 100,66 113,53 83,53\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"100,96 113,83 113,53 100,66\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q10. 12 cubes are glued together to make the gate below. All the faces are painted, except for the faces that touch the ground. How many square faces are painted?\n(Dán 12 khối lập phương thành cái cổng. Sơn tất cả các mặt, trừ các mặt chạm đất. Có bao nhiêu mặt vuông nhỏ được sơn?) {}",
+     [
+      "D) 46"
+     ],
+     [
+      "Nghĩa: Dán 12 khối lập phương thành cái cổng. Sơn tất cả các mặt, trừ các mặt chạm đất. Có bao nhiêu mặt vuông nhỏ được sơn?",
+      "Mặt nhìn về phía trước: 10, phía sau cũng 10.",
+      "Mặt nhìn về bên phải: 9, bên trái cũng 9. Nhớ đếm cả các mặt nằm trong khe, kể cả mặt bị che khuất trong hình.",
+      "Mặt nhìn lên trên: 6, nhìn xuống dưới cũng 6.",
+      "Nếu sơn hết: (10 + 9 + 6) × 2 = 50 mặt.",
+      "Có 4 khối đứng trên mặt đất, nên bớt 4 mặt: 50 − 4 = 46 mặt.",
+      "Dễ sai: bỏ luôn cả các mặt dưới của phần nằm trên cao. Những mặt đó không chạm đất nên vẫn được sơn."
+     ],
+     [
+      "A) 48",
+      "B) 72",
+      "C) 50",
+      "D) 46",
+      "E) 44"
+     ],
+     "<svg viewBox=\"0 0 166 166\" style=\"max-width:232px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"23,143 53,143 53,113 23,113\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,143 66,130 66,100 53,113\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"113,143 143,143 143,113 113,113\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"143,143 156,130 156,100 143,113\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"23,113 53,113 53,83 23,83\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,113 66,100 66,70 53,83\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"113,113 143,113 143,83 113,83\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"143,113 156,100 156,70 143,83\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"23,83 53,83 53,53 23,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,83 66,70 66,40 53,53\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"113,83 143,83 143,53 113,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"143,83 156,70 156,40 143,53\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"23,53 53,53 53,23 23,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"23,23 53,23 66,10 36,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,53 83,53 83,23 53,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,23 83,23 96,10 66,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,53 113,53 113,23 83,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,23 113,23 126,10 96,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"113,53 143,53 143,23 113,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"113,23 143,23 156,10 126,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"143,53 156,40 156,10 143,23\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,156 40,156 40,126 10,126\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,126 40,126 53,113 23,113\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"40,156 53,143 53,113 40,126\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"100,156 130,156 130,126 100,126\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"100,126 130,126 143,113 113,113\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"130,156 143,143 143,113 130,126\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q11. Leo stacks 12 identical cubes of side 2 cm as shown below and paints all the outside surfaces, except for the bottom. Find the total painted area.\n(Leo xếp 12 khối lập phương cạnh 2 cm như hình rồi sơn tất cả các mặt bên ngoài, trừ mặt đáy. Tính diện tích được sơn.) {}",
+     [
+      "A) 136 cm²"
+     ],
+     [
+      "Nghĩa: Leo xếp 12 khối lập phương cạnh 2 cm như hình rồi sơn tất cả các mặt bên ngoài, trừ mặt đáy. Tính diện tích được sơn.",
+      "Đếm số mặt vuông nhỏ nhìn thấy từ 5 phía.",
+      "Nhìn từ trên xuống: 6 mặt.",
+      "Nhìn từ phía trước: 6 mặt. Nhìn từ phía sau cũng 6 mặt.",
+      "Nhìn từ bên phải: 8 mặt. Nhìn từ bên trái cũng 8 mặt.",
+      "Tất cả: 6 + 6 × 2 + 8 × 2 = 34 mặt.",
+      "Mỗi mặt: 2 × 2 = 4 cm². Diện tích: 34 × 4 = 136 cm².",
+      "Dễ sai: tính cả mặt đáy, hoặc quên mặt sau và mặt bên trái (không nhìn thấy trong hình)."
+     ],
+     [
+      "A) 136 cm²",
+      "B) 144 cm²",
+      "C) 160 cm²",
+      "D) 112 cm²",
+      "E) 34 cm²"
+     ],
+     "<svg viewBox=\"0 0 128 190\" style=\"max-width:179.2px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"38,152 70,152 70,120 38,120\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"38,120 70,120 84,106 52,106\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,152 84,138 84,106 70,120\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"38,120 70,120 70,88 38,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"38,88 70,88 84,74 52,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,120 84,106 84,74 70,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"38,88 70,88 70,56 38,56\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"38,56 70,56 84,42 52,42\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,88 84,74 84,42 70,56\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"38,56 70,56 70,24 38,24\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"38,24 70,24 84,10 52,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,56 84,42 84,10 70,24\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,152 102,152 102,120 70,120\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,120 102,120 116,106 84,106\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"102,152 116,138 116,106 102,120\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,120 102,120 102,88 70,88\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,88 102,88 116,74 84,74\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"102,120 116,106 116,74 102,88\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,166 56,166 56,134 24,134\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,134 56,134 70,120 38,120\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,166 70,152 70,120 56,134\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,134 56,134 56,102 24,102\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,102 56,102 70,88 38,88\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,134 70,120 70,88 56,102\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,102 56,102 56,70 24,70\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"24,70 56,70 70,56 38,56\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,102 70,88 70,56 56,70\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,166 88,166 88,134 56,134\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"56,134 88,134 102,120 70,120\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"88,166 102,152 102,120 88,134\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,180 42,180 42,148 10,148\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"10,148 42,148 56,134 24,134\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,180 56,166 56,134 42,148\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,180 74,180 74,148 42,148\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"42,148 74,148 88,134 56,134\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"74,180 88,166 88,134 74,148\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ],
+    [
+     "Q12. A worker uses 15 cubes of side 3 dm to build the letter T below. All the outside surfaces are painted, except for the bottom. Find the total painted area.\n(Xếp 15 khối lập phương cạnh 3 dm thành chữ T. Sơn tất cả mặt ngoài, trừ mặt đáy. Tính diện tích được sơn.) {}",
+     [
+      "A) 369 dm²"
+     ],
+     [
+      "Nghĩa: Xếp 15 khối lập phương cạnh 3 dm thành chữ T. Sơn tất cả mặt ngoài, trừ mặt đáy. Tính diện tích được sơn.",
+      "Mặt nhìn về phía trước: 9, phía sau cũng 9.",
+      "Mặt nhìn về bên phải: 9, bên trái cũng 9. Nhớ đếm cả các mặt nằm trong khe, kể cả mặt bị che khuất trong hình.",
+      "Mặt nhìn lên trên: 5. Mặt đáy không sơn.",
+      "Số mặt được sơn: 9 × 2 + 9 × 2 + 5 = 41 mặt.",
+      "Mỗi mặt: 3 × 3 = 9 dm².",
+      "Diện tích: 41 × 9 = 369 dm²."
+     ],
+     [
+      "A) 369 dm²",
+      "B) 324 dm²",
+      "C) 41 dm²",
+      "D) 414 dm²",
+      "E) 123 dm²"
+     ],
+     "<svg viewBox=\"0 0 149 149\" style=\"max-width:208px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><polygon points=\"36,113 66,113 66,83 36,83\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"66,113 96,113 96,83 66,83\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"96,113 126,113 126,83 96,83\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"126,113 139,100 139,70 126,83\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"36,83 66,83 66,53 36,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"66,83 96,83 96,53 66,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"96,83 126,83 126,53 96,53\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"126,83 139,70 139,40 126,53\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"36,53 66,53 66,23 36,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"36,23 66,23 79,10 49,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"66,53 96,53 96,23 66,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"66,23 96,23 109,10 79,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"96,53 126,53 126,23 96,23\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"96,23 126,23 139,10 109,10\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"126,53 139,40 139,10 126,23\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,126 83,126 83,96 53,96\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,126 96,113 96,83 83,96\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,96 83,96 83,66 53,66\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,96 96,83 96,53 83,66\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,66 83,66 83,36 53,36\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"53,36 83,36 96,23 66,23\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"83,66 96,53 96,23 83,36\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"40,139 70,139 70,109 40,109\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,139 83,126 83,96 70,109\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"40,109 70,109 70,79 40,79\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,109 83,96 83,66 70,79\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"40,79 70,79 70,49 40,49\" fill=\"#bfdbfe\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"40,49 70,49 83,36 53,36\" fill=\"#eff6ff\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/><polygon points=\"70,79 83,66 83,36 70,49\" fill=\"#60a5fa\" fill-opacity=\"1\" stroke=\"#1e293b\" stroke-width=\"1.5\" stroke-linejoin=\"round\"/></svg>"
+    ]
+   ]
+  }
+ ]
+}

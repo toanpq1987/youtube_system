@@ -804,9 +804,10 @@ def g_rearrange(k, u):
     x = 230
     b += R(x, 12, z / k, z, "#fde047", .8) + R(x + z / k, 12, z, z, "#c4b5fd", .8) + R(x + z / k + z, 12, z / k, z, "#fde047", .8) + T(x + z / k + z / 2, 116, "Jane", 14)
     away = {1: "one rectangle", 2: "two rectangles", 3: "three rectangles"}[k - 2]
-    return Q("f21", f"Jack puts one square and {k} identical rectangles together to make a big rectangle. Then Jane takes away {away} and rearranges the figure as shown below. The perimeter decreases by {d} cm. Find the perimeter of Jane's figure.", f"Jack ghép một hình vuông và {k} hình chữ nhật giống nhau thành hình chữ nhật lớn. Jane bỏ đi {k - 2} hình chữ nhật rồi xếp lại như hình. Chu vi giảm {d} cm. Tính chu vi hình của Jane.", a, [p1 * u, a - d, a + 2 * u, a - 2 * u, a + d + 2],
+    q = Q("f21", f"Jack puts one square and {k} identical rectangles together to make a big rectangle. Then Jane takes away {away} and rearranges the figure as shown below. The perimeter decreases by {d} cm. Find the perimeter of Jane's figure.", f"Jack ghép một hình vuông và {k} hình chữ nhật giống nhau thành hình chữ nhật lớn. Jane bỏ đi {k - 2} hình chữ nhật rồi xếp lại như hình. Chu vi giảm {d} cm. Tính chu vi hình của Jane.", a, [p1 * u, a - d, a + 2 * u, a - 2 * u, a + d + 2],
              [f"Coi chiều rộng hình chữ nhật nhỏ là 1 phần thì cạnh hình vuông là {k} phần, chiều dài hình chữ nhật nhỏ cũng {k} phần.", f"Hình của Jack: dài {k} + {k} = {2 * k} phần, rộng {k} phần. Chu vi: ({2 * k} + {k}) × 2 = {p1} phần.", f"Hình của Jane: dài 1 + {k} + 1 = {k + 2} phần, rộng {k} phần. Chu vi: ({k + 2} + {k}) × 2 = {p2} phần.",
-              f"Giảm {p1} − {p2} = {p1 - p2} phần, là {d} cm. Một phần: {d} : {p1 - p2} = {u} cm.", f"Chu vi hình của Jane: {p2} × {u} = {a} cm.", f"Dễ sai: chọn {p1 * u} cm, đó là chu vi hình của Jack."], svg(360, 126, b, 400), unit="cm")
+              f"Giảm {p1} − {p2} = {p1 - p2} phần, là {d} cm. Một phần: {d} : {p1 - p2} = {u} cm.", f"Chu vi hình của Jane: {p2} × {u} = {a} cm.", f"Dễ sai: chọn {p1 * u} cm, đó là chu vi hình của Jack."], svg(max(360, x + int(2 * z / k) + z + 12), 126, b, 400), unit="cm")
+    return dict(q, seed_pic=svg(360, 126, b, 400))  # giữ thứ tự lựa chọn của đề đã đăng
 
 
 def g_u(W, left, d, base):

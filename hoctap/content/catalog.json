@@ -1,5 +1,5 @@
 {
- "version": "20261226101340",
+ "version": "20261226105006",
  "subjects": [
   {
    "id": "english",
@@ -495,6 +495,150 @@
    "icon": "star",
    "color": "purple",
    "exams": [
+    {
+     "id": "fmo4_goc_1a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 1 (bài học)",
+     "subtitle": "Tính ngược, dãy số, trung bình cộng · 10 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 40,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_1a.json",
+     "points": 50
+    },
+    {
+     "id": "fmo4_goc_1b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 1 (bài về nhà)",
+     "subtitle": "Tính ngược, phép toán mới, trung bình cộng · 15 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 60,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_1b.json",
+     "points": 75
+    },
+    {
+     "id": "fmo4_goc_2a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 2 (bài học)",
+     "subtitle": "Quy luật hình, dãy lặp lại, thứ ngày · 10 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 40,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_2a.json",
+     "points": 50
+    },
+    {
+     "id": "fmo4_goc_2b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 2 (bài về nhà)",
+     "subtitle": "Hình thứ mấy, dãy lặp lại, thứ ngày · 15 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 60,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_2b.json",
+     "points": 75
+    },
+    {
+     "id": "fmo4_goc_3a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 3 (bài học)",
+     "subtitle": "Giả thiết tạm, gấp và cắt giấy · 10 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 40,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_3a.json",
+     "points": 50
+    },
+    {
+     "id": "fmo4_goc_3b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 3 (bài về nhà)",
+     "subtitle": "Giả thiết tạm, gấp và cắt giấy · 12 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 48,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_3b.json",
+     "points": 60
+    },
+    {
+     "id": "fmo4_goc_4a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 4 (bài học)",
+     "subtitle": "Thay thế, biểu đồ · 10 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 40,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_4a.json",
+     "points": 50
+    },
+    {
+     "id": "fmo4_goc_4b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 4 (bài về nhà)",
+     "subtitle": "Cân thăng bằng, hình thay số, biểu đồ · 15 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 60,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_4b.json",
+     "points": 75
+    },
+    {
+     "id": "fmo4_goc_5a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 5 (bài học)",
+     "subtitle": "Quan sát hình, suy luận · 10 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 40,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_5a.json",
+     "points": 50
+    },
+    {
+     "id": "fmo4_goc_5b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 5 (bài về nhà)",
+     "subtitle": "Quan sát hình, suy luận · 15 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 60,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_5b.json",
+     "points": 75
+    },
+    {
+     "id": "fmo4_goc_6a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 6 (bài học)",
+     "subtitle": "Tổng và tỉ số, mặt khối lập phương · 10 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 40,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_6a.json",
+     "points": 50
+    },
+    {
+     "id": "fmo4_goc_6b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 6 (bài về nhà)",
+     "subtitle": "Tổng và tỉ số, mặt khối lập phương · 12 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 48,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_6b.json",
+     "points": 60
+    },
+    {
+     "id": "fmo4_goc_7a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 7 (bài học)",
+     "subtitle": "Chu vi, diện tích · 9 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 36,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_7a.json",
+     "points": 45
+    },
+    {
+     "id": "fmo4_goc_7b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 7 (bài về nhà)",
+     "subtitle": "Chu vi, diện tích · 15 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 60,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_7b.json",
+     "points": 75
+    },
+    {
+     "id": "fmo4_goc_8a",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 8 (bài học)",
+     "subtitle": "Liệt kê số, thời gian · 7 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 28,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_8a.json",
+     "points": 35
+    },
+    {
+     "id": "fmo4_goc_8b",
+     "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 8 (bài về nhà)",
+     "subtitle": "Liệt kê số, thời gian · 23 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+     "minutes": 92,
+     "group": "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)",
+     "file": "content/fmo4/de/fmo4_goc_8b.json",
+     "points": 115
+    },
     {
      "id": "fmo4_fermat_1",
      "title": "FMO 4 · Fermat số 1: số học và quy luật",

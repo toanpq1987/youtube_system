@@ -1,7 +1,7 @@
 {
  "title": "ÔN THI FMO KHỐI 4 - VÒNG QUỐC TẾ",
  "subtitle": "An Chi - Thi chính thức thứ Năm 14/01/2027 - 20 câu chọn đáp án và câu Ngôi sao hi vọng, 90 phút, 100 điểm",
- "note": "Bản 26/12/2026. Đi kèm: 4 đề theo 8 bài học của Fermat, 6 đề thi thử, 2 đề luyện theo dạng con hay sai (mỗi câu có cách giải) và hai tờ phiếu cô đọng.",
+ "note": "Bản 26/12/2026. Đi kèm: 16 đề theo sát bản gốc FMO, 4 đề theo 8 bài học của Fermat, 6 đề thi thử, 2 đề luyện theo dạng con hay sai (mỗi câu có cách giải) và hai tờ phiếu cô đọng.",
  "sections": [
   {
    "heading": "Phần 1. Thông tin kỳ thi và lịch ôn",
@@ -164,22 +164,22 @@
       [
        "26/12 đến 27/12",
        "Phần 2: bài 1 và bài 2 của Fermat (số học, quy luật, thứ ngày)",
-       "Đề Fermat số 1, mỗi ngày 10 câu"
+       "Đề theo sát bản gốc FMO, bài 1 và 2: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"
       ],
       [
        "28/12 đến 29/12",
        "Phần 2: bài 3 và bài 4 (giả thiết tạm, gấp cắt giấy, thay thế, biểu đồ)",
-       "Đề Fermat số 2, mỗi ngày 10 câu"
+       "Đề theo sát bản gốc FMO, bài 3 và 4: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"
       ],
       [
        "30/12 đến 31/12",
        "Phần 2: bài 5 và bài 6 (quan sát, suy luận, tổng tỉ, mặt khối)",
-       "Đề Fermat số 3, mỗi ngày 10 câu"
+       "Đề theo sát bản gốc FMO, bài 5 và 6: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"
       ],
       [
        "01/01 đến 02/01",
        "Phần 2: bài 7 và bài 8 (chu vi, liệt kê, thời gian)",
-       "Đề Fermat số 4, mỗi ngày 10 câu"
+       "Đề theo sát bản gốc FMO, bài 7 và 8: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"
       ],
       [
        "03/01",
@@ -235,7 +235,12 @@
     },
     {
      "type": "paragraph",
-     "text": "Đề thi thử số 4 để dành: làm khi còn thời gian, hoặc thay cho một đề trên nếu con muốn thử lại điểm. Ngày nào bận thì bỏ đề luyện số 1 và số 2 trước, giữ lại bốn đề Fermat và các đề thi thử.",
+     "text": "Đề thi thử số 4 để dành: làm khi còn thời gian, hoặc thay cho một đề trên nếu con muốn thử lại điểm. Ngày nào bận thì bỏ đề luyện số 1 và số 2 trước, giữ lại các đề thi thử và phần bài học của đề theo sát bản gốc.",
+     "bold": false
+    },
+    {
+     "type": "paragraph",
+     "text": "Nhóm \"Đề theo sát bản gốc FMO\" có 16 đề: mỗi bài của Fermat có một đề bài học và một đề bài về nhà. Câu số mấy trên web cùng dạng với câu số đó trong phiếu của Fermat, nhưng số liệu và hình đều mới. Làm sai câu nào thì con mở phiếu Fermat, xem lại câu cùng số. Không cần làm hết cả 16 đề: ưu tiên những bài con hay sai. Bốn đề Fermat số 1 đến số 4 (mỗi đề gộp hai bài) dùng để ôn lại khi còn thời gian.",
      "bold": false
     }
    ]
@@ -256,7 +261,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 1, câu 1 đến 10.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 1 (bài học và bài về nhà); đề Fermat số 1, câu 1 đến 10.",
      "bold": false
     },
     {
@@ -321,7 +326,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 1, câu 11 đến 20.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 2 (bài học và bài về nhà); đề Fermat số 1, câu 11 đến 20.",
      "bold": false
     },
     {
@@ -381,7 +386,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 2, câu 1 đến 10.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 3 (bài học và bài về nhà); đề Fermat số 2, câu 1 đến 10.",
      "bold": false
     },
     {
@@ -426,7 +431,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 2, câu 11 đến 20.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 4 (bài học và bài về nhà); đề Fermat số 2, câu 11 đến 20.",
      "bold": false
     },
     {
@@ -481,7 +486,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 3, câu 1 đến 10.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 5 (bài học và bài về nhà); đề Fermat số 3, câu 1 đến 10.",
      "bold": false
     },
     {
@@ -541,7 +546,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 3, câu 11 đến 20.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 6 (bài học và bài về nhà); đề Fermat số 3, câu 11 đến 20.",
      "bold": false
     },
     {
@@ -591,7 +596,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 4, câu 1 đến 10.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 7 (bài học và bài về nhà); đề Fermat số 4, câu 1 đến 10.",
      "bold": false
     },
     {
@@ -646,7 +651,7 @@
     },
     {
      "type": "paragraph",
-     "text": "Luyện ở: đề Fermat số 4, câu 11 đến 20.",
+     "text": "Luyện ở: đề theo sát bản gốc FMO bài 8 (bài học và bài về nhà); đề Fermat số 4, câu 11 đến 20.",
      "bold": false
     },
     {

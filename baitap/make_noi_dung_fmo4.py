@@ -71,10 +71,10 @@ S.append({"heading": "Phần 1. Thông tin kỳ thi và lịch ôn", "level": 1,
     P("Mốc để biết con đang ở đâu khi thi thử: từ 60 điểm là đã chắc các câu dễ; từ 75 điểm là đã làm được câu Thử thách; từ 85 điểm trở lên hai lần liền thì tập chọn Ngôi sao."),
     H("Lịch ôn gợi ý (từ 26/12 đến 12/01, mỗi ngày 45 đến 60 phút)"),
     TB(["Ngày", "Ôn kiến thức", "Làm đề trên web"], [
-        ["26/12 đến 27/12", "Phần 2: bài 1 và bài 2 của Fermat (số học, quy luật, thứ ngày)", "Đề Fermat số 1, mỗi ngày 10 câu"],
-        ["28/12 đến 29/12", "Phần 2: bài 3 và bài 4 (giả thiết tạm, gấp cắt giấy, thay thế, biểu đồ)", "Đề Fermat số 2, mỗi ngày 10 câu"],
-        ["30/12 đến 31/12", "Phần 2: bài 5 và bài 6 (quan sát, suy luận, tổng tỉ, mặt khối)", "Đề Fermat số 3, mỗi ngày 10 câu"],
-        ["01/01 đến 02/01", "Phần 2: bài 7 và bài 8 (chu vi, liệt kê, thời gian)", "Đề Fermat số 4, mỗi ngày 10 câu"],
+        ["26/12 đến 27/12", "Phần 2: bài 1 và bài 2 của Fermat (số học, quy luật, thứ ngày)", "Đề theo sát bản gốc FMO, bài 1 và 2: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"],
+        ["28/12 đến 29/12", "Phần 2: bài 3 và bài 4 (giả thiết tạm, gấp cắt giấy, thay thế, biểu đồ)", "Đề theo sát bản gốc FMO, bài 3 và 4: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"],
+        ["30/12 đến 31/12", "Phần 2: bài 5 và bài 6 (quan sát, suy luận, tổng tỉ, mặt khối)", "Đề theo sát bản gốc FMO, bài 5 và 6: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"],
+        ["01/01 đến 02/01", "Phần 2: bài 7 và bài 8 (chu vi, liệt kê, thời gian)", "Đề theo sát bản gốc FMO, bài 7 và 8: mỗi ngày làm phần bài học của một bài. Bài nào sai từ 3 câu thì làm thêm phần bài về nhà"],
         ["03/01", "Đọc chiến thuật 90 phút ở Phần 4", "Thi thử số 5, làm một mạch 90 phút"],
         ["04/01", "Ôn các dạng vừa sai", "Luyện lại câu sai. Đề luyện số 2: câu 1 đến 10 (chia hết, ngày giờ)"],
         ["05/01", "Dạng 17, 18 (bốc chắc chắn), dạng 11 (dãy cách đều)", "Đề luyện số 2: câu 11 đến 20"],
@@ -85,7 +85,8 @@ S.append({"heading": "Phần 1. Thông tin kỳ thi và lịch ôn", "level": 1,
         ["10/01", "Đọc các hộp \"An Chi chú ý\". Luyện lại câu sai", "Thi thử số 3 (nếu còn sức)"],
         ["11/01 đến 12/01", "Hai tờ phiếu cô đọng. Chuẩn bị bút, thước, từ điển giấy. Ngủ sớm", "Luyện lại câu sai, không làm đề mới"],
     ], [4, 7, 6]),
-    P("Đề thi thử số 4 để dành: làm khi còn thời gian, hoặc thay cho một đề trên nếu con muốn thử lại điểm. Ngày nào bận thì bỏ đề luyện số 1 và số 2 trước, giữ lại bốn đề Fermat và các đề thi thử."),
+    P("Đề thi thử số 4 để dành: làm khi còn thời gian, hoặc thay cho một đề trên nếu con muốn thử lại điểm. Ngày nào bận thì bỏ đề luyện số 1 và số 2 trước, giữ lại các đề thi thử và phần bài học của đề theo sát bản gốc."),
+    P("Nhóm \"Đề theo sát bản gốc FMO\" có 16 đề: mỗi bài của Fermat có một đề bài học và một đề bài về nhà. Câu số mấy trên web cùng dạng với câu số đó trong phiếu của Fermat, nhưng số liệu và hình đều mới. Làm sai câu nào thì con mở phiếu Fermat, xem lại câu cùng số. Không cần làm hết cả 16 đề: ưu tiên những bài con hay sai. Bốn đề Fermat số 1 đến số 4 (mỗi đề gộp hai bài) dùng để ôn lại khi còn thời gian."),
 ]})
 
 I = []
@@ -206,7 +207,7 @@ I += dang("27. Đồng hồ nhanh chậm, lịch trình, xe buýt", "ahead of / 
 # ------------------------------------------------------------------ 8 bài của Fermat
 bai = lambda no, ten, de, rows: [H(f"Bài {no}. {ten}"), P(de), TB(["Dạng", "Cách làm nhanh", "Ví dụ (số mới)"], rows, [3.6, 7, 6.4])]
 FM = [P("Đây là 8 bài trong khóa ôn riêng cho Vòng Quốc tế mà An Chi học với Fermat, đơn vị tổ chức kỳ thi. Các dạng ở đây được ưu tiên ôn trước. Mỗi bài có cách làm ngắn và ví dụ mới; muốn đọc kỹ hơn thì mở 27 dạng ở Phần 3.")]
-FM += bai(1, "Số học", "Luyện ở: đề Fermat số 1, câu 1 đến 10.", [
+FM += bai(1, "Số học", "Luyện ở: đề theo sát bản gốc FMO bài 1 (bài học và bài về nhà); đề Fermat số 1, câu 1 đến 10.", [
     ["Máy tính ngược", "Đi từ số cuối về số đầu. Cộng đổi thành trừ, nhân đổi thành chia. Gặp \"multiplied by itself\" (nhân với chính nó) thì hỏi: số nào nhân với chính nó ra số này?", "? × 2, + 6, : 5 được 4. Đi ngược: 4 × 5 = 20; 20 − 6 = 14; 14 : 2 = 7"],
     ["Tháp số", "Số trên bằng tổng hai số ngay dưới. Muốn tìm số dưới thì lấy số trên trừ số bên cạnh", "Số trên 15, một số dưới 6, số kia là 9"],
     ["3 ô liền nhau cùng tổng", "Cứ sau 3 ô thì số lặp lại. Số thứ ba bằng tổng trừ hai số đã biết", "Tổng 30, có 8 và 12, số còn lại là 10"],
@@ -216,7 +217,7 @@ FM += bai(1, "Số học", "Luyện ở: đề Fermat số 1, câu 1 đến 10."
     ["Phép toán mới", "Đoán xem số trước và số sau nghĩa là gì, thử với TẤT CẢ ví dụ trong đề", "2 ⊙ 3 = 2 + 4 + 6: bắt đầu từ 2, cách 2, có 3 số"],
     ["Trung bình hai nhóm", "Tính tổng điểm từng nhóm, cộng lại, chia cho tổng số người", "10 bạn được 6 điểm, 30 bạn được 10 điểm: (60 + 300) : 40 = 9; không phải 8"],
 ])
-FM += bai(2, "Quy luật, lặp lại, thứ ngày", "Luyện ở: đề Fermat số 1, câu 11 đến 20.", [
+FM += bai(2, "Quy luật, lặp lại, thứ ngày", "Luyện ở: đề theo sát bản gốc FMO bài 2 (bài học và bài về nhà); đề Fermat số 1, câu 11 đến 20.", [
     ["Số ở hình thứ mấy", "Số ở hình thứ nhất + (số thứ tự − 1) × số thêm mỗi lần", "3, 7, 11...: hình thứ 20 là 3 + 19 × 4 = 79"],
     ["Que diêm xếp nhà, xếp lưới", "Que dùng chung chỉ đếm một lần. Lưới thì đếm riêng que ngang, que đứng, que chéo", "Lưới 4 × 4 có chéo: 20 + 20 + 16 = 56 que"],
     ["Dải hình bắt đầu ở chỗ khác", "Viết lại một nhóm bắt đầu từ hình ĐỀ BÀI nói, rồi mới chia lấy số dư", "Nhóm bắt đầu từ trái tim, không phải từ hình đầu tiên nhìn thấy"],
@@ -225,13 +226,13 @@ FM += bai(2, "Quy luật, lặp lại, thứ ngày", "Luyện ở: đề Fermat 
     ["Buổi học có ngày nghỉ", "Nghỉ 3 ngày ở giữa thì hai buổi cách nhau 4 ngày. 20 buổi có 19 khoảng", "19 × 4 = 76 ngày; 76 : 7 dư 6"],
     ["Ngày cuối tháng", "Lấy ngày cuối trừ ngày hôm nay, chia 7 lấy số dư, đếm tiến", "Thứ Hai ngày 5, tháng có 31 ngày: 26 : 7 dư 5, là thứ Bảy"],
 ])
-FM += bai(3, "Giả thiết tạm, gấp và cắt giấy", "Luyện ở: đề Fermat số 2, câu 1 đến 10.", [
+FM += bai(3, "Giả thiết tạm, gấp và cắt giấy", "Luyện ở: đề theo sát bản gốc FMO bài 3 (bài học và bài về nhà); đề Fermat số 2, câu 1 đến 10.", [
     ["Giả thiết tạm, 5 bước", "Hỏi loại này thì giả sử tất cả là loại KIA. Tính tổng giả sử. Tìm chênh lệch với tổng thật. Tìm chênh lệch của một cái. Chia", "20 con gà và thỏ, 56 chân, hỏi thỏ: giả sử toàn gà 40 chân, thiếu 16, mỗi con thiếu 2, có 8 con thỏ"],
     ["Đục lỗ rồi mở ra", "Mở từng bước, vẽ lỗ đối xứng qua chỗ gấp như soi gương. Gấp 2 lần thì 1 lỗ thành 4 lỗ", "Miếng gấp có 3 lỗ, mở ra có 12 lỗ"],
     ["Đếm mảnh", "Mảnh ở góc tâm: 1. Mảnh ở góc nằm trên một chỗ gấp: 2. Mảnh ở góc ngoài: 4. Rồi cộng phần còn lại", "Cắt góc tâm và góc ngoài: 1 + 4 + 1 = 6 mảnh"],
     ["Hình tròn gấp 2 lần, cắt từ tâm", "Mỗi đường cắt mở ra thành 4 đường. Có bao nhiêu đường thì có bấy nhiêu mảnh", "Cắt 2 đường: 8 mảnh"],
 ])
-FM += bai(4, "Thay thế và biểu đồ", "Luyện ở: đề Fermat số 2, câu 11 đến 20.", [
+FM += bai(4, "Thay thế và biểu đồ", "Luyện ở: đề theo sát bản gốc FMO bài 4 (bài học và bài về nhà); đề Fermat số 2, câu 11 đến 20.", [
     ["Hình thay số", "Tìm dòng chỉ có một loại hình để tính trước, rồi thay vào các dòng khác", "3 quả táo là 24 thì 1 quả là 8"],
     ["Cân thăng bằng", "Bỏ vật giống nhau ở hai bên. Thay một vật bằng những vật nặng bằng nó", "Nho = dâu + chanh; chanh = 2 dâu, vậy nho = 3 dâu"],
     ["Biểu đồ không ghi số", "Đếm số khoảng của mỗi cột. Tìm xem 1 khoảng là bao nhiêu", "Hơn nhau 3 khoảng là 45, vậy 1 khoảng là 15"],
@@ -239,7 +240,7 @@ FM += bai(4, "Thay thế và biểu đồ", "Luyện ở: đề Fermat số 2, c
     ["Chỉ được một phần quà", "\"Only a pen\": đủ điểm được bút nhưng CHƯA đủ điểm được sách", "Từ 10 điểm được bút, từ 20 điểm thêm sách: đếm các bạn 10 đến 19 điểm"],
     ["Cột dừng ở giữa hai vạch", "Lấy số ở chính giữa hai vạch", "Giữa 20 và 30 là 25"],
 ])
-FM += bai(5, "Quan sát và suy luận", "Luyện ở: đề Fermat số 3, câu 1 đến 10.", [
+FM += bai(5, "Quan sát và suy luận", "Luyện ở: đề theo sát bản gốc FMO bài 5 (bài học và bài về nhà); đề Fermat số 3, câu 1 đến 10.", [
     ["Loại trừ", "Mỗi hàng đủ các hình, không lặp lại. Tìm phần ngoài, rồi phần trong", "Xem dạng 25 ở Phần 3"],
     ["Chồng hình", "Ô trùng nhau thì mất, ô riêng thì giữ. Thử với hai hàng đầu", "Xem dạng 25 ở Phần 3"],
     ["Kim quay, hình xoay", "Theo dõi từng kim: mỗi lần quay mấy nấc, chiều nào", "Kim đỏ quay 3 nấc theo chiều kim đồng hồ, kim xanh quay 1 nấc ngược chiều"],
@@ -248,14 +249,14 @@ FM += bai(5, "Quan sát và suy luận", "Luyện ở: đề Fermat số 3, câu
     ["Hôm nay thứ mấy", "Kẻ bảng 7 ngày, đánh dấu ngày làm cho từng câu nói đúng, rồi đếm dấu ở mỗi cột", "\"Yesterday was Sunday\" nghĩa là hôm nay thứ Hai"],
     ["Va li xếp chồng", "Va li ở dưới là của người đến trước", "Loại những người có va li nằm dưới người đã đến"],
 ])
-FM += bai(6, "Tổng và tỉ số, mặt khối lập phương", "Luyện ở: đề Fermat số 3, câu 11 đến 20.", [
+FM += bai(6, "Tổng và tỉ số, mặt khối lập phương", "Luyện ở: đề theo sát bản gốc FMO bài 6 (bài học và bài về nhà); đề Fermat số 3, câu 11 đến 20.", [
     ["Tổng và gấp mấy lần", "Gấp 4 lần thì tất cả có 5 phần. Tính 1 phần, rồi xem đề hỏi số bé hay số lớn", "Tổng 60, gấp 4 lần: 60 : 5 = 12 và 48"],
     ["Có đến, có đi", "Tính tổng LÚC SAU trước, chia phần, rồi quay lại lúc đầu", "Đề hỏi \"at first\" thì nhớ cộng lại số đã đi"],
     ["Tuổi nhiều năm trước", "Hai người cùng bớt đi số năm đó, nên tổng bớt HAI lần", "Tổng 50, 5 năm trước tổng là 40"],
     ["Dây cắt hai lần", "Tính từng đoạn rồi so sánh, vì đoạn ngắn nhất có thể là đoạn mới cắt", "Đoạn 20 cm và các đoạn 15 cm: ngắn nhất 15 cm"],
     ["Đếm mặt khối", "(Mặt trước + mặt bên + mặt trên) × 2 là tất cả các mặt, kể cả đáy. Trừ đáy thì bớt số mặt trên", "2 khối dính nhau: (2 + 1 + 2) × 2 = 10 mặt"],
 ])
-FM += bai(7, "Chu vi, diện tích", "Luyện ở: đề Fermat số 4, câu 1 đến 10.", [
+FM += bai(7, "Chu vi, diện tích", "Luyện ở: đề theo sát bản gốc FMO bài 7 (bài học và bài về nhà); đề Fermat số 4, câu 1 đến 10.", [
     ["Hình ghép ô vuông", "Từ diện tích hoặc chu vi một ô tìm ra cạnh, rồi đếm số cạnh ở viền ngoài", "Ô có diện tích 25 cm² thì cạnh 5 cm"],
     ["Hai hình vuông trong hình vuông lớn", "Cạnh hình lớn bằng tổng hai cạnh nhỏ. Đi một vòng quanh phần trắng, cộng từng đoạn", "Đừng quên đoạn bậc ngang"],
     ["Khung ảnh", "Khung rộng 3 cm thì mỗi chiều dài thêm 3 + 3 = 6 cm", "Ảnh 10 × 8, khung 3 cm: 16 × 14 − 80 = 144 cm²"],
@@ -263,7 +264,7 @@ FM += bai(7, "Chu vi, diện tích", "Luyện ở: đề Fermat số 4, câu 1 �
     ["Ghép và xếp lại", "Coi cạnh ngắn nhất là 1 phần, viết mọi cạnh theo số phần. Chu vi giảm mấy phần ứng với mấy cm", "Giảm 4 phần là 20 cm, 1 phần là 5 cm"],
     ["Hình có góc vuông, thiếu số", "Các đoạn ngang phía trên cộng lại bằng đáy. Có khe lõm thì cộng thêm 2 lần độ sâu", "Hình 20 × 10 có khe sâu 3: 60 + 6 = 66"],
 ])
-FM += bai(8, "Liệt kê và thời gian", "Luyện ở: đề Fermat số 4, câu 11 đến 20.", [
+FM += bai(8, "Liệt kê và thời gian", "Luyện ở: đề theo sát bản gốc FMO bài 8 (bài học và bài về nhà); đề Fermat số 4, câu 11 đến 20.", [
     ["Lập số theo điều kiện", "Hàng đầu khác 0. Viết theo thứ tự hàng trăm từ bé đến lớn để không sót", "Tổng chữ số là 3, có 3 chữ số: 102, 111, 120, 201, 210, 300: 6 số"],
     ["Tích các chữ số", "Tìm các bộ chữ số trước, rồi đổi chỗ", "Tích 4: bộ 1, 1, 4 có 3 số; bộ 1, 2, 2 có 3 số"],
     ["Ghép thẻ số", "Mỗi thẻ dùng một lần, nên chữ số phải khác nhau", "Thẻ 1, 2, 3: ghép được 6 số có 3 chữ số"],
@@ -346,7 +347,7 @@ S.append({"heading": "Phần 7. Nguồn tài liệu", "level": 1, "blocks": [
 ]})
 
 doc = {"title": "ÔN THI FMO KHỐI 4 - VÒNG QUỐC TẾ", "subtitle": "An Chi - Thi chính thức thứ Năm 14/01/2027 - 20 câu chọn đáp án và câu Ngôi sao hi vọng, 90 phút, 100 điểm",
-       "note": "Bản 26/12/2026. Đi kèm: 4 đề theo 8 bài học của Fermat, 6 đề thi thử, 2 đề luyện theo dạng con hay sai (mỗi câu có cách giải) và hai tờ phiếu cô đọng.", "sections": S}
+       "note": "Bản 26/12/2026. Đi kèm: 16 đề theo sát bản gốc FMO, 4 đề theo 8 bài học của Fermat, 6 đề thi thử, 2 đề luyện theo dạng con hay sai (mỗi câu có cách giải) và hai tờ phiếu cô đọng.", "sections": S}
 out = BT / "noi_dung_fmo4.json"
 out.write_text(json.dumps(doc, ensure_ascii=False, indent=1), encoding="utf-8")
 sk = json.loads((ROOT / "hoctap" / "skills" / "fmo4.json").read_text(encoding="utf-8"))

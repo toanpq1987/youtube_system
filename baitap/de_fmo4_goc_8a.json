@@ -1,0 +1,186 @@
+{
+ "pageTitle": "FMO 4 fmo4_goc_8a - An Chi",
+ "heading": "FMO 4 · Đề theo sát bản gốc FMO, bài 8 (bài học) · An Chi",
+ "subtitle": "Liệt kê số, thời gian · 7 câu theo đúng thứ tự phiếu gốc · số liệu mới",
+ "key": "anchi_fmo4_goc_8a_v1",
+ "minutes": 28,
+ "grade": 4,
+ "tips": {
+  "title": "Trước khi làm: luật thi và chiến thuật 90 phút của đề FMO",
+  "collapsed": true,
+  "html": [
+   "<div class='rule'><b>Đề theo sát bản gốc FMO:</b> câu số mấy ở đây cùng dạng với câu số đó trong phiếu \"Bài học, bài 8\" của Fermat, nhưng số liệu và hình đều mới. Nếu một câu làm chưa được, con mở phiếu gốc, xem lại câu cùng số rồi làm lại. Mỗi câu nghĩ khoảng 4 phút.</div>",
+   "<div class='rule'><b>Đề Vòng Quốc tế FMO:</b> 90 phút, đề hoàn toàn bằng tiếng Anh. Khởi động 10 câu (mỗi câu 3 điểm), Tăng tốc 5 câu (5 điểm), Thử thách 5 câu (7 điểm): chọn A, B, C, D hoặc E. <mark>Sai hay bỏ trống 20 câu này đều không bị trừ điểm, nên câu nào cũng phải chọn một đáp án.</mark></div>",
+   "<div class='rule'><b>Câu 21, Ngôi sao hi vọng:</b> con được chọn làm hoặc không. Đã chọn thì đúng được cộng 10 điểm, sai hoặc bỏ trống bị <b>trừ 10 điểm</b>. Không chọn thì không sao cả. Khi thi thật con chỉ nhận đề câu 21 sau khi giơ tay chọn, nên không được xem đề trước.</div>",
+   "<div class='rule'><b>Chia thời gian:</b> Khởi động 35 phút, Tăng tốc 20 phút, Thử thách 25 phút, 10 phút cuối soát lại đủ 20 câu. Câu nào quá 4 phút chưa ra thì chọn tạm, đánh dấu, làm câu sau. Chỉ chọn Ngôi sao khi đã làm xong 20 câu và còn ít nhất 10 phút.</div>",
+   "<table><tr><th>Từ trong đề</th><th>Nghĩa</th></tr><tr><td>at least / at most</td><td>ít nhất / nhiều nhất</td></tr><tr><td>to ensure, to make sure</td><td>để chắc chắn: nghĩ trường hợp xui nhất rồi cộng 1</td></tr><tr><td>divisible by</td><td>chia hết cho</td></tr><tr><td>perimeter / area</td><td>chu vi / diện tích</td></tr><tr><td>identical</td><td>giống hệt nhau</td></tr><tr><td>consecutive</td><td>liên tiếp, liền nhau</td></tr><tr><td>except for the bottom</td><td>trừ mặt đáy</td></tr><tr><td>None of the above</td><td>không có đáp án nào ở trên đúng</td></tr></table>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Questions 1-7",
+   "vi": "Câu 1 đến 7 · mỗi câu 5 điểm",
+   "time": 28,
+   "type": "fill",
+   "pts": 5,
+   "en": "Choose the correct answer.",
+   "viHint": "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.",
+   "wide": true,
+   "items": [
+    [
+     "Q1. How many 2-digit even numbers have both digits smaller than 7?\n(Có bao nhiêu số chẵn có 2 chữ số mà cả hai chữ số đều nhỏ hơn 7?) {}",
+     [
+      "E) 24"
+     ],
+     [
+      "Nghĩa: Có bao nhiêu số chẵn có 2 chữ số mà cả hai chữ số đều nhỏ hơn 7?",
+      "Hàng chục nhỏ hơn 7 và khác 0: từ 1 đến 6, có 6 cách.",
+      "Hàng đơn vị nhỏ hơn 7 và là số chẵn: 0, 2, 4, 6, có 4 cách (được là 0).",
+      "6 × 4 = 24.",
+      "Có 24 số."
+     ],
+     [
+      "A) 36",
+      "B) 28",
+      "C) 23",
+      "D) 25",
+      "E) 24"
+     ],
+     ""
+    ],
+    [
+     "Q2. How many 2-digit odd numbers whose digits differ by 2 are there?\n(Có bao nhiêu số lẻ có 2 chữ số mà hai chữ số hơn kém nhau 2?) {}",
+     [
+      "B) 8"
+     ],
+     [
+      "Nghĩa: Có bao nhiêu số lẻ có 2 chữ số mà hai chữ số hơn kém nhau 2?",
+      "Viết hết theo chữ số hàng đơn vị (lẻ). Với mỗi chữ số hàng đơn vị, chữ số hàng chục có thể LỚN hơn hoặc NHỎ hơn nó 2 đơn vị, và phải khác 0.",
+      "Các số đó là: 31, 13, 53, 35, 75, 57, 97, 79.",
+      "Có 8 số.",
+      "Dễ sai: chỉ viết các số có hàng chục lớn hơn hàng đơn vị, quên chiều ngược lại."
+     ],
+     [
+      "A) 10",
+      "B) 8",
+      "C) 9",
+      "D) 6",
+      "E) 7"
+     ],
+     ""
+    ],
+    [
+     "Q3. How many 3-digit numbers have digits whose product is 12?\n(Có bao nhiêu số có 3 chữ số mà tích các chữ số là 12?) {}",
+     [
+      "A) 15"
+     ],
+     [
+      "Nghĩa: Có bao nhiêu số có 3 chữ số mà tích các chữ số là 12?",
+      "Tìm các bộ ba chữ số có tích 12, rồi đổi chỗ các chữ số.",
+      "Bộ 1, 2, 6: 126, 162, 216, 261, 612, 621, có 6 số.",
+      "Bộ 1, 3, 4: 134, 143, 314, 341, 413, 431, có 6 số.",
+      "Bộ 2, 2, 3: 223, 232, 322, có 3 số.",
+      "Dễ sai: quên bộ có chữ số 1, hoặc bộ có hai chữ số giống nhau.",
+      "Có 15 số."
+     ],
+     [
+      "A) 15",
+      "B) 13",
+      "C) 17",
+      "D) 16",
+      "E) 14"
+     ],
+     ""
+    ],
+    [
+     "Q4. Lily has 4 number cards as shown below. She puts 3 of them together to make a 3-digit odd number greater than 470. How many different numbers can she make?\n(Lily có 4 thẻ số. Bạn ghép 3 thẻ thành số lẻ có 3 chữ số lớn hơn 470. Có thể được bao nhiêu số khác nhau?) {}",
+     [
+      "A) 7"
+     ],
+     [
+      "Nghĩa: Lily có 4 thẻ số. Bạn ghép 3 thẻ thành số lẻ có 3 chữ số lớn hơn 470. Có thể được bao nhiêu số khác nhau?",
+      "Mỗi thẻ chỉ dùng một lần, nên các chữ số trong một số phải khác nhau.",
+      "Hàng trăm là 4: 493.",
+      "Hàng trăm là 6: 639, 643, 649, 693.",
+      "Hàng trăm là 9: 943, 963.",
+      "Có 7 số."
+     ],
+     [
+      "A) 7",
+      "B) 9",
+      "C) 6",
+      "D) 8",
+      "E) 5"
+     ],
+     "<svg viewBox=\"0 0 210 68\" style=\"max-width:240px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><rect x=\"10\" y=\"8\" width=\"42\" height=\"52\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"31\" y=\"44\" fill=\"currentColor\" font-size=\"27\" text-anchor=\"middle\" font-weight=\"bold\">3</text><rect x=\"60\" y=\"8\" width=\"42\" height=\"52\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"81\" y=\"44\" fill=\"currentColor\" font-size=\"27\" text-anchor=\"middle\" font-weight=\"bold\">4</text><rect x=\"110\" y=\"8\" width=\"42\" height=\"52\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"131\" y=\"44\" fill=\"currentColor\" font-size=\"27\" text-anchor=\"middle\" font-weight=\"bold\">6</text><rect x=\"160\" y=\"8\" width=\"42\" height=\"52\" fill=\"#f59e0b\" fill-opacity=\"0.25\" stroke=\"currentColor\" stroke-width=\"2\"/><text x=\"181\" y=\"44\" fill=\"currentColor\" font-size=\"27\" text-anchor=\"middle\" font-weight=\"bold\">9</text></svg>"
+    ],
+    [
+     "Q5. In the morning, Vincent runs from 7:00 to 8:30. Gary runs 25 minutes less than Vincent and finishes 10 minutes earlier than Vincent. What time does Gary start running?\n(Buổi sáng, Vincent chạy từ 7:00 đến 8:30. Gary chạy ít hơn Vincent 25 phút và chạy xong sớm hơn Vincent 10 phút. Gary bắt đầu chạy lúc mấy giờ?) {}",
+     [
+      "D) 7:15"
+     ],
+     [
+      "Nghĩa: Buổi sáng, Vincent chạy từ 7:00 đến 8:30. Gary chạy ít hơn Vincent 25 phút và chạy xong sớm hơn Vincent 10 phút. Gary bắt đầu chạy lúc mấy giờ?",
+      "Vincent chạy trong 1 giờ 30 phút.",
+      "Gary chạy trong 1 giờ 30 phút bớt 25 phút, là 1 giờ 5 phút.",
+      "Gary chạy xong lúc 8 giờ 30 phút bớt 10 phút, là 8 giờ 20 phút.",
+      "Gary bắt đầu lúc 8 giờ 20 phút bớt 1 giờ 5 phút, là 7 giờ 15 phút.",
+      "Dễ sai: \"less\" là chạy ít thời gian hơn, \"earlier\" là sớm hơn. Hai chữ này khác nhau."
+     ],
+     [
+      "A) 7:00",
+      "B) 6:50",
+      "C) 7:25",
+      "D) 7:15",
+      "E) 7:35"
+     ],
+     ""
+    ],
+    [
+     "Q6. Amy must be at school at exactly 7:30. When she leaves home, the clock at home shows the time below. She takes 15 minutes to get to school and arrives 5 minutes early. How many minutes is the clock at home ahead of the real time?\n(Amy phải có mặt ở trường lúc đúng 7 giờ 30 phút. Khi rời nhà, đồng hồ ở nhà chỉ như hình. Bạn đi mất 15 phút và đến sớm 5 phút. Đồng hồ ở nhà chạy nhanh hơn giờ thật bao nhiêu phút?) {}",
+     [
+      "E) 25 minutes"
+     ],
+     [
+      "Nghĩa: Amy phải có mặt ở trường lúc đúng 7 giờ 30 phút. Khi rời nhà, đồng hồ ở nhà chỉ như hình. Bạn đi mất 15 phút và đến sớm 5 phút. Đồng hồ ở nhà chạy nhanh hơn giờ thật bao nhiêu phút?",
+      "Amy đến trường thật lúc 7 giờ 30 phút bớt 5 phút, là 7 giờ 25 phút.",
+      "Amy rời nhà thật lúc 7 giờ 25 phút bớt 15 phút, là 7 giờ 10 phút.",
+      "Lúc đó đồng hồ ở nhà chỉ 7 giờ 35 phút.",
+      "Đồng hồ nhanh hơn: từ 7 giờ 10 phút đến 7 giờ 35 phút là 25 phút."
+     ],
+     [
+      "A) 20 minutes",
+      "B) 40 minutes",
+      "C) 5 minutes",
+      "D) 30 minutes",
+      "E) 25 minutes"
+     ],
+     "<svg viewBox=\"0 0 120 116\" style=\"max-width:130px\" xmlns=\"http://www.w3.org/2000/svg\" font-family=\"sans-serif\" font-size=\"16\"><circle cx=\"60\" cy=\"58\" r=\"50\" fill=\"#fff\" stroke=\"#1e293b\" stroke-width=\"2\"/><line x1=\"60\" y1=\"14\" x2=\"60\" y2=\"9.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"19.8949\" x2=\"84.25\" y2=\"15.9978\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"98.1051\" y1=\"36\" x2=\"102.002\" y2=\"33.75\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"104\" y1=\"58\" x2=\"108.5\" y2=\"58\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"98.1051\" y1=\"80\" x2=\"102.002\" y2=\"82.25\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"82\" y1=\"96.1051\" x2=\"84.25\" y2=\"100.002\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"102\" x2=\"60\" y2=\"106.5\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"96.1051\" x2=\"35.75\" y2=\"100.002\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"21.8949\" y1=\"80\" x2=\"17.9978\" y2=\"82.25\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"16\" y1=\"58\" x2=\"11.5\" y2=\"58\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"21.8949\" y1=\"36\" x2=\"17.9978\" y2=\"33.75\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><line x1=\"38\" y1=\"19.8949\" x2=\"35.75\" y2=\"15.9978\" stroke=\"#1e293b\" stroke-width=\"1.6\" stroke-linecap=\"round\"/><text x=\"78.5\" y=\"29.957060059975767\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">1</text><text x=\"92.04293994002423\" y=\"43.5\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">2</text><text x=\"97.0\" y=\"62.0\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">3</text><text x=\"92.04293994002424\" y=\"80.5\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">4</text><text x=\"78.5\" y=\"94.04293994002424\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">5</text><text x=\"60.00000000000001\" y=\"99.0\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">6</text><text x=\"41.5\" y=\"94.04293994002423\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">7</text><text x=\"27.957060059975774\" y=\"80.50000000000001\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">8</text><text x=\"23.0\" y=\"62.00000000000001\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">9</text><text x=\"27.957060059975774\" y=\"43.5\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">10</text><text x=\"41.499999999999986\" y=\"29.95706005997578\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">11</text><text x=\"59.99999999999999\" y=\"25.0\" fill=\"#1e293b\" font-size=\"11\" text-anchor=\"middle\">12</text><line x1=\"60\" y1=\"58\" x2=\"43.4113\" y2=\"73.2008\" stroke=\"#1e293b\" stroke-width=\"4.5\" stroke-linecap=\"round\"/><line x1=\"60\" y1=\"58\" x2=\"44.5\" y2=\"84.8468\" stroke=\"#e11d48\" stroke-width=\"2.5\" stroke-linecap=\"round\"/><circle cx=\"60\" cy=\"58\" r=\"2.5\" fill=\"#1e293b\" stroke=\"currentColor\" stroke-width=\"2\"/></svg>"
+    ],
+    [
+     "Q7. A factory has 4 shifts in a day. Each shift lasts 80 minutes and there is a 30-minute break between every two consecutive shifts. The last shift ends at 16:20. What time does the first shift start?\n(Một nhà máy có 4 ca làm, mỗi ca 80 phút, giữa hai ca liền nhau nghỉ 30 phút. Ca cuối kết thúc lúc 16:20. Ca đầu bắt đầu lúc mấy giờ?) {}",
+     [
+      "A) 9:30"
+     ],
+     [
+      "Nghĩa: Một nhà máy có 4 ca làm, mỗi ca 80 phút, giữa hai ca liền nhau nghỉ 30 phút. Ca cuối kết thúc lúc 16:20. Ca đầu bắt đầu lúc mấy giờ?",
+      "Thời gian làm: 4 × 80 = 320 phút.",
+      "4 ca thì chỉ có 3 lần nghỉ ở giữa: 3 × 30 = 90 phút.",
+      "Tất cả: 320 + 90 = 410 phút = 6 giờ 50 phút.",
+      "Đếm lùi từ 16:20: ca đầu bắt đầu lúc 9:30.",
+      "Dễ sai: tính 4 lần nghỉ. Sau ca cuối không còn nghỉ nữa."
+     ],
+     [
+      "A) 9:30",
+      "B) 9:00",
+      "C) 10:00",
+      "D) 10:30",
+      "E) 8:30"
+     ],
+     ""
+    ]
+   ]
+  }
+ ]
+}

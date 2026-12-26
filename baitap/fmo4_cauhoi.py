@@ -41,7 +41,7 @@ def options(q):
     missing = q["none"] == "true"  # đáp án đúng KHÔNG có trong A..D
     pick = out[:n] if missing else [a] + out[:n - 1]
     assert len(pick) == n, (q["en"], pick)
-    random.Random(q["en"] + str(a) + (q["pic"] or "")).shuffle(pick)
+    random.Random(q["en"] + str(a) + (q.get("seed_pic") or q["pic"] or "")).shuffle(pick)
     if q["none"]:
         pick.append("None of the above")
     good = "None of the above" if missing else a

@@ -16,6 +16,7 @@ import pathlib
 
 import fmo4_cauhoi as F
 import fmo4_fermat as G
+import fmo4_songsong as S
 from fmo4_cauhoi import Q
 
 BT = pathlib.Path(__file__).resolve().parent
@@ -53,7 +54,7 @@ TIPS = {
 }
 
 
-def write_exam(eid, heading, subtitle, note, secs, vn):
+def write_exam(eid, heading, subtitle, note, secs, vn, minutes=90):
     """secs: [(tên, nghĩa, điểm, phút, gợi ý, star, [câu])]; vn: hiện nghĩa tiếng Việt ngay dưới đề."""
     sections, smap, no, letters = [], {}, 1, ""
     for sid, (title, vi, pts, mins, hint, star, qs) in enumerate(secs, start=1):
@@ -82,7 +83,7 @@ def write_exam(eid, heading, subtitle, note, secs, vn):
         sections.append(s)
         smap[str(sid)] = {"default": sorted({q["code"] for q in qs}), "items": {str(i): [q["code"]] for i, q in enumerate(qs)}}
     tips = dict(TIPS, html=[f"<div class='rule'>{note}</div>"] + TIPS["html"])
-    exam = {"pageTitle": f"FMO 4 {eid} - An Chi", "heading": f"{heading} · An Chi", "subtitle": subtitle, "key": f"anchi_{eid}_v1", "minutes": 90, "grade": 4, "tips": tips, "sections": sections}
+    exam = {"pageTitle": f"FMO 4 {eid} - An Chi", "heading": f"{heading} · An Chi", "subtitle": subtitle, "key": f"anchi_{eid}_v1", "minutes": minutes, "grade": 4, "tips": tips, "sections": sections}
     (BT / f"de_{eid}.json").write_text(json.dumps(exam, ensure_ascii=False, indent=1), encoding="utf-8")
     print(eid, "đáp án:", letters)
     return smap
@@ -259,6 +260,13 @@ maps["fmo4_thu_6"] = thu(6, [
     N(G.g_age_sum(56, 6)), G.g_circle(3), toys,
     G.g_needles(1, -2, 3, 3), G.g_slow(9 * 60, 8, 4), G.g_card3([2, 3, 6, 9], "even", 350), G.g_balls(9, 8), G.g_ribbon(["circle", "heart", "circle", "star", "circle"], 118, "heart", "circle"),
     G.g_paper(2694, 4358, 1275), G.g_two_sq(5, 9), G.g_late(21 * 60 + 40, 515, 45), F.g_marbles({"red": 11, "blue": 15, "green": 8}, {"red": 4, "blue": 5}), F.g_match("rowdiag", 35), G.g_digit_sum3(5, "even")])
+
+# ------------------------------------------------------------------ 16 đề song song từng câu với phiếu gốc của khóa ôn Fermat
+for ma, ten, qs in S.BO:
+    n, bai_, loai = len(qs), ma[0], "Bài học" if ma[1] == "a" else "Bài về nhà"
+    nhom = [(i, min(i + 5, n) if n - i - 5 > 2 else n) for i in range(0, n, 5) if i == 0 or n - i > 2]
+    maps[f"fmo4_goc_{ma}"] = write_exam(f"fmo4_goc_{ma}", f"FMO 4 · Đề theo sát bản gốc FMO, bài {bai_} ({loai.lower()})", f"{ten.split(': ')[1].capitalize()} · {n} câu theo đúng thứ tự phiếu gốc · số liệu mới", f"<b>Đề theo sát bản gốc FMO:</b> câu số mấy ở đây cùng dạng với câu số đó trong phiếu \"{loai}, bài {bai_}\" của Fermat, nhưng số liệu và hình đều mới. Nếu một câu làm chưa được, con mở phiếu gốc, xem lại câu cùng số rồi làm lại. Mỗi câu nghĩ khoảng 4 phút.",
+                                        [(f"Questions {i + 1}-{j}", f"Câu {i + 1} đến {j} · mỗi câu 5 điểm", 5, 4 * (j - i), "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.", False, qs[i:j]) for i, j in nhom], True, 4 * n)
 
 # ------------------------------------------------------------------ bảng kỹ năng
 sk = {"defs": {k: {"name": v, "doc": v} for k, v in DANG.items()}, "map": maps}
