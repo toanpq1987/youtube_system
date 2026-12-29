@@ -1,0 +1,613 @@
+{
+ "pageTitle": "IOE lớp 4 · Tổng hợp 2 - An Chi",
+ "heading": "IOE lớp 4 · Tổng hợp 2 · An Chi",
+ "subtitle": "Đủ dạng bài, câu mới · 32 câu",
+ "key": "anchi_ioe4_th2_v1",
+ "minutes": 30,
+ "mode": "oneByOne",
+ "grade": 4,
+ "tips": {
+  "title": "Lưu ý về đề này",
+  "collapsed": false,
+  "html": [
+   "<div class='rule'>Câu hỏi được soạn mới theo các dạng bài IOE, không phải đề thi thật. Câu nào lâu quá thì chọn rồi đi tiếp, để dành giờ cho phần sau.</div>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Điền chữ còn thiếu",
+   "vi": "7 câu",
+   "time": 6,
+   "type": "fill",
+   "pts": 10,
+   "en": "Fill in the missing letters.",
+   "viHint": "Mỗi dấu _ là một chữ cái. Con gõ các chữ còn thiếu, hoặc gõ cả từ, đều được tính đúng.",
+   "wide": true,
+   "items": [
+    [
+     "The second month of the year is Feb _ _ ary.\nAnswer: {}",
+     [
+      "ru",
+      "February"
+     ],
+     [
+      "Đáp án: February.",
+      "February là tháng Hai. Nhiều bạn quên chữ r sau chữ b."
+     ],
+     null,
+     ""
+    ],
+    [
+     "These two pictures are diff _ _ _ _ t.\nAnswer: {}",
+     [
+      "eren",
+      "different"
+     ],
+     [
+      "Đáp án: different.",
+      "different nghĩa là khác nhau. Từ này có hai chữ f."
+     ],
+     null,
+     ""
+    ],
+    [
+     "I br _ _ _ my teeth every morning.\nAnswer: {}",
+     [
+      "ush",
+      "brush"
+     ],
+     [
+      "Đáp án: brush.",
+      "brush my teeth là đánh răng. Chủ ngữ I nên động từ không thêm es."
+     ],
+     null,
+     ""
+    ],
+    [
+     "We decorate the h _ _ _ e for Tet.\nAnswer: {}",
+     [
+      "ous",
+      "house"
+     ],
+     [
+      "Đáp án: house.",
+      "decorate là trang trí. decorate the house là trang trí nhà cửa."
+     ],
+     null,
+     ""
+    ],
+    [
+     "He _ _ _ _ to the cinema last night.\nAnswer: {}",
+     [
+      "went"
+     ],
+     [
+      "Đáp án: went.",
+      "last night là tối qua. Quá khứ của go là went."
+     ],
+     null,
+     ""
+    ],
+    [
+     "Look! The cat is si _ _ ing on the sofa.\nAnswer: {}",
+     [
+      "tt",
+      "sitting"
+     ],
+     [
+      "Đáp án: sitting.",
+      "sit kết thúc bằng một nguyên âm và một phụ âm nên gấp đôi chữ t: sitting."
+     ],
+     null,
+     ""
+    ],
+    [
+     "It is dark at ni _ _ t.\nAnswer: {}",
+     [
+      "gh",
+      "night"
+     ],
+     [
+      "Đáp án: night.",
+      "at night là vào ban đêm. Hai chữ gh trong night không đọc."
+     ],
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Chọn đáp án đúng",
+   "vi": "8 câu",
+   "time": 6,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc hết câu và hết các lựa chọn rồi bấm vào ô đúng.",
+   "wide": true,
+   "items": [
+    [
+     "What are ____? - They're stars. {}",
+     [
+      "those"
+     ],
+     [
+      "Có are và They're nên hỏi về nhiều vật. Các ngôi sao ở xa: those."
+     ],
+     [
+      "this",
+      "those",
+      "it",
+      "that"
+     ],
+     ""
+    ],
+    [
+     "____ does your aunt go to work? - By bus. {}",
+     [
+      "How"
+     ],
+     [
+      "By bus nói về cách đi nên hỏi How."
+     ],
+     [
+      "What",
+      "How",
+      "Where",
+      "When"
+     ],
+     ""
+    ],
+    [
+     "I like cats, ____ my brother likes dogs. {}",
+     [
+      "but"
+     ],
+     [
+      "Hai ý khác nhau nên nối bằng but (nhưng)."
+     ],
+     [
+      "or",
+      "but",
+      "because",
+      "so"
+     ],
+     ""
+    ],
+    [
+     "My sister wants ____ a doctor. {}",
+     [
+      "to be"
+     ],
+     [
+      "Sau want là to và động từ nguyên mẫu: wants to be."
+     ],
+     [
+      "be",
+      "being",
+      "to be",
+      "is"
+     ],
+     ""
+    ],
+    [
+     "Can your grandfather ____ a car? {}",
+     [
+      "drive"
+     ],
+     [
+      "Sau Can ... là động từ nguyên mẫu: drive."
+     ],
+     [
+      "drive",
+      "driving",
+      "to drive",
+      "drives"
+     ],
+     ""
+    ],
+    [
+     "Nga always ____ her teeth before bed. {}",
+     [
+      "brushes"
+     ],
+     [
+      "Nga là một bạn (she). brush kết thúc bằng sh nên thêm es: brushes."
+     ],
+     [
+      "brushing",
+      "brushs",
+      "brush",
+      "brushes"
+     ],
+     ""
+    ],
+    [
+     "There is some ____ on the table. {}",
+     [
+      "bread"
+     ],
+     [
+      "Có There is nên cần danh từ không đếm được: bread.",
+      "apples, eggs, bananas là số nhiều, phải đi với There are."
+     ],
+     [
+      "bread",
+      "bananas",
+      "eggs",
+      "apples"
+     ],
+     ""
+    ],
+    [
+     "Were they at school this morning? - No, they ____. {}",
+     [
+      "weren't"
+     ],
+     [
+      "Hỏi bằng Were thì trả lời bằng were hoặc weren't. Trả lời No nên chọn weren't."
+     ],
+     [
+      "don't",
+      "weren't",
+      "aren't",
+      "were"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Sắp xếp thành câu",
+   "vi": "4 câu",
+   "time": 5,
+   "type": "fill",
+   "pts": 10,
+   "en": "Make a correct sentence.",
+   "viHint": "Kéo thẻ vào ô trống theo đúng thứ tự. Thẻ có dấu chấm hoặc dấu hỏi thường đứng ở cuối câu.",
+   "wide": true,
+   "items": [
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "The bookshop | is | near | the bus stop."
+     ],
+     [
+      "Câu đúng: The bookshop is near the bus stop.",
+      "Nghĩa: Hiệu sách ở gần trạm xe buýt.",
+      "Dễ sai: nhớ có is trong câu tả vị trí."
+     ],
+     [
+      "is",
+      "the bus stop.",
+      "The bookshop",
+      "near"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "How many | rooms | are there | in your house?"
+     ],
+     [
+      "Câu đúng: How many rooms are there in your house?",
+      "Nghĩa: Nhà bạn có bao nhiêu phòng?"
+     ],
+     [
+      "are there",
+      "in your house?",
+      "How many",
+      "rooms"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "She | doesn't | like | playing chess."
+     ],
+     [
+      "Câu đúng: She doesn't like playing chess.",
+      "Nghĩa: Bạn ấy không thích chơi cờ.",
+      "Đã có doesn't nên like không thêm s."
+     ],
+     [
+      "She",
+      "doesn't",
+      "playing chess.",
+      "like"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "We | went | to the museum | last month."
+     ],
+     [
+      "Câu đúng: We went to the museum last month.",
+      "Nghĩa: Tháng trước chúng tôi đã đi bảo tàng."
+     ],
+     [
+      "last month.",
+      "went",
+      "to the museum",
+      "We"
+     ],
+     "",
+     "drag"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Tìm lỗi sai, chọn câu đúng",
+   "vi": "4 câu",
+   "time": 4,
+   "type": "fill",
+   "pts": 10,
+   "en": "Find the mistake or the correct sentence.",
+   "viHint": "Đọc kỹ đề: CORRECT là câu đúng, INCORRECT là câu sai.",
+   "wide": true,
+   "items": [
+    [
+     "Choose the CORRECT sentence (chọn câu ĐÚNG). {}",
+     [
+      "The girls are swimming now."
+     ],
+     [
+      "The girls là số nhiều nên dùng are. swim gấp đôi chữ m: swimming.",
+      "Câu cuối thiếu are."
+     ],
+     [
+      "The girls are swiming now.",
+      "The girls is swimming now.",
+      "The girls are swimming now.",
+      "The girls swimming now."
+     ],
+     ""
+    ],
+    [
+     "Choose the INCORRECT sentence (chọn câu SAI). {}",
+     [
+      "He plays the football after school."
+     ],
+     [
+      "Trước tên môn thể thao không dùng the: plays football."
+     ],
+     [
+      "He plays the football after school.",
+      "He plays the guitar after school.",
+      "He plays football after school.",
+      "He has an umbrella."
+     ],
+     ""
+    ],
+    [
+     "Choose the part that needs correction (chọn phần bị sai):\n(What time) (does) your mother (gets) (up)? {}",
+     [
+      "gets"
+     ],
+     [
+      "Đã có does nên động từ phải là nguyên mẫu: get up."
+     ],
+     [
+      "gets",
+      "does",
+      "What time",
+      "up"
+     ],
+     ""
+    ],
+    [
+     "Choose the part that needs correction (chọn phần bị sai):\n(These) (is) my (new) (friends). {}",
+     [
+      "is"
+     ],
+     [
+      "These và friends là số nhiều nên động từ phải là are."
+     ],
+     [
+      "These",
+      "new",
+      "friends",
+      "is"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Phát âm",
+   "vi": "2 câu",
+   "time": 2,
+   "type": "fill",
+   "pts": 10,
+   "en": "Read aloud and choose.",
+   "viHint": "Phần này không có âm thanh, giống lúc thi. Con đọc to từng từ rồi so sánh phần trong ngoặc.",
+   "wide": true,
+   "items": [
+    [
+     "Which word has the part in brackets pronounced DIFFERENTLY from the others? {}",
+     [
+      "(g)ym"
+     ],
+     [
+      "gym có chữ g đứng trước y nên đọc như chữ j. Ba từ còn lại chữ g đọc là \"g\"."
+     ],
+     [
+      "(g)ym",
+      "(g)oose",
+      "(g)reen",
+      "(g)ood"
+     ],
+     ""
+    ],
+    [
+     "Which word has a different stress pattern (trọng âm khác)? {}",
+     [
+      "relax"
+     ],
+     [
+      "re-LAX là động từ, nhấn tiếng thứ hai.",
+      "HAP-py, PRET-ty, CLE-ver là tính từ, nhấn tiếng thứ nhất."
+     ],
+     [
+      "pretty",
+      "clever",
+      "relax",
+      "happy"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Nghe",
+   "vi": "4 câu",
+   "time": 4,
+   "type": "fill",
+   "pts": 10,
+   "en": "Listen and answer.",
+   "viHint": "Đọc câu hỏi và các lựa chọn trước, rồi bấm ▶ để nghe.",
+   "wide": true,
+   "items": [
+    [
+     "How does Lisa go to school today? {}",
+     [
+      "On foot."
+     ],
+     [
+      "Lời bài nghe: Do you go to school by bike, Lisa? – I often go by bike, but today I'm walking.",
+      "Sau but là việc hôm nay: I'm walking, tức là đi bộ (on foot)."
+     ],
+     [
+      "By car.",
+      "On foot.",
+      "By bike.",
+      "By bus."
+     ],
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th2_01.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ],
+    [
+     "How much is the T-shirt? {}",
+     [
+      "30,000 dong"
+     ],
+     [
+      "Lời bài nghe: How much is this T-shirt? – It's thirty thousand dong.",
+      "thirty là 30, thirteen là 13. Nghe thirty nhấn tiếng đầu và kết thúc ngắn."
+     ],
+     [
+      "3,000 dong",
+      "13,000 dong",
+      "33,000 dong",
+      "30,000 dong"
+     ],
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th2_02.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ],
+    [
+     "What are the children doing? {}",
+     [
+      "Playing hide and seek."
+     ],
+     [
+      "Lời bài nghe: Are the children skipping in the yard? – No, they aren't. They're playing hide and seek.",
+      "Người trả lời nói No, rồi nói việc đúng: playing hide and seek (chơi trốn tìm)."
+     ],
+     [
+      "Playing hide and seek.",
+      "Reading.",
+      "Playing football.",
+      "Skipping."
+     ],
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th2_03.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ],
+    [
+     "Peter is from Aus _ _ _ _ _ a.\nAnswer: {}",
+     [
+      "trali",
+      "Australia"
+     ],
+     [
+      "Đáp án: Australia.",
+      "Lời bài nghe: Where is Peter from? – He's from Australia. He's Australian.",
+      "Australia là nước Úc. Australian là người Úc."
+     ],
+     null,
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th2_04.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Đọc hiểu",
+   "vi": "3 câu",
+   "time": 3,
+   "type": "fill",
+   "pts": 10,
+   "en": "Read and answer.",
+   "viHint": "Đọc câu hỏi trước, rồi tìm câu trả lời trong bài đọc.",
+   "wide": true,
+   "items": [
+    [
+     "Hoi An is a ____. {}",
+     [
+      "small old town"
+     ],
+     [
+      "Trong bài có câu: Hoi An is a small old town in Viet Nam."
+     ],
+     [
+      "small island",
+      "small old town",
+      "big city",
+      "new town"
+     ],
+     "<div class=\"passage\"><p>Hoi An is a small old town in Viet Nam. It is not far from Da Nang. Many tourists visit it every year. In the evening, there are colourful lanterns in the streets. Visitors can take a boat on the river and eat delicious noodles. You can't drive a car in the old streets, but you can walk or ride a bike.</p></div>"
+    ],
+    [
+     "When can you see the lanterns in the streets? {}",
+     [
+      "In the evening."
+     ],
+     [
+      "Trong bài có câu: In the evening, there are colourful lanterns in the streets."
+     ],
+     [
+      "In the evening.",
+      "At noon.",
+      "In the afternoon.",
+      "In the morning."
+     ],
+     "<div class=\"passage\"><p>Hoi An is a small old town in Viet Nam. It is not far from Da Nang. Many tourists visit it every year. In the evening, there are colourful lanterns in the streets. Visitors can take a boat on the river and eat delicious noodles. You can't drive a car in the old streets, but you can walk or ride a bike.</p></div>"
+    ],
+    [
+     "What CAN'T you do in the old streets? {}",
+     [
+      "Drive a car."
+     ],
+     [
+      "Câu hỏi có CAN'T. Trong bài: You can't drive a car in the old streets."
+     ],
+     [
+      "Ride a bike.",
+      "Drive a car.",
+      "Walk.",
+      "Eat noodles."
+     ],
+     "<div class=\"passage\"><p>Hoi An is a small old town in Viet Nam. It is not far from Da Nang. Many tourists visit it every year. In the evening, there are colourful lanterns in the streets. Visitors can take a boat on the river and eat delicious noodles. You can't drive a car in the old streets, but you can walk or ride a bike.</p></div>"
+    ]
+   ]
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "version": "20261226105006",
+ "version": "20261229150945",
  "subjects": [
   {
    "id": "english",
@@ -948,9 +948,88 @@
      "group": "Luyện nghe (bài nghe tự soạn)",
      "file": "content/ioe4/de/ioe4_nghe.json",
      "points": 320
+    },
+    {
+     "id": "ioe4_pa1",
+     "title": "IOE lớp 4 · Phát âm 1: nguyên âm, đuôi -s và -ed",
+     "subtitle": "Có nghe từng từ · 22 câu",
+     "minutes": 26,
+     "group": "Luyện phát âm (theo bài học)",
+     "file": "content/ioe4/de/ioe4_pa1.json",
+     "points": 220
+    },
+    {
+     "id": "ioe4_pa2",
+     "title": "IOE lớp 4 · Phát âm 2: phụ âm, chữ câm, trọng âm",
+     "subtitle": "Có nghe từng từ · 22 câu",
+     "minutes": 23,
+     "group": "Luyện phát âm (theo bài học)",
+     "file": "content/ioe4/de/ioe4_pa2.json",
+     "points": 220
+    },
+    {
+     "id": "ioe4_pa3",
+     "title": "IOE lớp 4 · Phát âm 3: làm như lúc thi",
+     "subtitle": "Phát âm không nghe, thêm phần nghe từ dễ lẫn · 24 câu",
+     "minutes": 22,
+     "group": "Luyện phát âm (theo bài học)",
+     "file": "content/ioe4/de/ioe4_pa3.json",
+     "points": 240
+    },
+    {
+     "id": "ioe4_bay1",
+     "title": "IOE lớp 4 · Bẫy hay sai 1",
+     "subtitle": "This/that, bẫy nửa câu sau, số nhiều, is/does, quá khứ · 26 câu",
+     "minutes": 27,
+     "group": "Bẫy hay sai (theo bài học)",
+     "file": "content/ioe4/de/ioe4_bay1.json",
+     "points": 260
+    },
+    {
+     "id": "ioe4_bay2",
+     "title": "IOE lớp 4 · Bẫy hay sai 2",
+     "subtitle": "Từ đọc giống nhau, a/an, thêm -ing, giới từ, tìm câu sai · 26 câu",
+     "minutes": 26,
+     "group": "Bẫy hay sai (theo bài học)",
+     "file": "content/ioe4/de/ioe4_bay2.json",
+     "points": 260
+    },
+    {
+     "id": "ioe4_kt",
+     "title": "IOE lớp 4 · Kiến thức mở rộng",
+     "subtitle": "Địa lí, lịch sử, văn hoá, thể thao, đời sống · 24 câu",
+     "minutes": 24,
+     "group": "Kiến thức mở rộng",
+     "file": "content/ioe4/de/ioe4_kt.json",
+     "points": 240
+    },
+    {
+     "id": "ioe4_th1",
+     "title": "IOE lớp 4 · Tổng hợp 1",
+     "subtitle": "Đủ dạng bài, câu mới · 32 câu",
+     "minutes": 30,
+     "group": "Tổng hợp (câu mới soạn)",
+     "file": "content/ioe4/de/ioe4_th1.json",
+     "points": 320
+    },
+    {
+     "id": "ioe4_th2",
+     "title": "IOE lớp 4 · Tổng hợp 2",
+     "subtitle": "Đủ dạng bài, câu mới · 32 câu",
+     "minutes": 30,
+     "group": "Tổng hợp (câu mới soạn)",
+     "file": "content/ioe4/de/ioe4_th2.json",
+     "points": 320
     }
    ],
-   "phieu": [],
+   "phieu": [
+    {
+     "title": "Phiếu cô đọng IOE: phát âm và bẫy hay sai (2 mặt)",
+     "html": "content/ioe4/phieu_1.html",
+     "pdf": "content/ioe4/phieu_1.pdf"
+    }
+   ],
+   "chiTiet": "content/ioe4/chi_tiet.json",
    "skills": "content/ioe4/skills.json"
   },
   {

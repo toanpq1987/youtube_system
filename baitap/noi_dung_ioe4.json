@@ -1,0 +1,1316 @@
+{
+ "title": "IOE LỚP 4: PHÁT ÂM VÀ CÁC BẪY HAY SAI",
+ "subtitle": "An Chi · 10 bài học ngắn, có nghe và đọc theo",
+ "note": "Đi kèm 8 đề mới: 3 đề phát âm, 2 đề bẫy hay sai, 1 đề kiến thức mở rộng, 2 đề tổng hợp.",
+ "sections": [
+  {
+   "heading": "Bài 1. Cách học và thứ tự làm đề",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Bộ bài học này giúp con sửa phần phát âm và các bẫy hay mất điểm trong IOE. Mỗi ngày con học một bài khoảng 15 đến 20 phút, nghe và đọc to theo, rồi làm đề đi kèm.",
+     "bold": false
+    },
+    {
+     "type": "table",
+     "header": [
+      "Ngày",
+      "Con học",
+      "Con làm đề"
+     ],
+     "rows": [
+      [
+       "Ngày 1",
+       "Bài 2 và Bài 3: nguyên âm",
+       "Đọc to lại các bảng, nghe hai lần"
+      ],
+      [
+       "Ngày 2",
+       "Bài 5: đuôi -s, -es, -ed",
+       "Phát âm 1"
+      ],
+      [
+       "Ngày 3",
+       "Bài 4 và Bài 6: phụ âm, chữ câm, trọng âm",
+       "Phát âm 2"
+      ],
+      [
+       "Ngày 4",
+       "Bài 7: năm cái bẫy (nửa đầu)",
+       "Bẫy hay sai 1"
+      ],
+      [
+       "Ngày 5",
+       "Bài 7 (nửa sau) và Bài 8: giới từ",
+       "Bẫy hay sai 2"
+      ],
+      [
+       "Ngày 6",
+       "Bài 9: kiến thức mở rộng",
+       "Kiến thức mở rộng, Phát âm 3"
+      ],
+      [
+       "Ngày 7",
+       "Bài 10: thói quen khi thi",
+       "Tổng hợp 1. Hôm sau làm Tổng hợp 2"
+      ]
+     ],
+     "widths": [
+      2,
+      7,
+      7
+     ]
+    },
+    {
+     "type": "box",
+     "title": "Cách đọc các bảng phát âm",
+     "lines": [
+      "Phần cách đọc ghi bằng chữ tiếng Việt chỉ để con dễ nhớ. Âm đúng là âm con nghe được khi bấm nút ▶."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Bài 2. Nguyên âm ngắn, nguyên âm dài và chữ e câm",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Tiếng Anh có 5 chữ cái nguyên âm: a, e, i, o, u. Mỗi chữ có một cách đọc ngắn và một cách đọc dài. Cách đọc dài giống tên của chữ đó trong bảng chữ cái.",
+     "bold": false
+    },
+    {
+     "type": "heading",
+     "text": "Quy tắc 1: nguyên âm bị kẹp giữa hai phụ âm thì đọc ngắn",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Chữ",
+      "Đọc ngắn",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "a",
+       "giữa \"a\" và \"e\", miệng mở rộng",
+       "cat, bag, hat"
+      ],
+      [
+       "e",
+       "như \"e\"",
+       "bed, pen, red"
+      ],
+      [
+       "i",
+       "như \"i\", đọc nhanh",
+       "sit, pig, fish"
+      ],
+      [
+       "o",
+       "gần như \"o\"",
+       "hot, dog, box"
+      ],
+      [
+       "u",
+       "gần như \"ă\"",
+       "cup, sun, bus"
+      ]
+     ],
+     "widths": [
+      2,
+      6,
+      6
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_ngan.mp3",
+     "label": "Nghe và đọc theo: cat, bed, pig, hot, sun"
+    },
+    {
+     "type": "heading",
+     "text": "Quy tắc 2: có chữ e ở cuối thì e câm, nguyên âm trước nó đọc dài",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Chữ",
+      "Đọc dài",
+      "Không có e",
+      "Thêm e câm"
+     ],
+     "rows": [
+      [
+       "a",
+       "ây",
+       "hat (cái mũ)",
+       "hate (ghét)"
+      ],
+      [
+       "i",
+       "ai",
+       "kit (bộ đồ nghề)",
+       "kite (con diều)"
+      ],
+      [
+       "o",
+       "âu",
+       "not (không)",
+       "note (ghi chú)"
+      ],
+      [
+       "u",
+       "iu",
+       "cut (cắt)",
+       "cute (dễ thương)"
+      ]
+     ],
+     "widths": [
+      2,
+      3,
+      6,
+      6
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_ecam.mp3",
+     "label": "Nghe từng cặp: hat - hate, kit - kite, not - note, cut - cute"
+    },
+    {
+     "type": "heading",
+     "text": "Quy tắc 3: từ ngắn kết thúc bằng một nguyên âm thì đọc đúng tên chữ cái",
+     "level": 2
+    },
+    {
+     "type": "paragraph",
+     "text": "Ví dụ: go, no, so (đọc là \"âu\"); we, he, she (đọc là \"i\"); hi (đọc là \"ai\").",
+     "bold": false
+    },
+    {
+     "type": "box",
+     "title": "Từ ngoại lệ, phải học thuộc",
+     "lines": [
+      [
+       "some, come, love: ",
+       "có e ở cuối nhưng chữ o đọc ngắn, gần như \"ă\"."
+      ],
+      [
+       "have: ",
+       "chữ a đọc ngắn như trong cat."
+      ],
+      [
+       "give: ",
+       "chữ i đọc ngắn như trong pig."
+      ],
+      [
+       "to, do: ",
+       "chữ o đọc là \"u\"."
+      ]
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_ngoaile.mp3",
+     "label": "Nghe và đọc theo: some, come, love, have, give, to, do"
+    }
+   ]
+  },
+  {
+   "heading": "Bài 3. Hai chữ cái đi cùng nhau",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Khi hai nguyên âm đi cùng nhau, chúng thường đọc thành một âm. Con nhớ cách đọc hay gặp trước, rồi nhớ từ ngoại lệ.",
+     "bold": false
+    },
+    {
+     "type": "table",
+     "header": [
+      "Cặp chữ",
+      "Thường đọc là",
+      "Ví dụ",
+      "Ngoại lệ hay ra đề"
+     ],
+     "rows": [
+      [
+       "ea",
+       "\"i\" dài",
+       "tea, eat, meat, clean",
+       "bread, head, weather (đọc là \"e\"); bear, pear (đọc là \"e-ơ\")"
+      ],
+      [
+       "ee",
+       "\"i\" dài",
+       "see, tree, green",
+       ""
+      ],
+      [
+       "oo",
+       "\"u\" dài",
+       "moon, zoo, school, food",
+       "book, look, cook, good, foot (\"u\" ngắn)"
+      ],
+      [
+       "ow",
+       "\"ao\"",
+       "cow, now, brown, town",
+       "snow, window, yellow, grow (đọc là \"âu\")"
+      ],
+      [
+       "ou",
+       "\"ao\"",
+       "house, mouse, cloud",
+       "country, young (gần như \"ă\")"
+      ],
+      [
+       "ai, ay",
+       "\"ây\"",
+       "rain, train, day, play",
+       "chair, hair (có r nên đọc là \"e-ơ\")"
+      ],
+      [
+       "oa",
+       "\"âu\"",
+       "boat, coat, road",
+       ""
+      ],
+      [
+       "igh",
+       "\"ai\"",
+       "high, night, light",
+       ""
+      ],
+      [
+       "oi, oy",
+       "\"oi\"",
+       "coin, boy, toy",
+       ""
+      ]
+     ],
+     "widths": [
+      2,
+      3,
+      6,
+      8
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_ea.mp3",
+     "label": "Nghe và đọc theo: tea, eat, clean, bread, head, weather"
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_oo.mp3",
+     "label": "Nghe và đọc theo: moon, school, book, good"
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_ow.mp3",
+     "label": "Nghe và đọc theo: cow, now, snow, window"
+    },
+    {
+     "type": "box",
+     "title": "Câu nhớ ba từ ea ngoại lệ",
+     "lines": [
+      "Trời (weather) mưa, lấy bánh mì (bread) che cái đầu (head)."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Nguyên âm đi với chữ r",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Cặp chữ",
+      "Đọc là",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "ar",
+       "\"a\" dài",
+       "car, star, park"
+      ],
+      [
+       "or",
+       "\"o\" dài",
+       "horse, sport, morning"
+      ],
+      [
+       "ir, ur",
+       "\"ơ\" dài",
+       "bird, girl, nurse, turtle"
+      ],
+      [
+       "er ở cuối từ",
+       "\"ơ\" nhẹ và ngắn",
+       "teacher, sister, water"
+      ]
+     ],
+     "widths": [
+      3,
+      4,
+      7
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_r.mp3",
+     "label": "Nghe và đọc theo: car, horse, bird, nurse, teacher"
+    }
+   ]
+  },
+  {
+   "heading": "Bài 4. Phụ âm và chữ câm",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Chữ c và chữ g đổi cách đọc theo chữ đứng sau",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Chữ",
+      "Đứng trước e, i, y",
+      "Đứng trước chữ khác"
+     ],
+     "rows": [
+      [
+       "c",
+       "đọc là \"x\": city, cinema, pencil",
+       "đọc là \"k\": cat, cow, cup"
+      ],
+      [
+       "g",
+       "đọc như chữ j trong jump: giraffe, gym, page",
+       "đọc là \"g\": goat, game, garden"
+      ]
+     ],
+     "widths": [
+      2,
+      7,
+      6
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Ngoại lệ của chữ g: get, give, girl vẫn đọc là \"g\".",
+     "bold": false
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_cg.mp3",
+     "label": "Nghe và đọc theo: city, cat, giraffe, goat, girl"
+    },
+    {
+     "type": "heading",
+     "text": "Chữ s đứng đầu hoặc đứng giữa từ",
+     "level": 2
+    },
+    {
+     "type": "bullets",
+     "items": [
+      [
+       "Đứng đầu từ: ",
+       "đọc nhẹ là \"x\", ví dụ sun, see, sing."
+      ],
+      [
+       "Nằm giữa hai nguyên âm: ",
+       "thường đọc rung là \"z\", ví dụ music, visit, nose. Từ basic là ngoại lệ, đọc là \"x\"."
+      ],
+      [
+       "Hai từ phải thuộc: ",
+       "sugar và sure đọc cong môi như sh."
+      ]
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_s.mp3",
+     "label": "Nghe và đọc theo: sun, music, visit, basic, sugar, sure"
+    },
+    {
+     "type": "heading",
+     "text": "ch, sh, th, ph",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Cặp chữ",
+      "Cách đọc",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "ch",
+       "bật hơi mạnh",
+       "chair, chicken, cheese"
+      ],
+      [
+       "ch (ngoại lệ)",
+       "đọc là \"k\"",
+       "school, stomach"
+      ],
+      [
+       "sh",
+       "chu môi, thổi hơi",
+       "ship, fish, shop"
+      ],
+      [
+       "th thổi hơi",
+       "đầu lưỡi giữa hai hàm răng, cổ họng KHÔNG rung",
+       "three, thank, bath, mouth, birthday"
+      ],
+      [
+       "th rung",
+       "đầu lưỡi giữa hai hàm răng, cổ họng RUNG",
+       "this, that, mother, weather"
+      ],
+      [
+       "ph",
+       "đọc là \"f\"",
+       "phone, photo, elephant"
+      ]
+     ],
+     "widths": [
+      3,
+      7,
+      6
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_th.mp3",
+     "label": "Nghe hai kiểu th: three, thank, bath (thổi hơi); this, that, mother (rung)"
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_ch.mp3",
+     "label": "Nghe và đọc theo: chair, chicken, school, stomach"
+    },
+    {
+     "type": "heading",
+     "text": "Chữ câm: phải viết nhưng không đọc",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Chữ câm",
+      "Khi nào",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "k",
+       "từ bắt đầu bằng kn",
+       "knife, knee, know"
+      ],
+      [
+       "w",
+       "từ bắt đầu bằng wr",
+       "write, wrong"
+      ],
+      [
+       "b",
+       "từ kết thúc bằng mb",
+       "climb, comb, lamb"
+      ],
+      [
+       "gh",
+       "sau chữ i",
+       "night, light, high"
+      ],
+      [
+       "h, s, t",
+       "học thuộc từng từ",
+       "hour, island, listen, castle"
+      ]
+     ],
+     "widths": [
+      2,
+      5,
+      6
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_cam.mp3",
+     "label": "Nghe và đọc theo: knife, write, climb, night, hour, island, listen"
+    }
+   ]
+  },
+  {
+   "heading": "Bài 5. Đuôi -s, -es và đuôi -ed",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Đây là dạng phát âm hay ra nhất. Bí quyết là nghe ÂM cuối cùng của từ gốc, không nhìn chữ cái cuối cùng.",
+     "bold": false
+    },
+    {
+     "type": "heading",
+     "text": "Ba cách đọc đuôi -s, -es",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Đọc là",
+      "Khi từ gốc kết thúc bằng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "\"iz\" (thêm một tiếng)",
+       "âm gió: s, x, z, sh, ch, ge, ce",
+       "boxes, watches, brushes, oranges, dances"
+      ],
+      [
+       "\"x\" (nhẹ)",
+       "âm t, p, k, f, và th thổi hơi",
+       "cats, maps, books, laughs, months"
+      ],
+      [
+       "\"z\" (rung)",
+       "các âm còn lại",
+       "dogs, pens, bananas, plays, goes"
+      ]
+     ],
+     "widths": [
+      4,
+      6,
+      6
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_es.mp3",
+     "label": "Nghe ba nhóm: boxes, watches, brushes; cats, books, maps; dogs, pens, plays"
+    },
+    {
+     "type": "box",
+     "title": "Dễ sai",
+     "lines": [
+      "goes, does, potatoes viết es nhưng chỉ đọc là \"z\", không thêm tiếng.",
+      "laughs viết gh nhưng âm cuối là \"f\", nên đuôi s đọc là \"x\"."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Ba cách đọc đuôi -ed",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Đọc là",
+      "Khi từ gốc kết thúc bằng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "\"iđ\" (thêm một tiếng)",
+       "âm t hoặc đ",
+       "wanted, visited, painted, needed"
+      ],
+      [
+       "\"t\" (nhẹ)",
+       "âm k, p, f, x, sh, ch",
+       "cooked, helped, washed, watched, danced"
+      ],
+      [
+       "\"đ\"",
+       "các âm còn lại",
+       "played, cleaned, listened, loved"
+      ]
+     ],
+     "widths": [
+      4,
+      6,
+      6
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_ed.mp3",
+     "label": "Nghe ba nhóm: wanted, visited, painted; cooked, helped, washed; played, cleaned, listened"
+    },
+    {
+     "type": "box",
+     "title": "Ba bước làm câu phát âm",
+     "lines": [
+      "Bước 1: đọc to cả bốn từ.",
+      "Bước 2: với đuôi s hoặc ed, bỏ đuôi đi rồi nghe âm cuối của từ gốc.",
+      "Bước 3: tìm hai từ chắc chắn giống nhau trước, rồi so hai từ còn lại với chúng."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Bài 6. Âm tiết và trọng âm",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Đếm âm tiết",
+     "level": 2
+    },
+    {
+     "type": "paragraph",
+     "text": "Âm tiết là một tiếng đọc lên. Con vỗ tay theo từng tiếng: cat (1), ti-ger (2), ba-na-na (3), wa-ter-me-lon (4).",
+     "bold": false
+    },
+    {
+     "type": "box",
+     "title": "Dễ sai",
+     "lines": [
+      "played có 1 tiếng, nhưng wanted có 2 tiếng.",
+      "Wednesday viết dài nhưng chỉ có 2 tiếng.",
+      "Chữ e câm không tạo thành tiếng: cake có 1 tiếng."
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_amtiet.mp3",
+     "label": "Nghe và đọc theo: tiger, banana, watermelon, played, wanted, Wednesday"
+    },
+    {
+     "type": "heading",
+     "text": "Trọng âm của từ có hai âm tiết",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Loại từ",
+      "Thường nhấn",
+      "Ví dụ",
+      "Ngoại lệ hay ra đề"
+     ],
+     "rows": [
+      [
+       "Danh từ (người, đồ vật)",
+       "tiếng thứ nhất",
+       "TEA-cher, STU-dent, MON-day, WA-ter",
+       "ho-TEL, Ja-PAN, gui-TAR"
+      ],
+      [
+       "Tính từ (tả đặc điểm)",
+       "tiếng thứ nhất",
+       "HAP-py, SUN-ny, CLE-ver, PRET-ty",
+       ""
+      ],
+      [
+       "Động từ (hành động)",
+       "tiếng thứ hai",
+       "be-GIN, for-GET, en-JOY, re-LAX",
+       "LIS-ten, O-pen, VI-sit, STU-dy"
+      ]
+     ],
+     "widths": [
+      4,
+      3,
+      6,
+      5
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Mẹo thứ hai: âm \"ơ\" nhẹ không bao giờ là trọng âm. Trong teacher, tiếng cuối đọc là \"ơ\" nhẹ nên tiếng đầu được nhấn. Trong a-GAIN, tiếng đầu là \"ơ\" nhẹ nên tiếng sau được nhấn.",
+     "bold": false
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_trongam.mp3",
+     "label": "Nghe và đọc theo: teacher, happy, begin, enjoy, hotel, guitar, listen, visit"
+    }
+   ]
+  },
+  {
+   "heading": "Bài 7. Năm cái bẫy hay mất điểm",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "Bẫy 1: this, that, these, those",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "",
+      "Ở gần (chạm tới được)",
+      "Ở xa (phải chỉ tay)"
+     ],
+     "rows": [
+      [
+       "Một đồ vật, đi với is",
+       "This is my umbrella.",
+       "That is a plane."
+      ],
+      [
+       "Nhiều đồ vật, đi với are",
+       "These are my pencils.",
+       "Those are kites."
+      ]
+     ],
+     "widths": [
+      4,
+      5,
+      5
+     ]
+    },
+    {
+     "type": "box",
+     "title": "Hai câu hỏi trước khi chọn",
+     "lines": [
+      "Một hay nhiều? Con nhìn đuôi s của danh từ và nhìn is hoặc are.",
+      "Gần hay xa? Con nhìn tranh.",
+      "Khi trả lời: What's this? thì đáp It's ... ; What are these? thì đáp They're ..."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Bẫy 2: nửa câu sau đổi ý",
+     "level": 2
+    },
+    {
+     "type": "paragraph",
+     "text": "Đề viết một ý quen thuộc ở đầu, rồi đổi ý ở cuối. Ví dụ: I often go by bike, but today I'm walking. Câu hỏi How does she go to school TODAY? thì đáp án là đi bộ, không phải xe đạp.",
+     "bold": false
+    },
+    {
+     "type": "bullets",
+     "items": [
+      [
+       "Các từ báo hiệu: ",
+       "but (nhưng), today (hôm nay), usually (thường), NOT, CAN'T."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Bẫy 3: số ít và số nhiều",
+     "level": 2
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Sau How many luôn là danh từ số nhiều: How many monkeys are there?",
+      "Đã có a hoặc an thì không thêm s: a dog, không viết a dogs.",
+      [
+       "Số nhiều đặc biệt: ",
+       "child → children, foot → feet, tooth → teeth, man → men, mouse → mice."
+      ],
+      [
+       "much và many: ",
+       "much đi với thứ không đếm từng cái (much water, much milk); many đi với thứ đếm được (many bottles)."
+      ],
+      "There is a ruler and a pen on the desk là câu đúng, vì vật đứng ngay sau is là một cái."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Bẫy 4: động từ và thì",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Con hay sai",
+      "Câu đúng",
+      "Vì sao"
+     ],
+     "rows": [
+      [
+       "The music room next to the library.",
+       "The music room is next to the library.",
+       "Câu tả vị trí phải có is."
+      ],
+      [
+       "What is Laura do on Sunday?",
+       "What does Laura do on Sunday?",
+       "Có động từ do ở sau thì dùng does."
+      ],
+      [
+       "Does she likes milk?",
+       "Does she like milk?",
+       "Đã có does thì động từ không thêm s."
+      ],
+      [
+       "Alex and Bill are at the zoo yesterday.",
+       "Alex and Bill were at the zoo yesterday.",
+       "Có yesterday thì dùng quá khứ."
+      ],
+      [
+       "We goed to Hue last week.",
+       "We went to Hue last week.",
+       "Quá khứ của go là went."
+      ],
+      [
+       "She studys English.",
+       "She studies English.",
+       "Phụ âm và y thì đổi y thành i rồi thêm es."
+      ]
+     ],
+     "widths": [
+      5,
+      5,
+      5
+     ]
+    },
+    {
+     "type": "box",
+     "title": "Thêm -ing",
+     "lines": [
+      [
+       "Gấp đôi chữ cuối: ",
+       "skip → skipping, swim → swimming, run → running, sit → sitting."
+      ],
+      [
+       "Bỏ e câm: ",
+       "dance → dancing, skate → skating."
+      ],
+      [
+       "Chỉ thêm ing: ",
+       "play → playing, watch → watching."
+      ]
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Quá khứ hay gặp: go → went, eat → ate, make → made, do → did, have → had, see → saw, buy → bought, take → took.",
+     "bold": false
+    },
+    {
+     "type": "heading",
+     "text": "Bẫy 5: từ đọc giống nhau nhưng viết khác nhau",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Đọc giống nhau",
+      "Nghĩa",
+      "Mẹo phân biệt"
+     ],
+     "rows": [
+      [
+       "sun - son",
+       "mặt trời - con trai",
+       "sun ở trên trời, son là một người"
+      ],
+      [
+       "see - sea",
+       "nhìn thấy - biển",
+       "sau can là see; sau the là sea"
+      ],
+      [
+       "two - too - to",
+       "số 2 - cũng vậy - đến",
+       "too hay đứng cuối câu"
+      ],
+      [
+       "our - hour",
+       "của chúng tôi - tiếng đồng hồ",
+       "hour đi với số: one hour"
+      ],
+      [
+       "their - there",
+       "của họ - ở đó, có",
+       "their + danh từ; there + is, are"
+      ],
+      [
+       "hear - here",
+       "nghe thấy - ở đây",
+       "trong hear có ear (cái tai)"
+      ],
+      [
+       "write - right",
+       "viết - đúng, bên phải",
+       "write my name; turn right"
+      ],
+      [
+       "ate - eight",
+       "đã ăn - số 8",
+       "ate + món ăn"
+      ]
+     ],
+     "widths": [
+      4,
+      5,
+      6
+     ]
+    },
+    {
+     "type": "audio",
+     "src": "audio/bh_donga.mp3",
+     "label": "Nghe các câu: The sun is hot. This is my son. I can see the sea. We wait for one hour. This is our school."
+    },
+    {
+     "type": "box",
+     "title": "A hay an: nghe âm đầu, không nhìn chữ đầu",
+     "lines": [
+      [
+       "an hour: ",
+       "chữ h câm, bắt đầu bằng nguyên âm."
+      ],
+      [
+       "a uniform: ",
+       "chữ u đọc là \"iu\", không dùng an."
+      ],
+      "Tên nhạc cụ có the: play the piano. Tên môn thể thao không có the: play badminton."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Bài 8. Giới từ và cụm từ lớp 4",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "heading",
+     "text": "on, over, above đều là \"ở trên\"",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Từ",
+      "Khi nào dùng",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "on",
+       "chạm vào bề mặt",
+       "The book is on the table. The picture is on the wall."
+      ],
+      [
+       "over",
+       "ở ngay phía trên không chạm, bay qua, hoặc phủ lên",
+       "The plane flies over the city. There is a blanket over the bed."
+      ],
+      [
+       "above",
+       "cao hơn, không chạm, không cần thẳng hàng",
+       "The clock is above the table."
+      ]
+     ],
+     "widths": [
+      2,
+      6,
+      8
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "in, on, at chỉ thời gian",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Từ",
+      "Đi với",
+      "Ví dụ"
+     ],
+     "rows": [
+      [
+       "at",
+       "giờ, ban đêm",
+       "at 7 o'clock, at night"
+      ],
+      [
+       "on",
+       "thứ, ngày",
+       "on Monday, on my birthday"
+      ],
+      [
+       "in",
+       "buổi, tháng, mùa, năm",
+       "in the morning, in June, in summer"
+      ]
+     ],
+     "widths": [
+      2,
+      5,
+      7
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Chỉ vị trí",
+     "level": 2
+    },
+    {
+     "type": "paragraph",
+     "text": "between A and B (ở giữa A và B), next to (bên cạnh), near (gần), opposite (đối diện), behind (phía sau), in front of (phía trước), on the beach (ở bãi biển).",
+     "bold": false
+    },
+    {
+     "type": "heading",
+     "text": "Cụm từ nên thuộc",
+     "level": 2
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "go shopping (đi mua sắm), take a photo (chụp ảnh), birthday party (tiệc sinh nhật)",
+      "a carton of milk (một hộp sữa), last weekend (cuối tuần trước)",
+      "do homework (làm bài tập), brush my teeth (đánh răng), play the piano (chơi đàn pi-a-nô)",
+      "on foot (đi bộ), by bus (bằng xe buýt)"
+     ]
+    },
+    {
+     "type": "paragraph",
+     "text": "Câu lệnh trong đề: Fill in the blanks (điền vào chỗ trống), Match the words (nối từ), Circle the answer (khoanh đáp án), Check your work (kiểm tra lại bài).",
+     "bold": false
+    }
+   ]
+  },
+  {
+   "heading": "Bài 9. Kiến thức mở rộng bằng tiếng Anh",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "paragraph",
+     "text": "Có câu IOE không hỏi ngữ pháp mà hỏi hiểu biết. Con học từ khoá trong câu hỏi trước, rồi mới học câu trả lời.",
+     "bold": false
+    },
+    {
+     "type": "heading",
+     "text": "Địa lí",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Từ khoá",
+      "Nghĩa",
+      "Nên nhớ"
+     ],
+     "rows": [
+      [
+       "capital",
+       "thủ đô",
+       "Viet Nam: Ha Noi. Japan: Tokyo. England: London. Australia: Canberra (không phải Sydney). Canada: Ottawa"
+      ],
+      [
+       "continent",
+       "châu lục",
+       "Asia, Europe, Africa, America. Viet Nam is in Asia"
+      ],
+      [
+       "ocean",
+       "đại dương",
+       "Lớn nhất: the Pacific Ocean"
+      ],
+      [
+       "island",
+       "hòn đảo",
+       "Phu Quoc. Chữ s câm"
+      ],
+      [
+       "mountain",
+       "núi",
+       "Cao nhất Việt Nam: Fansipan. Cao nhất thế giới: Everest"
+      ],
+      [
+       "river",
+       "sông",
+       "Dài nhất thế giới thường được dạy là the Nile"
+      ]
+     ],
+     "widths": [
+      3,
+      3,
+      9
+     ]
+    },
+    {
+     "type": "table",
+     "header": [
+      "Nước (country)",
+      "Người nước đó (nationality)"
+     ],
+     "rows": [
+      [
+       "Viet Nam",
+       "Vietnamese"
+      ],
+      [
+       "Japan",
+       "Japanese"
+      ],
+      [
+       "England",
+       "English"
+      ],
+      [
+       "Britain",
+       "British"
+      ],
+      [
+       "America",
+       "American"
+      ],
+      [
+       "Australia",
+       "Australian"
+      ]
+     ],
+     "widths": [
+      5,
+      6
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Lịch sử, văn hoá, ngày lễ",
+     "level": 2
+    },
+    {
+     "type": "table",
+     "header": [
+      "Ngày",
+      "Tên tiếng Anh",
+      "Nghĩa"
+     ],
+     "rows": [
+      [
+       "1 January",
+       "New Year's Day",
+       "Năm mới"
+      ],
+      [
+       "8 March",
+       "Women's Day",
+       "Quốc tế Phụ nữ"
+      ],
+      [
+       "1 June",
+       "Children's Day",
+       "Quốc tế Thiếu nhi"
+      ],
+      [
+       "2 September",
+       "National Day",
+       "Quốc khánh"
+      ],
+      [
+       "20 November",
+       "Teachers' Day",
+       "Ngày Nhà giáo Việt Nam"
+      ],
+      [
+       "25 December",
+       "Christmas Day",
+       "Giáng sinh"
+      ],
+      [
+       "15 tháng 8 âm lịch",
+       "Mid-Autumn Festival",
+       "Tết Trung thu"
+      ]
+     ],
+     "widths": [
+      4,
+      5,
+      5
+     ]
+    },
+    {
+     "type": "bullets",
+     "items": [
+      [
+       "Uncle Ho ",
+       "đọc Tuyên ngôn Độc lập ở quảng trường Ba Đình ngày 2/9/1945."
+      ],
+      [
+       "Tet: ",
+       "banh chung, fireworks (pháo hoa), decorate the house (trang trí nhà)."
+      ],
+      [
+       "Trang phục: ",
+       "Viet Nam: ao dai. Japan: kimono. Korea: hanbok."
+      ],
+      [
+       "museum: ",
+       "bảo tàng, nơi giữ đồ vật cổ."
+      ]
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Thể thao, âm nhạc",
+     "level": 2
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Badminton và tennis dùng racket (cây vợt).",
+      "Một đội bóng đá trên sân có eleven players (11 cầu thủ).",
+      "Summer Olympic Games tổ chức 4 năm một lần.",
+      "guitar thường có 6 dây (strings); đàn bầu có 1 dây; piano có 88 phím (keys).",
+      "Van Cao viết Quốc ca Việt Nam."
+     ]
+    },
+    {
+     "type": "heading",
+     "text": "Đời sống, khoa học",
+     "level": 2
+    },
+    {
+     "type": "bullets",
+     "items": [
+      "Đèn đỏ (red): Stop. Đèn xanh (green): Go.",
+      "Số khẩn cấp ở Việt Nam: 113 công an, 114 cứu hoả, 115 cấp cứu.",
+      "Năm nhuận có 366 ngày. February có 28 hoặc 29 ngày.",
+      "Reduce, reuse, recycle: giảm bớt, dùng lại, tái chế.",
+      "Con sống trên hành tinh (planet) Earth. Hành tinh quay quanh the Sun."
+     ]
+    },
+    {
+     "type": "box",
+     "title": "Từ hay viết sai chính tả",
+     "lines": [
+      "Wednesday, February, different, island, museum, beautiful, favourite, violin.",
+      "Con đọc chậm từng phần khi viết: Wed-nes-day, Feb-ru-ary, diff-er-ent."
+     ]
+    }
+   ]
+  },
+  {
+   "heading": "Bài 10. Thói quen khi thi",
+   "level": 1,
+   "blocks": [
+    {
+     "type": "bullets",
+     "items": [
+      "Đọc câu hỏi và cả bốn lựa chọn trước khi bấm.",
+      "Nhìn cuối câu để tìm yesterday, last, ago.",
+      "Gặp chữ CORRECT hoặc INCORRECT thì đọc lại đề một lần nữa.",
+      "Loại bớt đáp án chắc chắn sai trước, rồi so hai đáp án còn lại.",
+      "Gõ xong một từ dài, đọc lại từng chữ cái trước khi xác nhận.",
+      "Câu nào khó quá thì chọn một đáp án rồi đi tiếp, không dừng lại quá lâu."
+     ]
+    }
+   ]
+  }
+ ]
+}

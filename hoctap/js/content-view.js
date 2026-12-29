@@ -47,6 +47,7 @@ function block(b, base) {
       return `<div class="kt-tw"><table class="kt-table">${cols}${b.header ? `<thead><tr>${b.header.map(h => `<th>${esc(h)}</th>`).join('')}</tr></thead>` : ''}<tbody>${b.rows.map(r => `<tr>${r.map(c => `<td>${bt(c)}</td>`).join('')}</tr>`).join('')}</tbody></table></div>`;
     }
     case 'image': return `<figure class="kt-img"><img src="${base}${esc(b.path)}" alt="" loading="lazy" style="max-width:min(100%,${(b.width_cm || 14) * 38}px)">${b.caption ? `<figcaption>${esc(b.caption)}</figcaption>` : ''}</figure>`;
+    case 'audio': return `<div class="kt-audio"><div>${esc(b.label || '')}</div><audio controls preload="none" src="${base}${esc(b.src)}"></audio></div>`;
     default: return '';
   }
 }

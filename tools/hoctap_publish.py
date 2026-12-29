@@ -75,8 +75,12 @@ SUBJECTS = [
      "exams": [(f"violympic_ta_{i}", "Đề con đã thi thử (dựng lại từ video)") for i in (1, 2)] + [("violympic_ta_3", "Đề thi thử cấp Cụm Trường (dựng lại từ video)")],
      "phieu": [{"title": "Phiếu cô đọng Violympic Tiếng Anh (2 mặt)", "src": "phieu_violympic_ta.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_Violympic_TA_AnChi.pdf"}]},
     {"id": "ioe4", "name": "IOE lớp 4", "icon": "world", "color": "blue",
-     "exams": [(f"ioe4_{i}", "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)") for i in range(1, 9)] + [("ioe4_nghe", "Luyện nghe (bài nghe tự soạn)")],
-     "phieu": []},
+     "chiTiet": "noi_dung_ioe4.json",
+     "exams": [(f"ioe4_{i}", "Đề cấp Xã/Phường 2025-2026 (8 đề không trùng câu)") for i in range(1, 9)] + [("ioe4_nghe", "Luyện nghe (bài nghe tự soạn)")]
+     + [(f"ioe4_pa{i}", "Luyện phát âm (theo bài học)") for i in (1, 2, 3)]
+     + [(f"ioe4_bay{i}", "Bẫy hay sai (theo bài học)") for i in (1, 2)] + [("ioe4_kt", "Kiến thức mở rộng")]
+     + [(f"ioe4_th{i}", "Tổng hợp (câu mới soạn)") for i in (1, 2)],
+     "phieu": [{"title": "Phiếu cô đọng IOE: phát âm và bẫy hay sai (2 mặt)", "src": "phieu_ioe4.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_IOE4_AnChi.pdf"}]},
     {"id": "violympic_ls", "name": "Violympic Lịch sử Địa lí", "icon": "map", "color": "amber",
      "exams": [(f"violympic_ls_{i}", "Đề con đã thi thử cấp Trường (dựng lại từ video)") for i in (1, 2)],
      "phieu": []},

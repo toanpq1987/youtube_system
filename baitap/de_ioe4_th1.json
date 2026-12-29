@@ -1,0 +1,613 @@
+{
+ "pageTitle": "IOE lớp 4 · Tổng hợp 1 - An Chi",
+ "heading": "IOE lớp 4 · Tổng hợp 1 · An Chi",
+ "subtitle": "Đủ dạng bài, câu mới · 32 câu",
+ "key": "anchi_ioe4_th1_v1",
+ "minutes": 30,
+ "mode": "oneByOne",
+ "grade": 4,
+ "tips": {
+  "title": "Lưu ý về đề này",
+  "collapsed": false,
+  "html": [
+   "<div class='rule'>Câu hỏi được soạn mới theo các dạng bài IOE, không phải đề thi thật. Câu nào lâu quá thì chọn rồi đi tiếp, để dành giờ cho phần sau.</div>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "Điền chữ còn thiếu",
+   "vi": "7 câu",
+   "time": 6,
+   "type": "fill",
+   "pts": 10,
+   "en": "Fill in the missing letters.",
+   "viHint": "Mỗi dấu _ là một chữ cái. Con gõ các chữ còn thiếu, hoặc gõ cả từ, đều được tính đúng.",
+   "wide": true,
+   "items": [
+    [
+     "Today is Wed _ _ _ day.\nAnswer: {}",
+     [
+      "nes",
+      "Wednesday"
+     ],
+     [
+      "Đáp án: Wednesday.",
+      "Wednesday là thứ Tư. Chữ d ở giữa không đọc nhưng phải viết."
+     ],
+     null,
+     ""
+    ],
+    [
+     "We go sho _ _ ing at the weekend.\nAnswer: {}",
+     [
+      "pp",
+      "shopping"
+     ],
+     [
+      "Đáp án: shopping.",
+      "go shopping là đi mua sắm. shop gấp đôi chữ p khi thêm ing."
+     ],
+     null,
+     ""
+    ],
+    [
+     "Can you take a ph _ _ o of us?\nAnswer: {}",
+     [
+      "ot",
+      "photo"
+     ],
+     [
+      "Đáp án: photo.",
+      "take a photo là chụp ảnh. Âm \"ph\" ở đây viết bằng hai chữ p và h."
+     ],
+     null,
+     ""
+    ],
+    [
+     "My sister wat _ _ _ _ TV after dinner.\nAnswer: {}",
+     [
+      "ches",
+      "watches"
+     ],
+     [
+      "Đáp án: watches.",
+      "My sister là một người (she) nên động từ thêm es: watches."
+     ],
+     null,
+     ""
+    ],
+    [
+     "The bank is oppo _ _ _ _ the post office.\nAnswer: {}",
+     [
+      "site",
+      "opposite"
+     ],
+     [
+      "Đáp án: opposite.",
+      "opposite nghĩa là đối diện."
+     ],
+     null,
+     ""
+    ],
+    [
+     "They _ _ _ _ at the campsite last weekend.\nAnswer: {}",
+     [
+      "were"
+     ],
+     [
+      "Đáp án: were.",
+      "last weekend là cuối tuần trước. They đi với were."
+     ],
+     null,
+     ""
+    ],
+    [
+     "There are four chi _ _ _ _ _ in the room.\nAnswer: {}",
+     [
+      "ldren",
+      "children"
+     ],
+     [
+      "Đáp án: children.",
+      "Số nhiều của child là children."
+     ],
+     null,
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Chọn đáp án đúng",
+   "vi": "8 câu",
+   "time": 6,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc hết câu và hết các lựa chọn rồi bấm vào ô đúng.",
+   "wide": true,
+   "items": [
+    [
+     "____ shoes are my father's. {}",
+     [
+      "Those"
+     ],
+     [
+      "shoes là đôi giày, số nhiều, nên chọn Those.",
+      "This, That và It chỉ dùng cho một đồ vật."
+     ],
+     [
+      "That",
+      "Those",
+      "It",
+      "This"
+     ],
+     ""
+    ],
+    [
+     "____ is your birthday? - It's in June. {}",
+     [
+      "When"
+     ],
+     [
+      "Câu trả lời nói về thời gian (in June) nên hỏi When."
+     ],
+     [
+      "Where",
+      "When",
+      "What",
+      "Who"
+     ],
+     ""
+    ],
+    [
+     "He is tired ____ he goes to bed early. {}",
+     [
+      "so"
+     ],
+     [
+      "Mệt là lí do, đi ngủ sớm là kết quả. so nghĩa là \"nên\"."
+     ],
+     [
+      "or",
+      "but",
+      "because",
+      "so"
+     ],
+     ""
+    ],
+    [
+     "Let's ____ badminton in the park. {}",
+     [
+      "play"
+     ],
+     [
+      "Sau Let's là động từ nguyên mẫu: play."
+     ],
+     [
+      "to play",
+      "playing",
+      "plays",
+      "play"
+     ],
+     ""
+    ],
+    [
+     "An is ____ than Ben. {}",
+     [
+      "taller"
+     ],
+     [
+      "Có từ than nên là so sánh hơn: tall thêm er thành taller."
+     ],
+     [
+      "tallest",
+      "tall",
+      "more tall",
+      "taller"
+     ],
+     ""
+    ],
+    [
+     "I need ____ eraser and a ruler. {}",
+     [
+      "an"
+     ],
+     [
+      "eraser bắt đầu bằng nguyên âm nên dùng an."
+     ],
+     [
+      "two",
+      "a",
+      "an",
+      "some"
+     ],
+     ""
+    ],
+    [
+     "Are there ____ eggs in the fridge? {}",
+     [
+      "any"
+     ],
+     [
+      "Trong câu hỏi với danh từ số nhiều (eggs), ta dùng any."
+     ],
+     [
+      "a",
+      "any",
+      "much",
+      "an"
+     ],
+     ""
+    ],
+    [
+     "May I open the window? - Yes, you ____. {}",
+     [
+      "can"
+     ],
+     [
+      "Đồng ý thì nói Yes, you can.",
+      "Dễ sai: đã nói Yes thì không đi với can't."
+     ],
+     [
+      "can't",
+      "are",
+      "don't",
+      "can"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Sắp xếp thành câu",
+   "vi": "4 câu",
+   "time": 5,
+   "type": "fill",
+   "pts": 10,
+   "en": "Make a correct sentence.",
+   "viHint": "Kéo thẻ vào ô trống theo đúng thứ tự. Thẻ có dấu chấm hoặc dấu hỏi thường đứng ở cuối câu.",
+   "wide": true,
+   "items": [
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "What does | your brother | want | to eat?"
+     ],
+     [
+      "Câu đúng: What does your brother want to eat?",
+      "Nghĩa: Anh trai bạn muốn ăn gì?",
+      "Đã có does nên want không thêm s."
+     ],
+     [
+      "your brother",
+      "to eat?",
+      "want",
+      "What does"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "My friends | are | skipping | in the schoolyard."
+     ],
+     [
+      "Câu đúng: My friends are skipping in the schoolyard.",
+      "Nghĩa: Các bạn của tôi đang nhảy dây ở sân trường."
+     ],
+     [
+      "in the schoolyard.",
+      "are",
+      "My friends",
+      "skipping"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] [[5]] {}",
+     [
+      "There is | a park | between | the school | and the bank."
+     ],
+     [
+      "Câu đúng: There is a park between the school and the bank.",
+      "Nghĩa: Có một công viên ở giữa trường học và ngân hàng."
+     ],
+     [
+      "There is",
+      "the school",
+      "between",
+      "a park",
+      "and the bank."
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "Were you | at home | last | Sunday?"
+     ],
+     [
+      "Câu đúng: Were you at home last Sunday?",
+      "Nghĩa: Chủ nhật tuần trước bạn có ở nhà không?"
+     ],
+     [
+      "Sunday?",
+      "last",
+      "Were you",
+      "at home"
+     ],
+     "",
+     "drag"
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Tìm lỗi sai, chọn câu đúng",
+   "vi": "4 câu",
+   "time": 4,
+   "type": "fill",
+   "pts": 10,
+   "en": "Find the mistake or the correct sentence.",
+   "viHint": "Đọc kỹ đề: CORRECT là câu đúng, INCORRECT là câu sai.",
+   "wide": true,
+   "items": [
+    [
+     "Choose the CORRECT sentence (chọn câu ĐÚNG). {}",
+     [
+      "Mary and Alice walk to school."
+     ],
+     [
+      "Mary and Alice là hai người nên động từ không thêm s."
+     ],
+     [
+      "Mary and Alice walks to school.",
+      "Mary walk to school.",
+      "Mary is walk to school.",
+      "Mary and Alice walk to school."
+     ],
+     ""
+    ],
+    [
+     "Choose the INCORRECT sentence (chọn câu SAI). {}",
+     [
+      "We have English in Monday."
+     ],
+     [
+      "Trước thứ trong tuần phải dùng on: on Monday."
+     ],
+     [
+      "We have English in Monday.",
+      "We were on the beach yesterday.",
+      "He gets up at six.",
+      "We have English on Monday."
+     ],
+     ""
+    ],
+    [
+     "Choose the part that needs correction (chọn phần bị sai):\n(She) (goes) to (the zoo) (yesterday). {}",
+     [
+      "goes"
+     ],
+     [
+      "Có yesterday nên phải dùng quá khứ: went."
+     ],
+     [
+      "goes",
+      "the zoo",
+      "yesterday",
+      "She"
+     ],
+     ""
+    ],
+    [
+     "Choose the part that needs correction (chọn phần bị sai):\n(How many) (book) (do) you (have)? {}",
+     [
+      "book"
+     ],
+     [
+      "Sau How many là danh từ số nhiều: books."
+     ],
+     [
+      "do",
+      "have",
+      "book",
+      "How many"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Phát âm",
+   "vi": "2 câu",
+   "time": 2,
+   "type": "fill",
+   "pts": 10,
+   "en": "Read aloud and choose.",
+   "viHint": "Phần này không có âm thanh, giống lúc thi. Con đọc to từng từ rồi so sánh phần trong ngoặc.",
+   "wide": true,
+   "items": [
+    [
+     "Which word has the part in brackets pronounced DIFFERENTLY from the others? {}",
+     [
+      "br(ea)d"
+     ],
+     [
+      "tea, meat, seat đọc \"i\" dài. bread là ngoại lệ, đọc ngắn là \"e\"."
+     ],
+     [
+      "m(ea)t",
+      "s(ea)t",
+      "br(ea)d",
+      "t(ea)"
+     ],
+     ""
+    ],
+    [
+     "Which word has the part in brackets pronounced DIFFERENTLY from the others? {}",
+     [
+      "wash(es)"
+     ],
+     [
+      "wash kết thúc bằng sh (âm gió) nên washes đọc là \"iz\". Ba từ kia đọc là \"z\"."
+     ],
+     [
+      "read(s)",
+      "play(s)",
+      "wash(es)",
+      "run(s)"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 6,
+   "title": "Nghe",
+   "vi": "4 câu",
+   "time": 4,
+   "type": "fill",
+   "pts": 10,
+   "en": "Listen and answer.",
+   "viHint": "Đọc câu hỏi và các lựa chọn trước, rồi bấm ▶ để nghe.",
+   "wide": true,
+   "items": [
+    [
+     "What does Tim want to drink? {}",
+     [
+      "Milk."
+     ],
+     [
+      "Lời bài nghe: Do you want some orange juice, Tim? – No, thank you. I like orange juice, but today I want some milk.",
+      "Dễ sai: nghe thấy orange juice đã vội chọn. Sau but là điều bạn ấy muốn hôm nay: milk."
+     ],
+     [
+      "Milk.",
+      "Orange juice.",
+      "Water.",
+      "Tea."
+     ],
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th1_01.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ],
+    [
+     "What time does the film start? {}",
+     [
+      "7:15"
+     ],
+     [
+      "Lời bài nghe: What time does the film start? – It starts at seven fifteen.",
+      "seven fifteen là 7 giờ 15 phút. fifty mới là 50."
+     ],
+     [
+      "6:15",
+      "7:30",
+      "7:50",
+      "7:15"
+     ],
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th1_02.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ],
+    [
+     "Where was Mai yesterday? {}",
+     [
+      "At the library."
+     ],
+     [
+      "Lời bài nghe: Were you at the park yesterday, Mai? – No, I wasn't. I was at the library with my sister.",
+      "Mai trả lời No, rồi nói nơi đúng: at the library."
+     ],
+     [
+      "At home.",
+      "At the zoo.",
+      "At the park.",
+      "At the library."
+     ],
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th1_03.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ],
+    [
+     "Her uncle is a po _ _ _ _ man.\nAnswer: {}",
+     [
+      "lice",
+      "policeman"
+     ],
+     [
+      "Đáp án: policeman.",
+      "Lời bài nghe: My uncle is a policeman. He works in the city.",
+      "policeman là chú công an."
+     ],
+     null,
+     "<audio controls preload=\"none\" src=\"content/ioe4/audio/b_th1_04.mp3\"></audio><div class=\"small muted\">Bấm nút ▶ để nghe. Được nghe lại nhiều lần.</div>"
+    ]
+   ]
+  },
+  {
+   "id": 7,
+   "title": "Đọc hiểu",
+   "vi": "3 câu",
+   "time": 3,
+   "type": "fill",
+   "pts": 10,
+   "en": "Read and answer.",
+   "viHint": "Đọc câu hỏi trước, rồi tìm câu trả lời trong bài đọc.",
+   "wide": true,
+   "items": [
+    [
+     "Where does Phong live? {}",
+     [
+      "Near the sea."
+     ],
+     [
+      "Trong bài có câu: I live near the sea in Nha Trang."
+     ],
+     [
+      "In Ha Noi.",
+      "Near the sea.",
+      "In the mountains.",
+      "Near the zoo."
+     ],
+     "<div class=\"passage\"><p>My name is Phong. I live near the sea in Nha Trang. My father is a cook and my mother is a nurse. I usually go swimming on Sundays, but last Sunday it was rainy. I was at home with my family. We made a big cake together. It was great fun!</p></div>"
+    ],
+    [
+     "What does Phong's mother do? {}",
+     [
+      "She's a nurse."
+     ],
+     [
+      "Trong bài có my mother is a nurse. Người làm đầu bếp (cook) là bố."
+     ],
+     [
+      "She's a teacher.",
+      "She's a cook.",
+      "She's a swimmer.",
+      "She's a nurse."
+     ],
+     "<div class=\"passage\"><p>My name is Phong. I live near the sea in Nha Trang. My father is a cook and my mother is a nurse. I usually go swimming on Sundays, but last Sunday it was rainy. I was at home with my family. We made a big cake together. It was great fun!</p></div>"
+    ],
+    [
+     "What did Phong do last Sunday? {}",
+     [
+      "He made a cake."
+     ],
+     [
+      "Dễ sai: Phong thường đi bơi vào Chủ nhật, nhưng Chủ nhật tuần trước trời mưa.",
+      "Bạn ấy ở nhà làm bánh: We made a big cake together."
+     ],
+     [
+      "He played in the rain.",
+      "He went to school.",
+      "He made a cake.",
+      "He went swimming."
+     ],
+     "<div class=\"passage\"><p>My name is Phong. I live near the sea in Nha Trang. My father is a cook and my mother is a nurse. I usually go swimming on Sundays, but last Sunday it was rainy. I was at home with my family. We made a big cake together. It was great fun!</p></div>"
+    ]
+   ]
+  }
+ ]
+}

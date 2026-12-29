@@ -44,6 +44,21 @@
   },
   "ioe.listen": {
    "name": "Nghe hiểu"
+  },
+  "ioe.ending": {
+   "name": "Phát âm đuôi -s/-es và -ed"
+  },
+  "ioe.stress": {
+   "name": "Trọng âm"
+  },
+  "ioe.this": {
+   "name": "This, that, these, those"
+  },
+  "ioe.number": {
+   "name": "Số ít, số nhiều, much/many"
+  },
+  "ioe.homo": {
+   "name": "Từ đọc giống, viết khác"
   }
  },
  "map": {
@@ -1359,6 +1374,912 @@
    "2": [
     "ioe.listen"
    ]
+  },
+  "ioe4_pa1": {
+   "1": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.phonics"
+     ],
+     "2": [
+      "ioe.phonics"
+     ],
+     "3": [
+      "ioe.phonics"
+     ],
+     "4": [
+      "ioe.phonics"
+     ],
+     "5": [
+      "ioe.phonics"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.phonics"
+     ],
+     "2": [
+      "ioe.phonics"
+     ],
+     "3": [
+      "ioe.phonics"
+     ],
+     "4": [
+      "ioe.phonics"
+     ],
+     "5": [
+      "ioe.phonics"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ioe.ending"
+    ],
+    "items": {
+     "0": [
+      "ioe.ending"
+     ],
+     "1": [
+      "ioe.ending"
+     ],
+     "2": [
+      "ioe.ending"
+     ],
+     "3": [
+      "ioe.ending"
+     ],
+     "4": [
+      "ioe.ending"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "ioe.ending"
+    ],
+    "items": {
+     "0": [
+      "ioe.ending"
+     ],
+     "1": [
+      "ioe.ending"
+     ],
+     "2": [
+      "ioe.ending"
+     ],
+     "3": [
+      "ioe.ending"
+     ],
+     "4": [
+      "ioe.ending"
+     ]
+    }
+   }
+  },
+  "ioe4_pa2": {
+   "1": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.phonics"
+     ],
+     "2": [
+      "ioe.phonics"
+     ],
+     "3": [
+      "ioe.phonics"
+     ],
+     "4": [
+      "ioe.phonics"
+     ],
+     "5": [
+      "ioe.phonics"
+     ],
+     "6": [
+      "ioe.phonics"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.phonics"
+     ],
+     "2": [
+      "ioe.phonics"
+     ],
+     "3": [
+      "ioe.phonics"
+     ],
+     "4": [
+      "ioe.phonics"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.phonics"
+     ],
+     "2": [
+      "ioe.phonics"
+     ],
+     "3": [
+      "ioe.phonics"
+     ],
+     "4": [
+      "ioe.phonics"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "ioe.stress"
+    ],
+    "items": {
+     "0": [
+      "ioe.stress"
+     ],
+     "1": [
+      "ioe.stress"
+     ],
+     "2": [
+      "ioe.stress"
+     ],
+     "3": [
+      "ioe.stress"
+     ],
+     "4": [
+      "ioe.stress"
+     ]
+    }
+   }
+  },
+  "ioe4_pa3": {
+   "1": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.phonics"
+     ],
+     "2": [
+      "ioe.phonics"
+     ],
+     "3": [
+      "ioe.phonics"
+     ],
+     "4": [
+      "ioe.phonics"
+     ],
+     "5": [
+      "ioe.phonics"
+     ],
+     "6": [
+      "ioe.phonics"
+     ],
+     "7": [
+      "ioe.ending"
+     ],
+     "8": [
+      "ioe.ending"
+     ],
+     "9": [
+      "ioe.ending"
+     ],
+     "10": [
+      "ioe.ending"
+     ],
+     "11": [
+      "ioe.ending"
+     ],
+     "12": [
+      "ioe.stress"
+     ],
+     "13": [
+      "ioe.stress"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.homo"
+    ],
+    "items": {
+     "0": [
+      "ioe.homo"
+     ],
+     "1": [
+      "ioe.homo"
+     ],
+     "2": [
+      "ioe.homo"
+     ],
+     "3": [
+      "ioe.homo"
+     ],
+     "4": [
+      "ioe.homo"
+     ],
+     "5": [
+      "ioe.homo"
+     ],
+     "6": [
+      "ioe.homo"
+     ],
+     "7": [
+      "ioe.homo"
+     ],
+     "8": [
+      "ioe.homo"
+     ],
+     "9": [
+      "ioe.homo"
+     ]
+    }
+   }
+  },
+  "ioe4_bay1": {
+   "1": {
+    "default": [
+     "ioe.this"
+    ],
+    "items": {
+     "0": [
+      "ioe.this"
+     ],
+     "1": [
+      "ioe.this"
+     ],
+     "2": [
+      "ioe.this"
+     ],
+     "3": [
+      "ioe.this"
+     ],
+     "4": [
+      "ioe.this"
+     ],
+     "5": [
+      "ioe.this"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.conj"
+    ],
+    "items": {
+     "0": [
+      "ioe.conj"
+     ],
+     "1": [
+      "ioe.read"
+     ],
+     "2": [
+      "ioe.read"
+     ],
+     "3": [
+      "ioe.read"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ioe.number"
+    ],
+    "items": {
+     "0": [
+      "ioe.number"
+     ],
+     "1": [
+      "ioe.number"
+     ],
+     "2": [
+      "ioe.number"
+     ],
+     "3": [
+      "ioe.number"
+     ],
+     "4": [
+      "ioe.number"
+     ],
+     "5": [
+      "ioe.number"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "ioe.order"
+    ],
+    "items": {
+     "0": [
+      "ioe.order"
+     ],
+     "1": [
+      "ioe.present"
+     ],
+     "2": [
+      "ioe.present"
+     ],
+     "3": [
+      "ioe.present"
+     ],
+     "4": [
+      "ioe.present"
+     ],
+     "5": [
+      "ioe.question"
+     ]
+    }
+   },
+   "5": {
+    "default": [
+     "ioe.past"
+    ],
+    "items": {
+     "0": [
+      "ioe.past"
+     ],
+     "1": [
+      "ioe.past"
+     ],
+     "2": [
+      "ioe.past"
+     ],
+     "3": [
+      "ioe.past"
+     ]
+    }
+   }
+  },
+  "ioe4_bay2": {
+   "1": {
+    "default": [
+     "ioe.homo"
+    ],
+    "items": {
+     "0": [
+      "ioe.homo"
+     ],
+     "1": [
+      "ioe.homo"
+     ],
+     "2": [
+      "ioe.homo"
+     ],
+     "3": [
+      "ioe.homo"
+     ],
+     "4": [
+      "ioe.homo"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.article"
+    ],
+    "items": {
+     "0": [
+      "ioe.article"
+     ],
+     "1": [
+      "ioe.article"
+     ],
+     "2": [
+      "ioe.article"
+     ],
+     "3": [
+      "ioe.article"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ioe.grammar"
+    ],
+    "items": {
+     "0": [
+      "ioe.grammar"
+     ],
+     "1": [
+      "ioe.grammar"
+     ],
+     "2": [
+      "ioe.grammar"
+     ],
+     "3": [
+      "ioe.grammar"
+     ],
+     "4": [
+      "ioe.grammar"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "ioe.prep"
+    ],
+    "items": {
+     "0": [
+      "ioe.prep"
+     ],
+     "1": [
+      "ioe.prep"
+     ],
+     "2": [
+      "ioe.prep"
+     ],
+     "3": [
+      "ioe.prep"
+     ],
+     "4": [
+      "ioe.prep"
+     ],
+     "5": [
+      "ioe.vocab"
+     ]
+    }
+   },
+   "5": {
+    "default": [
+     "ioe.number"
+    ],
+    "items": {
+     "0": [
+      "ioe.number"
+     ],
+     "1": [
+      "ioe.number"
+     ],
+     "2": [
+      "ioe.grammar"
+     ],
+     "3": [
+      "ioe.grammar"
+     ],
+     "4": [
+      "ioe.question"
+     ],
+     "5": [
+      "ioe.present"
+     ]
+    }
+   }
+  },
+  "ioe4_kt": {
+   "1": {
+    "default": [
+     "ioe.know"
+    ],
+    "items": {
+     "0": [
+      "ioe.know"
+     ],
+     "1": [
+      "ioe.know"
+     ],
+     "2": [
+      "ioe.know"
+     ],
+     "3": [
+      "ioe.know"
+     ],
+     "4": [
+      "ioe.know"
+     ],
+     "5": [
+      "ioe.know"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.know"
+    ],
+    "items": {
+     "0": [
+      "ioe.know"
+     ],
+     "1": [
+      "ioe.know"
+     ],
+     "2": [
+      "ioe.know"
+     ],
+     "3": [
+      "ioe.know"
+     ],
+     "4": [
+      "ioe.know"
+     ],
+     "5": [
+      "ioe.know"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ioe.know"
+    ],
+    "items": {
+     "0": [
+      "ioe.know"
+     ],
+     "1": [
+      "ioe.know"
+     ],
+     "2": [
+      "ioe.know"
+     ],
+     "3": [
+      "ioe.know"
+     ],
+     "4": [
+      "ioe.know"
+     ],
+     "5": [
+      "ioe.know"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "ioe.know"
+    ],
+    "items": {
+     "0": [
+      "ioe.know"
+     ],
+     "1": [
+      "ioe.know"
+     ],
+     "2": [
+      "ioe.know"
+     ],
+     "3": [
+      "ioe.know"
+     ],
+     "4": [
+      "ioe.know"
+     ],
+     "5": [
+      "ioe.know"
+     ]
+    }
+   }
+  },
+  "ioe4_th1": {
+   "1": {
+    "default": [
+     "ioe.vocab"
+    ],
+    "items": {
+     "0": [
+      "ioe.vocab"
+     ],
+     "1": [
+      "ioe.vocab"
+     ],
+     "2": [
+      "ioe.vocab"
+     ],
+     "3": [
+      "ioe.present"
+     ],
+     "4": [
+      "ioe.prep"
+     ],
+     "5": [
+      "ioe.past"
+     ],
+     "6": [
+      "ioe.number"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.this"
+    ],
+    "items": {
+     "0": [
+      "ioe.this"
+     ],
+     "1": [
+      "ioe.question"
+     ],
+     "2": [
+      "ioe.conj"
+     ],
+     "3": [
+      "ioe.grammar"
+     ],
+     "4": [
+      "ioe.grammar"
+     ],
+     "5": [
+      "ioe.article"
+     ],
+     "6": [
+      "ioe.number"
+     ],
+     "7": [
+      "ioe.question"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ioe.order"
+    ],
+    "items": {
+     "0": [
+      "ioe.order"
+     ],
+     "1": [
+      "ioe.order"
+     ],
+     "2": [
+      "ioe.order"
+     ],
+     "3": [
+      "ioe.order"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "ioe.present"
+    ],
+    "items": {
+     "0": [
+      "ioe.present"
+     ],
+     "1": [
+      "ioe.prep"
+     ],
+     "2": [
+      "ioe.past"
+     ],
+     "3": [
+      "ioe.number"
+     ]
+    }
+   },
+   "5": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.ending"
+     ]
+    }
+   },
+   "6": {
+    "default": [
+     "ioe.listen"
+    ],
+    "items": {
+     "0": [
+      "ioe.listen"
+     ],
+     "1": [
+      "ioe.listen"
+     ],
+     "2": [
+      "ioe.listen"
+     ],
+     "3": [
+      "ioe.listen"
+     ]
+    }
+   },
+   "7": {
+    "default": [
+     "ioe.read"
+    ],
+    "items": {
+     "0": [
+      "ioe.read"
+     ],
+     "1": [
+      "ioe.read"
+     ],
+     "2": [
+      "ioe.read"
+     ]
+    }
+   }
+  },
+  "ioe4_th2": {
+   "1": {
+    "default": [
+     "ioe.vocab"
+    ],
+    "items": {
+     "0": [
+      "ioe.vocab"
+     ],
+     "1": [
+      "ioe.vocab"
+     ],
+     "2": [
+      "ioe.vocab"
+     ],
+     "3": [
+      "ioe.know"
+     ],
+     "4": [
+      "ioe.past"
+     ],
+     "5": [
+      "ioe.grammar"
+     ],
+     "6": [
+      "ioe.prep"
+     ]
+    }
+   },
+   "2": {
+    "default": [
+     "ioe.this"
+    ],
+    "items": {
+     "0": [
+      "ioe.this"
+     ],
+     "1": [
+      "ioe.question"
+     ],
+     "2": [
+      "ioe.conj"
+     ],
+     "3": [
+      "ioe.grammar"
+     ],
+     "4": [
+      "ioe.grammar"
+     ],
+     "5": [
+      "ioe.present"
+     ],
+     "6": [
+      "ioe.number"
+     ],
+     "7": [
+      "ioe.question"
+     ]
+    }
+   },
+   "3": {
+    "default": [
+     "ioe.order"
+    ],
+    "items": {
+     "0": [
+      "ioe.order"
+     ],
+     "1": [
+      "ioe.order"
+     ],
+     "2": [
+      "ioe.order"
+     ],
+     "3": [
+      "ioe.order"
+     ]
+    }
+   },
+   "4": {
+    "default": [
+     "ioe.grammar"
+    ],
+    "items": {
+     "0": [
+      "ioe.grammar"
+     ],
+     "1": [
+      "ioe.article"
+     ],
+     "2": [
+      "ioe.present"
+     ],
+     "3": [
+      "ioe.this"
+     ]
+    }
+   },
+   "5": {
+    "default": [
+     "ioe.phonics"
+    ],
+    "items": {
+     "0": [
+      "ioe.phonics"
+     ],
+     "1": [
+      "ioe.stress"
+     ]
+    }
+   },
+   "6": {
+    "default": [
+     "ioe.listen"
+    ],
+    "items": {
+     "0": [
+      "ioe.listen"
+     ],
+     "1": [
+      "ioe.listen"
+     ],
+     "2": [
+      "ioe.listen"
+     ],
+     "3": [
+      "ioe.listen"
+     ]
+    }
+   },
+   "7": {
+    "default": [
+     "ioe.read"
+    ],
+    "items": {
+     "0": [
+      "ioe.read"
+     ],
+     "1": [
+      "ioe.read"
+     ],
+     "2": [
+      "ioe.read"
+     ]
+    }
+   }
   }
  }
 }

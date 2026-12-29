@@ -1,0 +1,521 @@
+{
+ "pageTitle": "IOE lớp 4 · Bẫy hay sai 1 - An Chi",
+ "heading": "IOE lớp 4 · Bẫy hay sai 1 · An Chi",
+ "subtitle": "This/that, bẫy nửa câu sau, số nhiều, is/does, quá khứ · 26 câu",
+ "key": "anchi_ioe4_bay1_v1",
+ "minutes": 27,
+ "mode": "oneByOne",
+ "grade": 4,
+ "tips": {
+  "title": "Lưu ý về đề này",
+  "collapsed": false,
+  "html": [
+   "<div class='rule'>Trước khi làm, con đọc bài học ở mục <b>Kiến thức chi tiết</b> của môn IOE lớp 4.</div><div class='rule'><b>Đọc đến hết câu</b> rồi mới chọn. Tìm các từ báo hiệu: but, today, yesterday, last, ago, NOT, How many.</div>"
+  ]
+ },
+ "sections": [
+  {
+   "id": 1,
+   "title": "This, that, these, those",
+   "vi": "6 câu",
+   "time": 6,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct word.",
+   "viHint": "Hỏi hai câu: một hay nhiều? gần hay xa?",
+   "wide": true,
+   "items": [
+    [
+     "____ is my umbrella. {}",
+     [
+      "This"
+     ],
+     [
+      "Chỉ có một cái ô và động từ là is.",
+      "Bạn nhỏ đứng gần nên dùng This."
+     ],
+     [
+      "These",
+      "They",
+      "Those",
+      "This"
+     ],
+     "<div style=\"font-size:40px;line-height:1.5\">👧☂️</div><div class=\"small muted\">Bạn nhỏ đứng ngay cạnh, chạm tay tới được.</div>"
+    ],
+    [
+     "____ are kites. {}",
+     [
+      "Those"
+     ],
+     [
+      "Có nhiều con diều và động từ là are, nên loại This và That.",
+      "Diều ở xa nên dùng Those."
+     ],
+     [
+      "This",
+      "That",
+      "Those",
+      "These"
+     ],
+     "<div style=\"font-size:40px;line-height:1.5\">👧 · · · · · · · · 🪁🪁🪁</div><div class=\"small muted\">Bạn nhỏ đứng ở xa, phải chỉ tay.</div>"
+    ],
+    [
+     "____ are my new pencils. {}",
+     [
+      "These"
+     ],
+     [
+      "Có nhiều bút chì, động từ là are.",
+      "Bút ở gần nên dùng These."
+     ],
+     [
+      "This",
+      "These",
+      "That",
+      "Those"
+     ],
+     "<div style=\"font-size:40px;line-height:1.5\">👧✏️✏️✏️</div><div class=\"small muted\">Bạn nhỏ đứng ngay cạnh, chạm tay tới được.</div>"
+    ],
+    [
+     "____ is a plane. {}",
+     [
+      "That"
+     ],
+     [
+      "Chỉ có một chiếc máy bay, động từ là is.",
+      "Máy bay ở xa nên dùng That."
+     ],
+     [
+      "These",
+      "That",
+      "This",
+      "Those"
+     ],
+     "<div style=\"font-size:40px;line-height:1.5\">👧 · · · · · · · · ✈️</div><div class=\"small muted\">Bạn nhỏ đứng ở xa, phải chỉ tay.</div>"
+    ],
+    [
+     "What are these? - ____ are notebooks. {}",
+     [
+      "They"
+     ],
+     [
+      "Câu hỏi có are these nên hỏi về nhiều đồ vật.",
+      "Trả lời nhiều đồ vật bằng They are."
+     ],
+     [
+      "It",
+      "This",
+      "They",
+      "That"
+     ],
+     ""
+    ],
+    [
+     "What's that? - ____ a clock. {}",
+     [
+      "It's"
+     ],
+     [
+      "Câu hỏi What's that? hỏi về một đồ vật nên trả lời It's.",
+      "Dễ sai: chỉ viết It thì thiếu động từ is."
+     ],
+     [
+      "They're",
+      "It",
+      "It's",
+      "These are"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 2,
+   "title": "Bẫy nửa câu sau",
+   "vi": "4 câu",
+   "time": 4,
+   "type": "fill",
+   "pts": 10,
+   "en": "Read to the end, then choose.",
+   "viHint": "Đọc hết câu đến dấu chấm rồi mới chọn.",
+   "wide": true,
+   "items": [
+    [
+     "I like oranges, but today I want ____. {}",
+     [
+      "a banana, not an orange"
+     ],
+     [
+      "Từ but nghĩa là \"nhưng\", báo hiệu ý sau trái với ý trước.",
+      "Bạn ấy thích cam, nhưng hôm nay lại muốn thứ khác: một quả chuối."
+     ],
+     [
+      "orange juice, because I like oranges",
+      "two oranges",
+      "a banana, not an orange",
+      "an orange"
+     ],
+     ""
+    ],
+    [
+     "Lan usually goes to school by bike, but it is raining today, so she goes by car.\nHow does Lan go to school TODAY? {}",
+     [
+      "By car."
+     ],
+     [
+      "Câu hỏi có từ TODAY (hôm nay).",
+      "Nửa sau của câu nói hôm nay trời mưa nên bạn ấy đi ô tô: by car. Đi xe đạp là việc thường ngày."
+     ],
+     [
+      "By car.",
+      "By bike.",
+      "By bus.",
+      "On foot."
+     ],
+     ""
+    ],
+    [
+     "Nam has two dogs and a cat. His cat is white. His dogs are brown.\nWhat colour is Nam's cat? {}",
+     [
+      "White."
+     ],
+     [
+      "Câu hỏi về con mèo (cat), không phải chó (dogs).",
+      "His cat is white nên chọn White."
+     ],
+     [
+      "White and brown.",
+      "Black.",
+      "Brown.",
+      "White."
+     ],
+     ""
+    ],
+    [
+     "Hoa can swim and dance, but she can't skate.\nWhat CAN'T Hoa do? {}",
+     [
+      "Skate."
+     ],
+     [
+      "Câu hỏi có CAN'T, nghĩa là việc bạn ấy không làm được.",
+      "Sau but là she can't skate."
+     ],
+     [
+      "Skate.",
+      "Swim.",
+      "Dance.",
+      "Swim and dance."
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 3,
+   "title": "Số ít hay số nhiều?",
+   "vi": "6 câu",
+   "time": 6,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Đọc hết câu đến dấu chấm rồi mới chọn.",
+   "wide": true,
+   "items": [
+    [
+     "What can you see in the picture? {}",
+     [
+      "a dog"
+     ],
+     [
+      "Trong hình chỉ có một con chó nên là a dog.",
+      "Dễ sai: a dogs là sai vì đã có a thì không thêm s."
+     ],
+     [
+      "a dogs",
+      "a dog",
+      "two dogs",
+      "dogs"
+     ],
+     "<div style=\"font-size:40px;line-height:1.5\">🐕</div>"
+    ],
+    [
+     "How many ____ are there in the zoo? {}",
+     [
+      "monkeys"
+     ],
+     [
+      "Sau How many luôn là danh từ số nhiều, có s.",
+      "monkey có chữ e trước y nên chỉ thêm s: monkeys."
+     ],
+     [
+      "monkeies",
+      "monkey",
+      "monkeys",
+      "a monkey"
+     ],
+     ""
+    ],
+    [
+     "There ____ one egg in the box. {}",
+     [
+      "is"
+     ],
+     [
+      "one egg là một quả trứng, số ít, nên dùng There is."
+     ],
+     [
+      "have",
+      "are",
+      "is",
+      "has"
+     ],
+     ""
+    ],
+    [
+     "There are three ____ in the playground. {}",
+     [
+      "children"
+     ],
+     [
+      "Số nhiều của child là children, không thêm s."
+     ],
+     [
+      "children",
+      "childrens",
+      "child",
+      "childs"
+     ],
+     ""
+    ],
+    [
+     "The baby has two small ____. {}",
+     [
+      "feet"
+     ],
+     [
+      "Số nhiều của foot là feet."
+     ],
+     [
+      "feets",
+      "feet",
+      "foot",
+      "foots"
+     ],
+     ""
+    ],
+    [
+     "I don't have ____ water in my bottle. {}",
+     [
+      "much"
+     ],
+     [
+      "water (nước) là thứ không đếm từng cái được nên đi với much.",
+      "many đi với thứ đếm được: many bottles."
+     ],
+     [
+      "a",
+      "many",
+      "two",
+      "much"
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 4,
+   "title": "Động từ is, are, does và đuôi -s",
+   "vi": "6 câu",
+   "time": 6,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Khoanh chủ ngữ trước, rồi mới chọn động từ.",
+   "wide": true,
+   "items": [
+    [
+     "Make a correct sentence:\n[[1]] [[2]] [[3]] [[4]] {}",
+     [
+      "The library | is | next to | the music room."
+     ],
+     [
+      "Câu đúng: The library is next to the music room.",
+      "Nghĩa: Thư viện ở cạnh phòng nhạc.",
+      "Dễ sai: câu tả vị trí phải có is. Thiếu is là sai."
+     ],
+     [
+      "is",
+      "the music room.",
+      "The library",
+      "next to"
+     ],
+     "",
+     "drag"
+    ],
+    [
+     "What ____ Minh do on Saturday? {}",
+     [
+      "does"
+     ],
+     [
+      "Sau Minh có động từ do, nên cần trợ động từ, không dùng is.",
+      "Minh là một bạn (he) nên dùng does."
+     ],
+     [
+      "do",
+      "does",
+      "are",
+      "is"
+     ],
+     ""
+    ],
+    [
+     "My brother with his friends ____ football every Sunday. {}",
+     [
+      "plays"
+     ],
+     [
+      "Chủ ngữ chính là My brother (một người). Cụm with his friends chỉ là phần thêm vào.",
+      "Vì vậy động từ thêm s: plays."
+     ],
+     [
+      "plays",
+      "playing",
+      "play",
+      "are play"
+     ],
+     ""
+    ],
+    [
+     "She ____ English on Mondays and Fridays. {}",
+     [
+      "studies"
+     ],
+     [
+      "study kết thúc bằng phụ âm và y, nên đổi y thành i rồi thêm es: studies.",
+      "on Mondays and Fridays là việc lặp lại nên không dùng quá khứ."
+     ],
+     [
+      "study",
+      "studied",
+      "studies",
+      "studys"
+     ],
+     ""
+    ],
+    [
+     "Does your father ____ coffee? {}",
+     [
+      "drink"
+     ],
+     [
+      "Đã có Does ở đầu câu thì động từ giữ nguyên: drink."
+     ],
+     [
+      "drink",
+      "drinks",
+      "drank",
+      "drinking"
+     ],
+     ""
+    ],
+    [
+     "Are you a new student? - ____ {}",
+     [
+      "Yes, I am."
+     ],
+     [
+      "Hỏi bằng Are thì trả lời bằng am, nên loại hai câu có do và don't.",
+      "Trả lời No thì phải có not: No, I'm not. Vậy chỉ có Yes, I am. là đúng."
+     ],
+     [
+      "No, I am.",
+      "No, I don't.",
+      "Yes, I do.",
+      "Yes, I am."
+     ],
+     ""
+    ]
+   ]
+  },
+  {
+   "id": 5,
+   "title": "Bẫy quá khứ ở cuối câu",
+   "vi": "4 câu",
+   "time": 5,
+   "type": "fill",
+   "pts": 10,
+   "en": "Choose the correct answer.",
+   "viHint": "Nhìn cuối câu tìm yesterday, last, ago.",
+   "wide": true,
+   "items": [
+    [
+     "Alex and Bill ____ at the zoo yesterday. {}",
+     [
+      "were"
+     ],
+     [
+      "Có yesterday nên dùng quá khứ.",
+      "Alex and Bill là hai người nên dùng were."
+     ],
+     [
+      "are",
+      "were",
+      "is",
+      "was"
+     ],
+     ""
+    ],
+    [
+     "We ____ to Da Nang last summer. {}",
+     [
+      "went"
+     ],
+     [
+      "last summer là mùa hè năm ngoái nên dùng quá khứ.",
+      "Quá khứ của go là went, không có từ goed."
+     ],
+     [
+      "goed",
+      "went",
+      "go",
+      "goes"
+     ],
+     ""
+    ],
+    [
+     "My mother ____ a cake two days ago. {}",
+     [
+      "made"
+     ],
+     [
+      "two days ago là hai ngày trước. Quá khứ của make là made."
+     ],
+     [
+      "makes",
+      "made",
+      "make",
+      "maked"
+     ],
+     ""
+    ],
+    [
+     "Did you ____ your homework last night? {}",
+     [
+      "do"
+     ],
+     [
+      "Đã có Did ở đầu câu thì động từ trở về nguyên mẫu: do."
+     ],
+     [
+      "done",
+      "did",
+      "does",
+      "do"
+     ],
+     ""
+    ]
+   ]
+  }
+ ]
+}
