@@ -17,6 +17,7 @@ import pathlib
 import fmo4_cauhoi as F
 import fmo4_fermat as G
 import fmo4_songsong as S
+import fmo4_songsong_thi as ST
 from fmo4_cauhoi import Q
 
 BT = pathlib.Path(__file__).resolve().parent
@@ -77,7 +78,7 @@ def write_exam(eid, heading, subtitle, note, secs, vn, minutes=90):
             items.append(it)
             no += 1
         s = {"id": sid, "title": title, "vi": vi, "time": mins, "type": "fill", "pts": pts,
-             "en": "Write the answer only (a number)." if star else "Choose the correct answer.", "viHint": hint, "wide": True, "items": items}
+             "en": ("Write the answer only (a number)." if isinstance(qs[0]["ans"], int) else "Write the answer only (a name).") if star else "Choose the correct answer.", "viHint": hint, "wide": True, "items": items}
         if star:
             s["star"] = True
         sections.append(s)
@@ -89,10 +90,10 @@ def write_exam(eid, heading, subtitle, note, secs, vn, minutes=90):
     return smap
 
 
-def thu(no, qs):
+def thu(no, qs, eid=None, heading=None, them=""):
     assert len(qs) == 21
-    return write_exam(f"fmo4_thu_{no}", f"FMO 4 · Thi thử Vòng Quốc tế số {no}", "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
-                      "<b>Đây là đề THI THỬ Vòng Quốc tế FMO</b>, đúng số câu, số điểm và thời gian của đề thật. Đề chỉ có tiếng Anh; con được dùng một quyển từ điển giấy như khi đi thi. Làm một mạch 90 phút, có giấy nháp, không dùng máy tính. Nộp bài xong sẽ có nghĩa tiếng Việt và cách giải từng câu.",
+    return write_exam(eid or f"fmo4_thu_{no}", heading or f"FMO 4 · Thi thử Vòng Quốc tế số {no}", "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+                      them + "<b>Đây là đề THI THỬ Vòng Quốc tế FMO</b>, đúng số câu, số điểm và thời gian của đề thật. Đề chỉ có tiếng Anh; con được dùng một quyển từ điển giấy như khi đi thi. Làm một mạch 90 phút, có giấy nháp, không dùng máy tính. Nộp bài xong sẽ có nghĩa tiếng Việt và cách giải từng câu.",
                       [("Warm-up", "Khởi động · câu 1 đến 10 · mỗi câu 3 điểm", 3, 35, "Mỗi câu khoảng 3 phút. Câu dễ nhưng hay mất điểm vì vội: đọc kỹ đề hỏi cái gì.", False, qs[:10]),
                        ("Speed-up", "Tăng tốc · câu 11 đến 15 · mỗi câu 5 điểm", 5, 20, "Mỗi câu khoảng 4 phút. Vẽ hình, viết các bước ra nháp.", False, qs[10:15]),
                        ("Challenge", "Thử thách · câu 16 đến 20 · mỗi câu 7 điểm", 7, 25, "Mỗi câu khoảng 5 phút. Chưa ra thì chọn tạm một đáp án, không bỏ trống.", False, qs[15:20]),
@@ -267,6 +268,9 @@ for ma, ten, qs in S.BO:
     nhom = [(i, min(i + 5, n) if n - i - 5 > 2 else n) for i in range(0, n, 5) if i == 0 or n - i > 2]
     maps[f"fmo4_goc_{ma}"] = write_exam(f"fmo4_goc_{ma}", f"FMO 4 · Đề theo sát bản gốc FMO, bài {bai_} ({loai.lower()})", f"{ten.split(': ')[1].capitalize()} · {n} câu theo đúng thứ tự phiếu gốc · số liệu mới", f"<b>Đề theo sát bản gốc FMO:</b> câu số mấy ở đây cùng dạng với câu số đó trong phiếu \"{loai}, bài {bai_}\" của Fermat, nhưng số liệu và hình đều mới. Nếu một câu làm chưa được, con mở phiếu gốc, xem lại câu cùng số rồi làm lại. Mỗi câu nghĩ khoảng 4 phút.",
                                         [(f"Questions {i + 1}-{j}", f"Câu {i + 1} đến {j} · mỗi câu 5 điểm", 5, 4 * (j - i), "Làm xong mỗi câu thì thử lại. Câu sai thì mở cách giải và làm lại theo từng bước.", False, qs[i:j]) for i, j in nhom], True, 4 * n)
+
+# ------------------------------------------------------------------ đề song song với đề thi thử của Fermat
+maps["fmo4_goc_thi"] = thu(0, ST.THI, "fmo4_goc_thi", "FMO 4 · Đề theo sát đề thi thử của Fermat", "<b>Đề theo sát đề thi thử con đã làm:</b> câu số mấy ở đây cùng dạng với câu số đó trong đề thi thử của Fermat, nhưng số liệu và hình đều mới. ")
 
 # ------------------------------------------------------------------ bảng kỹ năng
 sk = {"defs": {k: {"name": v, "doc": v} for k, v in DANG.items()}, "map": maps}

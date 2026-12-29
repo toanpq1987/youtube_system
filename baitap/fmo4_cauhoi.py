@@ -260,7 +260,7 @@ def g_rate_day(name, verb, start, per, total, unit, big=None):
               f"Hôm nay là {a} ({VD[a]}).", f"Dễ sai: ngày đầu tiên ({start}) là ngày thứ 1, không phải ngày thứ 0. Con hay bị lệch một ngày ở chỗ này."])
 
 
-UV = {"minutes": "phút", "pages": "trang", "dishes": "món", "exercises": "bài"}
+UV = {"minutes": "phút", "pages": "trang", "dishes": "món", "exercises": "bài", "models": "mẫu"}
 
 
 def g_date(y1, m1, d1, y2, m2, d2, event):

@@ -60,7 +60,7 @@ SUBJECTS = [
                {"title": "Tờ ôn tổng lực trước ngày thi 20/12 (cách làm và 17 câu luyện)", "src": "phieu_bbb4_tong_luc.html", "kind": "build_phieu", "pdf": "Phieu_tong_luc_BBB4_AnChi.pdf"}]},
     {"id": "fmo4", "name": "FMO 4", "icon": "star", "color": "purple",
      "chiTiet": "noi_dung_fmo4.json",
-     "exams": [(f"fmo4_goc_{i}{k}", "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)") for i in range(1, 9) for k in "ab"]
+     "exams": [("fmo4_goc_thi", "Đề theo sát đề thi thử của Fermat (20 câu + Ngôi sao, 90 phút)")] + [(f"fmo4_goc_{i}{k}", "Đề theo sát bản gốc FMO (từng câu cùng dạng với phiếu Fermat)") for i in range(1, 9) for k in "ab"]
               + [(f"fmo4_fermat_{i}", "Đề theo 8 bài học của Fermat (20 câu, làm trước)") for i in (1, 2, 3, 4)] + [(f"fmo4_thu_{i}", "Thi thử Vòng Quốc tế (20 câu + Ngôi sao, 90 phút, 100 điểm)") for i in (5, 6, 1, 2, 3, 4)]
               + [(f"fmo4_luyen_{i}", "Đề luyện theo dạng con hay sai (20 câu)") for i in (1, 2)],
      "phieu": [{"title": "Phiếu cô đọng FMO 4 (2 mặt)", "src": "phieu_fmo4.html", "kind": "build_phieu", "pdf": "Phieu_co_dong_FMO4_AnChi.pdf"},

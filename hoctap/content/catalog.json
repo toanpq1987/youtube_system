@@ -1,5 +1,5 @@
 {
- "version": "20261229150945",
+ "version": "20261229215748",
  "subjects": [
   {
    "id": "english",
@@ -495,6 +495,15 @@
    "icon": "star",
    "color": "purple",
    "exams": [
+    {
+     "id": "fmo4_goc_thi",
+     "title": "FMO 4 · Đề theo sát đề thi thử của Fermat",
+     "subtitle": "Giống đề thật: 20 câu trắc nghiệm và 1 câu Ngôi sao hi vọng · 90 phút · 100 điểm · đề tiếng Anh",
+     "minutes": 90,
+     "group": "Đề theo sát đề thi thử của Fermat (20 câu + Ngôi sao, 90 phút)",
+     "file": "content/fmo4/de/fmo4_goc_thi.json",
+     "points": 100
+    },
     {
      "id": "fmo4_goc_1a",
      "title": "FMO 4 · Đề theo sát bản gốc FMO, bài 1 (bài học)",
